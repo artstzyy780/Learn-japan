@@ -1,0 +1,634 @@
+[
+ {
+  "kanji": "替",
+  "level": "N2",
+  "en": "Exchange, Spare, Substitute, Per-",
+  "on": "たい",
+  "kun": "か.える・か.え-・か.わる",
+  "ex": "入れ替わる = berganti; bertukar tempat | 入れ替える = mengganti; menukar"
+ },
+ {
+  "kanji": "贈",
+  "level": "N2",
+  "en": "Presents, Send, Give To, Award To, Confer On",
+  "on": "ぞう・そう",
+  "kun": "おく.る",
+  "ex": "贈る = menghadiahkan; memberikan | 贈り物 = hadiah; pemberian"
+ },
+ {
+  "kanji": "薄",
+  "level": "N2",
+  "en": "Dilute, Thin, Weak (tea), Pampas Grass",
+  "on": "はく",
+  "kun": "うす.い・うす-・-うす",
+  "ex": "薄れる = memudar; menipis | 薄める = mengencerkan"
+ },
+ {
+  "kanji": "奥",
+  "level": "N2",
+  "en": "Heart, Interior",
+  "on": "おう",
+  "kun": "おく・おく.まる・くま",
+  "ex": "奥深い = dalam; mendalam | 奥底 = lubuk hati; dasar terdalam"
+ },
+ {
+  "kanji": "詰",
+  "level": "N2",
+  "en": "Packed, Close, Pressed, Reprove, Rebuke",
+  "on": "きつ・きち",
+  "kun": "つ.める・つ.め・-づ.め",
+  "ex": "追い詰める = menyudutkan; mengejar hingga terpojok | 詰め込む = memasukkan penuh; menjejalkan"
+ },
+ {
+  "kanji": "双",
+  "level": "N2",
+  "en": "Pair, Set, Comparison, Counter For Pairs",
+  "on": "そう",
+  "kun": "ふた・たぐい・ならぶ",
+  "ex": "双子 = anak kembar"
+ },
+ {
+  "kanji": "刺",
+  "level": "N2",
+  "en": "Thorn, Pierce, Stab, Prick, Sting",
+  "on": "し",
+  "kun": "さ.す・さ.さる・さ.し",
+  "ex": "刺激 = rangsangan; stimulasi | 刺す = menusuk; menyengat"
+ },
+ {
+  "kanji": "悩",
+  "level": "N2",
+  "en": "Trouble, Worry, In Pain, Distress, Illness",
+  "on": "のう",
+  "kun": "なや.む・なや.ます・なや.ましい",
+  "ex": "悩み = kegalauan; kekhawatiran | 悩ます = mengganggu; menyusahkan"
+ },
+ {
+  "kanji": "荒",
+  "level": "N2",
+  "en": "Laid Waste, Rough, Rude, Wild",
+  "on": "こう",
+  "kun": "あら.い・あら-・あ.れる",
+  "ex": "荒れる = ganas; terbengkalai; kasar | 荒らす = merusak; mengacak-acak"
+ },
+ {
+  "kanji": "硬",
+  "level": "N2",
+  "en": "Stiff, Hard",
+  "on": "こう",
+  "kun": "かた.い",
+  "ex": "硬い = keras; kaku"
+ },
+ {
+  "kanji": "埋",
+  "level": "N2",
+  "en": "Bury, Be Filled Up, Embedded",
+  "on": "まい",
+  "kun": "う.める・う.まる・う.もれる",
+  "ex": "埋まる = terkubur; terisi penuh | 埋め込む = menanamkan; menyematkan"
+ },
+ {
+  "kanji": "袋",
+  "level": "N2",
+  "en": "Sack, Bag, Pouch",
+  "on": "たい・だい",
+  "kun": "ふくろ",
+  "ex": "袋 = kantong; tas | 手袋 = sarung tangan"
+ },
+ {
+  "kanji": "封",
+  "level": "N2",
+  "en": "Seal, Closing",
+  "on": "ふう・ほう",
+  "kun": "",
+  "ex": "封 = segel; penutup surat | 開封 = membuka segel; membuka (surat/paket)"
+ },
+ {
+  "kanji": "賢",
+  "level": "N2",
+  "en": "Intelligent, Wise, Wisdom, Cleverness",
+  "on": "けん",
+  "kun": "かしこ.い",
+  "ex": "賢い = cerdas; pintar | 賢者 = orang bijak"
+ },
+ {
+  "kanji": "腕",
+  "level": "N2",
+  "en": "Arm, Ability, Talent",
+  "on": "わん",
+  "kun": "うで",
+  "ex": "腕 = lengan; kemampuan | 腕時計 = jam tangan"
+ },
+ {
+  "kanji": "床",
+  "level": "N2",
+  "en": "Bed, Counter For Beds, Floor, Padding, Tatami",
+  "on": "しょう",
+  "kun": "とこ・ゆか",
+  "ex": "起床 = bangun tidur | 床 = lantai"
+ },
+ {
+  "kanji": "柔",
+  "level": "N2",
+  "en": "Tender, Weakness, Gentleness, Softness",
+  "on": "じゅう・にゅう",
+  "kun": "やわ.らか・やわ.らかい・やわ",
+  "ex": "柔軟 = lentur; fleksibel | 柔軟性 = kelenturan; fleksibilitas"
+ },
+ {
+  "kanji": "殿",
+  "level": "N2",
+  "en": "Mr., Hall, Mansion, Palace, Temple",
+  "on": "でん・てん",
+  "kun": "との・-どの",
+  "ex": ""
+ },
+ {
+  "kanji": "濃",
+  "level": "N2",
+  "en": "Concentrated, Thick, Dark, Undiluted",
+  "on": "のう",
+  "kun": "こ.い",
+  "ex": "濃厚 = pekat; kental; kuat | 濃い = tua (warna); kental; pekat"
+ },
+ {
+  "kanji": "肩",
+  "level": "N2",
+  "en": "Shoulder",
+  "on": "けん",
+  "kun": "かた",
+  "ex": "肩 = bahu"
+ },
+ {
+  "kanji": "零",
+  "level": "N2",
+  "en": "Zero, Spill, Overflow, Nothing, Cipher",
+  "on": "れい",
+  "kun": "ぜろ・こぼ.す・こぼ.れる",
+  "ex": "零 = nol"
+ },
+ {
+  "kanji": "泊",
+  "level": "N2",
+  "en": "Overnight Stay, Put Up At, Ride At Anchor",
+  "on": "はく",
+  "kun": "と.まる・と.める",
+  "ex": "宿泊 = menginap; penginapan | 泊める = menginapkan"
+ },
+ {
+  "kanji": "甘",
+  "level": "N2",
+  "en": "Sweet, Coax, Pamper, Be Content, Sugary",
+  "on": "かん",
+  "kun": "あま.い・あま.える・あま.やかす",
+  "ex": "甘やかす = memanjakan | 甘み = rasa manis"
+ },
+ {
+  "kanji": "掃",
+  "level": "N2",
+  "en": "Sweep, Brush",
+  "on": "そう・しゅ",
+  "kun": "は.く",
+  "ex": "清掃 = membersihkan | 掃除機 = penyedot debu"
+ },
+ {
+  "kanji": "掘",
+  "level": "N2",
+  "en": "Dig, Delve, Excavate",
+  "on": "くつ",
+  "kun": "ほ.る",
+  "ex": "掘る = menggali"
+ },
+ {
+  "kanji": "軟",
+  "level": "N2",
+  "en": "Soft",
+  "on": "なん",
+  "kun": "やわ.らか・やわ.らかい",
+  "ex": "柔軟 = lentur; fleksibel | 軟弱 = lemah; lembek"
+ },
+ {
+  "kanji": "沈",
+  "level": "N2",
+  "en": "Sink, Be Submerged, Subside, Be Depressed, Aloes",
+  "on": "ちん・じん",
+  "kun": "しず.む・しず.める",
+  "ex": "沈む = tenggelam; terbenam; murung"
+ },
+ {
+  "kanji": "凍",
+  "level": "N2",
+  "en": "Frozen, Congeal, Refrigerate",
+  "on": "とう",
+  "kun": "こお.る・こご.える・こご.る",
+  "ex": "凍る = membeku | 冷凍 = pembekuan; membekukan"
+ },
+ {
+  "kanji": "恋",
+  "level": "N2",
+  "en": "Romance, In Love, Yearn For, Miss, Darling",
+  "on": "れん",
+  "kun": "こ.う・こい・こい.しい",
+  "ex": "恋人 = kekasih; pacar | 恋 = cinta; asmara"
+ },
+ {
+  "kanji": "郊",
+  "level": "N2",
+  "en": "Outskirts, Suburbs, Rural Area",
+  "on": "こう",
+  "kun": "",
+  "ex": "郊外 = pinggiran kota"
+ },
+ {
+  "kanji": "腰",
+  "level": "N2",
+  "en": "Loins, Hips, Waist, Low Wainscoting",
+  "on": "よう",
+  "kun": "こし",
+  "ex": "腰掛ける = duduk | 足腰 = kaki dan pinggang"
+ },
+ {
+  "kanji": "踊",
+  "level": "N2",
+  "en": "Jump, Dance, Leap, Skip",
+  "on": "よう",
+  "kun": "おど.る",
+  "ex": "踊る = menari | 踊り = tarian"
+ },
+ {
+  "kanji": "珍",
+  "level": "N2",
+  "en": "Rare, Curious, Strange",
+  "on": "ちん",
+  "kun": "めずら.しい・たから",
+  "ex": "珍しい = langka; jarang"
+ },
+ {
+  "kanji": "喫",
+  "level": "N2",
+  "en": "Consume, Eat, Drink, Smoke, Receive (a Blow)",
+  "on": "きつ",
+  "kun": "の.む",
+  "ex": "喫煙 = merokok | 喫茶店 = kedai kopi; kafe"
+ },
+ {
+  "kanji": "溶",
+  "level": "N2",
+  "en": "Melt, Dissolve, Thaw",
+  "on": "よう",
+  "kun": "と.ける・と.かす・と.く",
+  "ex": "溶かす = melarutkan; melelehkan | 溶け込む = membaur; melebur"
+ },
+ {
+  "kanji": "涙",
+  "level": "N2",
+  "en": "Tears, Sympathy",
+  "on": "るい・れい",
+  "kun": "なみだ",
+  "ex": "涙 = air mata"
+ },
+ {
+  "kanji": "匹",
+  "level": "N2",
+  "en": "Equal, Head, Counter For Small Animals, Roll Of Cloth",
+  "on": "ひつ",
+  "kun": "ひき",
+  "ex": "〜匹 = (sufiks satuan hewan kecil) ... ekor"
+ },
+ {
+  "kanji": "鋭",
+  "level": "N2",
+  "en": "Pointed, Sharpness, Edge, Weapon, Sharp",
+  "on": "えい",
+  "kun": "するど.い",
+  "ex": "鋭い = tajam; runcing; peka"
+ },
+ {
+  "kanji": "塗",
+  "level": "N2",
+  "en": "Paint, Plaster, Daub, Smear, Coating",
+  "on": "と",
+  "kun": "ぬ.る・ぬ.り・まみ.れる",
+  "ex": "塗る = mengoles; mengecat"
+ },
+ {
+  "kanji": "軒",
+  "level": "N2",
+  "en": "Flats, Counter For Houses, Eaves",
+  "on": "けん",
+  "kun": "のき",
+  "ex": "〜軒 = (sufiks) satuan rumah"
+ },
+ {
+  "kanji": "叫",
+  "level": "N2",
+  "en": "Shout, Exclaim, Yell",
+  "on": "きょう",
+  "kun": "さけ.ぶ",
+  "ex": ""
+ },
+ {
+  "kanji": "乾",
+  "level": "N2",
+  "en": "Drought, Dry, Dessicate, Drink Up, Heaven",
+  "on": "かん・けん",
+  "kun": "かわ.く・かわ.かす・ほ.す",
+  "ex": "乾杯 = bersulang | 乾く = mengering; kering"
+ },
+ {
+  "kanji": "祈",
+  "level": "N2",
+  "en": "Pray, Wish",
+  "on": "き",
+  "kun": "いの.る",
+  "ex": "祈る = berdoa; berharap"
+ },
+ {
+  "kanji": "汗",
+  "level": "N2",
+  "en": "Sweat, Perspire",
+  "on": "かん",
+  "kun": "あせ",
+  "ex": "汗腺 = kelenjar keringat | 汗 = keringat"
+ },
+ {
+  "kanji": "湿",
+  "level": "N2",
+  "en": "Damp, Wet, Moist",
+  "on": "しつ・しゅう",
+  "kun": "しめ.る・しめ.す・うるお.う",
+  "ex": "湿る = lembap; murung | 湿度 = kelembapan"
+ },
+ {
+  "kanji": "瓶",
+  "level": "N2",
+  "en": "Bottle, Vial, Jar, Jug, Vat",
+  "on": "びん",
+  "kun": "かめ",
+  "ex": "花瓶 = vas bunga | 瓶 = botol"
+ },
+ {
+  "kanji": "咲",
+  "level": "N2",
+  "en": "Blossom, Bloom",
+  "on": "しょう",
+  "kun": "さ.く・-ざき",
+  "ex": "咲く = mekar"
+ },
+ {
+  "kanji": "召",
+  "level": "N2",
+  "en": "Seduce, Call, Send For, Wear, Put On",
+  "on": "しょう",
+  "kun": "め.す",
+  "ex": "召し上がる = makan; minum (hormat)"
+ },
+ {
+  "kanji": "缶",
+  "level": "N2",
+  "en": "Tin Can, Container, Jar Radical (no. 121)",
+  "on": "かん",
+  "kun": "かま",
+  "ex": "缶 = kaleng | 空き缶 = kaleng kosong"
+ },
+ {
+  "kanji": "隻",
+  "level": "N2",
+  "en": "Vessels, Counter For Ships, Fish, Birds, Arrows",
+  "on": "せき",
+  "kun": "",
+  "ex": ""
+ },
+ {
+  "kanji": "脂",
+  "level": "N2",
+  "en": "Fat, Grease, Tallow, Lard, Rosin",
+  "on": "し",
+  "kun": "あぶら",
+  "ex": "脂肪 = lemak"
+ },
+ {
+  "kanji": "肌",
+  "level": "N2",
+  "en": "Texture, Skin, Body, Grain",
+  "on": "き",
+  "kun": "はだ",
+  "ex": "肌合い = tekstur (sentuhan); pembawaan | 肌 = kulit"
+ },
+ {
+  "kanji": "鈍",
+  "level": "N2",
+  "en": "Dull, Slow, Foolish, Blunt",
+  "on": "どん",
+  "kun": "にぶ.い・にぶ.る・にぶ-",
+  "ex": "鈍い = tumpul; lamban; redup | 鈍感 = tidak peka; lamban"
+ },
+ {
+  "kanji": "泥",
+  "level": "N2",
+  "en": "Mud, Mire, Adhere To, Be Attached To",
+  "on": "でい・ない・で",
+  "kun": "どろ・なず.む",
+  "ex": "泥棒 = pencuri; maling"
+ },
+ {
+  "kanji": "隅",
+  "level": "N2",
+  "en": "Corner, Nook",
+  "on": "ぐう",
+  "kun": "すみ",
+  "ex": "隅々 = setiap sudut"
+ },
+ {
+  "kanji": "辛",
+  "level": "N2",
+  "en": "Spicy, Bitter, Hot, Acrid",
+  "on": "しん",
+  "kun": "から.い・つら.い・-づら.い",
+  "ex": "唐辛子 = cabai | 塩辛い = asin"
+ },
+ {
+  "kanji": "磨",
+  "level": "N2",
+  "en": "Grind, Polish, Scour, Improve, Brush (teeth)",
+  "on": "ま",
+  "kun": "みが.く・す.る",
+  "ex": "歯磨き = menyikat gigi; pasta gigi | 磨く = menggosok; mengasah"
+ },
+ {
+  "kanji": "姓",
+  "level": "N2",
+  "en": "Surname",
+  "on": "せい・しょう",
+  "kun": "",
+  "ex": ""
+ },
+ {
+  "kanji": "筒",
+  "level": "N2",
+  "en": "Cylinder, Pipe, Tube, Gun Barrel, Sleeve",
+  "on": "とう",
+  "kun": "つつ",
+  "ex": "水筒 = botol minum; termos | 封筒 = amplop"
+ },
+ {
+  "kanji": "粒",
+  "level": "N2",
+  "en": "Grains, Drop, Counter For Tiny Particles",
+  "on": "りゅう",
+  "kun": "つぶ",
+  "ex": ""
+ },
+ {
+  "kanji": "畳",
+  "level": "N2",
+  "en": "Tatami Mat, Counter For Tatami Mats, Fold, Shut Up, Do Away With",
+  "on": "じょう・ちょう",
+  "kun": "たた.む・たたみ・かさ.なる",
+  "ex": "折り畳む = melipat | 畳 = tatami; tikar jerami"
+ },
+ {
+  "kanji": "膚",
+  "level": "N2",
+  "en": "Skin, Body, Grain, Texture, Disposition",
+  "on": "ふ",
+  "kun": "はだ",
+  "ex": "皮膚 = kulit"
+ },
+ {
+  "kanji": "濯",
+  "level": "N2",
+  "en": "Laundry, Wash, Pour On, Rinse",
+  "on": "たく",
+  "kun": "すす.ぐ・ゆす.ぐ",
+  "ex": "洗濯物 = cucian; pakaian yang dicuci | 洗濯機 = mesin cuci"
+ },
+ {
+  "kanji": "塔",
+  "level": "N2",
+  "en": "Pagoda, Tower, Steeple",
+  "on": "とう",
+  "kun": "",
+  "ex": ""
+ },
+ {
+  "kanji": "沸",
+  "level": "N2",
+  "en": "Seethe, Boil, Ferment, Uproar, Breed",
+  "on": "ふつ",
+  "kun": "わ.く・わ.かす",
+  "ex": "沸く = mendidih; bersemangat | 沸騰 = mendidih; meluap (emosi)"
+ },
+ {
+  "kanji": "菓",
+  "level": "N2",
+  "en": "Candy, Cakes, Fruit",
+  "on": "か",
+  "kun": "",
+  "ex": "和菓子 = kue tradisional Jepang | 洋菓子 = kue gaya Barat"
+ },
+ {
+  "kanji": "帽",
+  "level": "N2",
+  "en": "Cap, Headgear",
+  "on": "ぼう・もう",
+  "kun": "ずきん・おお.う",
+  "ex": "帽子 = topi"
+ },
+ {
+  "kanji": "枯",
+  "level": "N2",
+  "en": "Wither, Die, Dry Up, Be Seasoned",
+  "on": "こ",
+  "kun": "か.れる・か.らす",
+  "ex": "枯れ木 = pohon kering; pohon mati | 枯れる = layu; kering"
+ },
+ {
+  "kanji": "涼",
+  "level": "N2",
+  "en": "Refreshing, Nice And Cool",
+  "on": "りょう",
+  "kun": "すず.しい・すず.む・すず.やか",
+  "ex": "涼しい顔 = wajah tenang; sikap masa bodoh | 涼む = mendinginkan diri; menikmati sejuk"
+ },
+ {
+  "kanji": "舟",
+  "level": "N2",
+  "en": "Boat, Ship",
+  "on": "しゅう",
+  "kun": "ふね・ふな-・-ぶね",
+  "ex": ""
+ },
+ {
+  "kanji": "符",
+  "level": "N2",
+  "en": "Token, Sign, Mark, Tally, Charm",
+  "on": "ふ",
+  "kun": "",
+  "ex": "切符 = tiket; karcis"
+ },
+ {
+  "kanji": "憎",
+  "level": "N2",
+  "en": "Hate, Detest",
+  "on": "ぞう",
+  "kun": "にく.む・にく.い・にく.らしい",
+  "ex": "憎む = membenci | 憎い = menjengkelkan; dibenci; mengagumkan"
+ },
+ {
+  "kanji": "肯",
+  "level": "N2",
+  "en": "Agreement, Consent, Comply With",
+  "on": "こう",
+  "kun": "がえんじ.る",
+  "ex": "肯定 = pengakuan; pembenaran"
+ },
+ {
+  "kanji": "燥",
+  "level": "N2",
+  "en": "Parch, Dry Up",
+  "on": "そう",
+  "kun": "はしゃ.ぐ",
+  "ex": "乾燥 = kering; pengeringan"
+ },
+ {
+  "kanji": "畜",
+  "level": "N2",
+  "en": "Livestock, Domestic Fowl And Animals",
+  "on": "ちく",
+  "kun": "",
+  "ex": ""
+ },
+ {
+  "kanji": "挟",
+  "level": "N2",
+  "en": "Pinch, Between",
+  "on": "きょう・しょう",
+  "kun": "はさ.む・はさ.まる・わきばさ.む",
+  "ex": "挟む = menjepit; menyelipkan; menyela | 挟まる = terjepit"
+ },
+ {
+  "kanji": "曇",
+  "level": "N2",
+  "en": "Cloudy Weather, Cloud Up",
+  "on": "どん",
+  "kun": "くも.る",
+  "ex": "曇り = mendung; berawan | 曇る = menjadi mendung; buram"
+ },
+ {
+  "kanji": "滴",
+  "level": "N2",
+  "en": "Drip, Drop",
+  "on": "てき",
+  "kun": "しずく・したた.る",
+  "ex": ""
+ },
+ {
+  "kanji": "伺",
+  "level": "N2",
+  "en": "Pay Respects, Visit, Ask, Inquire, Question",
+  "on": "し",
+  "kun": "うかが.う",
+  "ex": "伺う = bertanya; berkunjung (hormat)"
+ }
+]

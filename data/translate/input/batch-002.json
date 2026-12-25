@@ -1,0 +1,1506 @@
+[
+ {
+  "id": "0b4a4e06-2ed7-11ef-a183-99ad05e145f0",
+  "term": "おば",
+  "reading": "おば",
+  "pos": "名",
+  "zh": "（伯母）父母的姐姐；（叔母）父母的妹妹",
+  "en": "aunt",
+  "ex": "おばは大阪に住んでいます",
+  "ex_zh": "阿姨住在大阪"
+ },
+ {
+  "id": "0cf8fbf8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "おばさん",
+  "reading": "おばさん",
+  "pos": "名",
+  "zh": "婶婶，阿姨；对其他成年女性的昵称",
+  "en": "aunt",
+  "ex": "おばさん一家が遊びに来ました",
+  "ex_zh": "阿姨一家人来玩了"
+ },
+ {
+  "id": "0b4a11fc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "おじいさん",
+  "reading": "おじいさん",
+  "pos": "名",
+  "zh": "祖父；外公；对年长男性的昵称",
+  "en": "grandfather; male senior-citizen, old man",
+  "ex": "おじいさんは元気ですか？",
+  "ex_zh": "爷爷，你好吗？"
+ },
+ {
+  "id": "0b4a564e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "おばあさん",
+  "reading": "おばあさん",
+  "pos": "名",
+  "zh": "祖母；外婆；对年长女性的昵称",
+  "en": "grandmother; old woman, female senior citizen",
+  "ex": "あなたのおばあさんはお元気ですか",
+  "ex_zh": "您的祖母身体好吗？"
+ },
+ {
+  "id": "0b603996-2ed7-11ef-a183-99ad05e145f0",
+  "term": "男",
+  "reading": "おとこ",
+  "pos": "名",
+  "zh": "男性，男人",
+  "en": "man, male; fellow, guy, chap; male lover, boyfriend, man",
+  "ex": "男の学生",
+  "ex_zh": "男学生"
+ },
+ {
+  "id": "0b5bd356-2ed7-11ef-a183-99ad05e145f0",
+  "term": "女",
+  "reading": "おんな",
+  "pos": "名",
+  "zh": "女性，女人",
+  "en": "woman, female; female lover, girlfriend, mistress",
+  "ex": "店員は若い女の人でした",
+  "ex_zh": "店员是个年轻的女人"
+ },
+ {
+  "id": "0b8448c2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "男性",
+  "reading": "だんせい",
+  "pos": "名",
+  "zh": "男性",
+  "en": "man, male; masculine gender",
+  "ex": "男性専用",
+  "ex_zh": "男性专用"
+ },
+ {
+  "id": "0b5be3a0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "女性",
+  "reading": "じょせい",
+  "pos": "名",
+  "zh": "女性，女人",
+  "en": "woman, female; feminine gender",
+  "ex": "女性パイロット",
+  "ex_zh": "女飞行员"
+ },
+ {
+  "id": "0b597d04-2ed7-11ef-a183-99ad05e145f0",
+  "term": "子供",
+  "reading": "こども",
+  "pos": "名",
+  "zh": "小孩；孩子",
+  "en": "child, children",
+  "ex": "子供ができる",
+  "ex_zh": "有孩子；怀孕"
+ },
+ {
+  "id": "0bc09264-2ed7-11ef-a183-99ad05e145f0",
+  "term": "お子さん",
+  "reading": "おこさん",
+  "pos": "名",
+  "zh": "您孩子，令郎，令爱",
+  "en": "child",
+  "ex": "お子さんは何人ですか",
+  "ex_zh": "您有几个孩子？"
+ },
+ {
+  "id": "0b5fb804-2ed7-11ef-a183-99ad05e145f0",
+  "term": "大人",
+  "reading": "おとな",
+  "pos": "名",
+  "zh": "成人，大人",
+  "en": "adult, grown-up",
+  "ex": "大人の言うことを聞きなさい",
+  "ex_zh": "要听大人的话"
+ },
+ {
+  "id": "0b604206-2ed7-11ef-a183-99ad05e145f0",
+  "term": "男の子",
+  "reading": "おとこのこ",
+  "pos": "名",
+  "zh": "男孩子；年轻男性",
+  "en": "boy, son, baby boy; young man",
+  "ex": "男の子が生まれた",
+  "ex_zh": "生了个男孩"
+ },
+ {
+  "id": "0b5bdb80-2ed7-11ef-a183-99ad05e145f0",
+  "term": "女の子",
+  "reading": "おんなのこ",
+  "pos": "名",
+  "zh": "女孩子；年轻女性",
+  "en": "girl, daughter, baby girl; young woman",
+  "ex": "あの女の子を知っていますか",
+  "ex_zh": "你认识那个女孩子吗？"
+ },
+ {
+  "id": "0b5c0858-2ed7-11ef-a183-99ad05e145f0",
+  "term": "小学校",
+  "reading": "しょうがっこう",
+  "pos": "名",
+  "zh": "小学",
+  "en": "primary school, elementary school, grade school",
+  "ex": "うちの子は小学校3年生です",
+  "ex_zh": "我家孩子上小学三年级"
+ },
+ {
+  "id": "0b60c988-2ed7-11ef-a183-99ad05e145f0",
+  "term": "中学校",
+  "reading": "ちゅうがっこう",
+  "pos": "名",
+  "zh": "初中",
+  "en": "junior high school, middle school, lower secondary school",
+  "ex": "息子の中学校は家から５分です",
+  "ex_zh": "儿子的初中离家五分钟"
+ },
+ {
+  "id": "469b5ba2-a0bb-11ef-9eca-75d1f1bae144",
+  "term": "高校",
+  "reading": "こうこう",
+  "pos": "名",
+  "zh": "高中",
+  "en": "senior high school, high school",
+  "ex": "妹は高校に通っています",
+  "ex_zh": "妹妹在上高中"
+ },
+ {
+  "id": "0b5f8e6a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "大学",
+  "reading": "だいがく",
+  "pos": "名",
+  "zh": "大学",
+  "en": "university, college; former imperial university of Japan (established under the ritsuryō system for the training of government administrators); the Great Learning (one of the Four Books)",
+  "ex": "娘は大学1年生です",
+  "ex_zh": "女儿在读大一"
+ },
+ {
+  "id": "0b5c1064-2ed7-11ef-a183-99ad05e145f0",
+  "term": "小学生",
+  "reading": "しょうがくせい",
+  "pos": "名",
+  "zh": "小学生",
+  "en": "elementary school student, primary school student, grade school student",
+  "ex": "うちの息子は来年、小学生になります",
+  "ex_zh": "我家儿子明年要上小学了"
+ },
+ {
+  "id": "0b60d176-2ed7-11ef-a183-99ad05e145f0",
+  "term": "中学生",
+  "reading": "ちゅうがくせい",
+  "pos": "名",
+  "zh": "初中生",
+  "en": "junior high school student, middle school pupil",
+  "ex": "息子は中学生です",
+  "ex_zh": "儿子是初中生"
+ },
+ {
+  "id": "0b7b0c26-2ed7-11ef-a183-99ad05e145f0",
+  "term": "高校生",
+  "reading": "こうこうせい",
+  "pos": "名",
+  "zh": "高中生",
+  "en": "senior high school student",
+  "ex": "私の弟は高校生です",
+  "ex_zh": "我弟弟是高中生"
+ },
+ {
+  "id": "0b5f9f18-2ed7-11ef-a183-99ad05e145f0",
+  "term": "大学生",
+  "reading": "だいがくせい",
+  "pos": "名",
+  "zh": "大学生",
+  "en": "university student, college student",
+  "ex": "姉は大学生です",
+  "ex_zh": "姐姐是大学生"
+ },
+ {
+  "id": "0b66ffa6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "留学生",
+  "reading": "りゅうがくせい",
+  "pos": "名",
+  "zh": "留学生",
+  "en": "overseas student, exchange student",
+  "ex": "中国人留学生",
+  "ex_zh": "中国留学生"
+ },
+ {
+  "id": "0b62a7ee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "日本",
+  "reading": "にほん",
+  "pos": "名",
+  "zh": "日本",
+  "en": "Japan",
+  "ex": "日本に留学する",
+  "ex_zh": "到日本留学"
+ },
+ {
+  "id": "0b62affa-2ed7-11ef-a183-99ad05e145f0",
+  "term": "日本語",
+  "reading": "にほんご",
+  "pos": "名",
+  "zh": "日语",
+  "en": "Japanese (language)",
+  "ex": "あなたは日本語を話せますか",
+  "ex_zh": "你会讲日语吗？"
+ },
+ {
+  "id": "0b60d98c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "中国",
+  "reading": "ちゅうごく",
+  "pos": "名",
+  "zh": "中国",
+  "en": "China; Chūgoku region (western part of Honshu comprising the prefectures of Okayama, Hiroshima, Yamaguchi, Tottori and Shimane); central part of a country, main region",
+  "ex": "中国の首都ペキン",
+  "ex_zh": "中国的首都北京"
+ },
+ {
+  "id": "0b84c6a8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "中国語",
+  "reading": "ちゅうごくご",
+  "pos": "名",
+  "zh": "中文，汉语",
+  "en": "Chinese (language)",
+  "ex": "日本語を中国語に訳す",
+  "ex_zh": "把日文翻译成中文"
+ },
+ {
+  "id": "0b549212-2ed7-11ef-a183-99ad05e145f0",
+  "term": "外国",
+  "reading": "がいこく",
+  "pos": "名",
+  "zh": "外国，国外",
+  "en": "foreign country",
+  "ex": "母はまだ外国に行ったことがありません",
+  "ex_zh": "妈妈还没有去过国外"
+ },
+ {
+  "id": "7a37faac-679e-11ef-89c9-3b0955f1365d",
+  "term": "外国語",
+  "reading": "がいこくご",
+  "pos": "名",
+  "zh": "外语",
+  "en": "foreign language",
+  "ex": "外国語で話す",
+  "ex_zh": "用外语说"
+ },
+ {
+  "id": "0b62b89c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "日本人",
+  "reading": "にほんじん",
+  "pos": "名",
+  "zh": "日本人",
+  "en": "Japanese person",
+  "ex": "日本人女性と結婚する",
+  "ex_zh": "和日本女性结婚"
+ },
+ {
+  "id": "0b549a1e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "外国人",
+  "reading": "がいこくじん",
+  "pos": "名",
+  "zh": "外国人",
+  "en": "foreigner, foreign citizen, foreign national",
+  "ex": "日本に住む外国人が増えています",
+  "ex_zh": "住在日本的外国人正在增多"
+ },
+ {
+  "id": "0b61e9b2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "東",
+  "reading": "ひがし",
+  "pos": "名",
+  "zh": "东",
+  "en": "east",
+  "ex": "東に向かって歩く",
+  "ex_zh": "朝东走"
+ },
+ {
+  "id": "0b5daa96-2ed7-11ef-a183-99ad05e145f0",
+  "term": "西",
+  "reading": "にし",
+  "pos": "名",
+  "zh": "西方",
+  "en": "west",
+  "ex": "西向きの部屋",
+  "ex_zh": "朝西的房间"
+ },
+ {
+  "id": "0b625c30-2ed7-11ef-a183-99ad05e145f0",
+  "term": "南",
+  "reading": "みなみ",
+  "pos": "名",
+  "zh": "南方",
+  "en": "south",
+  "ex": "私の家は町の南にあります",
+  "ex_zh": "我家在城镇的南边"
+ },
+ {
+  "id": "0b64fe90-2ed7-11ef-a183-99ad05e145f0",
+  "term": "北",
+  "reading": "きた",
+  "pos": "名",
+  "zh": "北方，北面",
+  "en": "north; the North, northern territories; North Korea",
+  "ex": "ロシアは日本の北にあります",
+  "ex_zh": "俄罗斯在日本的北边"
+ },
+ {
+  "id": "0b5e9410-2ed7-11ef-a183-99ad05e145f0",
+  "term": "前",
+  "reading": "まえ",
+  "pos": "名",
+  "zh": "前面；以前",
+  "en": "in front (of), before (e.g. a building); before, earlier, previously; (the) front, frontal part, fore",
+  "ex": "その店の前で会いましょう",
+  "ex_zh": "在那间店前面碰面吧"
+ },
+ {
+  "id": "0b52e700-2ed7-11ef-a183-99ad05e145f0",
+  "term": "横",
+  "reading": "よこ",
+  "pos": "名",
+  "zh": "横；侧面，旁边；躺下",
+  "en": "horizontal (as opposed to vertical); side-to-side (as opposed to front-to-back), width, breadth; side (of a box, etc.)",
+  "ex": "横に歩く",
+  "ex_zh": "横着走"
+ },
+ {
+  "id": "0b674416-2ed7-11ef-a183-99ad05e145f0",
+  "term": "隣",
+  "reading": "となり",
+  "pos": "名",
+  "zh": "旁边；邻居",
+  "en": "next (to), adjoining, adjacent; house next door, neighbouring house, next-door neighbour",
+  "ex": "隣の席の人と話す",
+  "ex_zh": "和旁边坐位上的人说话"
+ },
+ {
+  "id": "0b576136-2ed7-11ef-a183-99ad05e145f0",
+  "term": "後",
+  "reading": "あと",
+  "pos": "名",
+  "zh": "后面；之后",
+  "en": "behind, rear; after, later; remainder, the rest",
+  "ex": "列の後につく",
+  "ex_zh": "排在队伍的最后面"
+ },
+ {
+  "id": "0b576924-2ed7-11ef-a183-99ad05e145f0",
+  "term": "後ろ",
+  "reading": "うしろ",
+  "pos": "名",
+  "zh": "后面；背后",
+  "en": "back, behind, rear",
+  "ex": "後ろの席",
+  "ex_zh": "后座"
+ },
+ {
+  "id": "0b587af8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "左",
+  "reading": "ひだり",
+  "pos": "名",
+  "zh": "左，左边",
+  "en": "left, left-hand side; left hand; the left (wing), leftist",
+  "ex": "そこを左に曲がってください",
+  "ex_zh": "请在那边左转"
+ },
+ {
+  "id": "0b521910-2ed7-11ef-a183-99ad05e145f0",
+  "term": "右",
+  "reading": "みぎ",
+  "pos": "名",
+  "zh": "右",
+  "en": "right, right-hand side; right hand; the above (in a piece of vertical writing), above-mentioned",
+  "ex": "右に曲がる",
+  "ex_zh": "向右转"
+ },
+ {
+  "id": "0b5882f0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "左手",
+  "reading": "ひだりて",
+  "pos": "名",
+  "zh": "左手",
+  "en": "left hand; left-hand side, left-hand direction, (on) the left",
+  "ex": "左手を挙げる",
+  "ex_zh": "举起左手"
+ },
+ {
+  "id": "0bc7186e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "右手",
+  "reading": "みぎて",
+  "pos": "名",
+  "zh": "右手；右侧",
+  "en": "right hand; right-hand side, right-hand direction, (on) the right",
+  "ex": "私は右手で字を書きます",
+  "ex_zh": "我用右手写字"
+ },
+ {
+  "id": "0bce6b78-2ed7-11ef-a183-99ad05e145f0",
+  "term": "左側",
+  "reading": "ひだりがわ",
+  "pos": "名",
+  "zh": "左边，左侧",
+  "en": "left side, left-hand side",
+  "ex": "道路の左側を走る",
+  "ex_zh": "靠道路左侧行驶"
+ },
+ {
+  "id": "0bc72098-2ed7-11ef-a183-99ad05e145f0",
+  "term": "右側",
+  "reading": "みぎがわ",
+  "pos": "名",
+  "zh": "右边，右侧",
+  "en": "right side, right-hand side",
+  "ex": "右側通行",
+  "ex_zh": "右侧通行"
+ },
+ {
+  "id": "0b5c5178-2ed7-11ef-a183-99ad05e145f0",
+  "term": "上",
+  "reading": "うえ",
+  "pos": "名",
+  "zh": "上面；表面；前面；（程度、地位、等级等）高；（年龄）大",
+  "en": "above, over, up; top, summit, upper part; surface, on (top of)",
+  "ex": "上から下を見る",
+  "ex_zh": "从上往下看"
+ },
+ {
+  "id": "0b533bc4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "下",
+  "reading": "した",
+  "pos": "名",
+  "zh": "下面；里面；（年龄、地位、程度、能力等）低",
+  "en": "below, down, under; bottom; beneath, underneath",
+  "ex": "屋上から下を見る",
+  "ex_zh": "从房顶往下看"
+ },
+ {
+  "id": "f28091d2-2ed6-11ef-a183-99ad05e145f0",
+  "term": "中",
+  "reading": "ちゅう",
+  "pos": "名・接尾",
+  "zh": "正在……；中间，中",
+  "en": "medium (size), average (grade, level, etc.), middle; in, within, out of (e.g. ten people); during, while, in (the course of)",
+  "ex": "会議中",
+  "ex_zh": "正在开会"
+ },
+ {
+  "id": "0b60a584-2ed7-11ef-a183-99ad05e145f0",
+  "term": "中",
+  "reading": "なか",
+  "pos": "名",
+  "zh": "内部，里面；其中",
+  "en": "inside, interior; among, within; middle, center, centre",
+  "ex": "父は家の中にいます",
+  "ex_zh": "父亲在家里"
+ },
+ {
+  "id": "0b874a5e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "内",
+  "reading": "うち",
+  "pos": "名・代",
+  "zh": "内部；我（们）的；（うち）时候",
+  "en": "inside, within; while (e.g. one is young), during, within (e.g. a day); among, amongst, (out) of",
+  "ex": "内から開く",
+  "ex_zh": "从里面打开"
+ },
+ {
+  "id": "0b5489b6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "外",
+  "reading": "そと",
+  "pos": "名",
+  "zh": "外边，外面，外部",
+  "en": "outside, exterior; the open (air); other place, somewhere else, outside one's group (family, company, etc.)",
+  "ex": "外は暑いよ",
+  "ex_zh": "外面很热哦"
+ },
+ {
+  "id": "0b585a3c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "今日",
+  "reading": "きょう",
+  "pos": "名",
+  "zh": "今天",
+  "en": "today, this day; these days, recently, nowadays",
+  "ex": "今日は仕事がありません",
+  "ex_zh": "今天没有工作"
+ },
+ {
+  "id": "0b4aeb18-2ed7-11ef-a183-99ad05e145f0",
+  "term": "昨日",
+  "reading": "きのう",
+  "pos": "名",
+  "zh": "昨天",
+  "en": "yesterday",
+  "ex": "昨日の朝",
+  "ex_zh": "昨天早上"
+ },
+ {
+  "id": "0b65c956-2ed7-11ef-a183-99ad05e145f0",
+  "term": "明日",
+  "reading": "あした",
+  "pos": "名",
+  "zh": "明天",
+  "en": "tomorrow; near future",
+  "ex": "明日は晴れるだろう",
+  "ex_zh": "明天是晴天吧"
+ },
+ {
+  "id": "0b4a2d7c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "おととい",
+  "reading": "おととい",
+  "pos": "名",
+  "zh": "前天",
+  "en": "day before yesterday",
+  "ex": "おとといの朝",
+  "ex_zh": "前天早晨"
+ },
+ {
+  "id": "0b48c680-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あさって",
+  "reading": "あさって",
+  "pos": "名",
+  "zh": "后天",
+  "en": "day after tomorrow; wrong (e.g. direction)",
+  "ex": "あさっては日曜日だ",
+  "ex_zh": "后天是星期日"
+ },
+ {
+  "id": "0b586acc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "今晩",
+  "reading": "こんばん",
+  "pos": "名",
+  "zh": "今晚，今夜",
+  "en": "tonight, this evening",
+  "ex": "今晩のパーティーは何時からですか",
+  "ex_zh": "今晚的派对几点开始？"
+ },
+ {
+  "id": "0b50f6fc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ゆうべ",
+  "reading": "ゆうべ",
+  "pos": "名",
+  "zh": "昨晚",
+  "en": "last night, yesterday evening",
+  "ex": "私はゆうべいやな夢を見た",
+  "ex_zh": "昨天晚上我做了一个噩梦"
+ },
+ {
+  "id": "0b585226-2ed7-11ef-a183-99ad05e145f0",
+  "term": "今朝",
+  "reading": "けさ",
+  "pos": "名",
+  "zh": "今天早上",
+  "en": "this morning",
+  "ex": "今朝テレビでそのニュースを知りました",
+  "ex_zh": "今天早上在电视上看到那则新闻"
+ },
+ {
+  "id": "0b610ab0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "朝",
+  "reading": "あさ",
+  "pos": "名",
+  "zh": "早晨，早上",
+  "en": "morning; breakfast",
+  "ex": "朝早くから夜遅くまで働く",
+  "ex_zh": "起早贪黑地工作"
+ },
+ {
+  "id": "0bc09b24-2ed7-11ef-a183-99ad05e145f0",
+  "term": "お昼",
+  "reading": "おひる",
+  "pos": "名",
+  "zh": "中午；午饭",
+  "en": "lunch; noon, midday; daytime",
+  "ex": "お昼までには戻ります",
+  "ex_zh": "中午之前会回来"
+ },
+ {
+  "id": "0b60e1ca-2ed7-11ef-a183-99ad05e145f0",
+  "term": "昼",
+  "reading": "ひる",
+  "pos": "名",
+  "zh": "白天；中午",
+  "en": "noon, midday; daytime; lunch",
+  "ex": "春から夏にかけては昼が長い",
+  "ex_zh": "从春天到夏天白天长"
+ },
+ {
+  "id": "0b6394d8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "晩",
+  "reading": "ばん",
+  "pos": "名",
+  "zh": "夜晚，晚上",
+  "en": "evening, night; dinner, evening meal; counter for nights",
+  "ex": "朝から晩まで",
+  "ex_zh": "从早到晚"
+ },
+ {
+  "id": "0b6602cc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "夜",
+  "reading": "よる",
+  "pos": "名",
+  "zh": "晚上，夜间",
+  "en": "night, evening; dinner",
+  "ex": "昨日の夜は家にいました",
+  "ex_zh": "昨晚在家"
+ },
+ {
+  "id": "0b667478-2ed7-11ef-a183-99ad05e145f0",
+  "term": "夕方",
+  "reading": "ゆうがた",
+  "pos": "名",
+  "zh": "傍晚",
+  "en": "early evening (usu. from 3pm to 6pm), dusk",
+  "ex": "夕方、雨が降りました",
+  "ex_zh": "傍晚下雨了"
+ },
+ {
+  "id": "0b84efc0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "昼休み",
+  "reading": "ひるやすみ",
+  "pos": "名",
+  "zh": "午休",
+  "en": "lunch break, noon recess, noon rest period",
+  "ex": "昼休みは12時から1時までの1時間です",
+  "ex_zh": "午休为十二点至一点的一小时"
+ },
+ {
+  "id": "0b575916-2ed7-11ef-a183-99ad05e145f0",
+  "term": "午前",
+  "reading": "ごぜん",
+  "pos": "名",
+  "zh": "上午",
+  "en": "morning, a.m.",
+  "ex": "午前9時のニュースです",
+  "ex_zh": "现在为您播报上午九点的新闻"
+ },
+ {
+  "id": "0b5750ce-2ed7-11ef-a183-99ad05e145f0",
+  "term": "午後",
+  "reading": "ごご",
+  "pos": "名",
+  "zh": "下午，午后",
+  "en": "afternoon, p.m.",
+  "ex": "明日の午後、お客様が来る",
+  "ex_zh": "明天下午有客人要来"
+ },
+ {
+  "id": "0b5848ee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "今週",
+  "reading": "こんしゅう",
+  "pos": "名",
+  "zh": "这周",
+  "en": "this week",
+  "ex": "今週は日本語のテストがあります",
+  "ex_zh": "本周有日语考试"
+ },
+ {
+  "id": "0b66b668-2ed7-11ef-a183-99ad05e145f0",
+  "term": "来週",
+  "reading": "らいしゅう",
+  "pos": "名",
+  "zh": "下周",
+  "en": "next week",
+  "ex": "来週の日曜日",
+  "ex_zh": "下周日"
+ },
+ {
+  "id": "0b58ac30-2ed7-11ef-a183-99ad05e145f0",
+  "term": "再来週",
+  "reading": "さらいしゅう",
+  "pos": "名",
+  "zh": "下下周，下下星期",
+  "en": "week after next",
+  "ex": "再来週は忙しいです",
+  "ex_zh": "下下周会很忙"
+ },
+ {
+  "id": "0b5e3a9c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "先週",
+  "reading": "せんしゅう",
+  "pos": "名",
+  "zh": "上周",
+  "en": "last week, the week before",
+  "ex": "先週は海に行った",
+  "ex_zh": "上周去了海边"
+ },
+ {
+  "id": "0b5e329a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "先月",
+  "reading": "せんげつ",
+  "pos": "名",
+  "zh": "上个月",
+  "en": "last month",
+  "ex": "先月の電話料金",
+  "ex_zh": "上个月的电话费"
+ },
+ {
+  "id": "0b5840d8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "今月",
+  "reading": "こんげつ",
+  "pos": "名",
+  "zh": "这个月",
+  "en": "this month",
+  "ex": "今月はとても忙しい",
+  "ex_zh": "这个月非常忙碌"
+ },
+ {
+  "id": "0b66ae20-2ed7-11ef-a183-99ad05e145f0",
+  "term": "来月",
+  "reading": "らいげつ",
+  "pos": "名",
+  "zh": "下个月",
+  "en": "next month",
+  "ex": "来月から大学生になります",
+  "ex_zh": "下个月开始就是大学生了"
+ },
+ {
+  "id": "0b586266-2ed7-11ef-a183-99ad05e145f0",
+  "term": "今年",
+  "reading": "ことし",
+  "pos": "名",
+  "zh": "今年",
+  "en": "this year",
+  "ex": "今年はイタリアに旅行したい",
+  "ex_zh": "今年想去意大利旅行"
+ },
+ {
+  "id": "0b55ae0e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "去年",
+  "reading": "きょねん",
+  "pos": "名",
+  "zh": "去年",
+  "en": "last year",
+  "ex": "私は去年フランスへ行った",
+  "ex_zh": "我去年去了法国"
+ },
+ {
+  "id": "0b66bece-2ed7-11ef-a183-99ad05e145f0",
+  "term": "来年",
+  "reading": "らいねん",
+  "pos": "名",
+  "zh": "明年",
+  "en": "next year",
+  "ex": "来年の冬",
+  "ex_zh": "明年冬天"
+ },
+ {
+  "id": "0b4a3574-2ed7-11ef-a183-99ad05e145f0",
+  "term": "おととし",
+  "reading": "おととし",
+  "pos": "名",
+  "zh": "前年",
+  "en": "year before last",
+  "ex": "おととしから日本に住んでいる",
+  "ex_zh": "从前年起住在日本"
+ },
+ {
+  "id": "0b58308e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "今",
+  "reading": "いま",
+  "pos": "名",
+  "zh": "现在，当前；立刻",
+  "en": "now, the present time, just now; another, more",
+  "ex": "彼は今、勉強しています",
+  "ex_zh": "他现在在学习"
+ },
+ {
+  "id": "0b4c4ce2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "すぐ",
+  "reading": "すぐ",
+  "pos": "副",
+  "zh": "立刻，马上；很近",
+  "en": "immediately, at once, right away; soon, before long, shortly; easily, readily, without difficulty",
+  "ex": "すぐ行きます",
+  "ex_zh": "马上过去"
+ },
+ {
+  "id": "0b6e491e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "そろそろ",
+  "reading": "そろそろ",
+  "pos": "副",
+  "zh": "快要，就要（做某事）",
+  "en": "soon, before long, any time now; slowly, quietly, steadily; already, about time",
+  "ex": "そろそろ始めましょうか",
+  "ex_zh": "差不多该开始了"
+ },
+ {
+  "id": "0b7193d0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "やっと",
+  "reading": "やっと",
+  "pos": "副",
+  "zh": "终于",
+  "en": "at last, finally; barely, narrowly, just",
+  "ex": "やっと仕事が終わりました",
+  "ex_zh": "终于把工作做完了"
+ },
+ {
+  "id": "0b8e330a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "いつか",
+  "reading": "いつか",
+  "pos": "副",
+  "zh": "（指未来）总有一天，早晚；（指过去）曾经；不知不觉",
+  "en": "sometime, someday, one day",
+  "ex": "僕はいつかアフリカに行きたい",
+  "ex_zh": "我总有一天想去非洲"
+ },
+ {
+  "id": "0b699022-2ed7-11ef-a183-99ad05e145f0",
+  "term": "いつでも",
+  "reading": "いつでも",
+  "pos": "副",
+  "zh": "无论什么时候，总是",
+  "en": "always, all the time, at all times; (at) any time, whenever (you like)",
+  "ex": "いつでも音楽が楽しめる",
+  "ex_zh": "随时都能欣赏音乐"
+ },
+ {
+  "id": "0b71599c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "もうすぐ",
+  "reading": "もうすぐ",
+  "pos": "副",
+  "zh": "马上就要",
+  "en": "soon, shortly, before long",
+  "ex": "もうすぐ終わる",
+  "ex_zh": "马上就结束"
+ },
+ {
+  "id": "0b4dc982-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ちょうど",
+  "reading": "ちょうど",
+  "pos": "副",
+  "zh": "正好，恰好",
+  "en": "exactly, precisely, just; just (like), as if, as though",
+  "ex": "値段はちょうど3万円です",
+  "ex_zh": "价格刚好是三万日元"
+ },
+ {
+  "id": "0b54bada-2ed7-11ef-a183-99ad05e145f0",
+  "term": "学生",
+  "reading": "がくせい",
+  "pos": "名",
+  "zh": "学生",
+  "en": "student (esp. a university student)",
+  "ex": "文学部は女子学生が男子学生よりも多い",
+  "ex_zh": "文学系女生比男生多"
+ },
+ {
+  "id": "0b5e429e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "先生",
+  "reading": "せんせい",
+  "pos": "名",
+  "zh": "对老师、医生、律师等的敬称",
+  "en": "teacher, instructor, master; sensei, title or form of address for a teacher, master, doctor, lawyer, etc.; intimate or teasing form of address",
+  "ex": "私は日本語の先生になりたいです",
+  "ex_zh": "我想当日文老师"
+ },
+ {
+  "id": "0b54374a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "会社員",
+  "reading": "かいしゃいん",
+  "pos": "名",
+  "zh": "公司职员",
+  "en": "company employee, office worker, white-collar worker",
+  "ex": "主人は会社員です",
+  "ex_zh": "我的丈夫是上班族"
+ },
+ {
+  "id": "0b51ad68-2ed7-11ef-a183-99ad05e145f0",
+  "term": "医者",
+  "reading": "いしゃ",
+  "pos": "名",
+  "zh": "医生",
+  "en": "doctor, physician",
+  "ex": "私は医者に相談した",
+  "ex_zh": "我咨询了医生"
+ },
+ {
+  "id": "0b85ed62-2ed7-11ef-a183-99ad05e145f0",
+  "term": "店員",
+  "reading": "てんいん",
+  "pos": "名",
+  "zh": "店员",
+  "en": "employee (of a store), shop assistant, clerk",
+  "ex": "デパートの店員",
+  "ex_zh": "百货公司店员"
+ },
+ {
+  "id": "0b645954-2ed7-11ef-a183-99ad05e145f0",
+  "term": "服",
+  "reading": "ふく",
+  "pos": "名",
+  "zh": "衣服",
+  "en": "clothes (esp. Western clothes), clothing, dress; counter for doses of medicine, gulps of tea, puffs of a cigarette, etc.",
+  "ex": "服を着る",
+  "ex_zh": "穿衣服"
+ },
+ {
+  "id": "0b564a3a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "靴",
+  "reading": "くつ",
+  "pos": "名",
+  "zh": "鞋子",
+  "en": "shoe, shoes, boots",
+  "ex": "靴のかかと",
+  "ex_zh": "鞋后跟"
+ },
+ {
+  "id": "0b64e3f6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "帽子",
+  "reading": "ぼうし",
+  "pos": "名",
+  "zh": "帽子",
+  "en": "hat, cap; cap (move)",
+  "ex": "帽子をかぶる",
+  "ex_zh": "戴帽子"
+ },
+ {
+  "id": "0b593128-2ed7-11ef-a183-99ad05e145f0",
+  "term": "傘",
+  "reading": "かさ",
+  "pos": "名",
+  "zh": "雨伞",
+  "en": "umbrella, parasol; something shaped like an umbrella or a conical hat, shade (of a lamp), mushroom cap",
+  "ex": "傘をさす",
+  "ex_zh": "撑伞；打伞"
+ },
+ {
+  "id": "0b55182c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "眼鏡",
+  "reading": "めがね",
+  "pos": "名",
+  "zh": "眼镜",
+  "en": "glasses, eyeglasses, spectacles; judgment, judgement, discrimination; four-eyes",
+  "ex": "眼鏡を外す",
+  "ex_zh": "摘下眼镜"
+ },
+ {
+  "id": "0b5a0d64-2ed7-11ef-a183-99ad05e145f0",
+  "term": "時計",
+  "reading": "とけい",
+  "pos": "名",
+  "zh": "钟，表",
+  "en": "clock, watch, timepiece",
+  "ex": "時計を見たらちょうど３時だった",
+  "ex_zh": "看了看表，正好是三点"
+ },
+ {
+  "id": "0c2946ec-2ed7-11ef-a183-99ad05e145f0",
+  "term": "携帯",
+  "reading": "けいたい",
+  "pos": "名・他動3",
+  "zh": "携带，随身带着；（「携帯電話」の略）手机",
+  "en": "carrying (on one's person or in the hand); mobile phone, cell phone",
+  "ex": "荷物を携帯する",
+  "ex_zh": "随身携带行李"
+ },
+ {
+  "id": "0b651736-2ed7-11ef-a183-99ad05e145f0",
+  "term": "本",
+  "reading": "ほん",
+  "pos": "名",
+  "zh": "书本，书籍",
+  "en": "book, volume, script; this, present, current; main, head, principal",
+  "ex": "本を読む",
+  "ex_zh": "读书；看书"
+ },
+ {
+  "id": "0b4ab030-2ed7-11ef-a183-99ad05e145f0",
+  "term": "かばん",
+  "reading": "かばん",
+  "pos": "名",
+  "zh": "（皮革或布等制作的）书包，提包",
+  "en": "bag, satchel, briefcase",
+  "ex": "その黒いかばんはぼくのです",
+  "ex_zh": "那个黑色的包包是我的"
+ },
+ {
+  "id": "0b58dd04-2ed7-11ef-a183-99ad05e145f0",
+  "term": "財布",
+  "reading": "さいふ",
+  "pos": "名",
+  "zh": "钱包",
+  "en": "wallet, purse, coin purse",
+  "ex": "財布を落とした",
+  "ex_zh": "钱包掉了"
+ },
+ {
+  "id": "0b5539a6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "机",
+  "reading": "つくえ",
+  "pos": "名",
+  "zh": "桌子，书桌",
+  "en": "desk",
+  "ex": "勉強机",
+  "ex_zh": "书桌"
+ },
+ {
+  "id": "0b519d28-2ed7-11ef-a183-99ad05e145f0",
+  "term": "椅子",
+  "reading": "いす",
+  "pos": "名",
+  "zh": "椅子；地位",
+  "en": "chair, seat, stool; post, position, seat",
+  "ex": "椅子に座る",
+  "ex_zh": "坐在椅子上"
+ },
+ {
+  "id": "0b50143a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ベッド",
+  "reading": "ベッド",
+  "pos": "名",
+  "zh": "床",
+  "en": "bed",
+  "origin": "bed",
+  "ex": "ベッドで寝る",
+  "ex_zh": "在床上睡觉"
+ },
+ {
+  "id": "0b92afc0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ソファー",
+  "reading": "ソファー",
+  "pos": "名",
+  "zh": "沙发",
+  "en": "sofa, couch",
+  "origin": "sofa",
+  "ex": "このソファーは気持ちがいい",
+  "ex_zh": "这张沙发坐起来好舒服"
+ },
+ {
+  "id": "0b4e0f14-2ed7-11ef-a183-99ad05e145f0",
+  "term": "テーブル",
+  "reading": "テーブル",
+  "pos": "名",
+  "zh": "桌子，饭桌；表格",
+  "en": "table",
+  "origin": "table",
+  "ex": "テーブルマナー",
+  "ex_zh": "餐桌礼仪"
+ },
+ {
+  "id": "0b675cda-2ed7-11ef-a183-99ad05e145f0",
+  "term": "冷蔵庫",
+  "reading": "れいぞうこ",
+  "pos": "名",
+  "zh": "冰箱",
+  "en": "refrigerator, fridge",
+  "ex": "飲み物は冷蔵庫にあります",
+  "ex_zh": "饮料在冰箱里"
+ },
+ {
+  "id": "0b49e92a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "エアコン",
+  "reading": "エアコン",
+  "pos": "名",
+  "zh": "空调",
+  "en": "air conditioner, air conditioning, aircon",
+  "origin": "air conditioner",
+  "ex": "エアコンをつけます",
+  "ex_zh": "开空调"
+ },
+ {
+  "id": "0b550fee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "丸い",
+  "reading": "まるい",
+  "pos": "イ形",
+  "zh": "圆的；圆滑的",
+  "en": "round, circular, spherical; curved, smooth; harmonious, calm, peaceful",
+  "ex": "地球は丸い",
+  "ex_zh": "地球是圆的"
+ },
+ {
+  "id": "0b4d5b46-2ed7-11ef-a183-99ad05e145f0",
+  "term": "だけ",
+  "reading": "だけ",
+  "pos": "副助",
+  "zh": "只，仅",
+  "en": "only, just, merely; as much as, to the extent of, enough to",
+  "ex": "きみにだけ話す",
+  "ex_zh": "只对你说"
+ },
+ {
+  "id": "0cf8a8b0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "より",
+  "reading": "より",
+  "pos": "格助",
+  "zh": "与……相比",
+  "en": "than; rather than, instead of, over; from, out of, since",
+  "ex": "今年は去年より暑い",
+  "ex_zh": "今年比去年热"
+ },
+ {
+  "id": "0b4f15a8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "など",
+  "reading": "など",
+  "pos": "副助",
+  "zh": "……等，……之类的",
+  "en": "et cetera, etc., and the like; or something; the likes of",
+  "ex": "お茶などいかがですか",
+  "ex_zh": "要来点茶之类的吗？"
+ },
+ {
+  "id": "0b492e0e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ある",
+  "reading": "ある",
+  "pos": "自動1・補動",
+  "zh": "（无生命物体）存在；有；发生；处于某种状态",
+  "en": "to be, to exist, to live; to have; to be located",
+  "ex": "私の机の上に書類がたくさんあります",
+  "ex_zh": "我的桌上有很多文件"
+ },
+ {
+  "id": "0b49a384-2ed7-11ef-a183-99ad05e145f0",
+  "term": "いる",
+  "reading": "いる",
+  "pos": "自動2",
+  "zh": "（有生命的物体的）存在，有",
+  "en": "to be (of animate objects), to exist; to stay; to be ...-ing",
+  "ex": "今日は一日中家にいました",
+  "ex_zh": "今天一整天都待在家里"
+ },
+ {
+  "id": "0b57dcf6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "行く",
+  "reading": "いく",
+  "pos": "自動1",
+  "zh": "去，往，到",
+  "en": "to go, to move (towards), to head (towards); to move through, to travel across, to walk along (e.g. a road); to go (well, badly, etc.), to proceed, to turn out",
+  "ex": "東京へ行く",
+  "ex_zh": "去东京"
+ },
+ {
+  "id": "0b66a5e2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "来る",
+  "reading": "くる",
+  "pos": "自動3・補動",
+  "zh": "来",
+  "en": "to come (spatially or temporally), to approach, to arrive; to come back, to do ... and come back; to come to be, to become, to get",
+  "ex": "友だちが来る",
+  "ex_zh": "朋友要来了"
+ },
+ {
+  "id": "0b5549aa-2ed7-11ef-a183-99ad05e145f0",
+  "term": "帰る",
+  "reading": "かえる",
+  "pos": "自動1",
+  "zh": "回去",
+  "en": "to return, to come home, to go home; to leave (of a guest, customer, etc.); to get home, to get to home plate",
+  "ex": "家に帰る",
+  "ex_zh": "回家"
+ },
+ {
+  "id": "0b64cb46-2ed7-11ef-a183-99ad05e145f0",
+  "term": "歩く",
+  "reading": "あるく",
+  "pos": "自動1",
+  "zh": "步行",
+  "en": "to walk",
+  "ex": "ここから駅まで歩く",
+  "ex_zh": "从这里走到车站"
+ },
+ {
+  "id": "0b5ede0c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "走る",
+  "reading": "はしる",
+  "pos": "自動1",
+  "zh": "奔跑；行驶",
+  "en": "to run; to run (of a vehicle), to drive, to travel; to rush (to), to dash, to race",
+  "ex": "100メートルを11秒で走る",
+  "ex_zh": "一百米跑十一秒"
+ },
+ {
+  "id": "0b5c7270-2ed7-11ef-a183-99ad05e145f0",
+  "term": "乗る",
+  "reading": "のる",
+  "pos": "自動1",
+  "zh": "乘坐；登上",
+  "en": "to get on (train, plane, bus, ship, etc.), to get in, to board; to get on (e.g. a footstool), to step on, to jump on; to reach, to go over, to pass",
+  "ex": "駅からはタクシーに乗ってください",
+  "ex_zh": "请从车站搭出租车"
+ },
+ {
+  "id": "0b57e4f8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "降りる",
+  "reading": "おりる",
+  "pos": "自動2",
+  "zh": "下降；下（车）",
+  "en": "to descend (e.g. a mountain), to go down, to come down; to alight (e.g. from bus), to get off, to disembark; to step down, to retire, to give up",
+  "ex": "電車を降りる",
+  "ex_zh": "下电车"
+ },
+ {
+  "id": "0b5b77f8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "出る",
+  "reading": "でる",
+  "pos": "自動2",
+  "zh": "出去；显出；出发；参加；接电话",
+  "en": "to leave, to exit, to go out; to leave (on a journey), to depart, to start out; to move forward",
+  "ex": "今朝は早く家を出ました",
+  "ex_zh": "今天早上很早就出门了"
+ },
+ {
+  "id": "0b62c8fa-2ed7-11ef-a183-99ad05e145f0",
+  "term": "入る",
+  "reading": "はいる",
+  "pos": "自動1",
+  "zh": "进入；含有；加入",
+  "en": "to enter, to come in, to go in; to join (a club, company, etc.), to enter (a university, the army, etc.), to enroll (in); to be contained (in), to be included (in), to be inside (e.g. a box)",
+  "ex": "寒いので中に入ってください",
+  "ex_zh": "天气冷，请进来"
+ },
+ {
+  "id": "0b56e3e6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "見る",
+  "reading": "みる",
+  "pos": "他動2",
+  "zh": "看",
+  "en": "to see, to look, to watch; to examine, to look over, to assess; to look after, to attend to, to take care of",
+  "ex": "こっちを見てください",
+  "ex_zh": "请看这边"
+ },
+ {
+  "id": "0b64716e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "聞く",
+  "reading": "きく",
+  "pos": "他動1",
+  "zh": "听；询问",
+  "en": "to hear; to listen (e.g. to music); to ask, to enquire, to query",
+  "ex": "音楽を聞く",
+  "ex_zh": "听音乐"
+ },
+ {
+  "id": "0b62337c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "読む",
+  "reading": "よむ",
+  "pos": "他動1",
+  "zh": "读；看",
+  "en": "to read; to recite (e.g. a sutra), to chant; to predict, to guess, to forecast",
+  "ex": "大声で読む",
+  "ex_zh": "大声念"
+ },
+ {
+  "id": "0b67ce7c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "話す",
+  "reading": "はなす",
+  "pos": "他動1",
+  "zh": "说，讲，谈",
+  "en": "to talk, to speak, to converse; to tell, to explain, to narrate; to speak (a language)",
+  "ex": "ゆっくり話す",
+  "ex_zh": "慢慢说"
+ },
+ {
+  "id": "0b570f24-2ed7-11ef-a183-99ad05e145f0",
+  "term": "言う",
+  "reading": "いう",
+  "pos": "自他動1",
+  "zh": "说话，告诉；叫作",
+  "en": "to say, to utter, to declare; to name, to call; to go (e.g. \"the alarm went ping\"), to make a noise",
+  "ex": "小声で言う",
+  "ex_zh": "小声说"
+ },
+ {
+  "id": "0b5bc352-2ed7-11ef-a183-99ad05e145f0",
+  "term": "書く",
+  "reading": "かく",
+  "pos": "他動1",
+  "zh": "写",
+  "en": "to write, to compose, to pen; to draw, to paint",
+  "ex": "鉛筆で書く",
+  "ex_zh": "用铅笔写"
+ },
+ {
+  "id": "0b5c8b2a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "食べる",
+  "reading": "たべる",
+  "pos": "他動2",
+  "zh": "吃",
+  "en": "to eat; to live on (e.g. a salary), to live off, to subsist on",
+  "ex": "ご飯を食べる",
+  "ex_zh": "吃饭"
+ },
+ {
+  "id": "0b5208f8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "飲む",
+  "reading": "のむ",
+  "pos": "他動1",
+  "zh": "喝",
+  "en": "to drink, to swallow, to take (medicine); to smoke (tobacco); to swallow up, to engulf",
+  "ex": "友達とお酒を飲んでいます",
+  "ex_zh": "和朋友喝酒"
+ },
+ {
+  "id": "0b633330-2ed7-11ef-a183-99ad05e145f0",
+  "term": "買う",
+  "reading": "かう",
+  "pos": "他動1",
+  "zh": "购买",
+  "en": "to buy, to purchase; to value (highly), to think highly of, to have a high opinion of; to incur (someone's anger, displeasure, etc.), to elicit (e.g. sneers), to invite (e.g. scorn)",
+  "ex": "郵便局で切手を買いました",
+  "ex_zh": "在邮局买了邮票"
+ },
+ {
+  "id": "0b633b64-2ed7-11ef-a183-99ad05e145f0",
+  "term": "売る",
+  "reading": "うる",
+  "pos": "他動1",
+  "zh": "出售",
+  "en": "to sell; to betray, to sell out (one's friend, country, etc.); to make (oneself) known, to establish (a reputation) for oneself",
+  "ex": "彼は家を売った",
+  "ex_zh": "他把房子卖了"
+ },
+ {
+  "id": "0b5959c8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "使う",
+  "reading": "つかう",
+  "pos": "他動1",
+  "zh": "使用；花费",
+  "en": "to use (a tool, method, etc.), to make use of, to put to use; to use (a person, animal, puppet, etc.), to employ, to handle; to use (time, money, etc.), to spend, to consume",
+  "ex": "このパソコンを使ってください",
+  "ex_zh": "请用这台电脑"
+ },
+ {
+  "id": "0b58ed44-2ed7-11ef-a183-99ad05e145f0",
+  "term": "作る",
+  "reading": "つくる",
+  "pos": "他動1",
+  "zh": "制作；做",
+  "en": "to make, to produce, to manufacture; to prepare (food), to brew (alcohol); to raise, to grow, to cultivate",
+  "ex": "今、朝ご飯を作っています",
+  "ex_zh": "我现在正在做早餐"
+ },
+ {
+  "id": "0b55752e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "起きる",
+  "reading": "おきる",
+  "pos": "自動2",
+  "zh": "站起来；起床；没睡觉；发生",
+  "en": "to get up, to rise, to blaze up (fire); to wake up, to be awake, to stay awake; to occur (usu. of unfavourable incidents), to happen, to take place",
+  "ex": "毎朝5時に起きる",
+  "ex_zh": "每天早晨五点起床"
+ },
+ {
+  "id": "0b5cb410-2ed7-11ef-a183-99ad05e145f0",
+  "term": "寝る",
+  "reading": "ねる",
+  "pos": "自動2",
+  "zh": "睡觉；躺着",
+  "en": "to sleep (lying down); to go to bed, to lie in bed; to lie down",
+  "ex": "子どもが寝ている",
+  "ex_zh": "孩子在睡觉"
+ },
+ {
+  "id": "0b5e6b70-2ed7-11ef-a183-99ad05e145f0",
+  "term": "洗う",
+  "reading": "あらう",
+  "pos": "他動1",
+  "zh": "洗",
+  "en": "to wash, to cleanse, to rinse; to inquire into, to investigate; to purify (one's heart)",
+  "ex": "洗っていない皿",
+  "ex_zh": "没洗的碟子"
+ },
+ {
+  "id": "0b5e735e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "洗濯",
+  "reading": "せんたく",
+  "pos": "名・他動3",
+  "zh": "洗衣服",
+  "en": "washing, laundry; relaxation, rejuvenation, melting away (of worries, fatigue, etc.)",
+  "ex": "服を洗濯する",
+  "ex_zh": "洗衣服"
+ },
+ {
+  "id": "0b5f7dd0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "大きい",
+  "reading": "おおきい",
+  "pos": "イ形",
+  "zh": "大的；程度高的；年长的",
+  "en": "big, large, great; loud; extensive, spacious",
+  "ex": "あの大きい建物は何ですか",
+  "ex_zh": "那栋大建筑物是什么？"
+ },
+ {
+  "id": "0b5bf70a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "小さい",
+  "reading": "ちいさい",
+  "pos": "イ形",
+  "zh": "小的；程度低的；年轻的",
+  "en": "small, little, tiny; slight, below average (in degree, amount, etc.), minor; low (e.g. sound), soft (e.g. voice)",
+  "ex": "小さい花が咲いています",
+  "ex_zh": "开了一朵小花"
+ },
+ {
+  "id": "0b61231a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "長い",
+  "reading": "ながい",
+  "pos": "イ形",
+  "zh": "长的；长久的",
+  "en": "long (distance, length); long (time), protracted, prolonged",
+  "ex": "いちばん長い川",
+  "ex_zh": "最长的河流"
+ },
+ {
+  "id": "0b5ff9f4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "短い",
+  "reading": "みじかい",
+  "pos": "イ形",
+  "zh": "短的；短暂的",
+  "en": "short; brief",
+  "ex": "髪の毛を短く切る",
+  "ex_zh": "剪短头发"
+ },
+ {
+  "id": "0b57cd10-2ed7-11ef-a183-99ad05e145f0",
+  "term": "広い",
+  "reading": "ひろい",
+  "pos": "イ形",
+  "zh": "宽阔的；广泛的；宽广的",
+  "en": "spacious, vast, wide",
+  "ex": "広い道路",
+  "ex_zh": "宽阔的道路"
+ },
+ {
+  "id": "0b55e6a8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "狭い",
+  "reading": "せまい",
+  "pos": "イ形",
+  "zh": "窄的，狭小的；狭隘的",
+  "en": "narrow, confined, small; limited, narrow-minded, confining",
+  "ex": "狭い部屋",
+  "ex_zh": "狭小的屋子"
+ },
+ {
+  "id": "0b5f0e68-2ed7-11ef-a183-99ad05e145f0",
+  "term": "太い",
+  "reading": "ふとい",
+  "pos": "イ形",
+  "zh": "胖的；粗的",
+  "en": "fat, thick; deep (of a voice), thick, sonorous; daring, shameless, brazen",
+  "ex": "彼女は足が太い",
+  "ex_zh": "她的腿很粗"
+ },
+ {
+  "id": "0b58d4ee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "細い",
+  "reading": "ほそい",
+  "pos": "イ形",
+  "zh": "细的，窄的；小的，弱的",
+  "en": "thin, slender, fine; unlucky",
+  "ex": "このロープは細いが強い",
+  "ex_zh": "这条绳子虽细，但很结实"
+ },
+ {
+  "id": "0b5cc3e2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "新しい",
+  "reading": "あたらしい",
+  "pos": "イ形",
+  "zh": "新的",
+  "en": "new, novel, fresh",
+  "ex": "大学に入って新しい友達ができた",
+  "ex_zh": "上大学后交到了新朋友"
+ },
+ {
+  "id": "0b571f78-2ed7-11ef-a183-99ad05e145f0",
+  "term": "古い",
+  "reading": "ふるい",
+  "pos": "イ形",
+  "zh": "古老的，旧的",
+  "en": "old, aged, ancient; long, since long ago, time-honored; of the distant past, long-ago",
+  "ex": "私は古い車が好きです",
+  "ex_zh": "我喜欢旧车"
+ }
+]

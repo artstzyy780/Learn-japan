@@ -1,0 +1,1512 @@
+[
+ {
+  "id": "0bc91d58-2ed7-11ef-a183-99ad05e145f0",
+  "term": "回収",
+  "reading": "かいしゅう",
+  "pos": "名・他動3",
+  "zh": "回收；收回",
+  "en": "collection, recovery, withdrawal",
+  "ex": "資源ゴミを回収する",
+  "ex_zh": "回收资源垃圾"
+ },
+ {
+  "id": "0bacd17a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "親友",
+  "reading": "しんゆう",
+  "pos": "名",
+  "zh": "亲密的朋友",
+  "en": "close friend, bosom friend, buddy",
+  "ex": "ぼくと彼とは親友の間柄だ",
+  "ex_zh": "我和他是挚友"
+ },
+ {
+  "id": "0b78eec8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "喧嘩[けんか]",
+  "reading": "けんか",
+  "pos": "名・自動3",
+  "zh": "吵架，打架",
+  "en": "quarrel, brawl, fight",
+  "ex": "喧嘩を売る",
+  "ex_zh": "找碴"
+ },
+ {
+  "id": "0b847c70-2ed7-11ef-a183-99ad05e145f0",
+  "term": "地球",
+  "reading": "ちきゅう",
+  "pos": "名",
+  "zh": "地球",
+  "en": "Earth, the globe",
+  "ex": "地球に優しい",
+  "ex_zh": "环保，对地球无害"
+ },
+ {
+  "id": "0bd0c6b6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "室内",
+  "reading": "しつない",
+  "pos": "名",
+  "zh": "室内",
+  "en": "indoor, inside the room",
+  "ex": "室内競技",
+  "ex_zh": "室内竞技"
+ },
+ {
+  "id": "0b891776-2ed7-11ef-a183-99ad05e145f0",
+  "term": "布団",
+  "reading": "ふとん",
+  "pos": "名",
+  "zh": "被子，褥子",
+  "en": "futon, Japanese bedding consisting of a mattress and a duvet; round cushion used for Zen meditation (traditionally made of woven bulrush leaves)",
+  "ex": "布団を敷く",
+  "ex_zh": "铺床，铺被褥"
+ },
+ {
+  "id": "0c61dac0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "駆ける",
+  "reading": "かける",
+  "pos": "自動2",
+  "zh": "快跑，飞奔",
+  "en": "to run, to dash, to race; to gallop (on horseback), to canter; to advance (against one's enemy), to charge (on horseback)",
+  "ex": "全力で駆ける",
+  "ex_zh": "全力奔跑"
+ },
+ {
+  "id": "0c2bd4ca-2ed7-11ef-a183-99ad05e145f0",
+  "term": "後方",
+  "reading": "こうほう",
+  "pos": "名",
+  "zh": "后方",
+  "en": "rear, back, behind",
+  "ex": "敵は後方から攻撃してきた",
+  "ex_zh": "敌人从后方攻击"
+ },
+ {
+  "id": "0b9d8ff8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "完了",
+  "reading": "かんりょう",
+  "pos": "名・自他動3",
+  "zh": "完结，完成",
+  "en": "completion, conclusion; perfect (tense)",
+  "ex": "準備が完了する",
+  "ex_zh": "准备完成"
+ },
+ {
+  "id": "0bb4768c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "動作",
+  "reading": "どうさ",
+  "pos": "名・自動3",
+  "zh": "动作",
+  "en": "movement (of the body), action, motion; bearing, carriage, behaviour; operation (of a machine, software, etc.), running, working",
+  "ex": "動作が鈍い",
+  "ex_zh": "动作迟钝"
+ },
+ {
+  "id": "0bae50ea-2ed7-11ef-a183-99ad05e145f0",
+  "term": "生物",
+  "reading": "せいぶつ",
+  "pos": "名",
+  "zh": "生物",
+  "en": "living thing, organism, creature; biology",
+  "ex": "多種多様な生物が存在する",
+  "ex_zh": "存在着多种多样的生物"
+ },
+ {
+  "id": "0c337afe-2ed7-11ef-a183-99ad05e145f0",
+  "term": "小声",
+  "reading": "こごえ",
+  "pos": "名",
+  "zh": "小声，低声",
+  "en": "low voice, whisper",
+  "ex": "小声で話す",
+  "ex_zh": "小声说话"
+ },
+ {
+  "id": "0baf257e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "羨ましい",
+  "reading": "うらやましい",
+  "pos": "イ形",
+  "zh": "令人羡慕的",
+  "en": "envious, jealous; enviable (position, etc.)",
+  "ex": "羨ましいとは思わない",
+  "ex_zh": "不感到羡慕"
+ },
+ {
+  "id": "0b6afade-2ed7-11ef-a183-99ad05e145f0",
+  "term": "嚙[か]む",
+  "reading": "かむ",
+  "pos": "他動1",
+  "zh": "嚼，咬",
+  "en": "cam",
+  "ex": "犬に嚙まれる",
+  "ex_zh": "被狗咬"
+ },
+ {
+  "id": "0bb03b94-2ed7-11ef-a183-99ad05e145f0",
+  "term": "袖",
+  "reading": "そで",
+  "pos": "名",
+  "zh": "袖子，衣袖",
+  "en": "sleeve; wing (of a stage, desk, gate, etc.); flap (of a dust jacket)",
+  "ex": "半袖のブラウス",
+  "ex_zh": "短袖女衬衫"
+ },
+ {
+  "id": "0bdf10cc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "片方",
+  "reading": "かたほう",
+  "pos": "名",
+  "zh": "两个中的一个",
+  "en": "one side, one party, the other side; one (of a pair), the other (one), the mate",
+  "ex": "道の片方はまだ雪がとけていない",
+  "ex_zh": "道路的一侧积雪尚未融化"
+ },
+ {
+  "id": "0ba31644-2ed7-11ef-a183-99ad05e145f0",
+  "term": "互い",
+  "reading": "たがい",
+  "pos": "名",
+  "zh": "互相，相互；彼此",
+  "en": "each other, one another",
+  "ex": "お互いに助け合う",
+  "ex_zh": "互相帮助"
+ },
+ {
+  "id": "0b73e69e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "屋上",
+  "reading": "おくじょう",
+  "pos": "名",
+  "zh": "房顶，屋顶",
+  "en": "rooftop",
+  "ex": "屋上庭園",
+  "ex_zh": "屋顶花园"
+ },
+ {
+  "id": "0bb0dc3e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "大会",
+  "reading": "たいかい",
+  "pos": "名",
+  "zh": "大会，大赛",
+  "en": "mass meeting, convention, rally; tournament, competition, contest; grand event",
+  "ex": "陸上競技大会",
+  "ex_zh": "田径运动会"
+ },
+ {
+  "id": "0b96680e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "まあまあ",
+  "reading": "まあまあ",
+  "pos": "ナ形・副・感",
+  "zh": "好了好了；过得去，勉强",
+  "en": "so-so, passable, not (so) bad; now, now, there, there, there now; my, my, oh my!, dear me!",
+  "ex": "まあまあそんなに怒らないで",
+  "ex_zh": "好了好了，别那么生气"
+ },
+ {
+  "id": "0cd88daa-2ed7-11ef-a183-99ad05e145f0",
+  "term": "前方",
+  "reading": "ぜんぽう",
+  "pos": "名",
+  "zh": "前面，前方",
+  "en": "ahead, forward, (in) front; having a square front",
+  "ex": "前方に進む",
+  "ex_zh": "向前方进发"
+ },
+ {
+  "id": "0ba1c4ec-2ed7-11ef-a183-99ad05e145f0",
+  "term": "嫌がる",
+  "reading": "いやがる",
+  "pos": "他動1",
+  "zh": "讨厌，不愿意",
+  "en": "to appear uncomfortable (with), to seem to hate, to express dislike",
+  "ex": "勉強を嫌がる",
+  "ex_zh": "不愿意学习"
+ },
+ {
+  "id": "0b6b0b96-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ガラス",
+  "reading": "(オ) glas",
+  "pos": "名",
+  "zh": "玻璃",
+  "en": "glass, pane",
+  "ex": "クリスタルガラスの花瓶を買いました",
+  "ex_zh": "买了水晶玻璃花瓶"
+ },
+ {
+  "id": "0b7bbbc6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "砂",
+  "reading": "すな",
+  "pos": "名",
+  "zh": "沙子",
+  "en": "sand, grit, fine gravel",
+  "ex": "砂が目に入って痛い",
+  "ex_zh": "沙子进了眼睛，很疼"
+ },
+ {
+  "id": "0bad0af0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "針",
+  "reading": "はり",
+  "pos": "名",
+  "zh": "针；刺；指针",
+  "en": "needle, pin; hook; stinger, thorn",
+  "ex": "針に糸を通す",
+  "ex_zh": "穿针"
+ },
+ {
+  "id": "0ba760aa-2ed7-11ef-a183-99ad05e145f0",
+  "term": "時刻",
+  "reading": "じこく",
+  "pos": "名",
+  "zh": "时刻；时间",
+  "en": "time, (the) hour; favourable time, opportunity, chance",
+  "ex": "時刻表",
+  "ex_zh": "时刻表"
+ },
+ {
+  "id": "0b8854ee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "髪の毛",
+  "reading": "かみのけ",
+  "pos": "名",
+  "zh": "头发",
+  "en": "hair (on the head), (a) hair",
+  "ex": "髪の毛を洗う",
+  "ex_zh": "洗头发"
+ },
+ {
+  "id": "0bcd8bd6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "広場",
+  "reading": "ひろば",
+  "pos": "名",
+  "zh": "广场",
+  "en": "public square, square, plaza; open space, clearing",
+  "ex": "駅前広場",
+  "ex_zh": "站前广场"
+ },
+ {
+  "id": "0ba2f2b8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "故郷",
+  "reading": "こきょう",
+  "pos": "名",
+  "zh": "故乡，家乡",
+  "en": "hometown, birthplace, native place",
+  "ex": "故郷を離れる",
+  "ex_zh": "离开故乡"
+ },
+ {
+  "id": "0b54e6fe-2ed7-11ef-a183-99ad05e145f0",
+  "term": "滑る",
+  "reading": "すべる",
+  "pos": "自動1",
+  "zh": "滑行；打滑",
+  "en": "to slide, to glide, to skate; to slip, to skid; to be slippery",
+  "ex": "氷の上を滑る",
+  "ex_zh": "在冰上滑行"
+ },
+ {
+  "id": "0be15044-2ed7-11ef-a183-99ad05e145f0",
+  "term": "予想外",
+  "reading": "よそうがい",
+  "pos": "名・ナ形",
+  "zh": "出乎预料",
+  "en": "unexpected, unforeseen, strange",
+  "ex": "予想外の大成功",
+  "ex_zh": "出乎意料的巨大成功"
+ },
+ {
+  "id": "0c138dfc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "明かり",
+  "reading": "あかり",
+  "pos": "名",
+  "zh": "光亮，光线；灯火",
+  "en": "light, glow, gleam; (a) light, lights, lamp; proof (of innocence)",
+  "ex": "蝋燭の明かり",
+  "ex_zh": "烛光"
+ },
+ {
+  "id": "0b82a396-2ed7-11ef-a183-99ad05e145f0",
+  "term": "選手",
+  "reading": "せんしゅ",
+  "pos": "名",
+  "zh": "选手；运动员",
+  "en": "player (of a sport), athlete, team member",
+  "ex": "テニス選手",
+  "ex_zh": "网球运动员"
+ },
+ {
+  "id": "0b84952a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "致す",
+  "reading": "いたす",
+  "pos": "自他動1・補動",
+  "zh": "做；致以",
+  "en": "to do",
+  "ex": "あすお伺いいたします",
+  "ex_zh": "明天拜访您去"
+ },
+ {
+  "id": "0c53be72-2ed7-11ef-a183-99ad05e145f0",
+  "term": "メッセージ",
+  "reading": "メッセージ",
+  "pos": "名",
+  "zh": "（电脑、手机等的）信息；留言；致辞",
+  "en": "message",
+  "origin": "message",
+  "ex": "未読メッセージ",
+  "ex_zh": "未读消息"
+ },
+ {
+  "id": "6cd2cdae-b061-11ef-b775-e7560ea47657",
+  "term": "なぜなら",
+  "reading": "なぜなら",
+  "pos": "接",
+  "zh": "因为，原因是",
+  "en": "because, the reason is, if you want to know why",
+  "ex": "なぜなら、電車がおくれているからだ",
+  "ex_zh": "因为电车误点了"
+ },
+ {
+  "id": "0b93b71c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "デザイン",
+  "reading": "デザイン",
+  "pos": "他動3・名",
+  "zh": "样式；设计",
+  "en": "design",
+  "origin": "design",
+  "ex": "制服をデザインする",
+  "ex_zh": "设计制服"
+ },
+ {
+  "id": "0bbd0478-2ed7-11ef-a183-99ad05e145f0",
+  "term": "冷める",
+  "reading": "さめる",
+  "pos": "自動2",
+  "zh": "变冷；减退",
+  "en": "to cool down, to get cold; to cool off (excitement, temper, etc.), to subside, to dampen; to be cold (eyes, expression, etc.), to be composed",
+  "ex": "冷めないうちにお召し上がりください",
+  "ex_zh": "请您趁热吃吧"
+ },
+ {
+  "id": "0bde2bbc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "腐る",
+  "reading": "くさる",
+  "pos": "自動1",
+  "zh": "腐烂；腐朽；消沉",
+  "en": "to rot, to go bad, to decay; to corrode, to weather, to crumble; to become useless, to blunt, to weaken (from lack of practice)",
+  "ex": "腐ったりんご",
+  "ex_zh": "腐烂的苹果"
+ },
+ {
+  "id": "0ba5b606-2ed7-11ef-a183-99ad05e145f0",
+  "term": "削る",
+  "reading": "けずる",
+  "pos": "他動1",
+  "zh": "削；削减",
+  "en": "to shave (wood, leather, etc.), to sharpen (e.g. pencil), to plane; to cut down (budget, expenses, staff, time, etc.), to curtail, to reduce; to delete, to erase, to remove",
+  "ex": "ナイフで鉛筆を削る",
+  "ex_zh": "用小刀削铅笔"
+ },
+ {
+  "id": "0bd97bbc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "通り過ぎる",
+  "reading": "とおりすぎる",
+  "pos": "自動2",
+  "zh": "走过，越过",
+  "en": "to go past, to pass, to pass by",
+  "ex": "挨拶もしないで通り過ぎる",
+  "ex_zh": "连招呼都没打就走过去"
+ },
+ {
+  "id": "0bb491da-2ed7-11ef-a183-99ad05e145f0",
+  "term": "憧れる",
+  "reading": "あこがれる",
+  "pos": "自動2",
+  "zh": "憧憬，向往",
+  "en": "to long for, to yearn for, to hanker after",
+  "ex": "都会の生活に憧れる",
+  "ex_zh": "憧憬都市生活"
+ },
+ {
+  "id": "0c125950-2ed7-11ef-a183-99ad05e145f0",
+  "term": "棒",
+  "reading": "ぼう",
+  "pos": "名",
+  "zh": "棒；直线",
+  "en": "pole, rod, stick; line, dash; spoken monotonously",
+  "ex": "棒を立てて目印にする",
+  "ex_zh": "竖了根棍子作标记"
+ },
+ {
+  "id": "0b90f5e0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "早速",
+  "reading": "さっそく",
+  "pos": "副",
+  "zh": "马上，迅速",
+  "en": "at once, immediately, without delay",
+  "ex": "早速ですが",
+  "ex_zh": "那我就开门见山地说吧"
+ },
+ {
+  "id": "470ae9ac-6472-11ef-9f14-adb3aeba3dde",
+  "term": "付き",
+  "reading": "つき",
+  "pos": "名",
+  "zh": "附着；燃烧；运气",
+  "en": "furnished with, including; attached to; impression, appearance",
+  "ex": "付きの悪い粘着テープ",
+  "ex_zh": "黏性不强的胶带"
+ },
+ {
+  "id": "0c684392-2ed7-11ef-a183-99ad05e145f0",
+  "term": "再生",
+  "reading": "さいせい",
+  "pos": "名・自他動3",
+  "zh": "起死回生；重新做人；回收，再生；（音频、视频）重新播放",
+  "en": "restoration to life, coming to life again, resuscitation; reformation, rehabilitation; recycling, reclamation, recovery",
+  "ex": "再生の思いがする",
+  "ex_zh": "觉得死里逃生"
+ },
+ {
+  "id": "0b8d1cc2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "冷える",
+  "reading": "ひえる",
+  "pos": "自動2",
+  "zh": "变凉，放凉；感觉冷；（关系）变冷淡",
+  "en": "to grow cold, to get chilly, to cool down",
+  "ex": "冷えたビール",
+  "ex_zh": "冰镇啤酒"
+ },
+ {
+  "id": "0bb8e474-2ed7-11ef-a183-99ad05e145f0",
+  "term": "柄",
+  "reading": "がら",
+  "pos": "名",
+  "zh": "体格；人品；身份；花样",
+  "en": "pattern, design; body build, figure, physique; essential qualities, character, nature",
+  "ex": "柄が小さい",
+  "ex_zh": "身材矮小"
+ },
+ {
+  "id": "0b824f0e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "折る",
+  "reading": "おる",
+  "pos": "他動1",
+  "zh": "折，折断",
+  "en": "to break, to fracture, to break off; to fold, to bend; to make (origami)",
+  "ex": "紙を折る",
+  "ex_zh": "折纸"
+ },
+ {
+  "id": "0b958060-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ファン",
+  "reading": "ファン",
+  "pos": "名",
+  "zh": "风扇；粉丝",
+  "en": "fan, enthusiast, lover (of); (electric) fan",
+  "origin": "fan",
+  "ex": "ファンで送風する",
+  "ex_zh": "用鼓风机送风"
+ },
+ {
+  "id": "0c2235f0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "リーダー",
+  "reading": "リーダー",
+  "pos": "名",
+  "zh": "领导人，指导者",
+  "en": "leader; leaders, dotted line, ellipsis",
+  "origin": "leader",
+  "ex": "テニスクラブのリーダーを務める",
+  "ex_zh": "当网球俱乐部的负责人"
+ },
+ {
+  "id": "0b69e540-2ed7-11ef-a183-99ad05e145f0",
+  "term": "エネルギー",
+  "reading": "(ド) Energie",
+  "pos": "名",
+  "zh": "能源，能量；精力",
+  "en": "energy; energy, strength, power; energy source, energy resource",
+  "ex": "水のエネルギーで電気を起こす",
+  "ex_zh": "用水的能量发电"
+ },
+ {
+  "id": "0c106c76-2ed7-11ef-a183-99ad05e145f0",
+  "term": "負け",
+  "reading": "まけ",
+  "pos": "名",
+  "zh": "输",
+  "en": "defeat, loss, losing (a game); failing to live up to (one's name, looks, etc.); discount, loss (on a sale)",
+  "ex": "負けを認める",
+  "ex_zh": "认输"
+ },
+ {
+  "id": "0bd056f4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "治す",
+  "reading": "なおす",
+  "pos": "他動1",
+  "zh": "医治",
+  "en": "to cure, to heal",
+  "ex": "病気を治す",
+  "ex_zh": "治病"
+ },
+ {
+  "id": "0b7cf6da-2ed7-11ef-a183-99ad05e145f0",
+  "term": "指輪",
+  "reading": "ゆびわ",
+  "pos": "名",
+  "zh": "戒指",
+  "en": "(finger) ring",
+  "ex": "結婚指輪",
+  "ex_zh": "结婚戒指"
+ },
+ {
+  "id": "0b617ee6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "田舎",
+  "reading": "いなか",
+  "pos": "名",
+  "zh": "乡下，农村；老家",
+  "en": "rural area, countryside, the sticks; hometown",
+  "ex": "東京とはいってもここら辺は田舎です",
+  "ex_zh": "虽然说是东京，但这一带是乡下"
+ },
+ {
+  "id": "0b4b7650-2ed7-11ef-a183-99ad05e145f0",
+  "term": "この辺",
+  "reading": "このへん",
+  "pos": "名",
+  "zh": "这附近",
+  "en": "this area, around here; this point, this much, this extent",
+  "ex": "この辺に郵便局はありませんか",
+  "ex_zh": "这附近有没有邮局？"
+ },
+ {
+  "id": "50dab81e-4b56-11f1-a630-0ddc817ad47e",
+  "term": "起き上がる",
+  "reading": "おきあがる",
+  "pos": "自動1",
+  "zh": "起来，站起来，爬起来",
+  "en": "to rise, to get up, to stand up",
+  "ex": "転んで、すぐには起き上がれない",
+  "ex_zh": "跌倒了，一时爬不起来"
+ },
+ {
+  "id": "0bb1a272-2ed7-11ef-a183-99ad05e145f0",
+  "term": "地味",
+  "reading": "じみ",
+  "pos": "名・ナ形",
+  "zh": "素净；质朴",
+  "en": "plain, simple, subdued; reserved (behaviour, attitude, etc.), modest, quiet; quite, a (little) bit",
+  "ex": "地味な色",
+  "ex_zh": "素净的颜色"
+ },
+ {
+  "id": "0bc1b6d0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "こぼす",
+  "reading": "こぼす",
+  "pos": "他動1",
+  "zh": "洒，泼；抱怨",
+  "en": "to spill, to drop, to shed (tears); to grumble (about), to complain (of); to let (one's feelings) show",
+  "ex": "お茶をこぼす",
+  "ex_zh": "把茶洒了"
+ },
+ {
+  "id": "0bc1bf54-2ed7-11ef-a183-99ad05e145f0",
+  "term": "こぼれる",
+  "reading": "こぼれる",
+  "pos": "自動2",
+  "zh": "洒；洋溢",
+  "en": "to spill, to fall out of, to overflow; to peek through, to become visible (although normally not); to escape (of a smile, tear, etc.)",
+  "ex": "涙がこぼれる",
+  "ex_zh": "落泪"
+ },
+ {
+  "id": "0b765ae6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "気を付ける",
+  "reading": "きをつける",
+  "pos": "成句",
+  "zh": "小心，注意，警惕",
+  "en": "to be careful, to pay attention, to take care",
+  "ex": "遅れないよう気を付ける",
+  "ex_zh": "注意别迟到"
+ },
+ {
+  "id": "0bacea3e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "身長",
+  "reading": "しんちょう",
+  "pos": "名",
+  "zh": "身高",
+  "en": "height (of a person), stature",
+  "ex": "身長が伸びる",
+  "ex_zh": "个子长高"
+ },
+ {
+  "id": "0baf9e14-2ed7-11ef-a183-99ad05e145f0",
+  "term": "倉庫",
+  "reading": "そうこ",
+  "pos": "名",
+  "zh": "仓库",
+  "en": "storehouse, warehouse, godown",
+  "ex": "倉庫に入れる",
+  "ex_zh": "放入仓库"
+ },
+ {
+  "id": "0c904f36-2ed7-11ef-a183-99ad05e145f0",
+  "term": "〜士",
+  "reading": "〜し",
+  "pos": "接尾",
+  "zh": "具有特别资格的人",
+  "en": "",
+  "ex": "弁護士",
+  "ex_zh": "律师"
+ },
+ {
+  "id": "0be51ec2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "プロ",
+  "reading": "プロ",
+  "pos": "名",
+  "zh": "职业的，专家",
+  "en": "professional, pro; program; production",
+  "origin": "professional",
+  "ex": "プロの選手",
+  "ex_zh": "职业选手"
+ },
+ {
+  "id": "0bbeae90-2ed7-11ef-a183-99ad05e145f0",
+  "term": "〜書",
+  "reading": "〜しょ",
+  "pos": "接尾",
+  "zh": "……书，……单据",
+  "en": "",
+  "ex": "請求書",
+  "ex_zh": "账单"
+ },
+ {
+  "id": "0b58e524-2ed7-11ef-a183-99ad05e145f0",
+  "term": "咲く",
+  "reading": "さく",
+  "pos": "自動1",
+  "zh": "开花",
+  "en": "to bloom, to flower, to blossom; to rise up (of breaking waves)",
+  "ex": "バラの花が咲いた",
+  "ex_zh": "玫瑰花开了"
+ },
+ {
+  "id": "0cc3efe4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "策",
+  "reading": "さく",
+  "pos": "名",
+  "zh": "策划，谋略",
+  "en": "plan, policy, means; fifth principle of the Eight Principles of Yong, right upward flick",
+  "ex": "万全の策を講じる",
+  "ex_zh": "寻求万全之策"
+ },
+ {
+  "id": "0bc2d90c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ずるい",
+  "reading": "ずるい",
+  "pos": "イ形",
+  "zh": "狡猾，奸猾",
+  "en": "sly, cunning, sneaky; miserly, mean, stingy",
+  "ex": "ずるいことをして勝つ",
+  "ex_zh": "以奸猾的方式取胜"
+ },
+ {
+  "id": "0b99c698-2ed7-11ef-a183-99ad05e145f0",
+  "term": "液体",
+  "reading": "えきたい",
+  "pos": "名",
+  "zh": "液体，液态",
+  "en": "liquid",
+  "ex": "固体が溶けて液体になる",
+  "ex_zh": "固体溶化成液体"
+ },
+ {
+  "id": "0b754124-2ed7-11ef-a183-99ad05e145f0",
+  "term": "患者",
+  "reading": "かんじゃ",
+  "pos": "名",
+  "zh": "患者，病人",
+  "en": "patient",
+  "ex": "入院患者",
+  "ex_zh": "住院患者"
+ },
+ {
+  "id": "0b8b71ec-2ed7-11ef-a183-99ad05e145f0",
+  "term": "毛",
+  "reading": "け",
+  "pos": "名",
+  "zh": "毛；头发",
+  "en": "hair; fur, wool; down, plumage, feathers",
+  "ex": "毛を染める",
+  "ex_zh": "染发"
+ },
+ {
+  "id": "0bb41b74-2ed7-11ef-a183-99ad05e145f0",
+  "term": "怒鳴る",
+  "reading": "どなる",
+  "pos": "自他動1",
+  "zh": "大声喊叫；大声训斥",
+  "en": "to shout (in anger), to yell",
+  "ex": "「全員集合！」と大きな声で怒鳴る",
+  "ex_zh": "大声喊“全员集合！”"
+ },
+ {
+  "id": "0b7a1a8c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "後輩",
+  "reading": "こうはい",
+  "pos": "名",
+  "zh": "晚辈；学弟，学妹",
+  "en": "junior (at work, school, etc.), younger people, younger student",
+  "ex": "後輩を取り立てる",
+  "ex_zh": "提拔晚辈"
+ },
+ {
+  "id": "0b63cfb6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "かぶる",
+  "reading": "かぶる",
+  "pos": "他動1",
+  "zh": "戴，盖；蒙受",
+  "en": "to put on (one's head), to wear, to have on; to be covered with (dust, snow, etc.), to pour (water, etc.) on oneself, to dash on oneself; to bear (e.g. someone's debts, faults, etc.), to take (blame), to assume (responsibility)",
+  "ex": "帽子をかぶる",
+  "ex_zh": "戴帽子"
+ },
+ {
+  "id": "0b6b74c8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "グラス",
+  "reading": "グラス",
+  "pos": "名",
+  "zh": "玻璃杯",
+  "en": "glass (drinking vessel); glass (material); glasses (eyewear)",
+  "origin": "glass",
+  "ex": "ワイングラス",
+  "ex_zh": "葡萄酒杯"
+ },
+ {
+  "id": "0b6e9de2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ちっとも",
+  "reading": "ちっとも",
+  "pos": "副",
+  "zh": "一点也（不）",
+  "en": "(not) at all, (not) a bit, (not) in the least",
+  "ex": "今日はちっとも暑くない",
+  "ex_zh": "今天一点都不热"
+ },
+ {
+  "id": "0bd63ab0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "早め",
+  "reading": "はやめ",
+  "pos": "名・ナ形",
+  "zh": "提前，早些",
+  "en": "early, a little earlier than usual; a little faster than usual, slightly quicker",
+  "ex": "少し早めに行こう",
+  "ex_zh": "早些去吧"
+ },
+ {
+  "id": "0b8b61f2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "鳴く",
+  "reading": "なく",
+  "pos": "自動1",
+  "zh": "（鸟、虫、兽等）鸣叫，叫",
+  "en": "to make sound (of an animal), to call, to cry; to make a meld call (e.g. pung, kong)",
+  "ex": "鳥が鳴く",
+  "ex_zh": "鸟儿在鸣叫"
+ },
+ {
+  "id": "0b99a44c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "餌",
+  "reading": "えさ",
+  "pos": "名",
+  "zh": "饵食；诱饵",
+  "en": "(animal) feed, fodder, pet food; bait, lure, enticement",
+  "ex": "ネコに餌をやる",
+  "ex_zh": "喂猫"
+ },
+ {
+  "id": "0ccff474-2ed7-11ef-a183-99ad05e145f0",
+  "term": "上空",
+  "reading": "じょうくう",
+  "pos": "名",
+  "zh": "上空，高空",
+  "en": "sky, the skies, high-altitude sky",
+  "ex": "飛行機が関東の上空を飛んでいる",
+  "ex_zh": "飞机正在关东地区的上空飞行"
+ },
+ {
+  "id": "0bcf2766-2ed7-11ef-a183-99ad05e145f0",
+  "term": "作り出す",
+  "reading": "つくりだす",
+  "pos": "他動1",
+  "zh": "开始做；创造出；生产",
+  "en": "to manufacture, to produce, to raise (crops); to invent, to dream up, to create",
+  "ex": "誕生日会のための料理を、朝から作り出す",
+  "ex_zh": "从早上开始就为生日派对准备食物"
+ },
+ {
+  "id": "0bb63c74-2ed7-11ef-a183-99ad05e145f0",
+  "term": "畑",
+  "reading": "はたけ",
+  "pos": "名",
+  "zh": "田地；专业的领域",
+  "en": "field (for growing wheat, fruit, vegetables, etc.), cultivated land, vegetable plot; field (of specialization), sphere, area; womb, birth, birthplace",
+  "ex": "畑にムギを作る",
+  "ex_zh": "在田里种麦子"
+ },
+ {
+  "id": "0bb14fa2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "単語",
+  "reading": "たんご",
+  "pos": "名",
+  "zh": "单词",
+  "en": "word, vocabulary",
+  "ex": "重要単語",
+  "ex_zh": "重要单词"
+ },
+ {
+  "id": "0bb1c75c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "着替え",
+  "reading": "きがえ",
+  "pos": "名・自動3",
+  "zh": "换衣服；换的衣服",
+  "en": "changing clothes, change of clothes",
+  "ex": "急いで着替えをする",
+  "ex_zh": "急急忙忙换衣服"
+ },
+ {
+  "id": "0ba70a42-2ed7-11ef-a183-99ad05e145f0",
+  "term": "飼う",
+  "reading": "かう",
+  "pos": "他動1",
+  "zh": "饲养",
+  "en": "to keep (a pet or other animal), to have, to own",
+  "ex": "金魚を飼う",
+  "ex_zh": "养金鱼"
+ },
+ {
+  "id": "0ba401e4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "絞る",
+  "reading": "しぼる",
+  "pos": "他動1",
+  "zh": "拧；绞尽脑汁；缩小（范围）",
+  "en": "to wring (towel, rag), to squeeze; to squeeze (fruit to extract juice), to press, to extract; to rack (one's brains), to strain (one's voice)",
+  "ex": "雑巾を絞る",
+  "ex_zh": "拧抹布"
+ },
+ {
+  "id": "0bd6a78e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "孫",
+  "reading": "まご",
+  "pos": "名",
+  "zh": "孙子，孙女",
+  "en": "grandchild",
+  "ex": "昨日、孫が生まれました",
+  "ex_zh": "昨天，我的孙子/孙女出生了"
+ },
+ {
+  "id": "0b6aae62-2ed7-11ef-a183-99ad05e145f0",
+  "term": "カーテン",
+  "reading": "カーテン",
+  "pos": "名",
+  "zh": "窗帘",
+  "en": "curtain, curtains",
+  "origin": "curtain",
+  "ex": "カーテンを開ける",
+  "ex_zh": "拉开窗帘"
+ },
+ {
+  "id": "0bb43cf8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "当日",
+  "reading": "とうじつ",
+  "pos": "名",
+  "zh": "当日，当天",
+  "en": "day in question, appointed day, that very day",
+  "ex": "当日限り有効の切符",
+  "ex_zh": "当天有效的门票"
+ },
+ {
+  "id": "0c836370-2ed7-11ef-a183-99ad05e145f0",
+  "term": "避難",
+  "reading": "ひなん",
+  "pos": "名・自動3",
+  "zh": "避难",
+  "en": "taking refuge, finding shelter, evacuation",
+  "ex": "避難訓練",
+  "ex_zh": "避难训练"
+ },
+ {
+  "id": "0bc79fb4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "汚す",
+  "reading": "よごす",
+  "pos": "他動1",
+  "zh": "弄脏",
+  "en": "to pollute, to contaminate, to soil; to disgrace, to dishonour, to dishonor",
+  "ex": "ワイシャツを汚す",
+  "ex_zh": "弄脏衬衫"
+ },
+ {
+  "id": "0c23f782-2ed7-11ef-a183-99ad05e145f0",
+  "term": "押し込む",
+  "reading": "おしこむ",
+  "pos": "自他動1",
+  "zh": "硬塞；闯入（抢劫或偷盗）",
+  "en": "to push into, to cram into, to stuff into; to break in, to burgle, to burglarize",
+  "ex": "乗客を無理に押し込む",
+  "ex_zh": "把乘客硬挤进去"
+ },
+ {
+  "id": "79b033a6-679e-11ef-89c9-3b0955f1365d",
+  "term": "誘い",
+  "reading": "さそい",
+  "pos": "名",
+  "zh": "邀请；引诱；劝诱",
+  "en": "invitation, introduction; temptation",
+  "ex": "誘いを受ける",
+  "ex_zh": "接受邀请"
+ },
+ {
+  "id": "0b7583b4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "看板",
+  "reading": "かんばん",
+  "pos": "名",
+  "zh": "招牌",
+  "en": "signboard, sign, billboard; draw, attraction, feature; reputation (of a shop), name",
+  "ex": "あの看板のところを右に曲がってください",
+  "ex_zh": "请在那个招牌的地方向右转"
+ },
+ {
+  "id": "0bcb2152-2ed7-11ef-a183-99ad05e145f0",
+  "term": "丘",
+  "reading": "おか",
+  "pos": "名",
+  "zh": "山岗，小山",
+  "en": "hill, height, knoll; bonus points awarded to the winner at the end of a game",
+  "ex": "丘を越える",
+  "ex_zh": "越过山岗"
+ },
+ {
+  "id": "0b83274e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "贈る",
+  "reading": "おくる",
+  "pos": "他動1",
+  "zh": "赠送",
+  "en": "to give (as a gift), to present; to confer, to bestow, to award",
+  "ex": "プレゼントを贈る",
+  "ex_zh": "赠送礼品"
+ },
+ {
+  "id": "0b530230-2ed7-11ef-a183-99ad05e145f0",
+  "term": "億",
+  "reading": "おく",
+  "pos": "名",
+  "zh": "亿",
+  "en": "hundred million, 100,000,000, 10^8",
+  "ex": "世界人口は80億人だ",
+  "ex_zh": "世界人口有八十亿人"
+ },
+ {
+  "id": "0bb35144-2ed7-11ef-a183-99ad05e145f0",
+  "term": "締める",
+  "reading": "しめる",
+  "pos": "他動2",
+  "zh": "系紧，勒紧；节约",
+  "en": "to tie, to fasten, to tighten; to wear (necktie, belt), to put on; to total, to sum",
+  "ex": "ネクタイを締める",
+  "ex_zh": "系好领带"
+ },
+ {
+  "id": "0bc51c44-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ベンチ",
+  "reading": "ベンチ",
+  "pos": "名",
+  "zh": "长椅，长凳",
+  "en": "bench",
+  "origin": "bench",
+  "ex": "公園のベンチに腰をおろしてしばらく休む",
+  "ex_zh": "坐在公园的长椅上休息一会"
+ },
+ {
+  "id": "0b7eb5a6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "臭い",
+  "reading": "くさい",
+  "pos": "イ形",
+  "zh": "臭的；可疑的；做作的",
+  "en": "stinking, smelly; suspicious, fishy; hammy (acting), over-the-top, cheesy",
+  "ex": "川がよごれて臭いにおいがする",
+  "ex_zh": "河水又脏又臭"
+ },
+ {
+  "id": "0bb99842-2ed7-11ef-a183-99ad05e145f0",
+  "term": "放る",
+  "reading": "ほうる",
+  "pos": "他動1",
+  "zh": "抛；丢开，放弃",
+  "en": "to throw, to fling, to hurl; to neglect, to abandon, to leave alone",
+  "ex": "窓の外へ放る",
+  "ex_zh": "扔出窗外"
+ },
+ {
+  "id": "0c7faa46-2ed7-11ef-a183-99ad05e145f0",
+  "term": "内緒",
+  "reading": "ないしょ",
+  "pos": "名",
+  "zh": "秘密",
+  "en": "secrecy, confidentiality, privacy; one's circumstances (esp. fiscal); inner realization, personal enlightenment",
+  "ex": "友達に内緒の話をする",
+  "ex_zh": "和朋友说悄悄话"
+ },
+ {
+  "id": "0b8718cc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "憧れ",
+  "reading": "あこがれ",
+  "pos": "名",
+  "zh": "憧憬，向往",
+  "en": "yearning, longing, aspiration",
+  "ex": "憧れを抱く",
+  "ex_zh": "抱有憧憬"
+ },
+ {
+  "id": "0c74c428-2ed7-11ef-a183-99ad05e145f0",
+  "term": "切り替える",
+  "reading": "きりかえる",
+  "pos": "他動2",
+  "zh": "切换，转换",
+  "en": "to change, to switch, to change over (to)",
+  "ex": "考え方を切り替える",
+  "ex_zh": "转换思维方式"
+ },
+ {
+  "id": "0b880ae8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "配る",
+  "reading": "くばる",
+  "pos": "他動1",
+  "zh": "分发，分派；用心周到",
+  "en": "to distribute, to hand out, to deliver; to allot, to allocate, to place (staff, soldiers, etc.)",
+  "ex": "菓子を配る",
+  "ex_zh": "分发糕点"
+ },
+ {
+  "id": "0b875ae4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "鍋",
+  "reading": "なべ",
+  "pos": "名",
+  "zh": "锅",
+  "en": "pan, pot, saucepan; stew, hot pot",
+  "ex": "鍋で煮る",
+  "ex_zh": "用锅煮"
+ },
+ {
+  "id": "0b98cacc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "医師",
+  "reading": "いし",
+  "pos": "名",
+  "zh": "医生",
+  "en": "doctor, physician",
+  "ex": "医師免許",
+  "ex_zh": "医师执照"
+ },
+ {
+  "id": "0b8d4ddc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "列",
+  "reading": "れつ",
+  "pos": "名",
+  "zh": "列；排列；顺序",
+  "en": "row, line, file; group (of peers), ranks (of), company (of); sequence",
+  "ex": "列に並ぶ",
+  "ex_zh": "排队"
+ },
+ {
+  "id": "0c104b06-2ed7-11ef-a183-99ad05e145f0",
+  "term": "付き合い",
+  "reading": "つきあい",
+  "pos": "名",
+  "zh": "交际，交往",
+  "en": "association, socializing, socialising",
+  "ex": "彼は付き合いがいいから誘えば来るだろう",
+  "ex_zh": "他很喜欢交际，一叫他就会来"
+ },
+ {
+  "id": "0bb08144-2ed7-11ef-a183-99ad05e145f0",
+  "term": "体重",
+  "reading": "たいじゅう",
+  "pos": "名",
+  "zh": "体重",
+  "en": "(body) weight",
+  "ex": "体重が増える",
+  "ex_zh": "体重增加"
+ },
+ {
+  "id": "0be9ef24-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あふれる",
+  "reading": "あふれる",
+  "pos": "自動2",
+  "zh": "溢出；很多",
+  "en": "to overflow, to brim over, to flood",
+  "ex": "風呂の水があふれる",
+  "ex_zh": "澡盆里的水漫出来"
+ },
+ {
+  "id": "0bce61e6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "混ぜる",
+  "reading": "まぜる",
+  "pos": "他動2",
+  "zh": "掺和；混合",
+  "en": "to mix, to stir, to blend",
+  "ex": "綿に麻を交ぜる",
+  "ex_zh": "将棉与麻混合"
+ },
+ {
+  "id": "0c193860-2ed7-11ef-a183-99ad05e145f0",
+  "term": "〜流",
+  "reading": "〜りゅう",
+  "pos": "接尾",
+  "zh": "等级；……做法，……流派",
+  "en": "",
+  "ex": "一流の品",
+  "ex_zh": "一级品"
+ },
+ {
+  "id": "0b84f7ea-2ed7-11ef-a183-99ad05e145f0",
+  "term": "昼食",
+  "reading": "ちゅうしょく",
+  "pos": "名",
+  "zh": "午饭",
+  "en": "lunch, midday meal",
+  "ex": "先生は毎日昼食にそばを食べる",
+  "ex_zh": "老师每天午饭都吃荞麦面"
+ },
+ {
+  "id": "0b802c24-2ed7-11ef-a183-99ad05e145f0",
+  "term": "上司",
+  "reading": "じょうし",
+  "pos": "名",
+  "zh": "上司，上级",
+  "en": "(one's) superior, (one's) boss, the higher-ups",
+  "ex": "上司に従う",
+  "ex_zh": "服从上司"
+ },
+ {
+  "id": "0baadf96-2ed7-11ef-a183-99ad05e145f0",
+  "term": "消費",
+  "reading": "しょうひ",
+  "pos": "名・他動3",
+  "zh": "消费；花费",
+  "en": "consumption, expenditure, spending",
+  "ex": "この車はガソリンの消費量が少ない",
+  "ex_zh": "这辆车耗油量低"
+ },
+ {
+  "id": "b9dc7278-692e-11ef-95f0-b30e867324a9",
+  "term": "伝う",
+  "reading": "つたう",
+  "pos": "自動1",
+  "zh": "顺，沿",
+  "en": "to move along, to go alongside, to walk along",
+  "ex": "涙がほおを伝って流れる",
+  "ex_zh": "泪水从脸颊滑落"
+ },
+ {
+  "id": "0b9f0e46-2ed7-11ef-a183-99ad05e145f0",
+  "term": "記事",
+  "reading": "きじ",
+  "pos": "名",
+  "zh": "新闻，报道",
+  "en": "article, news story, report",
+  "ex": "記事を書く",
+  "ex_zh": "撰写报道"
+ },
+ {
+  "id": "0b811332-2ed7-11ef-a183-99ad05e145f0",
+  "term": "親戚",
+  "reading": "しんせき",
+  "pos": "名",
+  "zh": "亲戚",
+  "en": "relative, relation, kin",
+  "ex": "林さんとは遠い親戚です",
+  "ex_zh": "和林先生是远亲"
+ },
+ {
+  "id": "0bda88ae-2ed7-11ef-a183-99ad05e145f0",
+  "term": "度",
+  "reading": "たび",
+  "pos": "名",
+  "zh": "次，回；每当",
+  "en": "time (three times, each time, etc.), times",
+  "ex": "この度はお世話になりました",
+  "ex_zh": "这次承蒙您的关照了"
+ },
+ {
+  "id": "0b976420-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ようこそ",
+  "reading": "ようこそ",
+  "pos": "副",
+  "zh": "热烈欢迎",
+  "en": "welcome",
+  "ex": "ようこそ沖縄へ",
+  "ex_zh": "欢迎来到冲绳"
+ },
+ {
+  "id": "0c184770-2ed7-11ef-a183-99ad05e145f0",
+  "term": "持ち",
+  "reading": "もち",
+  "pos": "名",
+  "zh": "持有……；……负担（费用等）；（もち）持久性",
+  "en": "having, holding, possessing; wear, durability, life; shouldering (an expense), being responsible (for paying)",
+  "ex": "力持ち",
+  "ex_zh": "有力气，大力士"
+ },
+ {
+  "id": "0b83d612-2ed7-11ef-a183-99ad05e145f0",
+  "term": "大型",
+  "reading": "おおがた",
+  "pos": "名",
+  "zh": "大型，巨型",
+  "en": "large, large-sized, large-scale",
+  "ex": "大型の台風",
+  "ex_zh": "大型台风"
+ },
+ {
+  "id": "0b9ee524-2ed7-11ef-a183-99ad05e145f0",
+  "term": "帰宅",
+  "reading": "きたく",
+  "pos": "名・自動3",
+  "zh": "回家",
+  "en": "returning home, going home, coming home",
+  "ex": "8時に帰宅する",
+  "ex_zh": "八点回家"
+ },
+ {
+  "id": "0bd41a28-2ed7-11ef-a183-99ad05e145f0",
+  "term": "人差し指",
+  "reading": "ひとさしゆび",
+  "pos": "名",
+  "zh": "食指",
+  "en": "index finger, forefinger, first (occ. second) finger; second toe",
+  "ex": "親指・中指・薬指・小指",
+  "ex_zh": "拇指・中指・无名指・小指"
+ },
+ {
+  "id": "0bb48988-2ed7-11ef-a183-99ad05e145f0",
+  "term": "同時",
+  "reading": "どうじ",
+  "pos": "名",
+  "zh": "同时",
+  "en": "same time; simultaneous, concurrent, synchronous",
+  "ex": "同時通訳",
+  "ex_zh": "同声传译"
+ },
+ {
+  "id": "0bb90896-2ed7-11ef-a183-99ad05e145f0",
+  "term": "別れ",
+  "reading": "わかれ",
+  "pos": "名",
+  "zh": "分离，告别；永别",
+  "en": "parting (of people), separation, farewell; breakup",
+  "ex": "別れを告げる",
+  "ex_zh": "告别"
+ },
+ {
+  "id": "0c35da38-2ed7-11ef-a183-99ad05e145f0",
+  "term": "進行",
+  "reading": "しんこう",
+  "pos": "名・自他動3",
+  "zh": "前进；进展；发展",
+  "en": "moving forward (e.g. of a vehicle), onward movement; progress (of work, activities, etc.), advance, making headway; progression (of a disease, global warming, etc.)",
+  "ex": "列車が進行する",
+  "ex_zh": "列车行驶"
+ },
+ {
+  "id": "0c045418-2ed7-11ef-a183-99ad05e145f0",
+  "term": "職人",
+  "reading": "しょくにん",
+  "pos": "名",
+  "zh": "工匠，手工艺人",
+  "en": "craftsman, artisan, tradesman",
+  "ex": "腕のいい職人",
+  "ex_zh": "能工巧匠"
+ },
+ {
+  "id": "0bcbbb76-2ed7-11ef-a183-99ad05e145f0",
+  "term": "曲げる",
+  "reading": "まげる",
+  "pos": "他動2",
+  "zh": "弄弯；歪曲",
+  "en": "to bend, to crook, to bow; to lean, to tilt, to incline; to bend (the truth), to distort, to twist",
+  "ex": "ペンチで針金を曲げる",
+  "ex_zh": "用钳子弄弯钢丝"
+ },
+ {
+  "id": "0c12f93c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "枕",
+  "reading": "まくら",
+  "pos": "名",
+  "zh": "枕头",
+  "en": "pillow, bolster; introduction (e.g. to a rakugo story), lead-in",
+  "ex": "頭に枕を当てて寝る",
+  "ex_zh": "枕着枕头睡觉"
+ },
+ {
+  "id": "0b4c2c76-2ed7-11ef-a183-99ad05e145f0",
+  "term": "スープ",
+  "reading": "スープ",
+  "pos": "名",
+  "zh": "汤",
+  "en": "(Western) soup",
+  "origin": "soup",
+  "ex": "母がコーンスープを作っている",
+  "ex_zh": "妈妈在做玉米浓汤"
+ },
+ {
+  "id": "0b50a1de-2ed7-11ef-a183-99ad05e145f0",
+  "term": "マンション",
+  "reading": "マンション",
+  "pos": "名",
+  "zh": "（钢筋混凝土建造的）高级公寓，居民楼",
+  "en": "condominium (usu. mid or high-rise), apartment building, apartment house",
+  "origin": "mansion",
+  "ex": "中古マンション",
+  "ex_zh": "二手公寓"
+ },
+ {
+  "id": "0b8df08e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あれこれ",
+  "reading": "あれこれ",
+  "pos": "代・副",
+  "zh": "这个那个，种种",
+  "en": "this and that, this or that, one thing or another; around, about, round about",
+  "ex": "あれこれ考える",
+  "ex_zh": "想这想那"
+ },
+ {
+  "id": "0ba0b048-2ed7-11ef-a183-99ad05e145f0",
+  "term": "掘る",
+  "reading": "ほる",
+  "pos": "他動1",
+  "zh": "挖，挖掘",
+  "en": "to dig, to excavate, to hollow; to delve into; to dig up (vegetables, treasure, etc.), to mine (coal, ore, etc.)",
+  "ex": "トンネルを掘る",
+  "ex_zh": "挖隧道"
+ },
+ {
+  "id": "0c9452ac-2ed7-11ef-a183-99ad05e145f0",
+  "term": "お返し",
+  "reading": "おかえし",
+  "pos": "名",
+  "zh": "回礼；报复；找回的钱",
+  "en": "return gift, return favour; revenge; change (in a cash transaction)",
+  "ex": "これ、先日のお返しです",
+  "ex_zh": "这是前几天的回礼"
+ },
+ {
+  "id": "0bbe56de-2ed7-11ef-a183-99ad05e145f0",
+  "term": "向き",
+  "reading": "むき",
+  "pos": "名",
+  "zh": "朝向……；适合……",
+  "en": "direction, orientation, aspect; suited to, suitable for, designed for; tendency, inclination",
+  "ex": "南向きの明るい部屋",
+  "ex_zh": "朝南光线明亮的房间"
+ },
+ {
+  "id": "0b7bfd98-2ed7-11ef-a183-99ad05e145f0",
+  "term": "坂",
+  "reading": "さか",
+  "pos": "名",
+  "zh": "坡，斜坡",
+  "en": "slope, incline, hill; milestone, (age) mark",
+  "ex": "緩やかな坂",
+  "ex_zh": "缓坡"
+ },
+ {
+  "id": "0c17226e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "話し合い",
+  "reading": "はなしあい",
+  "pos": "名",
+  "zh": "商量，协商",
+  "en": "discussion, talk, tête-à-tête",
+  "ex": "話し合いの上で決める",
+  "ex_zh": "经协商后决定"
+ },
+ {
+  "id": "0b98b276-2ed7-11ef-a183-99ad05e145f0",
+  "term": "胃",
+  "reading": "い",
+  "pos": "名",
+  "zh": "胃",
+  "en": "stomach; Chinese \"stomach\" constellation (one of the 28 mansions)",
+  "ex": "胃が痛い",
+  "ex_zh": "胃痛"
+ },
+ {
+  "id": "0bd88798-2ed7-11ef-a183-99ad05e145f0",
+  "term": "知り合う",
+  "reading": "しりあう",
+  "pos": "自他動1",
+  "zh": "结识，认识",
+  "en": "to get to know each other, to make acquaintance",
+  "ex": "知り合って3か月で結婚した",
+  "ex_zh": "认识三个月就结婚了"
+ },
+ {
+  "id": "49ab6a16-b061-11ef-b775-e7560ea47657",
+  "term": "言い返す",
+  "reading": "いいかえす",
+  "pos": "他動1",
+  "zh": "顶嘴，还口",
+  "en": "to talk back, to answer back, to retort; to say over, to repeat (what one has said)",
+  "ex": "負けずに強く言い返した",
+  "ex_zh": "不服输地回嘴"
+ },
+ {
+  "id": "0bbeb6d8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "場",
+  "reading": "じょう",
+  "pos": "造",
+  "zh": "……场",
+  "en": "place, spot, grounds",
+  "ex": "運動場",
+  "ex_zh": "运动场"
+ },
+ {
+  "id": "0b82365e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "赤ちゃん",
+  "reading": "あかちゃん",
+  "pos": "名",
+  "zh": "婴儿",
+  "en": "baby, infant",
+  "ex": "ベッドで赤ちゃんが眠っています",
+  "ex_zh": "小宝宝在床上睡觉"
+ },
+ {
+  "id": "0b9c72ee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "蓋",
+  "reading": "ふた",
+  "pos": "名",
+  "zh": "盖子",
+  "en": "cover, lid, cap",
+  "ex": "なべに蓋をして弱火で煮込む",
+  "ex_zh": "盖上锅盖，用小火慢炖"
+ },
+ {
+  "id": "0bb49a18-2ed7-11ef-a183-99ad05e145f0",
+  "term": "道路",
+  "reading": "どうろ",
+  "pos": "名",
+  "zh": "道路",
+  "en": "road, highway",
+  "ex": "高速道路",
+  "ex_zh": "高速公路"
+ },
+ {
+  "id": "0ba6d0ae-2ed7-11ef-a183-99ad05e145f0",
+  "term": "支払う",
+  "reading": "しはらう",
+  "pos": "他動1",
+  "zh": "支付",
+  "en": "to pay",
+  "ex": "給料を支払う",
+  "ex_zh": "支付工资"
+ },
+ {
+  "id": "0c6c8128-2ed7-11ef-a183-99ad05e145f0",
+  "term": "取り囲む",
+  "reading": "とりかこむ",
+  "pos": "他動1",
+  "zh": "包围，环绕",
+  "en": "to surround, to crowd around, to gather around",
+  "ex": "警官が現場を取り囲む",
+  "ex_zh": "警察包围现场"
+ }
+]

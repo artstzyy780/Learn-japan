@@ -1,0 +1,802 @@
+[
+ {
+  "kanji": "皆",
+  "level": "N3",
+  "en": "All, Everything",
+  "on": "かい",
+  "kun": "みな・みんな",
+  "ex": "皆無 = sama sekali tidak ada; nihil | 皆さん = semuanya; hadirin"
+ },
+ {
+  "kanji": "煙",
+  "level": "N3",
+  "en": "Smoke",
+  "on": "えん",
+  "kun": "けむ.る・けむり・けむ.い",
+  "ex": "禁煙 = dilarang merokok; berhenti merokok | 煙 = asap"
+ },
+ {
+  "kanji": "眠",
+  "level": "N3",
+  "en": "Sleep, Die, Sleepy",
+  "on": "みん",
+  "kun": "ねむ.る・ねむ.い",
+  "ex": "眠り = tidur | 眠い = mengantuk"
+ },
+ {
+  "kanji": "怖",
+  "level": "N3",
+  "en": "Dreadful, Be Frightened, Fearful",
+  "on": "ふ・ほ",
+  "kun": "こわ.い・こわ.がる・お.じる",
+  "ex": "怖い = menakutkan; seram | 恐怖 = ketakutan; kepanikan"
+ },
+ {
+  "kanji": "髪",
+  "level": "N3",
+  "en": "Hair Of The Head",
+  "on": "はつ",
+  "kun": "かみ",
+  "ex": "髪の毛 = rambut | 髪型 = gaya rambut"
+ },
+ {
+  "kanji": "忙",
+  "level": "N3",
+  "en": "Busy, Occupied, Restless",
+  "on": "ぼう・もう",
+  "kun": "いそが.しい・せわ.しい・おそ.れる",
+  "ex": "忙しい = sibuk"
+ },
+ {
+  "kanji": "靴",
+  "level": "N3",
+  "en": "Shoes",
+  "on": "か",
+  "kun": "くつ",
+  "ex": "靴 = sepatu | 靴下 = kaus kaki"
+ },
+ {
+  "kanji": "恥",
+  "level": "N3",
+  "en": "Shame, Dishonor",
+  "on": "ち",
+  "kun": "は.じる・はじ・は.じらう",
+  "ex": "恥ずかしい = malu; tersipu | 恥 = rasa malu; aib"
+ },
+ {
+  "kanji": "偶",
+  "level": "N3",
+  "en": "Accidentally, Even Number, Couple, Man & Wife, Same Kind",
+  "on": "ぐう",
+  "kun": "たま",
+  "ex": "偶然 = kebetulan; tidak terduga"
+ },
+ {
+  "kanji": "偉",
+  "level": "N3",
+  "en": "Admirable, Greatness, Remarkable, Conceited, Famous",
+  "on": "い",
+  "kun": "えら.い",
+  "ex": "偉い = hebat; mulia; berat | 偉大 = agung; hebat"
+ },
+ {
+  "kanji": "猫",
+  "level": "N3",
+  "en": "Cat",
+  "on": "びょう",
+  "kun": "ねこ",
+  "ex": "猫 = kucing"
+ },
+ {
+  "kanji": "幾",
+  "level": "N3",
+  "en": "How Many, How Much, How Far, How Long, Some",
+  "on": "き",
+  "kun": "いく-・いく.つ・いく.ら",
+  "ex": ""
+ },
+ {
+  "kanji": "村",
+  "level": "N2",
+  "en": "Village, Town",
+  "on": "そん",
+  "kun": "むら",
+  "ex": "山村 = desa pegunungan | 村 = desa"
+ },
+ {
+  "kanji": "竹",
+  "level": "N2",
+  "en": "Bamboo",
+  "on": "ちく",
+  "kun": "たけ",
+  "ex": ""
+ },
+ {
+  "kanji": "森",
+  "level": "N2",
+  "en": "Forest, Woods",
+  "on": "しん",
+  "kun": "もり",
+  "ex": "森林 = hutan | 森 = hutan"
+ },
+ {
+  "kanji": "林",
+  "level": "N2",
+  "en": "Grove, Forest",
+  "on": "りん",
+  "kun": "はやし",
+  "ex": "林業 = kehutanan | 植林 = penghijauan; reboisasi"
+ },
+ {
+  "kanji": "玉",
+  "level": "N2",
+  "en": "Jewel, Ball",
+  "on": "ぎょく",
+  "kun": "たま・たま-・-だま",
+  "ex": "お年玉 = angpau Tahun Baru"
+ },
+ {
+  "kanji": "虫",
+  "level": "N2",
+  "en": "Insect, Bug, Temper",
+  "on": "ちゅう・き",
+  "kun": "むし",
+  "ex": "虫歯 = gigi berlubang | 虫 = serangga; ulat"
+ },
+ {
+  "kanji": "糸",
+  "level": "N2",
+  "en": "Thread",
+  "on": "し",
+  "kun": "いと",
+  "ex": "糸口 = ujung benang; petunjuk | 毛糸 = benang wol"
+ },
+ {
+  "kanji": "貝",
+  "level": "N2",
+  "en": "Shellfish",
+  "on": "ばい",
+  "kun": "かい",
+  "ex": "貝 = kerang; cangkang kerang"
+ },
+ {
+  "kanji": "算",
+  "level": "N2",
+  "en": "Calculate, Divining, Number, Abacus, Probability",
+  "on": "さん",
+  "kun": "そろ",
+  "ex": "予算 = anggaran | 換算 = konversi; penukaran"
+ },
+ {
+  "kanji": "線",
+  "level": "N2",
+  "en": "Line, Track",
+  "on": "せん",
+  "kun": "すじ",
+  "ex": "視線 = pandangan; tatapan | 曲線 = kurva; garis lengkung"
+ },
+ {
+  "kanji": "門",
+  "level": "N2",
+  "en": "Gate, Counter For Cannons",
+  "on": "もん",
+  "kun": "かど・と",
+  "ex": "部門 = departemen; divisi; bidang | 名門 = keluarga terhormat; sekolah bergengsi"
+ },
+ {
+  "kanji": "谷",
+  "level": "N2",
+  "en": "Valley",
+  "on": "こく",
+  "kun": "たに・きわ.まる",
+  "ex": ""
+ },
+ {
+  "kanji": "細",
+  "level": "N2",
+  "en": "Dainty, Get Thin, Taper, Slender, Narrow",
+  "on": "さい",
+  "kun": "ほそ.い・ほそ.る・こま.か",
+  "ex": "詳細 = rincian; detail | 繊細 = halus; peka; lembut"
+ },
+ {
+  "kanji": "丸",
+  "level": "N2",
+  "en": "Round, Full (month), Perfection, -ship, Pills",
+  "on": "がん",
+  "kun": "まる・まる.める・まる.い",
+  "ex": "丸 = lingkaran; bulat; tanda titik | 丸める = menggulung; membujuk; membulatkan"
+ },
+ {
+  "kanji": "戸",
+  "level": "N2",
+  "en": "Door, Counter For Houses, Door Radical (no. 63)",
+  "on": "こ",
+  "kun": "と",
+  "ex": "江戸 = Edo (nama lama Tokyo)"
+ },
+ {
+  "kanji": "羽",
+  "level": "N2",
+  "en": "Feathers, Counter For Birds, Rabbits",
+  "on": "う",
+  "kun": "は・わ・はね",
+  "ex": "羽 = bulu; sayap; baling-baling | 〜羽 = (sufiks) ekor (untuk burung/kelinci)"
+ },
+ {
+  "kanji": "岩",
+  "level": "N2",
+  "en": "Boulder, Rock, Cliff",
+  "on": "がん",
+  "kun": "いわ",
+  "ex": "岩 = batu karang; batu besar"
+ },
+ {
+  "kanji": "角",
+  "level": "N2",
+  "en": "Angle, Corner, Square, Horn, Antlers",
+  "on": "かく",
+  "kun": "かど・つの",
+  "ex": "角度 = sudut; sudut pandang | 一角 = sudut; bagian; satu tanduk"
+ },
+ {
+  "kanji": "池",
+  "level": "N2",
+  "en": "Pond, Cistern, Pool, Reservoir",
+  "on": "ち",
+  "kun": "いけ",
+  "ex": "電池 = baterai | 池 = kolam"
+ },
+ {
+  "kanji": "星",
+  "level": "N2",
+  "en": "Star, Spot, Dot, Mark",
+  "on": "せい・しょう",
+  "kun": "ほし・-ぼし",
+  "ex": "衛星 = satelit | 人工衛星 = satelit buatan"
+ },
+ {
+  "kanji": "寺",
+  "level": "N2",
+  "en": "Buddhist Temple",
+  "on": "じ",
+  "kun": "てら",
+  "ex": "〜寺 = (sufiks) kuil | 寺 = kuil Buddha"
+ },
+ {
+  "kanji": "弱",
+  "level": "N2",
+  "en": "Weak, Frail",
+  "on": "じゃく",
+  "kun": "よわ.い・よわ.る・よわ.まる",
+  "ex": "弱点 = kelemahan; titik lemah | 弱る = melemah; bingung"
+ },
+ {
+  "kanji": "毛",
+  "level": "N2",
+  "en": "Fur, Hair, Feather, Down",
+  "on": "もう",
+  "kun": "け",
+  "ex": "毛糸 = benang wol | 綿毛 = bulu halus; kapas halus"
+ },
+ {
+  "kanji": "黄",
+  "level": "N2",
+  "en": "Yellow",
+  "on": "こう・おう",
+  "kun": "き・こ-",
+  "ex": "黄色い = kuning"
+ },
+ {
+  "kanji": "雲",
+  "level": "N2",
+  "en": "Cloud",
+  "on": "うん",
+  "kun": "くも・-ぐも",
+  "ex": "闇雲 = sembarangan; membabi buta | 雲 = awan"
+ },
+ {
+  "kanji": "麦",
+  "level": "N2",
+  "en": "Barley, Wheat",
+  "on": "ばく",
+  "kun": "むぎ",
+  "ex": "小麦粉 = tepung terigu | 小麦 = gandum"
+ },
+ {
+  "kanji": "区",
+  "level": "N2",
+  "en": "Ward, District",
+  "on": "く・おう・こう",
+  "kun": "",
+  "ex": "区 = distrik; wilayah administratif | 区切る = memisahkan; membagi"
+ },
+ {
+  "kanji": "県",
+  "level": "N2",
+  "en": "Prefecture",
+  "on": "けん",
+  "kun": "か.ける",
+  "ex": "県内 = dalam prefektur | 県 = prefektur"
+ },
+ {
+  "kanji": "委",
+  "level": "N2",
+  "en": "Committee, Entrust To, Leave To, Devote, Discard",
+  "on": "い",
+  "kun": "ゆだ.ねる",
+  "ex": "委員 = anggota komite"
+ },
+ {
+  "kanji": "島",
+  "level": "N2",
+  "en": "Island",
+  "on": "とう",
+  "kun": "しま",
+  "ex": "島 = (sufiks) pulau | 島 = pulau"
+ },
+ {
+  "kanji": "農",
+  "level": "N2",
+  "en": "Agriculture, Farmers",
+  "on": "のう",
+  "kun": "",
+  "ex": "農家 = petani; keluarga petani | 農作業 = pekerjaan pertanian"
+ },
+ {
+  "kanji": "州",
+  "level": "N2",
+  "en": "State, Province",
+  "on": "しゅう・す",
+  "kun": "す",
+  "ex": ""
+ },
+ {
+  "kanji": "階",
+  "level": "N2",
+  "en": "Storey, Stair, Counter For Storeys Of A Building",
+  "on": "かい",
+  "kun": "きざはし",
+  "ex": "段階 = tahap; tingkatan | 〜階 = (sufiks) lantai ..."
+ },
+ {
+  "kanji": "橋",
+  "level": "N2",
+  "en": "Bridge",
+  "on": "きょう",
+  "kun": "はし",
+  "ex": "橋 = jembatan"
+ },
+ {
+  "kanji": "岸",
+  "level": "N2",
+  "en": "Beach",
+  "on": "がん",
+  "kun": "きし",
+  "ex": "海岸 = pantai; pesisir"
+ },
+ {
+  "kanji": "央",
+  "level": "N2",
+  "en": "Center, Middle",
+  "on": "おう",
+  "kun": "",
+  "ex": "中央 = tengah; pusat; ibu kota"
+ },
+ {
+  "kanji": "根",
+  "level": "N2",
+  "en": "Root, Radical, Head (pimple)",
+  "on": "こん",
+  "kun": "ね・-ね",
+  "ex": "根拠 = dasar; landasan; bukti | 根性 = watak; tekad"
+ },
+ {
+  "kanji": "鉄",
+  "level": "N2",
+  "en": "Iron",
+  "on": "てつ",
+  "kun": "くろがね",
+  "ex": "鉄則 = aturan besi; prinsip mutlak | 鉄 = besi"
+ },
+ {
+  "kanji": "短",
+  "level": "N2",
+  "en": "Short, Brevity, Fault, Defect, Weak Point",
+  "on": "たん",
+  "kun": "みじか.い",
+  "ex": "短期間 = jangka pendek | 短縮 = pemendekan; pengurangan"
+ },
+ {
+  "kanji": "油",
+  "level": "N2",
+  "en": "Oil, Fat",
+  "on": "ゆ・ゆう",
+  "kun": "あぶら",
+  "ex": "油断 = kelalaian; lengah | 油 = minyak"
+ },
+ {
+  "kanji": "植",
+  "level": "N2",
+  "en": "Plant",
+  "on": "しょく",
+  "kun": "う.える・う.わる",
+  "ex": "植物 = tumbuhan; tanaman | 鉢植え = tanaman pot"
+ },
+ {
+  "kanji": "倍",
+  "level": "N2",
+  "en": "Double, Twice, Times, Fold",
+  "on": "ばい",
+  "kun": "",
+  "ex": "倍増 = berlipat ganda | 倍 = dua kali lipat; (sufiks) ... kali"
+ },
+ {
+  "kanji": "波",
+  "level": "N2",
+  "en": "Waves, Billows, Poland",
+  "on": "は",
+  "kun": "なみ",
+  "ex": "電波 = gelombang radio; sinyal | 波風 = angin dan ombak; perselisihan"
+ },
+ {
+  "kanji": "練",
+  "level": "N2",
+  "en": "Practice, Gloss, Train, Drill, Polish",
+  "on": "れん",
+  "kun": "ね.る・ね.り",
+  "ex": "練る = menguleni; melatih; mematangkan | 洗練 = anggun; halus; terasah"
+ },
+ {
+  "kanji": "軽",
+  "level": "N2",
+  "en": "Lightly, Trifling, Unimportant",
+  "on": "けい・きょう・きん",
+  "kun": "かる.い・かろ.やか・かろ.んじる",
+  "ex": "気軽 = santai; ringan hati; tanpa beban | 軽々 = dengan ringan; dengan mudah"
+ },
+ {
+  "kanji": "血",
+  "level": "N2",
+  "en": "Blood",
+  "on": "けつ",
+  "kun": "ち",
+  "ex": "熱血 = semangat membara; antusiasme tinggi | 血液 = darah"
+ },
+ {
+  "kanji": "温",
+  "level": "N2",
+  "en": "Warm",
+  "on": "おん",
+  "kun": "あたた.か・あたた.かい・あたた.まる",
+  "ex": "体温 = suhu tubuh | 温厚 = lemah lembut; ramah"
+ },
+ {
+  "kanji": "庫",
+  "level": "N2",
+  "en": "Warehouse, Storehouse",
+  "on": "こ・く",
+  "kun": "くら",
+  "ex": "文庫 = buku saku; koleksi buku | 倉庫 = gudang"
+ },
+ {
+  "kanji": "坂",
+  "level": "N2",
+  "en": "Slope, Incline, Hill",
+  "on": "はん",
+  "kun": "さか",
+  "ex": "坂 = tanjakan; lereng | 坂道 = jalan menanjak; lereng"
+ },
+ {
+  "kanji": "板",
+  "level": "N2",
+  "en": "Plank, Board, Plate, Stage",
+  "on": "はん・ばん",
+  "kun": "いた",
+  "ex": "板 = papan | 看板 = papan nama; papan reklame"
+ },
+ {
+  "kanji": "章",
+  "level": "N2",
+  "en": "Badge, Chapter, Composition, Poem, Design",
+  "on": "しょう",
+  "kun": "",
+  "ex": "文章 = karangan; teks; kalimat"
+ },
+ {
+  "kanji": "秒",
+  "level": "N2",
+  "en": "Second (1/60 Minute)",
+  "on": "びょう",
+  "kun": "",
+  "ex": "秒 = detik"
+ },
+ {
+  "kanji": "皮",
+  "level": "N2",
+  "en": "Pelt, Skin, Hide, Leather, Skin Radical (no. 107)",
+  "on": "ひ",
+  "kun": "かわ",
+  "ex": "皮膚 = kulit | 皮 = kulit"
+ },
+ {
+  "kanji": "柱",
+  "level": "N2",
+  "en": "Pillar, Post, Cylinder, Support",
+  "on": "ちゅう",
+  "kun": "はしら",
+  "ex": "柱 = tiang; pilar; tulang punggung"
+ },
+ {
+  "kanji": "祭",
+  "level": "N2",
+  "en": "Ritual, Offer Prayers, Celebrate, Deify, Enshrine",
+  "on": "さい",
+  "kun": "まつ.る・まつ.り・まつり",
+  "ex": "〜祭 = (sufiks) festival; perayaan | 文化祭 = festival budaya (sekolah)"
+ },
+ {
+  "kanji": "筆",
+  "level": "N2",
+  "en": "Writing Brush, Writing, Painting Brush, Handwriting",
+  "on": "ひつ",
+  "kun": "ふで",
+  "ex": "筆記 = catatan; menulis | 代筆 = menulis atas nama orang lain"
+ },
+ {
+  "kanji": "童",
+  "level": "N2",
+  "en": "Juvenile, Child",
+  "on": "どう",
+  "kun": "わらべ",
+  "ex": "児童 = anak-anak"
+ },
+ {
+  "kanji": "緑",
+  "level": "N2",
+  "en": "Green",
+  "on": "りょく・ろく",
+  "kun": "みどり",
+  "ex": "緑茶 = teh hijau | 緑地 = lahan hijau; taman"
+ },
+ {
+  "kanji": "荷",
+  "level": "N2",
+  "en": "Baggage, Shoulder-pole Load, Bear (a Burden), Shoulder (a Gun), Load",
+  "on": "か",
+  "kun": "に",
+  "ex": "荷物 = barang bawaan; bagasi"
+ },
+ {
+  "kanji": "炭",
+  "level": "N2",
+  "en": "Charcoal, Coal",
+  "on": "たん",
+  "kun": "すみ",
+  "ex": "石炭 = batu bara | 二酸化炭素 = karbon dioksida; CO2"
+ },
+ {
+  "kanji": "湖",
+  "level": "N2",
+  "en": "Lake",
+  "on": "こ",
+  "kun": "みずうみ",
+  "ex": "湖 = danau"
+ },
+ {
+  "kanji": "湯",
+  "level": "N2",
+  "en": "Hot Water, Bath, Hot Spring",
+  "on": "とう",
+  "kun": "ゆ",
+  "ex": "ぬるま湯 = air hangat suam-suam kuku | 湯 = air panas"
+ },
+ {
+  "kanji": "氷",
+  "level": "N2",
+  "en": "Icicle, Ice, Hail, Freeze, Congeal",
+  "on": "ひょう",
+  "kun": "こおり・ひ・こお.る",
+  "ex": "氷 = es"
+ },
+ {
+  "kanji": "拾",
+  "level": "N2",
+  "en": "Pick Up, Gather, Find, Go On Foot, Ten",
+  "on": "しゅう・じゅう",
+  "kun": "ひろ.う",
+  "ex": "拾う = memungut; mencegat (taksi)"
+ },
+ {
+  "kanji": "鼻",
+  "level": "N2",
+  "en": "Nose, Snout",
+  "on": "び",
+  "kun": "はな",
+  "ex": "鼻水 = ingus | 鼻 = hidung"
+ },
+ {
+  "kanji": "皿",
+  "level": "N2",
+  "en": "Dish, A Helping, Plate",
+  "on": "べい",
+  "kun": "さら",
+  "ex": "皿 = piring"
+ },
+ {
+  "kanji": "協",
+  "level": "N2",
+  "en": "Co-, Cooperation",
+  "on": "きょう",
+  "kun": "",
+  "ex": "協会 = asosiasi; perhimpunan | 協力 = kerja sama; kolaborasi"
+ },
+ {
+  "kanji": "改",
+  "level": "N2",
+  "en": "Reformation, Change, Modify, Mend, Renew",
+  "on": "かい",
+  "kun": "あらた.める・あらた.まる",
+  "ex": "改めて = sekali lagi; lain kali; secara resmi | 改める = mengubah; memperbaiki; memeriksa"
+ },
+ {
+  "kanji": "府",
+  "level": "N2",
+  "en": "Borough, Urban Prefecture, Govt Office, Representative Body, Storehouse",
+  "on": "ふ",
+  "kun": "",
+  "ex": "政府 = pemerintah | 府 = prefektur (Osaka/Kyoto); kantor pemerintah"
+ },
+ {
+  "kanji": "軍",
+  "level": "N2",
+  "en": "Army, Force, Troops, War, Battle",
+  "on": "ぐん",
+  "kun": "いくさ",
+  "ex": ""
+ },
+ {
+  "kanji": "各",
+  "level": "N2",
+  "en": "Each, Every, Either",
+  "on": "かく",
+  "kun": "おのおの",
+  "ex": "各自 = masing-masing | 各人 = masing-masing orang; setiap orang"
+ },
+ {
+  "kanji": "副",
+  "level": "N2",
+  "en": "Vice-, Assistant, Aide, Duplicate, Copy",
+  "on": "ふく",
+  "kun": "",
+  "ex": "より(副) = lebih; semakin | 副 = wakil; asisten"
+ },
+ {
+  "kanji": "象",
+  "level": "N2",
+  "en": "Elephant, Pattern After, Imitate, Image, Shape",
+  "on": "しょう・ぞう",
+  "kun": "かたど.る",
+  "ex": "対象 = objek; sasaran; target | 現象 = fenomena; gejala"
+ },
+ {
+  "kanji": "賞",
+  "level": "N2",
+  "en": "Prize, Reward, Praise",
+  "on": "しょう",
+  "kun": "ほ.める",
+  "ex": "賞 = penghargaan; hadiah | 鑑賞 = apresiasi; menikmati (seni)"
+ },
+ {
+  "kanji": "辺",
+  "level": "N2",
+  "en": "Environs, Boundary, Border, Vicinity",
+  "on": "へん",
+  "kun": "あた.り・ほと.り・-べ",
+  "ex": "周辺 = sekitar; pinggiran | この辺 = sekitar sini"
+ },
+ {
+  "kanji": "低",
+  "level": "N2",
+  "en": "Lower, Short, Humble",
+  "on": "てい",
+  "kun": "ひく.い・ひく.める・ひく.まる",
+  "ex": "最低限 = batas minimum; paling tidak | 低下 = penurunan; merosot"
+ },
+ {
+  "kanji": "課",
+  "level": "N2",
+  "en": "Chapter, Lesson, Section, Department, Division",
+  "on": "か",
+  "kun": "",
+  "ex": "放課後 = sepulang sekolah | 課題 = tugas; topik; masalah"
+ },
+ {
+  "kanji": "極",
+  "level": "N2",
+  "en": "Poles, Settlement, Conclusion, End, Highest Rank",
+  "on": "きょく・ごく",
+  "kun": "きわ.める・きわ.まる・きわ.まり",
+  "ex": "極めて = sangat; amat | 極端 = ekstrem"
+ },
+ {
+  "kanji": "量",
+  "level": "N2",
+  "en": "Quantity, Measure, Weight, Amount, Consider",
+  "on": "りょう",
+  "kun": "はか.る",
+  "ex": "少量 = jumlah sedikit | 容量 = kapasitas; volume"
+ },
+ {
+  "kanji": "型",
+  "level": "N2",
+  "en": "Mould, Type, Model",
+  "on": "けい",
+  "kun": "かた・-がた",
+  "ex": "髪型 = gaya rambut | 典型的 = khas; tipikal"
+ },
+ {
+  "kanji": "史",
+  "level": "N2",
+  "en": "History, Chronicle",
+  "on": "し",
+  "kun": "",
+  "ex": "有史 = sepanjang sejarah | 歴史 = sejarah"
+ },
+ {
+  "kanji": "管",
+  "level": "N2",
+  "en": "Pipe, Tube, Wind Instrument, Drunken Talk, Control",
+  "on": "かん",
+  "kun": "くだ",
+  "ex": "管 = pipa; tabung | 管理 = pengelolaan; manajemen"
+ },
+ {
+  "kanji": "兵",
+  "level": "N2",
+  "en": "Soldier, Private, Troops, Army, Warfare",
+  "on": "へい・ひょう",
+  "kun": "つわもの",
+  "ex": ""
+ },
+ {
+  "kanji": "録",
+  "level": "N2",
+  "en": "Record",
+  "on": "ろく",
+  "kun": "しる.す・と.る",
+  "ex": "登録 = pendaftaran; registrasi | 記録 = catatan; rekor; mencatat"
+ },
+ {
+  "kanji": "省",
+  "level": "N2",
+  "en": "Focus, Government Ministry, Conserve",
+  "on": "せい・しょう",
+  "kun": "かえり.みる・はぶ.く",
+  "ex": "反省 = introspeksi; refleksi diri | 省く = menghilangkan; menghemat"
+ },
+ {
+  "kanji": "周",
+  "level": "N2",
+  "en": "Circumference, Circuit, Lap",
+  "on": "しゅう",
+  "kun": "まわ.り",
+  "ex": "周囲 = sekeliling; sekitar; lingkungan | 周辺 = sekitar; pinggiran"
+ },
+ {
+  "kanji": "材",
+  "level": "N2",
+  "en": "Lumber, Log, Timber, Wood, Materials",
+  "on": "ざい",
+  "kun": "",
+  "ex": "素材 = bahan; materi | 取材 = liputan; wawancara"
+ },
+ {
+  "kanji": "競",
+  "level": "N2",
+  "en": "Emulate, Compete With, Bid, Sell At Auction, Bout",
+  "on": "きょう・けい",
+  "kun": "きそ.う・せ.る・くら.べる",
+  "ex": "競う = bersaing; berlomba | 競技 = kompetisi; pertandingan"
+ }
+]

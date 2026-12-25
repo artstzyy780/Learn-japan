@@ -1,0 +1,802 @@
+[
+ {
+  "kanji": "婦",
+  "level": "N3",
+  "en": "Lady, Woman, Wife, Bride",
+  "on": "ふ",
+  "kun": "よめ",
+  "ex": "夫婦 = pasangan suami istri | 主婦 = ibu rumah tangga"
+ },
+ {
+  "kanji": "寄",
+  "level": "N3",
+  "en": "Draw Near, Stop In, Bring Near, Gather, Collect",
+  "on": "き",
+  "kun": "よ.る・-よ.り・よ.せる",
+  "ex": "年寄り = orang tua; lansia | 寄る = mendekat; mampir; berkumpul"
+ },
+ {
+  "kanji": "余",
+  "level": "N3",
+  "en": "Too Much, Myself, Surplus, Other, Remainder",
+  "on": "よ",
+  "kun": "あま.る・あま.り・あま.す",
+  "ex": "余る = tersisa; berlebih | 余裕 = kelonggaran; ketenangan; sisa"
+ },
+ {
+  "kanji": "妻",
+  "level": "N3",
+  "en": "Wife, Spouse",
+  "on": "さい",
+  "kun": "つま",
+  "ex": "妻 = istri"
+ },
+ {
+  "kanji": "険",
+  "level": "N3",
+  "en": "Precipitous, Inaccessible Place, Impregnable Position, Steep Place, Sharp Eyes",
+  "on": "けん",
+  "kun": "けわ.しい",
+  "ex": "危険 = berbahaya; bahaya | 険しい = terjal; berat; keras"
+ },
+ {
+  "kanji": "許",
+  "level": "N3",
+  "en": "Permit, Approve",
+  "on": "きょ",
+  "kun": "ゆる.す・もと",
+  "ex": "許す = memaafkan; mengizinkan | 免許 = izin; lisensi; SIM"
+ },
+ {
+  "kanji": "留",
+  "level": "N3",
+  "en": "Detain, Fasten, Halt, Stop",
+  "on": "りゅう・る",
+  "kun": "と.める・と.まる・とど.める",
+  "ex": "留守番 = menjaga rumah | 留守 = tidak ada di rumah"
+ },
+ {
+  "kanji": "罪",
+  "level": "N3",
+  "en": "Guilt, Sin, Crime, Fault, Blame",
+  "on": "ざい",
+  "kun": "つみ",
+  "ex": ""
+ },
+ {
+  "kanji": "精",
+  "level": "N3",
+  "en": "Refined, Ghost, Fairy, Energy, Vitality",
+  "on": "せい・しょう",
+  "kun": "しら.げる・くわ.しい",
+  "ex": "精神 = jiwa; mental; semangat | 精神的 = mental; kejiwaan; rohani"
+ },
+ {
+  "kanji": "絶",
+  "level": "N3",
+  "en": "Discontinue, Sever, Cut Off, Abstain, Interrupt",
+  "on": "ぜつ",
+  "kun": "た.える・た.やす・た.つ",
+  "ex": "絶対 = mutlak; pasti; sama sekali | 絶える = terputus; punah; lenyap"
+ },
+ {
+  "kanji": "居",
+  "level": "N3",
+  "en": "Reside, To Be, Exist, Live With",
+  "on": "きょ・こ",
+  "kun": "い.る・-い・お.る",
+  "ex": "居間 = ruang keluarga | 居場所 = keberadaan; tempat tinggal"
+ },
+ {
+  "kanji": "雑",
+  "level": "N3",
+  "en": "Miscellaneous",
+  "on": "ざつ・ぞう",
+  "kun": "まじ.える・まじ.る",
+  "ex": "混雑 = macet; penuh sesak | 雑巾 = kain lap"
+ },
+ {
+  "kanji": "招",
+  "level": "N3",
+  "en": "Beckon, Invite, Summon, Engage",
+  "on": "しょう",
+  "kun": "まね.く",
+  "ex": "招待 = mengundang; menjamu | 招く = mengundang; memanggil; menimbulkan"
+ },
+ {
+  "kanji": "賛",
+  "level": "N3",
+  "en": "Approve, Praise, Title Or Inscription On Picture, Assist, Agree With",
+  "on": "さん",
+  "kun": "たす.ける・たた.える",
+  "ex": "賛成 = setuju; mendukung | 賛否 = pro dan kontra; setuju atau tidak"
+ },
+ {
+  "kanji": "犯",
+  "level": "N3",
+  "en": "Crime, Sin, Offense",
+  "on": "はん・ぼん",
+  "kun": "おか.す",
+  "ex": "犯人 = pelaku kejahatan; penjahat | 防犯 = pencegahan kejahatan; keamanan"
+ },
+ {
+  "kanji": "似",
+  "level": "N3",
+  "en": "Becoming, Resemble, Counterfeit, Imitate, Suitable",
+  "on": "じ",
+  "kun": "に.る・ひ.る",
+  "ex": "似る = mirip; menyerupai | 似合う = cocok; serasi; pantas"
+ },
+ {
+  "kanji": "迷",
+  "level": "N3",
+  "en": "Astray, Be Perplexed, In Doubt, Lost, Err",
+  "on": "めい",
+  "kun": "まよ.う",
+  "ex": "迷惑 = merepotkan; gangguan | 迷子 = anak hilang; tersesat"
+ },
+ {
+  "kanji": "夢",
+  "level": "N3",
+  "en": "Dream, Vision, Illusion",
+  "on": "む・ぼう",
+  "kun": "ゆめ・ゆめ.みる・くら.い",
+  "ex": "夢中 = tergila-gila; asyik | 夢 = mimpi; cita-cita"
+ },
+ {
+  "kanji": "慣",
+  "level": "N3",
+  "en": "Accustomed, Get Used To, Become Experienced",
+  "on": "かん",
+  "kun": "な.れる・な.らす",
+  "ex": "習慣 = kebiasaan; adat | 慣れ = kebiasaan; terbiasa"
+ },
+ {
+  "kanji": "貧",
+  "level": "N3",
+  "en": "Poverty, Poor",
+  "on": "ひん・びん",
+  "kun": "まず.しい",
+  "ex": "貧乏 = miskin | 貧しい = miskin; kekurangan"
+ },
+ {
+  "kanji": "祖",
+  "level": "N3",
+  "en": "Ancestor, Pioneer, Founder",
+  "on": "そ",
+  "kun": "",
+  "ex": "祖父母 = kakek-nenek | 祖父 = kakek"
+ },
+ {
+  "kanji": "権",
+  "level": "N3",
+  "en": "Authority, Power, Rights",
+  "on": "けん・ごん",
+  "kun": "おもり・かり・はか.る",
+  "ex": "権利 = hak | 権力 = kekuasaan"
+ },
+ {
+  "kanji": "済",
+  "level": "N3",
+  "en": "Settle (debt, Etc.), Relieve (burden), Finish, Come To An End, Excusable",
+  "on": "さい・せい",
+  "kun": "す.む・-ず.み・-ずみ",
+  "ex": "済む = selesai; tuntas | 経済 = ekonomi"
+ },
+ {
+  "kanji": "認",
+  "level": "N3",
+  "en": "Acknowledge, Witness, Discern, Recognize, Appreciate",
+  "on": "にん",
+  "kun": "みと.める・したた.める",
+  "ex": "確認 = konfirmasi; memastikan | 認める = mengakui; menyetujui"
+ },
+ {
+  "kanji": "論",
+  "level": "N3",
+  "en": "Argument, Discourse",
+  "on": "ろん",
+  "kun": "",
+  "ex": "論文 = skripsi; tesis; makalah | 結論 = kesimpulan"
+ },
+ {
+  "kanji": "疑",
+  "level": "N3",
+  "en": "Doubt, Distrust, Be Suspicious, Question",
+  "on": "ぎ",
+  "kun": "うたが.う",
+  "ex": "疑う = meragukan; mencurigai | 疑問 = keraguan; pertanyaan"
+ },
+ {
+  "kanji": "供",
+  "level": "N3",
+  "en": "Submit, Offer, Present, Serve (meal), Accompany",
+  "on": "きょう・く・くう",
+  "kun": "そな.える・とも・-ども",
+  "ex": "提供 = penyediaan; penawaran; sponsor | 供給 = pasokan; penyediaan"
+ },
+ {
+  "kanji": "割",
+  "level": "N3",
+  "en": "Proportion, Comparatively, Divide, Cut, Separate",
+  "on": "かつ",
+  "kun": "わ.る・わり・わ.り",
+  "ex": "割れる = pecah; retak; terbelah | 割る = membagi; memecahkan"
+ },
+ {
+  "kanji": "難",
+  "level": "N3",
+  "en": "Difficult, Impossible, Trouble, Accident, Defect",
+  "on": "なん",
+  "kun": "かた.い・-がた.い・むずか.しい",
+  "ex": "避難 = mengungsi; evakuasi | 困難 = kesulitan; sukar"
+ },
+ {
+  "kanji": "優",
+  "level": "N3",
+  "en": "Tenderness, Excel, Surpass, Actor, Superiority",
+  "on": "ゆう・う",
+  "kun": "やさ.しい・すぐ.れる・まさ.る",
+  "ex": "優勝 = juara; kemenangan | 優秀 = unggul; sangat baik"
+ },
+ {
+  "kanji": "収",
+  "level": "N3",
+  "en": "Income, Obtain, Reap, Pay, Supply",
+  "on": "しゅう",
+  "kun": "おさ.める・おさ.まる",
+  "ex": "回収 = mengumpulkan kembali; menarik kembali | 収入 = pendapatan; penghasilan"
+ },
+ {
+  "kanji": "宅",
+  "level": "N3",
+  "en": "Home, House, Residence, Our House, My Husband",
+  "on": "たく",
+  "kun": "",
+  "ex": "自宅 = rumah sendiri | 帰宅 = pulang ke rumah"
+ },
+ {
+  "kanji": "警",
+  "level": "N3",
+  "en": "Admonish, Commandment",
+  "on": "けい",
+  "kun": "いまし.める",
+  "ex": "警察 = polisi; kantor polisi | 警察官 = polisi; petugas polisi"
+ },
+ {
+  "kanji": "訪",
+  "level": "N3",
+  "en": "Call On, Visit, Look Up, Offer Sympathy",
+  "on": "ほう",
+  "kun": "おとず.れる・たず.ねる・と.う",
+  "ex": "訪問 = kunjungan; mengunjungi | 訪ねる = mengunjungi; bertamu"
+ },
+ {
+  "kanji": "若",
+  "level": "N3",
+  "en": "Young, If, Perhaps, Possibly, Low Number",
+  "on": "じゃく・にゃく・にゃ",
+  "kun": "わか.い・わか-・も.しくわ",
+  "ex": "若者 = anak muda; pemuda | 若々しい = awet muda; penuh semangat muda"
+ },
+ {
+  "kanji": "段",
+  "level": "N3",
+  "en": "Grade, Steps, Stairs",
+  "on": "だん・たん",
+  "kun": "",
+  "ex": "普段 = biasanya; sehari-hari | 手段 = cara; sarana"
+ },
+ {
+  "kanji": "呼",
+  "level": "N3",
+  "en": "Call, Call Out To, Invite",
+  "on": "こ",
+  "kun": "よ.ぶ",
+  "ex": "呼吸 = bernapas; pernapasan | 呼びかけ = panggilan; seruan"
+ },
+ {
+  "kanji": "値",
+  "level": "N3",
+  "en": "Price, Cost, Value",
+  "on": "ち",
+  "kun": "ね・あたい",
+  "ex": "価値 = nilai | 値段 = harga"
+ },
+ {
+  "kanji": "処",
+  "level": "N3",
+  "en": "Dispose, Manage, Deal With, Sentence, Condemn",
+  "on": "しょ",
+  "kun": "ところ・-こ・お.る",
+  "ex": "処理 = penanganan; pemrosesan | 対処 = penanganan; menghadapi"
+ },
+ {
+  "kanji": "否",
+  "level": "N3",
+  "en": "Negate, No, Noes, Refuse, Decline",
+  "on": "ひ",
+  "kun": "いな・いや",
+  "ex": "否定 = menyangkali; membantah | 拒否 = penolakan; menolak"
+ },
+ {
+  "kanji": "存",
+  "level": "N3",
+  "en": "Exist, Suppose, Be Aware Of, Believe, Feel",
+  "on": "そん・ぞん",
+  "kun": "ながら.える・あ.る・たも.つ",
+  "ex": "ご存じ = mengetahui; mengenal (hormat) | 現存 = masih ada; masih bertahan"
+ },
+ {
+  "kanji": "座",
+  "level": "N3",
+  "en": "Squat, Seat, Cushion, Gathering, Sit",
+  "on": "ざ",
+  "kun": "すわ.る",
+  "ex": "銀座 = Ginza; kawasan perbelanjaan ramai | 即座 = seketika; langsung"
+ },
+ {
+  "kanji": "除",
+  "level": "N3",
+  "en": "Exclude, Division (x/3), Remove, Abolish, Cancel",
+  "on": "じょ・じ",
+  "kun": "のぞ.く・-よ.け",
+  "ex": "掃除機 = penyedot debu | 除く = menghilangkan; mengecualikan"
+ },
+ {
+  "kanji": "降",
+  "level": "N3",
+  "en": "Descend, Precipitate, Fall, Surrender",
+  "on": "こう・ご",
+  "kun": "お.りる・お.ろす・ふ.る",
+  "ex": "以降 = setelah; sejak | 降り出す = mulai turun (hujan/salju)"
+ },
+ {
+  "kanji": "危",
+  "level": "N3",
+  "en": "Dangerous, Fear, Uneasy",
+  "on": "き",
+  "kun": "あぶ.ない・あや.うい・あや.ぶむ",
+  "ex": "危険 = berbahaya; bahaya | 危機 = krisis"
+ },
+ {
+  "kanji": "亡",
+  "level": "N3",
+  "en": "Deceased, The Late, Dying, Perish",
+  "on": "ぼう・もう",
+  "kun": "な.い・な.き-・ほろ.びる",
+  "ex": "亡くなる = meninggal dunia | 逃亡 = melarikan diri; kabur"
+ },
+ {
+  "kanji": "背",
+  "level": "N3",
+  "en": "Stature, Height, Back, Behind, Disobey",
+  "on": "はい",
+  "kun": "せ・せい・そむ.く",
+  "ex": "背中 = punggung | 背 = tinggi badan; punggung"
+ },
+ {
+  "kanji": "勤",
+  "level": "N3",
+  "en": "Diligence, Become Employed, Serve",
+  "on": "きん・ごん",
+  "kun": "つと.める・-づと.め・つと.まる",
+  "ex": "勤める = bekerja (di); menjabat | 出勤 = berangkat kerja"
+ },
+ {
+  "kanji": "困",
+  "level": "N3",
+  "en": "Quandary, Become Distressed, Annoyed",
+  "on": "こん",
+  "kun": "こま.る",
+  "ex": "困難 = kesulitan; sukar | 困る = kesulitan; bingung"
+ },
+ {
+  "kanji": "刻",
+  "level": "N3",
+  "en": "Engrave, Cut Fine, Chop, Hash, Mince",
+  "on": "こく",
+  "kun": "きざ.む・きざ.み",
+  "ex": "時刻 = waktu; jam | 時刻表 = jadwal perjalanan"
+ },
+ {
+  "kanji": "欲",
+  "level": "N3",
+  "en": "Longing, Covetousness, Greed, Passion, Desire",
+  "on": "よく",
+  "kun": "ほっ.する・ほ.しい",
+  "ex": "食欲 = nafsu makan | 欲 = hasrat; keserakahan"
+ },
+ {
+  "kanji": "痛",
+  "level": "N3",
+  "en": "Pain, Hurt, Damage, Bruise",
+  "on": "つう",
+  "kun": "いた.い・いた.む・いた.ましい",
+  "ex": "痛む = terasa sakit; nyeri | 頭痛 = sakit kepala"
+ },
+ {
+  "kanji": "探",
+  "level": "N3",
+  "en": "Grope, Search, Look For",
+  "on": "たん",
+  "kun": "さぐ.る・さが.す",
+  "ex": "探す = mencari | 探る = meraba; menyelidiki; menjajaki"
+ },
+ {
+  "kanji": "閉",
+  "level": "N3",
+  "en": "Closed, Shut",
+  "on": "へい",
+  "kun": "と.じる・と.ざす・し.める",
+  "ex": "開閉 = buka tutup | 閉店 = tutup toko; gulung tikar"
+ },
+ {
+  "kanji": "暮",
+  "level": "N3",
+  "en": "Evening, Twilight, Season's End, Livelihood, Make A Living",
+  "on": "ぼ",
+  "kun": "く.れる・く.らす",
+  "ex": "暮らし = kehidupan; penghidupan | 一人暮らし = tinggal sendiri"
+ },
+ {
+  "kanji": "吸",
+  "level": "N3",
+  "en": "Suck, Imbibe, Inhale, Sip",
+  "on": "きゅう",
+  "kun": "す.う",
+  "ex": "呼吸 = bernapas; pernapasan | 吸う = menghirup; merokok; menyerap"
+ },
+ {
+  "kanji": "忘",
+  "level": "N3",
+  "en": "Forget",
+  "on": "ぼう",
+  "kun": "わす.れる",
+  "ex": "忘れ物 = barang tertinggal | 忘れる = lupa; melupakan"
+ },
+ {
+  "kanji": "誤",
+  "level": "N3",
+  "en": "Mistake, Err, Do Wrong, Mislead",
+  "on": "ご",
+  "kun": "あやま.る・-あやま.る",
+  "ex": "誤解 = salah paham; kesalahpahaman | 誤る = keliru; berbuat salah"
+ },
+ {
+  "kanji": "洗",
+  "level": "N3",
+  "en": "Wash, Inquire Into, Probe",
+  "on": "せん",
+  "kun": "あら.う",
+  "ex": "洗濯物 = cucian; pakaian yang dicuci | 洗濯機 = mesin cuci"
+ },
+ {
+  "kanji": "窓",
+  "level": "N3",
+  "en": "Window, Pane",
+  "on": "そう・す",
+  "kun": "まど・てんまど・けむだし",
+  "ex": "窓口 = loket | 窓際 = dekat jendela"
+ },
+ {
+  "kanji": "腹",
+  "level": "N3",
+  "en": "Abdomen, Belly, Stomach",
+  "on": "ふく",
+  "kun": "はら",
+  "ex": "腹痛 = sakit perut | 腹 = perut"
+ },
+ {
+  "kanji": "頂",
+  "level": "N3",
+  "en": "Place On The Head, Receive, Top Of Head, Top, Summit",
+  "on": "ちょう",
+  "kun": "いただ.く・いただき",
+  "ex": "頂上 = puncak | 頂 = puncak"
+ },
+ {
+  "kanji": "晩",
+  "level": "N3",
+  "en": "Nightfall, Night",
+  "on": "ばん",
+  "kun": "",
+  "ex": "一晩 = semalam; satu malam | 今晩 = malam ini"
+ },
+ {
+  "kanji": "歳",
+  "level": "N3",
+  "en": "Year-end, Age, Occasion, Opportunity",
+  "on": "さい・せい",
+  "kun": "とし・とせ・よわい",
+  "ex": "二十歳 = umur 20 tahun | 歳暮 = akhir tahun; hadiah akhir tahun"
+ },
+ {
+  "kanji": "与",
+  "level": "N3",
+  "en": "Bestow, Participate In, Give, Award, Impart",
+  "on": "よ",
+  "kun": "あた.える・あずか.る・くみ.する",
+  "ex": "与える = memberi; memberikan | 関与 = terlibat; berpartisipasi"
+ },
+ {
+  "kanji": "違",
+  "level": "N3",
+  "en": "Difference, Differ",
+  "on": "い",
+  "kun": "ちが.う・ちが.い・ちが.える",
+  "ex": "違い = perbedaan | 違う = berbeda; salah"
+ },
+ {
+  "kanji": "渡",
+  "level": "N3",
+  "en": "Transit, Ford, Ferry, Cross, Import",
+  "on": "と",
+  "kun": "わた.る・-わた.る・わた.す",
+  "ex": "見渡す = memandang jauh ke sekeliling | 手渡す = menyerahkan langsung"
+ },
+ {
+  "kanji": "突",
+  "level": "N3",
+  "en": "Stab, Protruding, Thrust, Pierce, Prick",
+  "on": "とつ・か",
+  "kun": "つ.く",
+  "ex": "突然 = tiba-tiba | 衝突 = bertabrakan; bentrok; konflik"
+ },
+ {
+  "kanji": "捕",
+  "level": "N3",
+  "en": "Catch, Capture",
+  "on": "ほ",
+  "kun": "と.らえる・と.らわれる・と.る",
+  "ex": "捕まえる = menangkap | 捕らえる = menangkap; memahami"
+ },
+ {
+  "kanji": "迎",
+  "level": "N3",
+  "en": "Welcome, Meet, Greet",
+  "on": "げい",
+  "kun": "むか.える",
+  "ex": "歓迎 = sambutan hangat; menyambut | 歓迎会 = pesta penyambutan"
+ },
+ {
+  "kanji": "彼",
+  "level": "N3",
+  "en": "He, That, The",
+  "on": "ひ",
+  "kun": "かれ・かの・か.の",
+  "ex": "彼氏 = pacar (laki-laki) | 彼ら = mereka"
+ },
+ {
+  "kanji": "舞",
+  "level": "N3",
+  "en": "Dance, Flit, Circle, Wheel",
+  "on": "ぶ",
+  "kun": "ま.う・-ま.う・まい",
+  "ex": "見舞い = menjenguk; membesuk | 舞台 = panggung; latar"
+ },
+ {
+  "kanji": "込",
+  "level": "N3",
+  "en": "Crowded, Mixture, In Bulk, Included, (kokuji)",
+  "on": "",
+  "kun": "-こ.む・こ.む・こ.み",
+  "ex": "押し込む = mendorong masuk; menerobos | 取り込む = memasukkan; mengadopsi"
+ },
+ {
+  "kanji": "頼",
+  "level": "N3",
+  "en": "Trust, Request",
+  "on": "らい",
+  "kun": "たの.む・たの.もしい・たよ.る",
+  "ex": "頼る = mengandalkan; bergantung pada | 頼む = meminta; memohon; mempercayakan"
+ },
+ {
+  "kanji": "途",
+  "level": "N3",
+  "en": "Route, Way, Road",
+  "on": "と",
+  "kun": "みち",
+  "ex": "途中 = di tengah jalan; di perjalanan | 途端 = tepat saat; begitu"
+ },
+ {
+  "kanji": "抜",
+  "level": "N3",
+  "en": "Slip Out, Extract, Pull Out, Pilfer, Quote",
+  "on": "ばつ・はつ・はい",
+  "kun": "ぬ.く・-ぬ.く・ぬ.き",
+  "ex": "抜ける = terlewat; rontok; lepas | 追い抜く = menyalip; melampaui"
+ },
+ {
+  "kanji": "婚",
+  "level": "N3",
+  "en": "Marriage",
+  "on": "こん",
+  "kun": "",
+  "ex": "結婚 = menikah; pernikahan"
+ },
+ {
+  "kanji": "浮",
+  "level": "N3",
+  "en": "Floating, Float, Rise To Surface",
+  "on": "ふ",
+  "kun": "う.く・う.かれる・う.かぶ",
+  "ex": "浮く = mengapung; gelisah | 浮かべる = mengapungkan; menampilkan; membayangkan"
+ },
+ {
+  "kanji": "押",
+  "level": "N3",
+  "en": "Push, Stop, Check, Subdue, Attach",
+  "on": "おう",
+  "kun": "お.す・お.し-・お.っ-",
+  "ex": "押さえる = menekan; menahan; memegang | 押し込む = mendorong masuk; menerobos"
+ },
+ {
+  "kanji": "倒",
+  "level": "N3",
+  "en": "Overthrow, Fall, Collapse, Drop, Break Down",
+  "on": "とう",
+  "kun": "たお.れる・-だお.れ・たお.す",
+  "ex": "面倒 = merepotkan; rumit; perawatan | 倒れる = jatuh; roboh"
+ },
+ {
+  "kanji": "払",
+  "level": "N3",
+  "en": "Pay, Clear Out, Prune, Banish, Dispose Of",
+  "on": "ふつ・ひつ・ほつ",
+  "kun": "はら.う・-はら.い・-ばら.い",
+  "ex": "支払う = membayar | 支払い = pembayaran"
+ },
+ {
+  "kanji": "遅",
+  "level": "N3",
+  "en": "Slow, Late, Back, Later",
+  "on": "ち",
+  "kun": "おく.れる・おく.らす・おそ.い",
+  "ex": "遅れ = keterlambatan | 遅れる = terlambat; tertinggal"
+ },
+ {
+  "kanji": "更",
+  "level": "N3",
+  "en": "Grow Late, Night Watch, Sit Up Late, Of Course, Renew",
+  "on": "こう",
+  "kun": "さら・さら.に・ふ.ける",
+  "ex": "変更 = perubahan; modifikasi | 更新 = pembaruan; memperbarui"
+ },
+ {
+  "kanji": "抱",
+  "level": "N3",
+  "en": "Embrace, Hug, Hold In Arms",
+  "on": "ほう",
+  "kun": "だ.く・いだ.く・かか.える",
+  "ex": "抱く = memeluk; memiliki (perasaan) | 抱く = memeluk; menggendong"
+ },
+ {
+  "kanji": "恐",
+  "level": "N3",
+  "en": "Fear, Dread, Awe",
+  "on": "きょう",
+  "kun": "おそ.れる・おそ.る・おそ.ろしい",
+  "ex": "恐ろしい = mengerikan; menakutkan | 恐怖 = ketakutan; kepanikan"
+ },
+ {
+  "kanji": "戻",
+  "level": "N3",
+  "en": "Re-, Return, Revert, Resume, Restore",
+  "on": "れい",
+  "kun": "もど.す・もど.る",
+  "ex": "戻る = kembali; pulang | 戻す = mengembalikan"
+ },
+ {
+  "kanji": "越",
+  "level": "N3",
+  "en": "Surpass, Cross Over, Move To, Exceed, Vietnam",
+  "on": "えつ・おつ",
+  "kun": "こ.す・-こ.す・-ご.し",
+  "ex": "越える = melewati; melampaui | 引っ越す = pindah rumah"
+ },
+ {
+  "kanji": "互",
+  "level": "N3",
+  "en": "Mutually, Reciprocally, Together",
+  "on": "ご",
+  "kun": "たが.い・かたみ.に",
+  "ex": "互い = saling; satu sama lain | 相互 = saling; timbal balik"
+ },
+ {
+  "kanji": "逃",
+  "level": "N3",
+  "en": "Escape, Flee, Shirk, Evade, Set Free",
+  "on": "とう",
+  "kun": "に.げる・に.がす・のが.す",
+  "ex": "逃がす = melepaskan; melewatkan | 逃げる = melarikan diri; kabur"
+ },
+ {
+  "kanji": "緒",
+  "level": "N3",
+  "en": "Thong, Beginning, Inception, End, Cord",
+  "on": "しょ・ちょ",
+  "kun": "お・いとぐち",
+  "ex": "内緒 = rahasia | 一緒 = bersama; sama"
+ },
+ {
+  "kanji": "掛",
+  "level": "N3",
+  "en": "Hang, Suspend, Depend, Arrive At, Tax",
+  "on": "かい・けい",
+  "kun": "か.ける・-か.ける・か.け",
+  "ex": "引っ掛ける = menggantungkan; memercikkan; menipu | 掛け合う = saling menyapa; bernegosiasi"
+ },
+ {
+  "kanji": "到",
+  "level": "N3",
+  "en": "Arrival, Proceed, Reach, Attain, Result In",
+  "on": "とう",
+  "kun": "いた.る",
+  "ex": "到着 = kedatangan; tiba | 到達 = pencapaian; kedatangan"
+ },
+ {
+  "kanji": "寝",
+  "level": "N3",
+  "en": "Lie Down, Sleep, Rest, Bed, Remain Unsold",
+  "on": "しん",
+  "kun": "ね.る・ね.かす・い.ぬ",
+  "ex": "昼寝 = tidur siang | 寝坊 = kesiangan; bangun terlambat"
+ },
+ {
+  "kanji": "盗",
+  "level": "N3",
+  "en": "Steal, Rob, Pilfer",
+  "on": "とう",
+  "kun": "ぬす.む・ぬす.み",
+  "ex": "盗む = mencuri | 盗難 = pencurian; kemalingan"
+ },
+ {
+  "kanji": "御",
+  "level": "N3",
+  "en": "Honorable, Manipulate, Govern",
+  "on": "ぎょ・ご",
+  "kun": "おん-・お-・み-",
+  "ex": "御覧 = melihat; mencoba (hormat) | 御無沙汰 = lama tidak berjumpa"
+ },
+ {
+  "kanji": "吹",
+  "level": "N3",
+  "en": "Blow, Breathe, Puff, Emit, Smoke",
+  "on": "すい",
+  "kun": "ふ.く",
+  "ex": "吹く = bertiup; meniup"
+ },
+ {
+  "kanji": "娘",
+  "level": "N3",
+  "en": "Daughter, Girl",
+  "on": "じょう",
+  "kun": "むすめ・こ",
+  "ex": "娘 = anak perempuan; gadis"
+ },
+ {
+  "kanji": "怒",
+  "level": "N3",
+  "en": "Angry, Be Offended",
+  "on": "ど・ぬ",
+  "kun": "いか.る・おこ.る",
+  "ex": "怒鳴る = berteriak; membentak | 怒る = marah; memarahi"
+ },
+ {
+  "kanji": "杯",
+  "level": "N3",
+  "en": "Counter For Cupfuls, Wine Glass, Glass, Toast",
+  "on": "はい",
+  "kun": "さかずき",
+  "ex": "〜杯 = (sufiks) ... gelas/cangkir | 乾杯 = bersulang"
+ },
+ {
+  "kanji": "疲",
+  "level": "N3",
+  "en": "Exhausted, Tire, Weary",
+  "on": "ひ",
+  "kun": "つか.れる・-づか.れ・つか.らす",
+  "ex": "疲れ = kelelahan | 疲労 = kelelahan"
+ }
+]

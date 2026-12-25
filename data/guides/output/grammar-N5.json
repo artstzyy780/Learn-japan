@@ -1,0 +1,332 @@
+[
+  {
+    "lesson_id": "be103c1f-855a-5c5c-946e-aa31e222f9ad",
+    "summary": "Mempelajari fondasi kalimat nomina sopan bahasa Jepang (bentuk positif, negatif, lampau), partikel akhir kalimat untuk bertanya dan memberi nuansa, serta kata tunjuk benda dan tempat (ko-so-a).",
+    "content_md": "## Fungsi Inti Pelajaran\nPelajaran pertama ini adalah pintu gerbang membentuk kalimat dasar bahasa Jepang dengan sopan (*teineigo*). Anda akan belajar cara memperkenalkan diri atau menyatakan fakta menggunakan kopula **です**, mengubahnya ke bentuk negatif dan lampau, menambahkan nuansa percakapan di akhir kalimat (**か・ね・よ**), serta menunjuk benda dan lokasi berdasarkan jarak.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **〜は〜です** | `N1 + は + N2 + です` | A adalah B (positif sopan) |\n| **〜ではありません** | `N / な-Adj + ではありません` | bukan ... (negatif sopan; lisan: `じゃありません`) |\n| **〜でした** | `N / な-Adj + でした` | dulu adalah ... (lampau positif sopan) |\n| **〜ではありませんでした** | `N / な-Adj + ではありませんでした` | dulu bukan ... (lampau negatif sopan) |\n| **〜か** | `Kalimat sopan + か` | apakah ...? (penanda kalimat tanya) |\n| **〜ね** | `Kalimat + ね` | ... ya / ... kan (mencari persetujuan) |\n| **〜よ** | `Kalimat + よ` | ... lho (memberi informasi baru / penekanan) |\n| **これ / それ / あれ** | `これ・それ・あれ + は + N + です` | ini / itu / itu di sana (berdiri sendiri) |\n| **この / その / あの** | `この・その・あの + N` | ... ini / itu / itu di sana (diikuti kata benda) |\n| **ここ / そこ / あそこ** | `ここ・そこ・あそこ + は + Tempat + です` | di sini / di situ / di sana (lokasi) |\n\n## Penjelasan Penggunaan\n- **4 Bentuk Kopula です**: Digunakan pada kata benda (N) dan kata sifat-な. Bentuk `ではありません` lebih formal/tulisan, sedangkan `じゃありません` lebih sering terdengar dalam percakapan sehari-hari.\n  - *Contoh*: 私は学生です。(Saya adalah pelajar.) / 昨日は雨ではありませんでした。(Kemarin tidak hujan.)\n- **Partikel Akhir Kalimat (か・ね・よ)**:\n  - `〜か`: Cukup tambahkan `か` di akhir kalimat sopan tanpa perlu tanda tanya (`?`) dalam penulisan baku. *Contoh*: あなたは日本人ですか。(Apakah Anda orang Jepang?)\n  - `〜ね`: Mengajak lawan bicara sepakat atas hal yang sama-sama diketahui/dirasakan. *Contoh*: 今日はいい天気ですね。(Hari ini cuacanya bagus, ya.)\n  - `〜よ`: Menekankan informasi yang menurut pembicara belum diketahui lawan bicara. *Contoh*: この映画はとても面白いですよ。(Film ini sangat menarik, lho.)\n- **Sistem Jarak Ko-So-A (こ・そ・あ)**:\n  - **こ-** (`これ / この / ここ`): dekat dengan pembicara.\n  - **そ-** (`それ / その / そこ`): dekat dengan lawan bicara.\n  - **あ-** (`あれ / あの / あそこ`): jauh dari keduanya.\n\n## Perbandingan Pola Mirip\n- **これ / それ / あれ** vs **この / その / あの**:\n  - `これ・それ・あれ` adalah kata ganti utuh yang **tidak boleh** langsung diikuti kata benda (*Benar*: これは本です。 *Salah*: ~~これ本です~~).\n  - `この・その・あの` **wajib** diikuti kata benda di belakangnya (*Benar*: この本は私のです。 *Salah*: ~~このは本です~~).\n- **〜ね** vs **〜よ**:\n  - Gunakan `ね` saat berbagi perasaan/konfirmasi (*\"Enak ya!\"*), dan gunakan `よ` saat memberi tahu atau meyakinkan (*\"Ini enak lho, coba deh!\"*).",
+    "tips": "Kesalahan paling sering pemula adalah membaca partikel topik は sebagai 'ha' padahal harus dibaca 'wa', serta mencampurkan これ dengan kata benda langsung (seharusnya この + benda). Ingat juga bahwa dalam bahasa Jepang sopan, kalimat tanya dengan か sudah jelas bersifat pertanyaan sehingga tidak perlu mengubah urutan kata seperti dalam bahasa Inggris.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "すみません、ここは図書館ですか。",
+        "reading": "すみません、ここはとしょかんですか。",
+        "id": "Permisi, apakah di sini perpustakaan?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "いいえ、ここは図書館ではありません。あそこですよ。",
+        "reading": "いいえ、ここはとしょかんではありません。あそこですよ。",
+        "id": "Bukan, di sini bukan perpustakaan. Di sana itu, lho."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "そうですか。あの大きい建物ですね。ありがとうございます！",
+        "reading": "そうですか。あのおおきいたてものですね。ありがとうございます！",
+        "id": "Oh begitu. Gedung besar yang di sana itu, ya. Terima kasih banyak!"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "はい、そうです。昨日までは休みでしたが、今日は開いていますよ。",
+        "reading": "はい、そうです。きのうまではやすみでしたが、きょうはあいていますよ。",
+        "id": "Ya, betul. Sampai kemarin memang tutup, tapi hari ini buka, lho."
+      }
+    ],
+    "youtube_query": "belajar tata bahasa jepang JLPT N5 desu dewa arimasen kore sore are bahasa indonesia"
+  },
+  {
+    "lesson_id": "071807cd-1582-5521-a064-4cf86d02f332",
+    "summary": "Menguasai kata tunjuk arah sopan (kochira/sochira/achira) serta partikel-partikel inti bahasa Jepang (は, が, の, も, を, に, へ, で) untuk menyusun kalimat aktivitas yang lengkap.",
+    "content_md": "## Fungsi Inti Pelajaran\nPartikel adalah \"lem\" yang menentukan peran setiap kata dalam kalimat bahasa Jepang. Pada pelajaran ini, Anda akan mempelajari bentuk sopan penunjuk arah/orang (**こちら・そちら・あちら**) serta delapan fungsi partikel utama yang hampir selalu muncul di setiap percakapan maupun soal JLPT N5.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **こちら / そちら / あちら** | `こちら・そちら・あちら + は + N + です` | sebelah sini / situ / sana (sopan; juga untuk memperkenalkan orang) |\n| **は** | `N + は` | penanda topik utama kalimat (dibaca *wa*) |\n| **が** | `N + が` | penanda subjek, fokus informasi baru, atau objek kata sifat |\n| **の** | `N1 + の + N2` | milik / dari / keterangan penghubung dua kata benda |\n| **も** | `N + も` | juga / pun (menggantikan `は / が / を`) |\n| **を** | `N + を + V-transitif` | penanda objek langsung kata kerja (dibaca *o*) |\n| **に（時間）** | `Waktu spesifik + に` | pada (jam, hari, tanggal, bulan, tahun) |\n| **に（目的地）** | `Tempat + に + 行く・来る・帰る` | ke / menuju (titik tujuan perpindahan) |\n| **へ** | `Tempat + へ + 行く・来る・帰る` | ke arah (menekankan arah perjalanan; dibaca *e*) |\n| **で（場所）** | `Tempat + で + V` | di (lokasi terjadinya suatu aktivitas) |\n\n## Penjelasan Penggunaan\n- **こちら・そちら・あちら**: Selain berarti \"sebelah sini/situ/sana\", bentuk ini adalah cara sopan menggantikan `ここ・そこ・あそこ` dan digunakan saat memperkenalkan seseorang. *Contoh*: こちらは佐藤さんです。(Perkenalkan, ini Pak Sato.)\n- **Partikel の & も**:\n  - `N1 の N2`: N1 menerangkan N2 (urutan terbalik dari bahasa Indonesia). *Contoh*: 日本語の辞書 (kamus bahasa Jepang).\n  - `も`: Langsung menggantikan `は`, `が`, atau `を` (jangan ditulis `はも` atau `をも`). *Contoh*: 私もコーヒーを飲みます。(Saya juga minum kopi.)\n- **Partikel を**: Menandai benda yang dikenai tindakan langsung. *Contoh*: 毎朝パンを食べます。(Setiap pagi saya makan roti.)\n- **Partikel に（時間）**: Hanya dipakai pada waktu yang memiliki angka/nama spesifik (七時に, 月曜日に, 三月に). **Tidak dipakai** untuk kata waktu relatif seperti 今日 (hari ini), 明日 (besok), 毎日 (setiap hari), atau 来年 (tahun depan).\n\n## Perbandingan Pola Mirip\n- **は** vs **が**:\n  - `は` menandai **topik** yang sudah diketahui bersama (fokus kalimat ada di bagian *belakang* `は`). *Contoh*: 明日は休みです。(Kalau besok, libur.)\n  - `が` menyoroti **subjek / informasi baru** atau fenomena alam (fokus ada di *depan* `が`). *Contoh*: 雨が降っています。(Hujan sedang turun.)\n- **に（目的地）** vs **へ**:\n  - Keduanya dipakai bersama `行く・来る・帰る`. `に` lebih menekankan titik tujuan akhir (*sampai ke Jepang*), sedangkan `へ` menekankan arah pergerakan (*menuju ke arah sekolah*). Dalam percakapan N5, keduanya sering dapat saling menggantikan.\n- **に** vs **で（場所）**:\n  - `で` digunakan jika di tempat itu terjadi **aksi/aktivitas** (*Contoh*: 図書館で勉強します — belajar di perpustakaan).\n  - `に` digunakan untuk **keberadaan** (`あります/います`) atau **tujuan** (`行きます`). Jangan pakai `に` untuk aktivitas aktif seperti makan atau belajar!",
+    "tips": "Kesalahan klasik pemula adalah memakai partikel に pada kata waktu relatif (salah: ~~明日に~~, benar: 明日) dan tertukar antara に dan で untuk tempat. Ingat rumus cepat: jika ada aksi/kegiatan yang dilakukan di tempat itu, gunakan で; jika hanya menunjukkan tujuan pergi atau letak keberadaan, gunakan に.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Rina)",
+        "jp": "佐藤さん、明日はどこへ行きますか。",
+        "reading": "さとうさん、あしたはどこへいきますか。",
+        "id": "Pak Sato, besok mau pergi ke mana?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "午前十時に大学の図書館に行きます。図書館で日本語の本を読みます。",
+        "reading": "ごぜんじゅうじにだいがくのとしょかんにいきます。としょかんでにほんごのほんをよみます。",
+        "id": "Pukul sepuluh pagi saya pergi ke perpustakaan kampus. Saya akan membaca buku bahasa Jepang di perpustakaan."
+      },
+      {
+        "speaker": "A (Rina)",
+        "jp": "いいですね！私も図書館へ行きます。あ、こちらは友達のケンさんです。",
+        "reading": "いいですね！わたしもとしょかんへいきます。あ、こちらはともだちのケンさんです。",
+        "id": "Bagus ya! Saya juga pergi ke perpustakaan. Oh, perkenalkan ini teman saya, Ken."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "はじめまして、佐藤です。ケンさんも大学生ですか。",
+        "reading": "はじめまして、さとうです。ケンさんもだいがくせいですか。",
+        "id": "Perkenalkan, saya Sato. Apakah Ken juga mahasiswa?"
+      }
+    ],
+    "youtube_query": "belajar partikel bahasa jepang N5 wa ga no mo wo ni e de bahasa indonesia"
+  },
+  {
+    "lesson_id": "5d143cf3-d702-563c-9d50-60cbf45587e9",
+    "summary": "Mempelajari partikel alat/cara (で), penghubung kata benda (と, や〜など, か), rentang waktu/tempat (から〜まで), penanda batasan dan perkiraan (だけ, ぐらい, ごろ), pronomina の, serta pola keberadaan benda mati (〜があります).",
+    "content_md": "## Fungsi Inti Pelajaran\nPelajaran ini memperkaya kalimat Anda dengan keterangan tambahan yang sangat praktis: alat atau transportasi yang dipakai, teman melakukan aktivitas, cara menyebutkan daftar atau pilihan, batas waktu dan perkiraan durasi/jam, hingga menyatakan keberadaan benda di suatu tempat.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **で（手段・道具）** | `Alat / Transportasi / Bahasa + で + V` | dengan / menggunakan (sarana atau cara) |\n| **と（並列・相手）** | `N1 + と + N2` / `Orang + と + V` | dan (daftar lengkap) / bersama (partner kegiatan) |\n| **や〜など** | `N1 + や + N2 + など` | ... dan ... dan lain-lain (contoh sebagian) |\n| **〜か〜** | `N1 + か + N2` | A atau B (pilihan kata benda) |\n| **から〜まで** | `N1 + から + N2 + まで` | dari ... sampai ... (waktu atau tempat) |\n| **だけ** | `N / Bilangan + だけ` | hanya / cuma (membatasi jumlah/lingkup) |\n| **ぐらい / くらい** | `Bilangan / Durasi + ぐらい` | kira-kira / sekitar (jumlah atau durasi) |\n| **ごろ** | `Titik waktu + ごろ` | sekitar (jam, tanggal, bulan, tahun) |\n| **〜の（代名詞）** | `い-Adj / な-Adjな / Nの + の` | yang ... (pengganti kata benda agar tidak diulang) |\n| **〜があります** | `Tempat + に + Benda + が + あります` | ada (khusus benda mati, tumbuhan, atau acara) |\n\n## Penjelasan Penggunaan\n- **で（手段・道具）**: Dipakai untuk transportasi (`電車で` — dengan kereta), alat (`はしで` — dengan sumpit), dan bahasa (`日本語で` — dengan bahasa Jepang). *Catatan*: \"berjalan kaki\" tidak memakai `で`, melainkan `歩いて`.\n- **から〜まで**: Bisa dipakai berpasangan maupun terpisah. *Contoh*: 仕事は九時から五時までです。(Kerja dari jam 9 sampai jam 5.)\n- **だけ**: Diletakkan tepat setelah kata benda atau bilangan. *Contoh*: 水だけ飲みました。(Saya hanya minum air saja.)\n- **〜の（代名詞）**: Menggantikan kata benda yang sudah disebut sebelumnya agar kalimat ringkas. *Contoh*: 大きいりんごより小さいのが好きです。(Dibanding apel besar, saya lebih suka yang kecil.)\n- **〜があります**: Digunakan untuk benda mati, tanaman, bangunan, serta jadwal/acara (seperti pesta atau ujian). Lokasi ditandai `に`, benda ditandai `が`. *Contoh*: 部屋に大きいテレビがあります。(Di kamar ada televisi besar.)\n\n## Perbandingan Pola Mirip\n- **と** vs **や〜など**:\n  - `A と B` menyiratkan daftar **lengkap** (hanya A dan B saja). *Contoh*: パンと卵を食べます (makan roti dan telur).\n  - `A や B など` hanya menyebut **beberapa contoh** dari banyak benda lain. *Contoh*: 机の上に本やペンなどがあります (Di atas meja ada buku, pena, dll.).\n- **ぐらい / くらい** vs **ごろ**:\n  - `ぐらい` dipakai untuk **durasi / jumlah** (*Contoh*: 十分ぐらい — sekitar 10 menit; 三人ぐらい — sekitar 3 orang).\n  - `ごろ` dipakai khusus untuk **titik waktu** (*Contoh*: 十一時ごろ — sekitar pukul 11; 五月ごろ — sekitar bulan Mei).\n  - Jangan tertukar: *Benar*: 七時ごろ寝ます。 *Salah*: ~~七時ぐらい寝ます~~ (kurang alami untuk titik jam).",
+    "tips": "Banyak pemula tertukar antara ぐらい dan ごろ. Cara mudah mengingatnya: kalau bisa dihitung lama waktunya atau jumlah bendanya (durasi 10 menit, 2 jam, 5 buah) pakai ぐらい; kalau menunjuk jarum jam atau tanggal (jam 7, bulan Agustus) pakai ごろ. Selain itu, jangan pakai で untuk 'berjalan kaki'—cukup katakan 歩いて行きます.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "山田さんは毎日どうやって会社へ行きますか。",
+        "reading": "やまださんはまいにちどうやってかいしゃへいきますか。",
+        "id": "Pak Yamada, setiap hari bagaimana Anda pergi ke kantor?"
+      },
+      {
+        "speaker": "B (Yamada)",
+        "jp": "いつも電車で行きます。家から会社まで三十分ぐらいかかります。",
+        "reading": "いつもでんしゃでいきます。いえからかいしゃまでさんじゅっぷんぐらいかかります。",
+        "id": "Saya biasanya naik kereta. Dari rumah ke kantor butuh waktu sekitar 30 menit."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "仕事は何時から何時までですか。",
+        "reading": "しごとはなんじからなんじまでですか。",
+        "id": "Kerjanya dari jam berapa sampai jam berapa?"
+      },
+      {
+        "speaker": "B (Yamada)",
+        "jp": "九時から五時ごろまでです。会社の近くにカフェやレストランなどがありますよ。",
+        "reading": "くじからごじごろまでです。かいしゃのちかくにカフェやレストランなどがありますよ。",
+        "id": "Dari jam 9 sampai sekitar jam 5. Di dekat kantor ada kafe, restoran, dan lain-lain, lho."
+      }
+    ],
+    "youtube_query": "belajar tata bahasa jepang N5 to ya nado kara made gurai goro arimasu bahasa indonesia"
+  },
+  {
+    "lesson_id": "4fc93920-94d4-569f-8d5a-83597c358669",
+    "summary": "Mempelajari pola keberadaan makhluk hidup (〜がいます), penyebutan lokasi topik, konjugasi lengkap kata sifat-い dan kata sifat-な, cara menyambung kata sifat, serta pengenalan bentuk sopan kata kerja (〜ます / 〜ません).",
+    "content_md": "## Fungsi Inti Pelajaran\nDi pelajaran ini Anda akan melengkapi pola keberadaan dengan **います**, menguasai perubahan bentuk (konjugasi) dua golongan kata sifat bahasa Jepang (**い-Adjective** dan **な-Adjective**), cara menggabungkan dua kata sifat dalam satu kalimat, serta mulai menggunakan kata kerja bentuk sopan (**〜ます** dan **〜ません**).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **〜がいます** | `Tempat + に + Orang/Hewan + が + います` | ada (untuk manusia & hewan) |\n| **〜は〜にあります / います** | `Subjek + は + Tempat + に + あります/います` | ... berada di ... (fokus pada lokasi) |\n| **〜くないです** | `い-Adj (buang い) + くないです` | tidak ... (negatif sopan sifat-い) |\n| **〜かったです** | `い-Adj (buang い) + かったです` | dulu ... (lampau positif sifat-い) |\n| **〜くなかったです** | `い-Adj (buang い) + くなかったです` | dulu tidak ... (lampau negatif sifat-い) |\n| **〜な + 名詞** | `な-Adj + な + N` | kata sifat-な yang menerangkan kata benda |\n| **〜くて** | `い-Adj (buang い) + くて + Adj/Kalimat` | ... dan ... (sambungan sifat-い) |\n| **〜で（形容詞・名詞）** | `な-Adj / N + で + Adj/Kalimat` | ... dan ... (sambungan sifat-な / nomina) |\n| **〜ます** | `V-ます形` | melakukan ... (sopan kini / kebiasaan / masa depan) |\n| **〜ません** | `V-ます (ます → ません)` | tidak melakukan ... (negatif sopan kini / masa depan) |\n\n## Penjelasan Penggunaan\n- **Konjugasi Kata Sifat-い**: Cukup buang huruf `い` terakhir, lalu ganti dengan akhiran sesuai waktu/negasi.\n  - *Pengecualian penting*: Kata `いい` (bagus) berubah dari bentuk asalnya `よい` → `よくないです` / `よかったです` / `よくなかったです` (bukan ~~いくないです~~!).\n- **Kata Sifat-な sebelum Kata Benda**: Wajib menyisipkan `な` di depan kata benda (*Contoh*: 静かな町 — kota yang tenang), sedangkan kata sifat-い langsung menempel (*Contoh*: 大きい町). Hati-hati dengan kata sifat-な yang berakhiran bunyi *-i* seperti **きれい** (cantik/bersih) dan **有名** (terkenal) — keduanya tetap golongan な (`きれいな部屋`, bukan ~~きれいくない~~).\n- **Menyambung Dua Kata Sifat**:\n  - Sifat-い → `〜くて`: このかばんは軽くて便利です。(Tas ini ringan dan praktis.)\n  - Sifat-な / Nomina → `〜で`: 田中さんは親切で優しいです。(Pak Tanaka ramah dan baik hati.)\n- **Kata Kerja Sopan (〜ます / 〜ません)**: Menyatakan kebiasaan sehari-hari atau rencana masa depan. *Contoh*: 毎日日本語を勉強します。(Setiap hari saya belajar bahasa Jepang.) / 私はお酒を飲みません。(Saya tidak minum alkohol.)\n\n## Perbandingan Pola Mirip\n- **Tempat に Benda/Orang が あります/います** vs **Benda/Orang は Tempat に あります/います**:\n  - Pola pertama (`公園に犬がいます`) menjawab pertanyaan *\"Di taman ada apa?\"* (topiknya adalah tempat).\n  - Pola kedua (`銀行は駅の前にあります`) menjawab pertanyaan *\"Bank ada di mana?\"* (topiknya adalah benda/orang yang dicari).\n- **〜あります** vs **〜います**:\n  - `あります` untuk benda mati/tumbuhan; `います` untuk manusia dan hewan yang dapat bergerak sendiri.",
+    "tips": "Dua jebakan paling terkenal di N5: pertama, kata sifat いい berubah menjadi よくないです / よかったです (jangan pernah menulis いくないです); kedua, kata きれい (bersih/cantik) dan 有名 (terkenal) termasuk kata sifat-な meski berakhir dengan huruf い, sehingga bentuk negatifnya adalah きれいではありません, bukan きれいくないです.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Rina)",
+        "jp": "すみません、銀行はどこにありますか。",
+        "reading": "すみません、ぎんこうはどこにありますか。",
+        "id": "Permisi, bank berada di mana ya?"
+      },
+      {
+        "speaker": "B (Tanaka)",
+        "jp": "銀行は駅の前にありますよ。近くに静かな公園もあります。",
+        "reading": "ぎんこうはえきのまえにありますよ。ちかくにしずかなこうえんもあります。",
+        "id": "Bank ada di depan stasiun, lho. Di dekatnya ada taman yang tenang juga."
+      },
+      {
+        "speaker": "A (Rina)",
+        "jp": "そうですか。その公園に犬や猫がいますか。",
+        "reading": "そうですか。そのこうえんにいぬやねこがいますか。",
+        "id": "Oh begitu. Apakah di taman itu ada anjing atau kucing?"
+      },
+      {
+        "speaker": "B (Tanaka)",
+        "jp": "はい、かわいい犬がたくさんいます。今日は暑くなくて気持ちいいですよ。",
+        "reading": "はい、かわいいいぬがたくさんいます。きょうはあつくなくてきもちいいですよ。",
+        "id": "Ya, ada banyak anjing lucu. Hari ini tidak panas dan udaranya nyaman, lho."
+      }
+    ],
+    "youtube_query": "belajar kata sifat i dan na bahasa jepang N5 kunai katta kute arimasu imasu bahasa indonesia"
+  },
+  {
+    "lesson_id": "bb70e971-82e0-5394-8c7a-b3510862e711",
+    "summary": "Mempelajari bentuk lampau kata kerja (〜ました・〜ませんでした), kalimat ajakan dan tawaran (〜ませんか・〜ましょう・〜ましょうか), tujuan bepergian (〜に行く), serta penggunaan penting bentuk-て (urutan aksi, permintaan, larangan halus, dan sedang berlangsung).",
+    "content_md": "## Fungsi Inti Pelajaran\nPelajaran ini membawa Anda ke inti penguasaan kata kerja N5: menceritakan kegiatan masa lalu, mengajak atau menawarkan bantuan dengan sopan, menyatakan tujuan kepergian, serta memanfaatkan **Bentuk-て (て形)** untuk merangkai urutan tindakan, meminta tolong, melarang secara sopan, dan menyatakan aksi yang sedang berlangsung.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **〜ました** | `V-ます (ます → ました)` | sudah melakukan ... (lampau positif sopan) |\n| **〜ませんでした** | `V-ます (ます → ませんでした)` | tidak melakukan ... (lampau negatif sopan) |\n| **〜ませんか** | `V-ます (ます → ませんか)` | maukah ...? (ajakan halus) |\n| **〜ましょう** | `V-ます (ます → ましょう)` | ayo / mari kita ... (ajakan langsung / setuju) |\n| **〜ましょうか** | `V-ます (ます → ましょうか)` | bolehkah saya bantu ...? / bagaimana kalau ...? |\n| **〜に行く / 〜に来る** | `V-ます(buang ます) / N + に + 行く・来る` | pergi / datang untuk melakukan ... |\n| **〜て〜** | `V1-て形 + V2` | melakukan V1 lalu V2 (urutan kejadian) |\n| **〜てください** | `V-て形 + ください` | tolong lakukan ... (permintaan sopan) |\n| **〜ないでください** | `V-ない形 + でください` | tolong jangan melakukan ... (larangan halus) |\n| **〜ています（進行）** | `V-て形 + います` | sedang melakukan ... (aksi berlangsung saat ini) |\n\n## Penjelasan Penggunaan\n- **Lampau Kata Kerja**: Ubah akhiran `ます` menjadi `ました` (positif) atau `ませんでした` (negatif). *Contoh*: 昨日新しい靴を買いました。(Kemarin saya membeli sepatu baru.) / 今朝は朝ごはんを食べませんでした。(Tadi pagi saya tidak sarapan.)\n- **〜に行く / 〜に来る**: Menggabungkan akar `V-ます` (tanpa `ます`) atau kata benda kegiatan + `に` + kata kerja perpindahan. *Contoh*: デパートへ靴を買いに行きます。(Saya pergi ke toserba untuk membeli sepatu.)\n- **Rangkaian Bentuk-て**:\n  - `V1-て、V2`: Aksi terjadi berurutan dari kiri ke kanan; kala (tense) seluruh kalimat ditentukan oleh kata kerja terakhir. *Contoh*: 朝起きて、顔を洗います。(Pagi bangun lalu cuci muka.)\n  - `〜てください` & `〜ないでください`: Pasangan sopan untuk meminta dan mencegah sesuatu. *Contoh*: ここに名前を書いてください。(Tolong tulis nama di sini.) / ここでタバコを吸わないでください。(Tolong jangan merokok di sini.)\n  - `〜ています（進行）`: Menunjukkan aktivitas yang sedang berjalan sekarang. *Contoh*: 今、母は料理を作っています。(Sekarang ibu sedang memasak.)\n\n## Perbandingan Pola Mirip\n- **〜ませんか** vs **〜ましょう** vs **〜ましょうか**:\n  - `〜ませんか`: Ajakan paling **halus** karena memberi ruang bagi lawan bicara untuk menolak (*\"Maukah makan siang bersama?\"*).\n  - `〜ましょう`: Ajakan lebih **langsung/antusias** atau jawaban setuju atas ajakan `〜ませんか` (*\"Ayo!\"*).\n  - `〜ましょうか`: Menawarkan **bantuan** kepada lawan bicara (*Contoh*: 荷物を持ちましょうか — *Bolehkah saya bawakan barangnya?*) atau mengusulkan ide secara lembut.",
+    "tips": "Perhatikan perbedaan besar antara 〜てください (pakai bentuk-て) dan 〜ないでください (pakai bentuk-ない + でください). Banyak pemula keliru membuat bentuk negatif permintaan menjadi ~~食べなくてくだい~~ — bentuk yang benar adalah 食べないでください. Biasakan juga melatih perubahan bentuk-て dan bentuk-ない untuk kata kerja golongan 1, 2, dan 3.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、今、何をしていますか。",
+        "reading": "さとうさん、いま、なにをしていますか。",
+        "id": "Pak Sato, sekarang sedang melakukan apa?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "レポートを書いています。今朝は忙しくて、朝ごはんを食べませんでした。",
+        "reading": "レポートをかいています。けさはいそがしくて、あさごはんをたべませんでした。",
+        "id": "Saya sedang menulis laporan. Tadi pagi sibuk, jadi saya tidak sempat sarapan."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "大変ですね。一緒にレストランへ昼ごはんを食べに行きませんか。",
+        "reading": "たいへんですね。いっしょにレストランへひるごはんをたべにいきませんか。",
+        "id": "Kasihan ya. Maukah pergi makan siang bersama ke restoran?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "はい、行きましょう！少し待ってくださいね。",
+        "reading": "はい、いきましょう！すこしまってくださいね。",
+        "id": "Ya, ayo pergi! Tolong tunggu sebentar ya."
+      }
+    ],
+    "youtube_query": "belajar kata kerja bentuk te bahasa jepang N5 masenka mashou te kudasai te imasu bahasa indonesia"
+  },
+  {
+    "lesson_id": "3f1b9239-70c2-5acd-b0cd-6e5524b07036",
+    "summary": "Menguasai fungsi lanjutan bentuk-て (keadaan/kebiasaan, izin, larangan, urutan ketat), kewajiban dan ketiadaan kewajiban, serta pola menyatakan keinginan (〜たい・〜がほしい), rencana (〜つもり), dan kemampuan (〜ことができます).",
+    "content_md": "## Fungsi Inti Pelajaran\nPelajaran ini mencakup pola-pola yang paling sering diuji pada JLPT N5: aturan sosial (boleh, dilarang, harus, tidak perlu), menjelaskan status/kebiasaan dengan **〜ています**, serta mengungkapkan isi hati seperti keinginan, rencana masa depan, dan kemampuan.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **〜ています（状態・習慣）** | `V-て形 + います` | dalam keadaan ... (hasil) / rutin melakukan |\n| **〜てもいいです** | `V-て形 + もいいです` | boleh melakukan ... (izin) |\n| **〜てはいけません** | `V-て形 + はいけません` | tidak boleh melakukan ... (larangan) |\n| **〜なければなりません** | `V-ない形(buang い) + ければなりません` | harus melakukan ... (kewajiban) |\n| **〜なくてもいいです** | `V-ない形(buang い) + くてもいいです` | tidak perlu / tidak harus melakukan ... |\n| **〜てから** | `V1-て形 + から + V2` | setelah selesai V1, baru melakukan V2 |\n| **〜たいです** | `V-ます(buang ます) + たいです` | ingin melakukan suatu tindakan |\n| **〜がほしいです** | `N + が + ほしいです` | ingin memiliki suatu benda |\n| **〜つもりです** | `V-辞書形 / V-ない形 + つもりです` | berencana / berniat melakukan (atau tidak) |\n| **〜ことができます** | `V-辞書形 + ことができます` | bisa / mampu melakukan sesuatu |\n\n## Penjelasan Penggunaan\n- **〜ています（状態・習慣）**: Selain \"sedang\", pola ini menyatakan kondisi hasil perubahan yang masih berlaku (tinggal `住んでいます`, menikah `結婚しています`, tahu `知っています`) serta pekerjaan/kebiasaan rutin (*Contoh*: 私は東京に住んでいます — Saya tinggal di Tokyo).\n- **〜てから**: Menekankan bahwa V1 harus benar-benar tuntas sebelum V2 dimulai. *Contoh*: 手を洗ってからご飯を食べます。(Setelah mencuci tangan, baru makan.)\n- **〜つもりです**: Menyatakan niat/rencana pembicara sendiri. Bisa memakai bentuk negatif (`行かないつもりです` — berencana tidak pergi). *Contoh*: 夏休みに国へ帰るつもりです。(Saya berencana pulang ke negara asal saat libur musim panas.)\n- **〜ことができます**: Mengubah kata kerja bentuk kamus menjadi kemampuan atau kemungkinan. *Contoh*: 私は少し日本語を話すことができます。(Saya bisa sedikit berbicara bahasa Jepang.)\n\n## Perbandingan Pola Mirip\n- **4 Pola Aturan (Izin, Larangan, Wajib, Tidak Wajib)**:\n  - Boleh: `〜てもいいです` (*写真を撮ってもいいですか*)\n  - Dilarang: `〜てはいけません` (*走ってはいけません*)\n  - Harus: `〜なければなりません` (*レポートを出さなければなりません*)\n  - Tidak perlu: `〜なくてもいいです` (*早く起きなくてもいいです*)\n  - *Catatan penting*: Jawaban negatif dari pertanyaan `〜なければなりませんか` (Apakah saya harus...?) adalah `いいえ、〜なくてもいいです` (Tidak perlu...), **bukan** `〜てはいけません` (Dilarang...).\n- **〜たいです** vs **〜がほしいです**:\n  - `〜たいです` digunakan untuk **ingin melakukan kata kerja** (`温泉に入りたいです` — ingin masuk onsen) dan berkonjugasi seperti kata sifat-い (`食べたくないです`).\n  - `〜がほしいです` digunakan untuk **ingin memiliki kata benda** (`パソコンがほしいです` — ingin punya komputer). Keduanya dipakai untuk keinginan diri sendiri (atau bertanya kepada lawan bicara).",
+    "tips": "Hati-hati saat menjawab pertanyaan '〜てもいいですか' (Bolehkah...?) atau '〜なければなりませんか' (Haruskah...?). Jika ingin menolak izin secara sopan kepada orang lain, hindari memakai 〜てはいけません secara langsung karena terdengar sangat keras/memerintah—lebih sopan menggunakan 'すみません、ちょっと…'. Selain itu, ingat bahwa 'tahu' dalam bahasa Jepang adalah 知っています, sedangkan 'tidak tahu' adalah 知りません (bukan 知っていません).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Rina)",
+        "jp": "すみません、ここで写真を撮ってもいいですか。",
+        "reading": "すみません、ここでしゃしんをとってもいいですか。",
+        "id": "Permisi, bolehkah saya mengambil foto di sini?"
+      },
+      {
+        "speaker": "B (Petugas)",
+        "jp": "いいえ、この部屋では写真を撮ってはいけません。ロビーでは撮ることができますよ。",
+        "reading": "いいえ、このへやではしゃしんをとってはいけません。ロビーではとることができますよ。",
+        "id": "Tidak, di ruangan ini tidak boleh mengambil foto. Di lobi Anda bisa mengambil foto, lho."
+      },
+      {
+        "speaker": "A (Rina)",
+        "jp": "分かりました。あ、荷物はロッカーに入れなければなりませんか。",
+        "reading": "わかりました。あ、にもつはロッカーにいれなければなりませんか。",
+        "id": "Saya mengerti. Oh, apakah barang bawaan harus dimasukkan ke loker?"
+      },
+      {
+        "speaker": "B (Petugas)",
+        "jp": "小さいかばんなら入れなくてもいいです。ゆっくり見てくださいね。",
+        "reading": "ちいさいかばんならいれなくてもいいです。ゆっくりみてくださいね。",
+        "id": "Kalau tas kecil tidak perlu dimasukkan. Silakan melihat-lihat dengan santai ya."
+      }
+    ],
+    "youtube_query": "belajar tata bahasa jepang N5 te mo ii te wa ikemasen nakereba narimasen tai hoshii bahasa indonesia"
+  },
+  {
+    "lesson_id": "4db7c0a6-75f8-52b6-9b92-801c7b43628c",
+    "summary": "Mempelajari pola pengalaman (〜たことがあります), nominalisasi hobi dan keahlian (〜のが好き/上手/下手), keterangan waktu (〜前に, 〜後で, 〜とき, 〜ながら), daftar aktivitas tidak berurutan (〜たり〜たりする), serta frekuensi (〜に〜回).",
+    "content_md": "## Fungsi Inti Pelajaran\nPelajaran ini membuat cerita Anda jauh lebih hidup dan alami. Anda akan belajar menceritakan pengalaman hidup, membicarakan hobi serta keahlian, menjelaskan hubungan waktu antar kejadian (sebelum, sesudah, saat, sambil), menyebutkan contoh aktivitas akhir pekan, dan menyatakan seberapa sering Anda melakukan sesuatu.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **〜たことがあります** | `V-た形 + ことがあります` | pernah melakukan sesuatu (pengalaman) |\n| **〜のが好きです** | `V-辞書形 + のが好きです` | suka melakukan sesuatu |\n| **〜のが上手です** | `V-辞書形 + のが上手です` | pandai / mahir melakukan sesuatu |\n| **〜のが下手です** | `V-辞書形 + のが下手です` | kurang pandai / tidak mahir melakukan sesuatu |\n| **〜前に** | `V-辞書形 / Nの / Durasi + 前に` | sebelum melakukan ... / ... yang lalu |\n| **〜後で** | `V-た形 / Nの + 後で` | setelah melakukan ... |\n| **〜とき** | `V-普通形 / い-Adj / な-Adjな / Nの + とき` | ketika / pada saat ... |\n| **〜ながら** | `V1-ます(buang ます) + ながら + V2` | sambil melakukan V1 (V2 adalah aksi utama) |\n| **〜たり〜たりする** | `V1-た形+り + V2-た形+り + する` | melakukan ini, itu, dan sebagainya |\n| **〜に〜回** | `Periode waktu + に + Jumlah回` | berapa kali dalam jangka waktu tertentu |\n\n## Penjelasan Penggunaan\n- **〜たことがあります**: Menyatakan pengalaman yang pernah terjadi setidaknya sekali sepanjang hidup (tidak dipakai untuk kejadian rutin kemarin). *Contoh*: 富士山に登ったことがあります。(Saya pernah mendaki Gunung Fuji.)\n- **Nominalisasi dengan の (`〜のが好き / 上手 / 下手`)**: Menambahkan `の` setelah kata kerja bentuk kamus mengubahnya menjadi kata benda (\"melakukan ...\"). *Contoh*: 音楽を聞くのが好きです。(Saya suka mendengarkan musik.) / 私は歌を歌うのが下手です。(Saya kurang pandai bernyanyi.)\n- **〜ながら**: Dua kegiatan dilakukan bersamaan oleh subjek yang sama; kegiatan **utama** diletakkan di belakang (`V2`). *Contoh*: 音楽を聞きながら勉強します。(Belajar sambil mendengarkan musik.)\n- **〜たり〜たりする**: Menyebutkan beberapa contoh kegiatan tanpa urutan tetap. Ingat untuk **selalu** menutupnya dengan `します / しました`. *Contoh*: 週末は掃除をしたり、買い物をしたりします。(Saat akhir pekan saya bersih-bersih, berbelanja, dll.)\n- **〜に〜回**: Menyatakan frekuensi rutin. *Contoh*: 一週間に二回ジムへ行きます。(Saya pergi ke gym dua kali seminggu.)\n\n## Perbandingan Pola Mirip\n- **〜前に** vs **〜後で**:\n  - `〜前に` **selalu** memakai **V-辞書形 (bentuk kamus)** meskipun kalimat utamanya berbentuk lampau! (*Benar*: 寝る前に本を読みました。 *Salah*: ~~寝た前に~~).\n  - `〜後で` **selalu** memakai **V-た形 (bentuk lampau)** meskipun kalimat utamanya berbentuk masa depan! (*Benar*: 食べた後で歯を磨きます。 *Salah*: ~~食べる後で~~).\n- **〜後で** vs **〜てから**:\n  - Keduanya berarti \"setelah\". `〜てから` lebih menekankan urutan ketat \"selesai A baru langsung B\" dan hanya menyambung kata kerja, sedangkan `〜後で` bisa dipakai untuk kata benda (`仕事の後で`) dan terasa lebih netral sebagai keterangan waktu.",
+    "tips": "Aturan emas yang wajib dihafal untuk ujian JLPT N5: sebelum 前に SELALU bentuk kamus (寝る前に), sedangkan sebelum 後で SELALU bentuk た (食べた後で)—jangan pernah terpengaruh oleh waktu lampau atau masa depan di akhir kalimat! Juga jangan memuji diri sendiri dengan 上手です karena dalam budaya Jepang terkesan sombong; gunakan 上手です untuk memuji orang lain.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "山田さんは休みのとき、いつも何をしますか。",
+        "reading": "やまださんはやすみのとき、いつもなにをしますか。",
+        "id": "Pak Yamada, saat hari libur biasanya melakukan apa?"
+      },
+      {
+        "speaker": "B (Yamada)",
+        "jp": "音楽を聞きながら料理をしたり、絵を描いたりします。一週間に一回ぐらいジムにも行きますよ。",
+        "reading": "おんがくをききながらりょうりをしたり、えをかいたりします。いっしゅうかんにいっかいぐらいジムにもいきますよ。",
+        "id": "Saya memasak sambil mendengarkan musik, menggambar, dan sebagainya. Sekitar seminggu sekali saya juga pergi ke gym, lho."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "すごいですね！山田さんは料理を作るのが上手ですね。",
+        "reading": "すごいですね！やまださんはりょうりをつくるのがじょうずですね。",
+        "id": "Hebat ya! Pak Yamada pandai memasak ya."
+      },
+      {
+        "speaker": "B (Yamada)",
+        "jp": "いえいえ、まだ下手です。ブディさんは日本料理を作ったことがありますか。",
+        "reading": "いえいえ、まだへたです。ブディさんはにほんりょうりをつくったことがありますか。",
+        "id": "Ah tidak, saya masih kurang mahir. Apakah Budi pernah membuat masakan Jepang?"
+      }
+    ],
+    "youtube_query": "belajar tata bahasa jepang N5 ta koto ga aru mae ni ato de nagara tari tari suru bahasa indonesia"
+  },
+  {
+    "lesson_id": "92f6b400-d6ab-525f-8bee-d7a6622da28e",
+    "summary": "Mempelajari keterangan status selesai/belum (もう・まだ), penguat kalimat negatif (あまり〜ない・ぜんぜん〜ない), pola perbandingan komparatif dan superlatif (より・のほうが・どちら・いちばん), serta perubahan keadaan dengan 〜になる.",
+    "content_md": "## Fungsi Inti Pelajaran\nPelajaran ini mengajarkan cara menyatakan progres suatu kegiatan (sudah, belum, masih), memperhalus atau menegaskan kalimat negatif, membandingkan dua hal atau memilih yang paling unggul dalam suatu kelompok, serta menyatakan perubahan kondisi menjadi sesuatu.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **もう〜ました** | `もう + V-ました` | sudah selesai melakukan sesuatu |\n| **まだ〜ていません** | `まだ + V-て形 + いません` | belum melakukan / belum selesai |\n| **まだ〜です** | `まだ + N / Adj + です` | masih ... (keadaan berlanjut) |\n| **あまり〜ない** | `あまり + Bentuk negatif` | tidak terlalu ... (negatif lunak) |\n| **ぜんぜん〜ない** | `ぜんぜん + Bentuk negatif` | sama sekali tidak ... (negatif total) |\n| **〜より〜のほうが** | `N1 + より + N2 + のほうが + Adj` | N2 lebih ... daripada N1 |\n| **〜と〜とどちらが** | `N1 + と + N2 + と + どちらが + Adj + ですか` | antara N1 dan N2, mana yang lebih ...? |\n| **〜のほうが〜** | `N + のほうが + Adj` | N lebih ... (jawaban perbandingan) |\n| **〜の中で〜がいちばん** | `Kategori + の中で + N + がいちばん + Adj` | di antara ..., N yang paling ... |\n| **〜になる** | `N / な-Adj + に + なる` | menjadi ... (perubahan nomina / sifat-な) |\n\n## Penjelasan Penggunaan\n- **もう vs まだ**:\n  - Pertanyaan: `もう昼ごはんを食べましたか。` (Apakah sudah makan siang?)\n  - Jika sudah: `はい、もう食べました。` (Ya, sudah makan.)\n  - Jika belum: `いいえ、まだ食べていません。` (Belum, saya belum makan.) — *Jangan dijawab* ~~まだ食べませんでした~~!\n  - `まだ + N/Adj + です`: Menyatakan keadaan yang masih berlangsung (*Contoh*: 外はまだ暗いです — Di luar masih gelap).\n- **Perbandingan (Komparatif & Superlatif)**:\n  - Membandingkan 2 benda: `バスより電車のほうが速いです。` (Kereta lebih cepat daripada bus.)\n  - Bertanya pilihan 2 benda: `夏と冬とどちらが好きですか。` → Jawab: `冬のほうが好きです。` (Jika keduanya sama: `どちらも好きです。`)\n  - Paling unggul (3 benda atau lebih): `果物の中でいちごがいちばん好きです。` (Di antara buah-buahan, saya paling suka stroberi.)\n- **〜になる**: Menyatakan perubahan kondisi secara alami untuk kata benda atau kata sifat-な. *Contoh*: 部屋がきれいになりました。(Kamarnya menjadi bersih.) / 来年二十歳になります。(Tahun depan menjadi 20 tahun.)\n\n## Perbandingan Pola Mirip\n- **あまり〜ない** vs **ぜんぜん〜ない**:\n  - Keduanya **wajib** berpasangan dengan bentuk negatif (`〜ません / 〜くないです / 〜ではありません`).\n  - `あまり〜ない` melunakkan penyangkalan (*tidak terlalu / jarang*): 私はあまりテレビを見ません。\n  - `ぜんぜん〜ない` menegaskan penyangkalan total (*sama sekali tidak*): 昨日はぜんぜん寝ませんでした。\n- **〜より〜のほうが**: Pastikan tidak terbalik! Kata di depan `より` adalah yang **kalah / pembanding** (\"daripada ...\"), sedangkan kata di depan `のほうが` adalah yang **lebih unggul**.",
+    "tips": "Ada dua jebakan besar di pelajaran ini: pertama, saat menjawab pertanyaan 'もう〜ましたか' secara negatif, selalu gunakan 'いいえ、まだ〜ていません' (bukan まだ〜ませんでした). Kedua, kata あまり dan ぜんぜん dalam bahasa Jepang baku N5 selalu menuntut akhiran kalimat negatif—jangan lupa mengubah kata kerja atau kata sifat di akhir kalimat menjadi bentuk negatif!",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Sato)",
+        "jp": "リナさん、もう宿題が終わりましたか。",
+        "reading": "リナさん、もうしゅくだいがおわりましたか。",
+        "id": "Rina, apakah PR-nya sudah selesai?"
+      },
+      {
+        "speaker": "B (Rina)",
+        "jp": "いいえ、まだ終わっていません。漢字が難しくて、ぜんぜん進みません。",
+        "reading": "いいえ、まだおわっていません。かんじがむずかしくて、ぜんぜんすすみません。",
+        "id": "Belum, saya belum menyelesaikannya. Kanjinya sulit, jadi sama sekali tidak maju."
+      },
+      {
+        "speaker": "A (Sato)",
+        "jp": "そうですか。漢字と文法とどちらが難しいですか。",
+        "reading": "そうですか。かんじとぶんぽうとどちらがむずかしいですか。",
+        "id": "Begitu ya. Antara kanji dan tata bahasa, mana yang lebih sulit?"
+      },
+      {
+        "speaker": "B (Rina)",
+        "jp": "文法より漢字のほうが難しいです。でも、前より少し上手になりましたよ。",
+        "reading": "ぶんぽうよりかんじのほうがむずかしいです。でも、まえよりすこしじょうずになりましたよ。",
+        "id": "Kanji lebih sulit daripada tata bahasa. Tapi dibanding dulu, saya sudah menjadi sedikit lebih mahir, lho."
+      }
+    ],
+    "youtube_query": "belajar tata bahasa jepang N5 mou mada amari zenzen yori no hou ga ichiban ni naru bahasa indonesia"
+  },
+  {
+    "lesson_id": "112eb820-85a6-5490-a040-4fc1c4fb739b",
+    "summary": "Mempelajari perubahan kata sifat-い (〜くなる), pola memilih/memutuskan (〜にする), kata hubung sebab-akibat dan pertentangan (〜から, 〜ので, だから, 〜が, 〜けど), dugaan sopan (〜でしょう), serta mengutip pendapat dan ucapan (〜と思います, 〜と言います).",
+    "content_md": "## Fungsi Inti Pelajaran\nPelajaran ini memperkaya kemampuan Anda membangun kalimat majemuk dan menyampaikan pendapat. Anda akan mempelajari cara menyatakan perubahan sifat-い, menentukan pilihan, menjelaskan alasan dengan tingkat kesopanan berbeda, menghubungkan dua ide yang berlawanan, membuat perkiraan, serta mengutip pikiran dan ucapan orang lain.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **〜くなる** | `い-Adj(buang い) + く + なる` | menjadi ... (perubahan sifat-い) |\n| **〜にする** | `N + に + する` | memilih / memutuskan untuk ... |\n| **〜から（理由）** | `Alasan (Kalimat) + から + Akibat` | karena ... (alasan langsung/subjektif) |\n| **〜ので** | `V-普通形 / い-Adj / な-Adjな / Nな + ので` | karena ... (alasan sopan/objektif) |\n| **だから** | `Kalimat 1。だから + Kalimat 2` | oleh karena itu / jadi |\n| **〜が（逆接）** | `Kalimat 1 + が + Kalimat 2` | tetapi ... (formal / pembuka sopan) |\n| **〜けど** | `Kalimat 1 + けど + Kalimat 2` | tapi ... (bahasa percakapan) |\n| **〜でしょう** | `V-普通形 / い-Adj / な-Adj / N + でしょう` | mungkin ... / bukan? (dugaan sopan) |\n| **〜と思います** | `Kalimat bentuk biasa (普通形) + と思います` | menurut saya / saya rasa ... |\n| **〜と言います** | `Kutipan / 普通形 + と言います` | berkata bahwa ... / disebut ... |\n\n## Penjelasan Penggunaan\n- **〜くなる vs 〜にする**:\n  - `〜くなる`: Perubahan alami pada kata sifat-い (`暖かくなりました` — menjadi hangat; pengecualian: `いい` → `よくなる`).\n  - `〜にする`: Keputusan sadar, sangat sering dipakai saat memesan makanan/minuman (`私はラーメンにします` — Saya pesan ramen saja).\n- **〜でしょう**: Menyatakan perkiraan pembicara dengan intonasi turun (*Contoh*: 明日は晴れるでしょう — Besok mungkin cerah), atau meminta persetujuan/konfirmasi dengan intonasi naik (*\"... kan?\"*). Perhatikan bahwa kata benda dan sifat-な langsung menempel tanpa `だ`.\n- **〜と思います & 〜と言います**:\n  - Keduanya menggunakan partikel kutipan `と` dan **bentuk biasa (普通形)** di depannya.\n  - *Contoh*: この映画は面白いと思います。(Menurut saya film ini menarik.) / 田中さんは明日来ると言いました。(Pak Tanaka berkata bahwa besok dia akan datang.)\n  - Untuk kata benda dan sifat-な sebelum `と思います/と言います`, tambahkan `だ` (*Contoh*: 便利だと思います — Menurut saya praktis).\n\n## Perbandingan Pola Mirip\n- **〜から** vs **〜ので** vs **だから**:\n  - `〜から` lebih fleksibel dan cocok saat diikuti ajakan (`〜ましょう`), permintaan (`〜てください`), atau pendapat pribadi (`時間がないから、タクシーで行きましょう`).\n  - `〜ので` terasa lebih **lembut, sopan, dan objektif** (cocok saat izin pulang/absen: `頭が痛いので、今日は帰ります`). Wajib menambahkan `な` setelah nomina/sifat-な (`雨なので`, `静かなので`).\n  - `だから` diletakkan di **awal kalimat kedua** sebagai penyambung kesimpulan.\n- **〜が（逆接）** vs **〜けど**:\n  - Fungsinya sama (menyatakan pertentangan \"tetapi\" atau kalimat pembuka), tetapi `〜が` lebih sopan/formal (dipakai dalam tulisan dan situasi resmi), sedangkan `〜けど` lebih santai dan dominan dalam percakapan sehari-hari.",
+    "tips": "Perhatikan sambungan sebelum ので dan と思います: untuk kata benda dan kata sifat-な, di depan ので wajib pakai な (seperti 暇なので, 雨なので), sedangkan di depan と思います wajib pakai だ (seperti 暇だと思います, 雨だと思います). Jangan sampai tertukar dan jangan menggunakan bentuk sopan です/ます di depan と思います pada kalimat standar N5.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "だんだん寒くなりましたね。明日は雨が降るでしょうか。",
+        "reading": "だんだんさむくなりましたね。あしたはあめがふるでしょうか。",
+        "id": "Lambat laun udaranya menjadi dingin ya. Kira-kira besok akan turun hujan tidak ya?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "天気予報では晴れると言いましたよ。だから大丈夫だと思います。",
+        "reading": "てんきよほうでははれるといいましたよ。だからだいじょうぶだとおもいます。",
+        "id": "Prakiraan cuaca bilang akan cerah, lho. Jadi menurut saya tidak apa-apa."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "よかった！少し疲れたので、あのカフェで休みませんか。",
+        "reading": "よかった！すこしつかれたので、あのカフェでやすみませんか。",
+        "id": "Syukurlah! Karena agak lelah, maukah kita istirahat di kafe itu?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "いいですね。この店はちょっと高いけど、コーヒーがおいしいですよ。私はホットコーヒーにします。",
+        "reading": "いいですね。このみせはちょっとたかいけど、コーヒーがおいしいですよ。わたしはホットコーヒーにします。",
+        "id": "Bagus ide itu. Kafe ini agak mahal tapi kopinya enak, lho. Saya pesan kopi panas saja."
+      }
+    ],
+    "youtube_query": "belajar tata bahasa jepang N5 ku naru ni suru kara node to omoimasu to iimasu bahasa indonesia"
+  },
+  {
+    "lesson_id": "ed6c58ec-bbb9-517c-a896-00332b5e70db",
+    "summary": "Mempelajari cara menanyakan pendapat atau menawarkan sesuatu dengan sopan (〜はどうですか) serta pola memberi dan menerima barang (〜あげる / 〜もらう) beserta arah partikelnya.",
+    "content_md": "## Fungsi Inti Pelajaran\nPelajaran penutup N5 ini membahas dua ekspresi sosial yang sangat sering dipakai dalam interaksi sehari-hari di Jepang: menawarkan sesuatu atau meminta pendapat lawan bicara secara sopan (**〜はどうですか**), serta menyatakan kegiatan memberi dan menerima barang dengan sudut pandang yang tepat (**〜あげる / 〜もらう**).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti / Fungsi |\n| --- | --- | --- |\n| **〜はどうですか** | `N + はどうですか` | bagaimana dengan ...? (tanya pendapat / tawaran) |\n| **〜あげる** | `Pemberi は + Penerima に + Benda を + あげます` | memberi benda kepada orang lain |\n| **〜もらう** | `Penerima は + Pemberi に(から) + Benda を + もらいます` | menerima benda dari orang lain |\n\n## Penjelasan Penggunaan\n- **〜はどうですか**: Memiliki dua fungsi utama tergantung konteksnya:\n  - **Menawarkan / menyarankan**: `お茶はどうですか。` (Bagaimana kalau minum teh? / Mau teh?)\n  - **Menanyakan kesan / pendapat**: `日本の生活はどうですか。` (Bagaimana kehidupan di Jepang?)\n  - *Bentuk lebih sopan*: `〜はいかがですか` (sering dipakai pelayan toko atau kepada atasan).\n- **〜あげる (Memberi)**: Dipakai ketika **saya (atau pihak pembicara) memberi kepada orang lain**, atau orang lain memberi kepada orang lain lagi.\n  - *Contoh*: 私は母に花をあげました。(Saya memberi bunga kepada ibu.)\n  - *Penting*: `あげる` **tidak boleh** dipakai ketika orang lain memberi kepada *saya* (untuk itu digunakan `くれる`, yang biasanya dipelajari lebih lanjut di akhir N5/N4).\n- **〜もらう (Menerima)**: Dipakai ketika **subjek menerima sesuatu dari orang lain**. Pemberinya ditandai dengan partikel `に` atau `から` (khusus lembaga/organisasi seperti perusahaan atau bank, lebih alami memakai `から`).\n  - *Contoh*: 私は友達にプレゼントをもらいました。(Saya menerima hadiah dari teman.)\n\n## Perbandingan Pola Mirip\n- **〜あげる** vs **〜もらう**:\n  - Keduanya bisa mendeskripsikan satu peristiwa yang sama, namun **subjek (`は`) dan arah partikel `に`-nya berlawanan**:\n    - Sudut pandang pemberi (`あげる`): **山田さんは** 鈴木さんに 本を あげました。(Yamada memberi buku **kepada** Suzuki.)\n    - Sudut pandang penerima (`もらう`): **鈴木さんは** 山田さんに 本を もらいました。(Suzuki menerima buku **dari** Yamada.)\n  - Perhatikan bahwa partikel `に` berarti **\"kepada\"** saat bersama `あげる`, tetapi berarti **\"dari\"** saat bersama `もらう`!",
+    "tips": "Kesalahan paling umum pemula pada あげる dan もらう adalah tertukar makna partikel に dan memakai あげる saat menerima sesuatu. Ingat: jika 'saya' adalah penerima, jadikan 私は sebagai subjek lalu pakai もらいます (私は田中さんに本をもらいました), jangan pernah mengatakan ~~田中さんは私に本をあげました~~!",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Sato)",
+        "jp": "ブディさん、ちょっと休憩しませんか。コーヒーはどうですか。",
+        "reading": "ブディさん、ちょっときゅうけいしませんか。コーヒーはどうですか。",
+        "id": "Budi, maukah istirahat sebentar? Bagaimana kalau minum kopi?"
+      },
+      {
+        "speaker": "B (Budi)",
+        "jp": "ありがとうございます、いただきます！あ、そのカップ、とてもきれいですね。",
+        "reading": "ありがとうございます、いただきます！あ、そのカップ、とてもきれいですね。",
+        "id": "Terima kasih, saya terima ya! Oh, cangkir itu sangat cantik ya."
+      },
+      {
+        "speaker": "A (Sato)",
+        "jp": "これですか。誕生日に妹にもらいました。",
+        "reading": "これですか。たんじょうびにいもうとにもらいました。",
+        "id": "Yang ini? Saya menerimanya dari adik perempuan saya saat ulang tahun."
+      },
+      {
+        "speaker": "B (Budi)",
+        "jp": "すてきですね！私も来月、母の誕生日に花をあげるつもりです。",
+        "reading": "すてきですね！わたしもらいげつ、ははのたんじょうびにはなをあげるつもりです。",
+        "id": "Indah sekali ya! Bulan depan saya juga berencana memberi bunga di hari ulang tahun ibu saya."
+      }
+    ],
+    "youtube_query": "belajar tata bahasa jepang N5 wa dou desu ka ageru morau memberi menerima bahasa indonesia"
+  }
+]

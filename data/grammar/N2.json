@@ -1,0 +1,1602 @@
+[
+  {
+    "term": "〜に関して",
+    "reading": "〜にかんして",
+    "meaning": "berkaitan dengan suatu hal",
+    "grammar_notes": "N + に関して（は／も）／に関する + N · Menyatakan topik atau ruang lingkup yang dibahas secara formal",
+    "example_sentence": "この問題に関して、もう少し詳しく調査する必要があります。",
+    "example_reading": "このもんだいにかんして、もうすこしくわしくちょうさするひつようがあります。",
+    "example_translation": "Berkaitan dengan masalah ini, kita perlu menyelidikinya sedikit lebih rinci.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜に対して",
+    "reading": "〜にたいして",
+    "meaning": "terhadap atau berbanding terbalik dengan",
+    "grammar_notes": "N + に対して（は／も）／に対する + N · Menyatakan sasaran tindakan/sikap atau perbandingan kontras dua hal",
+    "example_sentence": "お客様に対しては、いつも丁寧な言葉遣いを心がけています。",
+    "example_reading": "おきゃくさまにたいしては、いつもていねいなことばづかいをこころがけています。",
+    "example_translation": "Terhadap pelanggan, saya selalu berusaha menggunakan bahasa yang sopan.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜にとって",
+    "reading": "〜にとって",
+    "meaning": "bagi sudut pandang seseorang",
+    "grammar_notes": "N + にとって（は／も）／にとっての + N · Menyatakan penilaian dilihat dari posisi atau sudut pandang tertentu",
+    "example_sentence": "留学生にとって、漢字の勉強は一番の課題かもしれません。",
+    "example_reading": "りゅうがくせいにとって、かんじのべんきょうはいちばんのかだいかもしれません。",
+    "example_translation": "Bagi pelajar asing, belajar kanji mungkin merupakan tantangan terbesar.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜によって",
+    "reading": "〜によって",
+    "meaning": "tergantung pada atau disebabkan oleh",
+    "grammar_notes": "N + によって（は）／による + N · Menyatakan penyebab, cara, pencipta, atau variasi berdasarkan kondisi",
+    "example_sentence": "国によって、食事のマナーや習慣が大きく異なります。",
+    "example_reading": "くにによって、しょくじのマナーやしゅうかんがおおきくことなります。",
+    "example_translation": "Tergantung pada negaranya, tata krama makan dan kebiasaannya sangat berbeda.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜をもとに",
+    "reading": "〜をもとに",
+    "meaning": "berdasarkan bahan atau ide dasar",
+    "grammar_notes": "N + をもとに（して）／をもとにした + N · Menyatakan sumber inspirasi atau bahan dasar pembuatan sesuatu",
+    "example_sentence": "この映画は、実際にあった事件をもとにして作られました。",
+    "example_reading": "このえいがは、じっさいにあったじけんをもとにしてつくられました。",
+    "example_translation": "Film ini dibuat berdasarkan peristiwa yang benar-benar pernah terjadi.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜に基づいて",
+    "reading": "〜にもとづいて",
+    "meaning": "berlandaskan pada data atau aturan",
+    "grammar_notes": "N + に基づいて／に基づく + N · Menyatakan dasar objektif seperti fakta, hasil riset, atau peraturan",
+    "example_sentence": "アンケート調査の結果に基づいて、新商品の開発を進めています。",
+    "example_reading": "アンケートちょうさのけっかにもとづいて、しんしょうひんのかいはつをすすめています。",
+    "example_translation": "Berdasarkan hasil survei kuesioner, kami sedang melanjutkan pengembangan produk baru.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜に沿って",
+    "reading": "〜にそって",
+    "meaning": "sesuai dengan pedoman atau garis",
+    "grammar_notes": "N + に沿って／に沿う + N · Menyatakan tindakan yang mengikuti rencana, kebijakan, atau jalur tertentu",
+    "example_sentence": "会社の方針に沿って、今年の販売計画を立てました。",
+    "example_reading": "かいしゃのほうしんにそって、ことしのはんばいけいかくをたてました。",
+    "example_translation": "Sesuai dengan kebijakan perusahaan, saya menyusun rencana penjualan tahun ini.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜に応じて",
+    "reading": "〜におうじて",
+    "meaning": "menyesuaikan dengan kondisi atau kebutuhan",
+    "grammar_notes": "N + に応じて／に応じた + N · Menyatakan penyesuaian secara fleksibel terhadap perubahan atau permintaan",
+    "example_sentence": "参加者のレベルに応じて、クラスを三つに分けます。",
+    "example_reading": "さんかしゃのレベルにおうじて、クラスをみっつにわけます。",
+    "example_translation": "Menyesuaikan dengan tingkat peserta, kelas akan dibagi menjadi tiga.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜に従って",
+    "reading": "〜にしたがって",
+    "meaning": "mengikuti aturan atau seiring perubahan",
+    "grammar_notes": "N + に従って／V-辞書形 + に従って · Menyatakan kepatuhan pada instruksi atau perubahan yang terjadi bersamaan",
+    "example_sentence": "山の上に登るに従って、気温がだんだん低くなってきました。",
+    "example_reading": "やまのうえにのぼるにしたがって、きおんがだんだんひくくなってきました。",
+    "example_translation": "Seiring mendaki ke puncak gunung, suhu udara perlahan menjadi semakin dingin.",
+    "topic": "Hubungan & Perubahan"
+  },
+  {
+    "term": "〜に伴って",
+    "reading": "〜にともなって",
+    "meaning": "seiring dengan terjadinya suatu perubahan",
+    "grammar_notes": "N + に伴って／V-辞書形 + に伴って · Menyatakan perubahan besar yang diikuti oleh perubahan lain (formal)",
+    "example_sentence": "人口の減少に伴って、地方の学校が次々と閉鎖されている。",
+    "example_reading": "じんこうのげんしょうにともなって、ちほうのがっこうがつぎつぎとへいさされている。",
+    "example_translation": "Seiring dengan penurunan populasi, sekolah-sekolah di daerah ditutup satu per satu.",
+    "topic": "Hubungan & Perubahan"
+  },
+  {
+    "term": "〜につれて",
+    "reading": "〜につれて",
+    "meaning": "semakin satu hal berubah, semakin pula",
+    "grammar_notes": "V-辞書形 + につれて／N + につれて · Menyatakan dua perubahan alami yang berjalan searah secara bertahap",
+    "example_sentence": "年をとるにつれて、昔のことをよく思い出すようになった。",
+    "example_reading": "としをとるにつれて、むかしのことをよくおもいだすようになった。",
+    "example_translation": "Semakin bertambah usia, saya menjadi semakin sering teringat masa lalu.",
+    "topic": "Hubungan & Perubahan"
+  },
+  {
+    "term": "〜を通じて／を通して",
+    "reading": "〜をつうじて／をとおして",
+    "meaning": "melalui perantara atau sepanjang periode",
+    "grammar_notes": "N + を通じて／を通して · Menyatakan media/perantara suatu hal atau keseluruhan rentang waktu",
+    "example_sentence": "インターネットを通じて、世界中のニュースをすぐに知ることができる。",
+    "example_reading": "インターネットをつうじて、せかいじゅうのニュースをすぐにしることができる。",
+    "example_translation": "Melalui internet, kita dapat segera mengetahui berita dari seluruh dunia.",
+    "topic": "Cakupan & Rentang"
+  },
+  {
+    "term": "〜にかけて",
+    "reading": "〜にかけて",
+    "meaning": "mulai dari satu titik hingga lainnya",
+    "grammar_notes": "N1 + から + N2 + にかけて · Menyatakan rentang waktu atau wilayah yang berlangsung secara berkesinambungan",
+    "example_sentence": "昨夜から今朝にかけて、激しい雨が降り続きました。",
+    "example_reading": "さくやからけさにかけて、はげしいあめがふりつづきました。",
+    "example_translation": "Mulai dari semalam hingga pagi ini, hujan deras turun terus-menerus.",
+    "topic": "Cakupan & Rentang"
+  },
+  {
+    "term": "〜にわたって",
+    "reading": "〜にわたって",
+    "meaning": "meliputi seluruh rentang waktu atau area",
+    "grammar_notes": "N + にわたって／にわたる + N · Menekankan luasnya skala waktu, jumlah, atau wilayah yang tercakup",
+    "example_sentence": "会議は五時間にわたって行われたが、結論は出なかった。",
+    "example_reading": "かいぎはごじかんにわたっておこなわれたが、けつろんはでなかった。",
+    "example_translation": "Rapat berlangsung selama lima jam penuh, tetapi tidak membuahkan kesimpulan.",
+    "topic": "Cakupan & Rentang"
+  },
+  {
+    "term": "〜を中心に",
+    "reading": "〜をちゅうしんに",
+    "meaning": "berpusat pada sesuatu sebagai inti",
+    "grammar_notes": "N + を中心に（して）／を中心とした + N · Menyatakan fokus utama atau pusat dari suatu kegiatan/fenomena",
+    "example_sentence": "このアプリは、若い世代を中心に人気を集めている。",
+    "example_reading": "このアプリは、わかいせだいをちゅうしんににんきをあつめている。",
+    "example_translation": "Aplikasi ini meraih popularitas terutama di kalangan generasi muda.",
+    "topic": "Cakupan & Rentang"
+  },
+  {
+    "term": "〜をはじめ",
+    "reading": "〜をはじめ",
+    "meaning": "dimulai dari sesuatu sebagai contoh utama",
+    "grammar_notes": "N + をはじめ（として）／をはじめとする + N · Menyebutkan satu contoh paling representatif lalu hal lainnya",
+    "example_sentence": "日本には、富士山をはじめ美しい観光地がたくさんある。",
+    "example_reading": "にほんには、ふじさんをはじめうつくしいかんこうちがたくさんある。",
+    "example_translation": "Di Jepang terdapat banyak tempat wisata indah, dimulai dari Gunung Fuji.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜はもちろん",
+    "reading": "〜はもちろん",
+    "meaning": "tentu saja hal pertama, dan juga lainnya",
+    "grammar_notes": "N + はもちろん（のこと） · Menegaskan hal pertama sudah jelas berlaku, apalagi hal kedua",
+    "example_sentence": "彼女は英語はもちろん、フランス語も流暢に話せる。",
+    "example_reading": "かのじょはえいごはもちろん、フランスごもりゅうちょうにはなせる。",
+    "example_translation": "Dia tentu saja bisa berbahasa Inggris, dan juga fasih berbahasa Prancis.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜はもとより",
+    "reading": "〜はもとより",
+    "meaning": "sudah pasti demikian, apalagi juga",
+    "grammar_notes": "N + はもとより · Bentuk lebih formal dari 〜はもちろん untuk menegaskan hal pertama sudah semestinya",
+    "example_sentence": "このレストランは味はもとより、サービスの良さでも評判だ。",
+    "example_reading": "このレストランはあじはもとより、サービスのよさでもひょうばんだ。",
+    "example_translation": "Restoran ini sudah pasti terkenal karena rasanya, apalagi juga karena kualitas pelayanannya.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜ばかりか",
+    "reading": "〜ばかりか",
+    "meaning": "tidak hanya itu, bahkan juga lebih",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→な/である) + ばかりか · Menyatakan tidak hanya A, melainkan B yang lebih mengejutkan juga terjadi",
+    "example_sentence": "彼は遅刻したばかりか、大切な資料まで忘れてしまった。",
+    "example_reading": "かれはちこくしたばかりか、たいせつなしりょうまでわすれてしまった。",
+    "example_translation": "Dia tidak hanya terlambat, bahkan sampai melupakan dokumen penting.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜のみならず",
+    "reading": "〜のみならず",
+    "meaning": "bukan hanya itu melainkan juga (resmi)",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし/である) + のみならず · Bentuk tulisan/formal dari 〜だけでなく",
+    "example_sentence": "この技術は医療分野のみならず、日常生活にも広く応用されている。",
+    "example_reading": "このぎじゅつはいりょうぶんやのみならず、にちじょうせいかつにもひろくおうようされている。",
+    "example_translation": "Teknologi ini diterapkan secara luas bukan hanya di bidang medis, melainkan juga dalam kehidupan sehari-hari.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜に限らず",
+    "reading": "〜にかぎらず",
+    "meaning": "tidak terbatas hanya pada satu hal",
+    "grammar_notes": "N + に限らず · Menyatakan sesuatu berlaku luas, tidak hanya terbatas pada objek yang disebutkan",
+    "example_sentence": "この公園は子供に限らず、お年寄りにも人気がある。",
+    "example_reading": "このこうえんはこどもにかぎらず、おとしよりにもにんきがある。",
+    "example_translation": "Taman ini populer tidak terbatas hanya pada anak-anak, tetapi juga di kalangan lansia.",
+    "topic": "Cakupan & Rentang"
+  },
+  {
+    "term": "〜に加えて",
+    "reading": "〜にくわえて",
+    "meaning": "ditambah lagi dengan hal lainnya",
+    "grammar_notes": "N + に加えて · Menambahkan kondisi atau fakta lain di atas kondisi yang sudah ada",
+    "example_sentence": "台風による強風に加えて、大雨の警報も出されている。",
+    "example_reading": "たいふうによるきょうふうにくわえて、おおあめのけいほうもだされている。",
+    "example_translation": "Ditambah lagi dengan angin kencang akibat topan, peringatan hujan lebat juga telah dikeluarkan.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜上に",
+    "reading": "〜うえに",
+    "meaning": "sudah begitu, masih ditambah lagi",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + 上に · Menumpuk dua sifat atau keadaan yang searah (sama-sama baik atau buruk)",
+    "example_sentence": "この部屋は駅から近い上に、家賃も安くてとても便利だ。",
+    "example_reading": "このへやはえきからちかいうえに、やちんもやすくてとてもべんりだ。",
+    "example_translation": "Kamar ini sudah dekat dari stasiun, ditambah lagi sewanya murah sehingga sangat praktis.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜どころか",
+    "reading": "〜どころか",
+    "meaning": "jangankan begitu, malah sebaliknya",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし) + どころか · Menyangkal keras bagian awal dan menyatakan kenyataan yang jauh lebih ekstrem",
+    "example_sentence": "休日はゆっくり休むどころか、たまった仕事で余計に忙しかった。",
+    "example_reading": "きゅうじつはゆっくりやすむどころか、たまったしごとでよけいにいそがしかった。",
+    "example_translation": "Pada hari libur, jangankan beristirahat santai, saya malah makin sibuk karena pekerjaan yang menumpuk.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜はおろか",
+    "reading": "〜はおろか",
+    "meaning": "jangankan hal tinggi, hal dasar pun tidak",
+    "grammar_notes": "N + はおろか · Menekankan bahwa hal yang lebih rendah/dasar saja tidak tercapai, apalagi hal yang lebih tinggi",
+    "example_sentence": "忙しすぎて、海外旅行はおろか国内旅行にも行けない。",
+    "example_reading": "いそがしすぎて、かいがいりょこうはおろかこくないりょこうにもいけない。",
+    "example_translation": "Karena terlalu sibuk, jangankan berwisata ke luar negeri, wisata dalam negeri pun tidak bisa.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜を問わず",
+    "reading": "〜をとわず",
+    "meaning": "tanpa memandang atau membedakan",
+    "grammar_notes": "N + を問わず · Menyatakan sesuatu berlaku merata tanpa mempermasalahkan syarat seperti usia, jenis kelamin, atau cuaca",
+    "example_sentence": "このボランティア活動は、年齢や性別を問わず誰でも参加できる。",
+    "example_reading": "このボランティアかつどうは、ねんれいやせいべつをとわずだれでもさんかできる。",
+    "example_translation": "Kegiatan sukarela ini dapat diikuti siapa saja tanpa memandang usia maupun jenis kelamin.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜にかかわらず",
+    "reading": "〜にかかわらず",
+    "meaning": "terlepas dari kondisi apa pun",
+    "grammar_notes": "N + にかかわらず／V-辞書形・V-ない + にかかわらず · Menyatakan hasil tetap sama tanpa dipengaruhi faktor tertentu",
+    "example_sentence": "天候にかかわらず、予定通り運動会を開催します。",
+    "example_reading": "てんこうにかかわらず、よていどおりうんどうかいをかいさいします。",
+    "example_translation": "Terlepas dari bagaimana cuacanya, festival olahraga akan diadakan sesuai jadwal.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜にもかかわらず",
+    "reading": "〜にもかかわらず",
+    "meaning": "meskipun demikian tetap saja terjadi",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし/である) + にもかかわらず · Menyatakan hasil yang berlawanan dengan perkiraan secara formal",
+    "example_sentence": "何度も注意したにもかかわらず、彼はまた同じミスを繰り返した。",
+    "example_reading": "なんどもちゅういしたにもかかわらず、かれはまたおなじミスをくりかえした。",
+    "example_translation": "Meskipun sudah berkali-kali diperingatkan, dia kembali mengulangi kesalahan yang sama.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜ものの",
+    "reading": "〜ものの",
+    "meaning": "walaupun memang begitu, namun nyatanya",
+    "grammar_notes": "Bentuk biasa (N-である／Na-な) + ものの · Mengakui fakta pada klausa pertama lalu menyampaikan hasil yang tidak sesuai harapan",
+    "example_sentence": "新しいパソコンを買ったものの、使い方がよく分からず困っている。",
+    "example_reading": "あたらしいパソコンをかったものの、つかいかたがよくわからずこまっている。",
+    "example_translation": "Walaupun sudah membeli komputer baru, saya kesulitan karena tidak begitu paham cara menggunakannya.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜つつも",
+    "reading": "〜つつも",
+    "meaning": "meski menyadari, tetap saja melakukan",
+    "grammar_notes": "V-ます (tanpa ます) + つつも · Menyatakan konflik batin antara kesadaran dan tindakan nyata",
+    "example_sentence": "体に悪いと知りつつも、夜遅くにラーメンを食べてしまう。",
+    "example_reading": "からだにわるいとしりつつも、よるおそくにラーメンをたべてしまう。",
+    "example_translation": "Meski tahu itu buruk bagi tubuh, saya tetap saja makan ramen larut malam.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜ながらも",
+    "reading": "〜ながらも",
+    "meaning": "meskipun dalam keadaan tertentu, tetap",
+    "grammar_notes": "V-ます (tanpa ます)／A-い／Na／N + ながらも · Menyatakan kontras dengan nuansa kagum atau lembut",
+    "example_sentence": "彼はまだ中学生ながらも、大人顔負けの知識を持っている。",
+    "example_reading": "かれはまだちゅうがくせいながらも、おとなかおまけのちしきをもっている。",
+    "example_translation": "Meskipun masih siswa SMP, dia memiliki pengetahuan yang tidak kalah dari orang dewasa.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜一方で",
+    "reading": "〜いっぽうで",
+    "meaning": "di satu sisi begini, di sisi lain begitu",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + 一方で · Membandingkan dua aspek berbeda dari satu hal atau dua keadaan yang berlawanan",
+    "example_sentence": "都市部では人口が増えている一方で、過疎化が進む地域も多い。",
+    "example_reading": "としぶではじんこうがふえているいっぽうで、かそかがすすむちいきもおおい。",
+    "example_translation": "Di satu sisi populasi di wilayah perkotaan meningkat, di sisi lain banyak daerah yang mengalami depopulasi.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜反面",
+    "reading": "〜はんめん",
+    "meaning": "di sisi sebaliknya yang bertolak belakang",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + 反面 · Menyoroti dua sisi berlawanan (positif dan negatif) pada satu objek yang sama",
+    "example_sentence": "スマホは便利な反面、使いすぎると目が疲れるという欠点がある。",
+    "example_reading": "スマホはべんりなはんめん、つかいすぎるとめがつかれるというけってんがある。",
+    "example_translation": "Ponsel pintar memang praktis, tetapi di sisi sebaliknya memiliki kekurangan membuat mata lelah jika dipakai berlebihan.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜に反して",
+    "reading": "〜にはんして",
+    "meaning": "bertentangan dengan dugaan atau aturan",
+    "grammar_notes": "N + に反して／に反する + N · Menyatakan hasil yang berlawanan dengan harapan, prediksi, atau norma",
+    "example_sentence": "天気予報に反して、午後はすっかり晴れ渡った。",
+    "example_reading": "てんきよほうにはんして、ごごはすっかりはれわたった。",
+    "example_translation": "Bertentangan dengan prakiraan cuaca, sore harinya langit cerah sepenuhnya.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜わりに",
+    "reading": "〜わりに",
+    "meaning": "dibandingkan ukurannya, ternyata di luar dugaan",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + わりに（は） · Menyatakan hasil yang tidak sebanding dengan standar atau usaha yang disebutkan",
+    "example_sentence": "この店は値段が安いわりに、料理の質がとても高い。",
+    "example_reading": "このみせはねだんがやすいわりに、りょうりのしつがとてもたかい。",
+    "example_translation": "Dibandingkan harganya yang murah, kualitas masakan di restoran ini sangat tinggi.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜にしては",
+    "reading": "〜にしては",
+    "meaning": "untuk ukuran standar tertentu, ternyata",
+    "grammar_notes": "N／Bentuk biasa + にしては · Menyatakan kesan yang berbeda dari standar umum kategori yang disebutkan",
+    "example_sentence": "初めて作ったにしては、このケーキはプロ並みの出来栄えだ。",
+    "example_reading": "はじめてつくったにしては、このケーキはプロなみのできばえだ。",
+    "example_translation": "Untuk ukuran pertama kali membuat, kue ini hasilnya setara buatan profesional.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜くせに",
+    "reading": "〜くせに",
+    "meaning": "padahal begitu, tetapi malah (nada kritik)",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + くせに · Mengkritik atau menyindir ketidaksesuaian sikap seseorang",
+    "example_sentence": "自分も間違えたくせに、人のミスばかり厳しく責めている。",
+    "example_reading": "じぶんもまちがえたくせに、ひとのミスばかりきびしくせめている。",
+    "example_translation": "Padahal dirinya sendiri juga salah, tetapi malah terus menyalahkan kesalahan orang lain dengan keras.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜といっても",
+    "reading": "〜といっても",
+    "meaning": "walaupun disebut demikian, sebenarnya biasa saja",
+    "grammar_notes": "Bentuk biasa + といっても · Meluruskan agar pendengar tidak salah paham bahwa keadaannya berlebihan",
+    "example_sentence": "料理ができるといっても、簡単なパスタを作る程度です。",
+    "example_reading": "りょうりができるといっても、かんたんなパスタをつくるていどです。",
+    "example_translation": "Walaupun dibilang bisa memasak, sebenarnya hanya sebatas membuat pasta sederhana.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜からといって",
+    "reading": "〜からといって",
+    "meaning": "meskipun beralasan begitu, bukan berarti",
+    "grammar_notes": "Bentuk biasa + からといって · Menyangkal kesimpulan yang terlalu mudah diambil dari alasan sebelumnya",
+    "example_sentence": "高いからといって、必ずしも品質が良いとは限らない。",
+    "example_reading": "たかいからといって、かならずしもひんしつがよいとはかぎらない。",
+    "example_translation": "Meskipun harganya mahal, bukan berarti kualitasnya selalu bagus.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜とはいえ",
+    "reading": "〜とはいえ",
+    "meaning": "meskipun diakui demikian, tetap saja",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし/である) + とはいえ · Mengakui kenyataan pertama secara formal lalu menekankan fakta yang berlawanan",
+    "example_sentence": "春になったとはいえ、朝晩はまだコートが手放せない。",
+    "example_reading": "はるになったとはいえ、あさばんはまだコートがてばなせない。",
+    "example_translation": "Meskipun sudah memasuki musim semi, pagi dan malam hari masih belum bisa lepas dari mantel.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜わけだ",
+    "reading": "〜わけだ",
+    "meaning": "pantas saja atau kesimpulannya memang",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + わけだ · Menyatakan kesimpulan logis atau rasa paham setelah mengetahui sebabnya",
+    "example_sentence": "彼女は日本に十年住んでいたのだから、日本語が上手なわけだ。",
+    "example_reading": "かのじょはにほんにじゅうねんすんでいたのだから、にほんごがじょうずなわけだ。",
+    "example_translation": "Karena dia pernah tinggal di Jepang selama sepuluh tahun, pantas saja bahasa Jepangnya fasih.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜わけではない",
+    "reading": "〜わけではない",
+    "meaning": "bukan berarti sepenuhnya demikian",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + わけではない · Menyangkal sebagian atau melunakkan pernyataan agar tidak dianggap mutlak",
+    "example_sentence": "甘いものが嫌いなわけではないが、今はダイエット中なので控えている。",
+    "example_reading": "あまいものがきらいなわけではないが、いまはダイエットちゅうなのでひかえている。",
+    "example_translation": "Bukan berarti saya membenci makanan manis, tetapi sekarang sedang diet jadi saya membatasinya.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜わけがない",
+    "reading": "〜わけがない",
+    "meaning": "mustahil sekali hal itu terjadi",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + わけがない · Menyatakan penyangkalan kuat berdasarkan alasan logis",
+    "example_sentence": "あんなに真面目な彼が、約束を忘れるわけがない。",
+    "example_reading": "あんなにまじめなかれが、やくそくをわすれるわけがない。",
+    "example_translation": "Orang yang begitu serius seperti dia mustahil sekali melupakan janji.",
+    "topic": "Keyakinan & Dugaan"
+  },
+  {
+    "term": "〜わけにはいかない",
+    "reading": "〜わけにはいかない",
+    "meaning": "tidak boleh atau tidak mungkin dilakukan",
+    "grammar_notes": "V-辞書形 + わけにはいかない · Menyatakan ketidakmampuan bertindak karena alasan moral, sosial, atau situasi",
+    "example_sentence": "明日は大切な試験があるので、今夜は夜更かしするわけにはいかない。",
+    "example_reading": "あしたはたいせつなしけんがあるので、こんやはよふかしするわけにはいかない。",
+    "example_translation": "Karena besok ada ujian penting, malam ini saya tidak boleh begadang.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜ないわけにはいかない",
+    "reading": "〜ないわけにはいかない",
+    "meaning": "tidak bisa tidak melakukan sesuatu",
+    "grammar_notes": "V-ない + わけにはいかない · Menyatakan keharusan melakukan sesuatu karena tuntutan sosial atau perasaan",
+    "example_sentence": "上司に頼まれた仕事なので、引き受けないわけにはいかない。",
+    "example_reading": "じょうしにたのまれたしごとなので、ひきうけないわけにはいかない。",
+    "example_translation": "Karena ini pekerjaan yang diminta atasan, saya tidak bisa tidak menerimanya.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜ざるを得ない",
+    "reading": "〜ざるをえない",
+    "meaning": "terpaksa harus melakukan meski enggan",
+    "grammar_notes": "V-ない (tanpa ない) + ざるを得ない（する→せざるを得ない） · Menyatakan keterpaksaan karena tidak ada pilihan lain",
+    "example_sentence": "予算が大幅に不足しているため、計画を中止せざるを得ない。",
+    "example_reading": "よさんがおおはばにふそくしているため、けいかくをちゅうしせざるをえない。",
+    "example_translation": "Karena anggaran sangat kurang, kami terpaksa harus membatalkan rencana tersebut.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜べきだ",
+    "reading": "〜べきだ",
+    "meaning": "seharusnya dilakukan sebagai kewajiban",
+    "grammar_notes": "V-辞書形 + べきだ（する→するべき／すべき） · Menyatakan nasihat tegas atau kewajiban moral/sosial",
+    "example_sentence": "約束の時間は、どんな事情があっても守るべきだ。",
+    "example_reading": "やくそくのじかんは、どんなじじょうがあってもまもるべきだ。",
+    "example_translation": "Waktu janji seharusnya ditepati apa pun alasannya.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜べきではない",
+    "reading": "〜べきではない",
+    "meaning": "seharusnya tidak dilakukan",
+    "grammar_notes": "V-辞書形 + べきではない · Menyatakan larangan moral atau saran kuat agar tidak melakukan sesuatu",
+    "example_sentence": "人の噂話だけで、相手を判断するべきではない。",
+    "example_reading": "ひとのうわさばなしだけで、あいてをはんだんするべきではない。",
+    "example_translation": "Seharusnya kita tidak menilai orang lain hanya dari gosip saja.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜に違いない",
+    "reading": "〜にちがいない",
+    "meaning": "pasti tanpa keraguan lagi",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし) + に違いない · Menyatakan keyakinan kuat pembicara berdasarkan bukti atau intuisi",
+    "example_sentence": "鍵が机の上にないから、鞄の中に入れたに違いない。",
+    "example_reading": "かぎがつくえのうえにないから、かばんのなかにいれたにちがいない。",
+    "example_translation": "Karena kuncinya tidak ada di atas meja, pasti saya memasukkannya ke dalam tas.",
+    "topic": "Keyakinan & Dugaan"
+  },
+  {
+    "term": "〜に決まっている",
+    "reading": "〜にきまっている",
+    "meaning": "sudah pasti tentu begitu",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし) + に決まっている · Menyatakan keyakinan subjektif yang sangat kuat dalam percakapan",
+    "example_sentence": "毎日そんなに練習しているのだから、試合に勝つに決まっている。",
+    "example_reading": "まいにちそんなにれんしゅうしているのだから、しあいにかつにきまっている。",
+    "example_translation": "Karena berlatih sekeras itu setiap hari, sudah pasti akan menang dalam pertandingan.",
+    "topic": "Keyakinan & Dugaan"
+  },
+  {
+    "term": "〜に相違ない",
+    "reading": "〜にそういない",
+    "meaning": "tidak diragukan lagi pasti benar (resmi)",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし) + に相違ない · Bentuk lebih formal dan tertulis dari 〜に違いない",
+    "example_sentence": "この手紙の筆跡からして、本人が書いたものに相違ない。",
+    "example_reading": "このてがみのひっせきからして、ほんにんがかいたものにそういない。",
+    "example_translation": "Dilihat dari tulisan tangan surat ini, tidak diragukan lagi bahwa ini ditulis oleh orangnya sendiri.",
+    "topic": "Keyakinan & Dugaan"
+  },
+  {
+    "term": "〜かねない",
+    "reading": "〜かねない",
+    "meaning": "ada risiko atau kemungkinan buruk terjadi",
+    "grammar_notes": "V-ます (tanpa ます) + かねない · Menyatakan kekhawatiran bahwa dampak negatif mungkin saja timbul",
+    "example_sentence": "そんな不注意な運転をしていたら、大事故を起こしかねない。",
+    "example_reading": "そんなふちゅういなうんてんをしていたら、だいじこをおこしかねない。",
+    "example_translation": "Kalau menyetir tidak hati-hati seperti itu, ada risiko menimbulkan kecelakaan besar.",
+    "topic": "Keyakinan & Dugaan"
+  },
+  {
+    "term": "〜かねる",
+    "reading": "〜かねる",
+    "meaning": "sulit atau berat hati untuk melakukan",
+    "grammar_notes": "V-ます (tanpa ます) + かねる · Menyatakan ketidakmampuan atau penolakan halus secara sopan dalam bisnis",
+    "example_sentence": "申し訳ありませんが、そのご要望にはお応えしかねます。",
+    "example_reading": "もうしわけありませんが、そのごようぼうにはおこたえしかねます。",
+    "example_translation": "Mohon maaf, kami sulit untuk memenuhi permintaan Anda tersebut.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜得る",
+    "reading": "〜うる／える",
+    "meaning": "ada kemungkinan dapat terjadi atau dilakukan",
+    "grammar_notes": "V-ます (tanpa ます) + 得る（うる／える） · Menyatakan kemungkinan secara objektif dalam ragam tulisan atau formal",
+    "example_sentence": "どんなに注意していても、ミスは誰にでも起こり得る。",
+    "example_reading": "どんなにちゅういしていても、ミスはだれにでもおこりうる。",
+    "example_translation": "Seberapa pun berhati-hatinya, kesalahan tetap mungkin terjadi pada siapa saja.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜得ない",
+    "reading": "〜えない",
+    "meaning": "sama sekali tidak mungkin terjadi",
+    "grammar_notes": "V-ます (tanpa ます) + 得ない（えない） · Menyatakan kemustahilan secara logis atau objektif",
+    "example_sentence": "彼ほどのベテランがそんな初歩的なミスをするとは、あり得ない。",
+    "example_reading": "かれほどのベテランがそんなしょほてきなミスをするとは、ありえない。",
+    "example_translation": "Sama sekali tidak mungkin seorang veteran seperti dia melakukan kesalahan mendasar semacam itu.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜っこない",
+    "reading": "〜っこない",
+    "meaning": "mustahil bisa terjadi (bahasa lisan)",
+    "grammar_notes": "V-ます (tanpa ます) + っこない · Menyatakan penyangkalan penuh keyakinan dalam percakapan kasual",
+    "example_sentence": "こんなに難しいパズル、一日で解けっこないよ。",
+    "example_reading": "こんなにむずかしいパズル、いちにちでとけっこないよ。",
+    "example_translation": "Teka-teki sesulit ini mustahil bisa diselesaikan dalam satu hari.",
+    "topic": "Keyakinan & Dugaan"
+  },
+  {
+    "term": "〜恐れがある",
+    "reading": "〜おそれがある",
+    "meaning": "ada kekhawatiran atau risiko akan terjadi",
+    "grammar_notes": "V-辞書形／N-の + 恐れがある · Menyatakan peringatan resmi terhadap kemungkinan terjadinya hal buruk",
+    "example_sentence": "今夜遅く、川が氾濫する恐れがあるため避難してください。",
+    "example_reading": "こんやおそく、かわがはんらんするおそれがあるためひなんしてください。",
+    "example_translation": "Karena ada risiko sungai meluap larut malam ini, harap segera mengungsi.",
+    "topic": "Keyakinan & Dugaan"
+  },
+  {
+    "term": "〜にすぎない",
+    "reading": "〜にすぎない",
+    "meaning": "hanyalah sekadar itu, tidak lebih",
+    "grammar_notes": "N／Bentuk biasa (Na-な/である) + にすぎない · Merendahkan nilai atau menekankan batas kecil suatu hal",
+    "example_sentence": "私がしたことは、ほんの少し手伝ったにすぎない。",
+    "example_reading": "わたしがしたことは、ほんのすこしてつだったにすぎない。",
+    "example_translation": "Yang saya lakukan hanyalah membantu sedikit saja, tidak lebih.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜にほかならない",
+    "reading": "〜にほかならない",
+    "meaning": "tidak lain dan tidak bukan adalah",
+    "grammar_notes": "N + にほかならない／Bentuk biasa + からにほかならない · Menegaskan satu-satunya alasan atau hakikat sesuatu secara kuat",
+    "example_sentence": "チームが優勝できたのは、毎日の厳しい練習の成果にほかならない。",
+    "example_reading": "チームがゆうしょうできたのは、まいにちのきびしいれんしゅうのせいかにほかならない。",
+    "example_translation": "Keberhasilan tim menjadi juara tidak lain adalah hasil dari latihan keras setiap hari.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜どころではない",
+    "reading": "〜どころではない",
+    "meaning": "bukan waktunya atau tidak sempat untuk",
+    "grammar_notes": "N／V-辞書形 + どころではない · Menyatakan situasi yang terlalu sibuk atau darurat sehingga mustahil melakukan sesuatu",
+    "example_sentence": "締め切りが明日に迫っていて、昼ご飯を食べるどころではない。",
+    "example_reading": "しめきりがあしたにせまっていて、ひるごはんをたべるどころではない。",
+    "example_translation": "Tenggat waktu sudah mendesak besok, jadi bukan waktunya untuk makan siang.",
+    "topic": "Keadaan & Kecenderungan"
+  },
+  {
+    "term": "〜ものか",
+    "reading": "〜ものか",
+    "meaning": "mana mungkin atau tidak sudi melakukan",
+    "grammar_notes": "Bentuk biasa (N-な／Na-な) + ものか（もんか） · Menyatakan penolakan keras atau penyangkalan emosional",
+    "example_sentence": "あんなに態度の悪い店には、二度と行くものか。",
+    "example_reading": "あんなにたいどのわるいみせには、にどといくものか。",
+    "example_translation": "Ke toko dengan sikap seburuk itu, mana sudi saya pergi lagi.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜ことはない",
+    "reading": "〜ことはない",
+    "meaning": "tidak perlu repot-repot melakukan",
+    "grammar_notes": "V-辞書形 + ことはない · Menyatakan bahwa suatu tindakan tidak diperlukan atau tidak ada gunanya dilakukan",
+    "example_sentence": "小さな失敗なので、そんなに落ち込むことはありませんよ。",
+    "example_reading": "ちいさなしっぱいなので、そんなにおちこむことはありませんよ。",
+    "example_translation": "Karena ini hanya kegagalan kecil, Anda tidak perlu sampai sekecewa itu.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜までもない",
+    "reading": "〜までもない",
+    "meaning": "tidak perlu sampai sejauh melakukan itu",
+    "grammar_notes": "V-辞書形 + までもない／までもなく · Menegaskan sesuatu terlalu mudah atau jelas sehingga tidak perlu usaha lebih",
+    "example_sentence": "わざわざ電話するまでもないから、メールで伝えておこう。",
+    "example_reading": "わざわざでんわするまでもないから、メールでつたえておこう。",
+    "example_translation": "Tidak perlu sampai repot-repot menelepon, biar saya sampaikan lewat email saja.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜まい",
+    "reading": "〜まい",
+    "meaning": "bertekad tidak akan atau mungkin tidak",
+    "grammar_notes": "V-辞書形（Kelompok 2: V-ます/辞書形） + まい（する→しまい/すまい） · Menyatakan tekad negatif atau dugaan negatif secara tertulis",
+    "example_sentence": "二度と同じ過ちは繰り返すまいと心に誓った。",
+    "example_reading": "にどとおなじあやまちはくりかえすまいとこころにちかった。",
+    "example_translation": "Saya bersumpah dalam hati bahwa saya tidak akan mengulangi kesalahan yang sama lagi.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜次第",
+    "reading": "〜しだい",
+    "meaning": "segera setelah atau tergantung pada",
+    "grammar_notes": "V-ます (tanpa ます) + 次第（segera setelah）／N + 次第だ（tergantung pada） · Memiliki dua fungsi utama: urutan segera dan ketergantungan",
+    "example_sentence": "準備ができ次第、すぐに会議を始めましょう。",
+    "example_reading": "じゅんびができしだい、すぐにかいぎをはじめましょう。",
+    "example_translation": "Segera setelah persiapan selesai, mari kita langsung memulai rapat.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜上で",
+    "reading": "〜うえで",
+    "meaning": "setelah melakukan atau dalam hal tertentu",
+    "grammar_notes": "V-た + 上で（setelah）／V-辞書形・N-の + 上で（dalam hal） · Menyatakan prasyarat tindakan sebelumnya atau konteks suatu aspek",
+    "example_sentence": "家族とよく相談した上で、転職するかどうか決めたい。",
+    "example_reading": "かぞくとよくそうだんしたうえで、てんしょくするかどうかきめたい。",
+    "example_translation": "Setelah berdiskusi baik-baik dengan keluarga, saya ingin memutuskan apakah akan pindah kerja atau tidak.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜上は",
+    "reading": "〜うえは",
+    "meaning": "karena sudah terlanjur, maka harus",
+    "grammar_notes": "V-辞書形／V-た + 上は · Menyatakan tekad atau keharusan yang tidak bisa mundur lagi karena kondisi sudah terjadi",
+    "example_sentence": "引き受けた上は、最後まで責任を持ってやり遂げます。",
+    "example_reading": "ひきうけたうえは、さいごまでせきにんをもってやりとげます。",
+    "example_translation": "Karena sudah menyanggupinya, saya akan menyelesaikannya dengan penuh tanggung jawab sampai akhir.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜以上は",
+    "reading": "〜いじょうは",
+    "meaning": "karena sudah pasti demikian, sewajarnya",
+    "grammar_notes": "Bentuk biasa (N-である／Na-な) + 以上（は） · Menyatakan konsekuensi logis, kewajiban, atau tekad dari fakta yang pasti",
+    "example_sentence": "日本に留学する以上は、日本の文化も深く学びたい。",
+    "example_reading": "にほんにりゅうがくするいじょうは、にほんのぶんかもふかくまなびたい。",
+    "example_translation": "Karena sudah bersekolah di Jepang, sewajarnya saya juga ingin mempelajari budaya Jepang secara mendalam.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜からには",
+    "reading": "〜からには",
+    "meaning": "karena sudah memutuskan, harus sungguh-sungguh",
+    "grammar_notes": "Bentuk biasa (N-である／Na-である) + からには · Menekankan tekad kuat atau tuntutan wajar dari kondisi yang telah diambil",
+    "example_sentence": "試合に出場するからには、絶対に優勝を目指したい。",
+    "example_reading": "しあいにしゅつじょうするからには、ぜったいにゆうしょうをめざしたい。",
+    "example_translation": "Karena sudah ikut serta dalam pertandingan, saya pasti ingin mengincar gelar juara.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜限り",
+    "reading": "〜かぎり",
+    "meaning": "selama kondisi masih terus berlangsung",
+    "grammar_notes": "V-辞書形・V-ている・V-ない／A-い／Na-な／N-の + 限り（は） · Menyatakan batas waktu atau kondisi yang selama masih ada maka hasilnya tetap berlaku",
+    "example_sentence": "体が健康である限り、ずっと仕事を続けたいと思っている。",
+    "example_reading": "からだがけんこうであるかぎり、ずっとしごとをつづけたいとおもっている。",
+    "example_translation": "Selama tubuh saya masih sehat, saya ingin terus bekerja.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜限りでは",
+    "reading": "〜かぎりでは",
+    "meaning": "sejauh yang diketahui atau terlihat",
+    "grammar_notes": "V-辞書形・V-た／N-の + 限りでは · Membatasi pernyataan hanya sejauh pengamatan, pengetahuan, atau informasi pembicara",
+    "example_sentence": "私が調べた限りでは、このデータに誤りは見つかりませんでした。",
+    "example_reading": "わたしがしらべたかぎりでは、このデータにあやまりはみつかりませんでした。",
+    "example_translation": "Sejauh yang saya periksa, tidak ditemukan kesalahan pada data ini.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜に限って",
+    "reading": "〜にかぎって",
+    "meaning": "khusus pada saat atau orang itu saja",
+    "grammar_notes": "N + に限って · Menyatakan hal sial yang justru terjadi saat itu, atau pengecualian khusus pada seseorang",
+    "example_sentence": "傘を持っていない日に限って、急に強い雨が降り出す。",
+    "example_reading": "かさをもっていないひにかぎって、きゅうにつよいあめがふりだす。",
+    "example_translation": "Khusus pada hari saya tidak membawa payung, justru tiba-tiba hujan deras turun.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜に限る",
+    "reading": "〜にかぎる",
+    "meaning": "paling baik dan tidak ada tandingannya",
+    "grammar_notes": "N／V-辞書形・V-ない + に限る · Menyatakan pendapat subjektif bahwa sesuatu adalah pilihan terbaik",
+    "example_sentence": "暑い夏の夜には、冷たいスイカを食べるに限る。",
+    "example_reading": "あついなつのよるには、つめたいスイカをたべるにかぎる。",
+    "example_translation": "Pada malam musim panas yang terik, makan semangka dingin adalah yang paling nikmat.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜た末に",
+    "reading": "〜たすえに",
+    "meaning": "setelah melalui proses panjang akhirnya",
+    "grammar_notes": "V-た／N-の + 末（に） · Menyatakan hasil akhir setelah melewati proses berpikir atau usaha yang cukup lama",
+    "example_sentence": "長い間悩んだ末に、故郷へ帰って店を継ぐことにした。",
+    "example_reading": "ながいあいだなやんだすえに、こきょうへかえってみせをつぐことにした。",
+    "example_translation": "Setelah lama bimbang, akhirnya saya memutuskan pulang kampung untuk meneruskan toko.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜あげく",
+    "reading": "〜あげく",
+    "meaning": "setelah repot-repot akhirnya berujung buruk",
+    "grammar_notes": "V-た／N-の + あげく（に） · Menyatakan hasil akhir yang mengecewakan atau negatif setelah proses yang panjang",
+    "example_sentence": "散々迷ったあげく、結局何も買わずに帰ってきてしまった。",
+    "example_reading": "さんざんまよったあげく、けっきょくなにもかわずにかえってきてしまった。",
+    "example_translation": "Setelah bingung berkepanjangan, akhirnya saya pulang tanpa membeli apa pun.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜途端",
+    "reading": "〜とたん",
+    "meaning": "tepat pada saat itu langsung terjadi",
+    "grammar_notes": "V-た + 途端（に） · Menyatakan kejadian mendadak di luar dugaan yang berlangsung seketika setelah tindakan pertama",
+    "example_sentence": "ドアを開けた途端、飼っている猫が外へ飛び出していった。",
+    "example_reading": "ドアをあけたとたん、かっているねこがそとへとびだしていった。",
+    "example_translation": "Tepat saat saya membuka pintu, kucing peliharaan langsung melompat keluar.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜や否や",
+    "reading": "〜やいなや",
+    "meaning": "begitu selesai dilakukan, seketika langsung",
+    "grammar_notes": "V-辞書形 + や否や · Menyatakan dua peristiwa yang berurutan sangat cepat dalam ragam tulisan",
+    "example_sentence": "チャイムが鳴るや否や、生徒たちは一斉に教室を飛び出した。",
+    "example_reading": "チャイムがなるやいなや、せいとたちはいっせいにきょうしつをとびだした。",
+    "example_translation": "Begitu bel berbunyi, para murid serentak langsung berlarian keluar kelas.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜が早いか",
+    "reading": "〜がはやいか",
+    "meaning": "begitu terjadi, hampir bersamaan langsung",
+    "grammar_notes": "V-辞書形／V-た + が早いか · Menekankan reaksi cepat yang hampir bersamaan dengan kejadian pertama",
+    "example_sentence": "彼は家に帰るが早いか、着替えもせずにゲームを始めた。",
+    "example_reading": "かれはいえにかえるがはやいか、きがえもせずにゲームをはじめた。",
+    "example_translation": "Begitu tiba di rumah, dia langsung bermain gim bahkan tanpa berganti pakaian.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜かと思うと",
+    "reading": "〜かとおもうと",
+    "meaning": "baru saja dikira begitu, tiba-tiba berubah",
+    "grammar_notes": "V-た + かと思うと／かと思ったら · Menyatakan perubahan situasi yang sangat cepat dan mengejutkan",
+    "example_sentence": "さっきまで晴れていたかと思うと、急に雷が鳴り始めた。",
+    "example_reading": "さっきまではれていたかとおもうと、きゅうにかみなりがなりはじめた。",
+    "example_translation": "Baru saja tadi langit cerah, tiba-tiba petir mulai bergemuruh.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜か〜ないかのうちに",
+    "reading": "〜か〜ないかのうちに",
+    "meaning": "tepat sebelum atau saat baru selesai",
+    "grammar_notes": "V-辞書形・V-た + か + V-ない + かのうちに · Menyatakan kejadian kedua berlangsung hampir tanpa jeda dari kejadian pertama",
+    "example_sentence": "電車が止まるか止まらないかのうちに、乗客がドアの前に殺到した。",
+    "example_reading": "でんしゃがとまるかとまらないかのうちに、じょうきゃくがドアのまえにさっとうした。",
+    "example_translation": "Tepat saat kereta belum benar-benar berhenti, para penumpang sudah berkerumun di depan pintu.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜にあたって",
+    "reading": "〜にあたって",
+    "meaning": "ketika menghadapi atau memulai momen penting",
+    "grammar_notes": "N／V-辞書形 + にあたって（にあたり） · Digunakan saat memulai acara, proyek, atau kesempatan khusus yang formal",
+    "example_sentence": "新しいプロジェクトを始めるにあたって、全員で目標を確認した。",
+    "example_reading": "あたらしいプロジェクトをはじめるにあたって、ぜんいんでもくひょうをかくにんした。",
+    "example_translation": "Dalam rangka memulai proyek baru, kami semua memastikan kembali tujuan bersama.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜に際して",
+    "reading": "〜にさいして",
+    "meaning": "pada saat melaksanakan kesempatan resmi",
+    "grammar_notes": "N／V-辞書形 + に際して（に際し） · Menyatakan waktu pelaksanaan kegiatan formal seperti upacara, pendaftaran, atau keberangkatan",
+    "example_sentence": "お申し込みに際して、本人確認書類のご提示をお願いいたします。",
+    "example_reading": "おもうしこみにさいして、ほんにんかくにんしょるいのごていじをおねがいいたします。",
+    "example_translation": "Pada saat melakukan pendaftaran, mohon tunjukkan dokumen identitas diri Anda.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜に先立って",
+    "reading": "〜にさきだって",
+    "meaning": "sebelum memulai sesuatu secara resmi",
+    "grammar_notes": "N／V-辞書形 + に先立って（に先立ち） · Menyatakan tindakan persiapan yang dilakukan mendahului acara utama",
+    "example_sentence": "本会議の開催に先立って、担当者による事前打ち合わせが行われた。",
+    "example_reading": "ほんかいぎのかいさいにさきだって、たんとうしゃによるじぜんうちあわせがおこなわれた。",
+    "example_translation": "Sebelum penyelenggaraan rapat utama, dilakukan pertemuan persiapan oleh para penanggung jawab.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜をめぐって",
+    "reading": "〜をめぐって",
+    "meaning": "seputar atau memperebutkan suatu persoalan",
+    "grammar_notes": "N + をめぐって／をめぐる + N · Menyatakan isu yang menjadi pusat perdebatan, konflik, atau berbagai pendapat",
+    "example_sentence": "新しいダムの建設をめぐって、住民の間で激しい議論が続いている。",
+    "example_reading": "あたらしいダムのけんせつをめぐって、じゅうみんのあいだではげしいぎろんがつづいている。",
+    "example_translation": "Seputar pembangunan bendungan baru, perdebatan sengit terus berlangsung di kalangan warga.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜をもって",
+    "reading": "〜をもって",
+    "meaning": "dengan sarana tertentu atau terhitung mulai",
+    "grammar_notes": "N + をもって · Menyatakan alat/metode secara formal atau batas waktu resmi berlakunya pengumuman",
+    "example_sentence": "本日の営業は、午後八時をもって終了させていただきます。",
+    "example_reading": "ほんじつのえいぎょうは、ごごはちじをもってしゅうりょうさせていただきます。",
+    "example_translation": "Jam operasional hari ini akan berakhir tepat pada pukul delapan malam.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜ぬきで",
+    "reading": "〜ぬきで",
+    "meaning": "tanpa menyertakan hal yang biasanya ada",
+    "grammar_notes": "N + ぬきで／ぬきに（して） · Menyatakan menghilangkan bagian atau hal yang lazimnya disertakan",
+    "example_sentence": "時間がないので、細かい説明はぬきで結論だけ教えてください。",
+    "example_reading": "じかんがないので、こまかいせつめいはぬきでけつろんだけおしえてください。",
+    "example_translation": "Karena tidak ada waktu, tolong beri tahu kesimpulannya saja tanpa penjelasan rinci.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜をぬきにしては",
+    "reading": "〜をぬきにしては",
+    "meaning": "tanpa keberadaan hal ini tidak mungkin",
+    "grammar_notes": "N + をぬきにしては + kalimat negatif · Menegaskan bahwa suatu elemen mutlak diperlukan agar hal lain bisa terwujud",
+    "example_sentence": "スタッフの協力をぬきにしては、このイベントの成功は語れない。",
+    "example_reading": "スタッフのきょうりょくをぬきにしては、このイベントのせいこうはかたれない。",
+    "example_translation": "Tanpa kerja sama para staf, keberhasilan acara ini mustahil untuk dibicarakan.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜をきっかけに",
+    "reading": "〜をきっかけに",
+    "meaning": "menjadikan sesuatu sebagai pemicu awal",
+    "grammar_notes": "N + をきっかけに（して） · Menyatakan peristiwa yang menjadi awal mula terjadinya perubahan baru",
+    "example_sentence": "日本のアニメを見たのをきっかけに、日本語の勉強を始めました。",
+    "example_reading": "にほんのアニメをみたのをきっかけに、にほんごのべんきょうをはじめました。",
+    "example_translation": "Berawal dari menonton anime Jepang, saya mulai belajar bahasa Jepang.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜を契機に",
+    "reading": "〜をけいきに",
+    "meaning": "menjadikan peristiwa sebagai momentum besar",
+    "grammar_notes": "N + を契機に（して） · Bentuk lebih formal dari 〜をきっかけに untuk titik balik besar dalam hidup atau masyarakat",
+    "example_sentence": "オリンピックの開催を契機に、街の交通インフラが大きく整備された。",
+    "example_reading": "オリンピックのかいさいをけいきに、まちのこうつうインフラがおおきくせいびされた。",
+    "example_translation": "Dengan penyelenggaraan Olimpiade sebagai momentumnya, infrastruktur transportasi kota ditata secara besar-besaran.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜を踏まえて",
+    "reading": "〜をふまえて",
+    "meaning": "dengan mempertimbangkan dasar atau fakta",
+    "grammar_notes": "N + を踏まえて／を踏まえた + N · Menyatakan tindakan yang dilakukan setelah memperhitungkan pengalaman atau hasil sebelumnya",
+    "example_sentence": "前回の反省を踏まえて、今回は入念にリハーサルを行った。",
+    "example_reading": "ぜんかいのはんせいをふまえて、こんかいはにゅうねんにリハーサルをおこなった。",
+    "example_translation": "Dengan mempertimbangkan evaluasi sebelumnya, kali ini kami mengadakan gladi resik dengan saksama.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜てしょうがない",
+    "reading": "〜てしょうがない",
+    "meaning": "sangat terasa hingga tak bisa dicegah",
+    "grammar_notes": "V-て／A-くて／Na-で + しょうがない（しかたがない） · Menyatakan perasaan atau kondisi yang luar biasa kuat dan sulit ditahan",
+    "example_sentence": "明日の面接のことが気になって、今夜は眠れなくてしょうがない。",
+    "example_reading": "あしたのめんせつのことがきになって、こんやはねむれなくてしょうがない。",
+    "example_translation": "Karena memikirkan wawancara besok, malam ini saya sangat sulit tidur dan tak bisa menahannya.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜てならない",
+    "reading": "〜てならない",
+    "meaning": "sangat terasa secara alami dari hati",
+    "grammar_notes": "V-て／A-くて／Na-で + ならない · Menyatakan emosi mendalam yang muncul spontan di luar kendali pembicara",
+    "example_sentence": "遠く離れて暮らす両親の健康が、心配でならない。",
+    "example_reading": "とおくはなれてくらすりょうしんのけんこうが、しんぱいでならない。",
+    "example_translation": "Saya merasa sangat khawatir terhadap kesehatan orang tua yang tinggal jauh.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜てたまらない",
+    "reading": "〜てたまらない",
+    "meaning": "sangat tidak tertahankan rasanya",
+    "grammar_notes": "V-て／A-くて／Na-で + たまらない · Menekankan sensasi fisik atau keinginan yang meluap-luap hingga tak tertahankan",
+    "example_sentence": "運動の後でのどが渇いてたまらないから、すぐ水が飲みたい。",
+    "example_reading": "うんどうのあとでのどがかわいてたまらないから、すぐみずがのみたい。",
+    "example_translation": "Setelah berolahraga tenggorokan saya haus tidak tertahankan, jadi ingin segera minum air.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜てはいられない",
+    "reading": "〜てはいられない",
+    "meaning": "tidak bisa terus-terusan berdiam diri",
+    "grammar_notes": "V-て + はいられない · Menyatakan perasaan terdesak bahwa keadaan sekarang tidak boleh dibiarkan berlanjut",
+    "example_sentence": "試験まであと一週間しかないから、のんびり休んではいられない。",
+    "example_reading": "しけんまであといっしゅうかんしかないから、のんびりやすんではいられない。",
+    "example_translation": "Karena ujian tinggal satu minggu lagi, saya tidak bisa terus-terusan bersantai.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜ずにはいられない",
+    "reading": "〜ずにはいられない",
+    "meaning": "tidak tahan untuk tidak melakukan",
+    "grammar_notes": "V-ない (tanpa ない) + ずにはいられない（する→せずにはいられない） · Menyatakan dorongan batin atau reaksi spontan yang tak terbendung",
+    "example_sentence": "あの感動的な映画を見たら、誰でも涙を流さずにはいられない。",
+    "example_reading": "あのかんどうてきなえいがをみたら、だれでもなみだをながさずにはいられない。",
+    "example_translation": "Kalau menonton film yang begitu mengharukan itu, siapa pun pasti tak tahan untuk tidak meneteskan air mata.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜ないではいられない",
+    "reading": "〜ないではいられない",
+    "meaning": "tidak sanggup menahan diri untuk tidak",
+    "grammar_notes": "V-ない + ではいられない · Varian lebih kasual dari 〜ずにはいられない untuk dorongan spontan",
+    "example_sentence": "彼の面白い冗談を聞いて、思わず笑わないではいられなかった。",
+    "example_reading": "かれのおもしろいじょうだんをきいて、おもわずわらわないではいられなかった。",
+    "example_translation": "Mendengar leluconnya yang lucu, saya tidak sanggup menahan diri untuk tidak tertawa.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜てからでないと",
+    "reading": "〜てからでないと",
+    "meaning": "jika tidak setelah melakukan ini dulu",
+    "grammar_notes": "V-て + からでないと／からでなければ + kalimat negatif · Menyatakan syarat urutan mutlak sebelum hal berikutnya dapat terjadi",
+    "example_sentence": "実際に試着してからでないと、ネットでも服は買いたくない。",
+    "example_reading": "じっさいにしちゃくしてからでないと、ネットでもふくはかいたくない。",
+    "example_translation": "Kalau tidak mencobanya langsung terlebih dahulu, saya tidak mau membeli baju meskipun secara daring.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜ないことには",
+    "reading": "〜ないことには",
+    "meaning": "jika tidak melakukan ini, mustahil berhasil",
+    "grammar_notes": "V-ない／A-くない／Na・N-でない + ことには + kalimat negatif · Menekankan syarat mutlak yang harus terpenuhi dulu",
+    "example_sentence": "実際に現地へ行って見ないことには、正確な状況は分からない。",
+    "example_reading": "じっさいにげんちへいってみないことには、せいかくなじょうきょうはわからない。",
+    "example_translation": "Jika tidak pergi melihat langsung ke lokasi, situasi yang akurat tidak akan bisa diketahui.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜ものなら",
+    "reading": "〜ものなら",
+    "meaning": "andaikan bisa atau jika berani melakukan",
+    "grammar_notes": "V-potensial + ものなら（andaikan bisa）／V-辞書形 + ものなら（jika sampai berani） · Menyatakan pengandaian yang sulit terwujud atau konsekuensi buruk",
+    "example_sentence": "もう一度やり直せるものなら、学生時代にもっと勉強したい。",
+    "example_reading": "もういちどやりなおせるものなら、がくせいじだいにもっとべんきょうしたい。",
+    "example_translation": "Andaikan bisa mengulang sekali lagi, saya ingin belajar lebih giat saat masa sekolah.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜ことか",
+    "reading": "〜ことか",
+    "meaning": "betapa sangat luar biasanya perasaan ini",
+    "grammar_notes": "Kata tanya (どんなに／どれほど) + Bentuk biasa (Na-な) + ことか · Menyatakan seruan kekaguman atau emosi yang sangat dalam",
+    "example_sentence": "合格の知らせを聞いたとき、どんなにうれしかったことか。",
+    "example_reading": "ごうかくのしらせをきいたとき、どんなにうれしかったことか。",
+    "example_translation": "Betapa bahagianya saya saat mendengar kabar kelulusan tersebut.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜というものだ",
+    "reading": "〜というものだ",
+    "meaning": "itulah yang disebut atau memang sewajarnya",
+    "grammar_notes": "Bentuk biasa (Na-な) + というものだ · Menegaskan penilaian umum atau kesimpulan yang dirasa sangat wajar oleh pembicara",
+    "example_sentence": "どんな仕事でも、最初は失敗しながら覚えていくというものだ。",
+    "example_reading": "どんなしごとでも、さいしょはしっぱいしながらおぼえていくというものだ。",
+    "example_translation": "Dalam pekerjaan apa pun, pada awalnya memang sewajarnya belajar sambil membuat kesalahan.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜というものではない",
+    "reading": "〜というものではない",
+    "meaning": "bukan berarti cukup hanya dengan begitu",
+    "grammar_notes": "Bentuk biasa + というものではない · Menyangkal anggapan sederhana bahwa satu hal saja sudah cukup",
+    "example_sentence": "お金さえあれば幸せになれるというものではない。",
+    "example_reading": "おかねさえあればしあわせになれるというものではない。",
+    "example_translation": "Bukan berarti asal punya uang saja seseorang pasti bisa menjadi bahagia.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜というより",
+    "reading": "〜というより",
+    "meaning": "lebih tepatnya disebut ini daripada itu",
+    "grammar_notes": "Bentuk biasa／N + というより（は） · Memperhalus atau mengganti sebutan dengan istilah yang lebih akurat",
+    "example_sentence": "彼女は先輩というより、優しいお姉さんのような存在だ。",
+    "example_reading": "かのじょはせんぱいというより、やさしいおねえさんのようなそんざいだ。",
+    "example_translation": "Dia lebih tepatnya seperti kakak perempuan yang ramah daripada sekadar senior.",
+    "topic": "Perbandingan & Pilihan"
+  },
+  {
+    "term": "〜ものだ",
+    "reading": "〜ものだ",
+    "meaning": "memang begitulah lumrahnya atau dulu sering",
+    "grammar_notes": "Bentuk biasa (Na-な) + ものだ／V-た + ものだ · Menyatakan kebenaran umum, nasihat, rasa kagum, atau kenangan masa lalu",
+    "example_sentence": "子供のころは、夏休みになるとよく川で泳いだものだ。",
+    "example_reading": "こどものころは、なつやすみになるとよくかわでおよいだものだ。",
+    "example_translation": "Waktu kecil dulu, setiap liburan musim panas saya sering sekali berenang di sungai.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜ものではない",
+    "reading": "〜ものではない",
+    "meaning": "tidak pantas atau bukan hal yang boleh dilakukan",
+    "grammar_notes": "V-辞書形 + ものではない · Menyatakan larangan halus berdasarkan etika, norma sosial, atau akal sehat",
+    "example_sentence": "人前で他人の悪口を言うものではない。",
+    "example_reading": "ひとまえでたにんのわるぐちをいうものではない。",
+    "example_translation": "Tidak pantas membicarakan keburukan orang lain di depan umum.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜ものだから",
+    "reading": "〜ものだから",
+    "meaning": "karena suatu alasan untuk membela diri",
+    "grammar_notes": "Bentuk biasa (N-な／Na-な) + ものだから（もんだから） · Menyatakan alasan subjektif untuk meminta maaf atau memberi pembelaan",
+    "example_sentence": "電車が急に止まってしまったものだから、会議に遅れてしまいました。",
+    "example_reading": "でんしゃがきゅうにとまってしまったものだから、かいぎにおくれてしまいました。",
+    "example_translation": "Gara-gara keretanya tiba-tiba berhenti, saya jadi terlambat masuk rapat.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜ことだ",
+    "reading": "〜ことだ",
+    "meaning": "sebaiknya begitu sebagai nasihat tegas",
+    "grammar_notes": "V-辞書形／V-ない + ことだ · Memberikan saran atau nasihat penting agar suatu tujuan tercapai",
+    "example_sentence": "語学を上達させたいなら、毎日少しずつでも声に出して練習することだ。",
+    "example_reading": "ごがくをじょうたつさせたいなら、まいにちすこしずつでもこえにだしてれんしゅうすることだ。",
+    "example_translation": "Jika ingin meningkatkan kemampuan bahasa, sebaiknya berlatih bersuara setiap hari walau sedikit demi sedikit.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜ことだから",
+    "reading": "〜ことだから",
+    "meaning": "karena sifatnya yang memang selalu begitu",
+    "grammar_notes": "N-の + ことだから · Menyatakan dugaan kuat berdasarkan karakter atau kebiasaan seseorang yang sudah dikenal baik",
+    "example_sentence": "几帳面な田中さんのことだから、もう準備は完璧に終わっているはずだ。",
+    "example_reading": "きちょうめんなたなかさんのことだから、もうじゅんびはかんぺきにおわっているはずだ。",
+    "example_translation": "Karena Tanaka orangnya sangat teliti, persiapannya pasti sudah selesai dengan sempurna.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜ことに",
+    "reading": "〜ことに",
+    "meaning": "sungguh menimbulkan perasaan tertentu bahwa",
+    "grammar_notes": "A-い／Na-な／V-た + ことに（は） · Mengawali kalimat dengan emosi pembicara seperti terkejut, senang, atau lega",
+    "example_sentence": "幸いなことに、大きな地震だったのにけが人は一人も出なかった。",
+    "example_reading": "さいわいなことに、おおきなじしんだったのにけがにんはひとりもでなかった。",
+    "example_translation": "Untungnya, meskipun gempanya besar, tidak ada satu pun korban luka.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜ないことはない",
+    "reading": "〜ないことはない",
+    "meaning": "bukan berarti sama sekali tidak bisa",
+    "grammar_notes": "V-ない／A-くない／Na・N-でない + ことはない · Menyatakan afirmasi lemah dengan penyangkalan ganda",
+    "example_sentence": "辛い料理も食べられないことはないが、できれば控えたい。",
+    "example_reading": "からいりょうりもたべられないことはないが、できればひかえたい。",
+    "example_translation": "Bukan berarti saya sama sekali tidak bisa makan makanan pedas, tetapi kalau bisa ingin menghindarinya.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜ないものでもない",
+    "reading": "〜ないものでもない",
+    "meaning": "bukan hal yang mustahil juga jika dicoba",
+    "grammar_notes": "V-ない (potensial) + ものでもない · Menyatakan masih ada sedikit kemungkinan terwujud meski sulit",
+    "example_sentence": "全員で力を合わせれば、一週間で完成できないものでもない。",
+    "example_reading": "ぜんいんでちからをあわせれば、いっしゅうかんでかんせいできないものでもない。",
+    "example_translation": "Jika semua orang bekerja sama, bukan hal yang mustahil untuk menyelesaikannya dalam satu minggu.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜ばかりに",
+    "reading": "〜ばかりに",
+    "meaning": "hanya gara-gara satu hal berakibat buruk",
+    "grammar_notes": "Bentuk biasa (N-である／Na-な) + ばかりに · Menyatakan penyesalan karena satu kesalahan kecil memicu hasil negatif",
+    "example_sentence": "うっかり鍵を閉め忘れたばかりに、泥棒に入られてしまった。",
+    "example_reading": "うっかりかぎをしめわすれたばかりに、どろぼうにはいられてしまった。",
+    "example_translation": "Hanya gara-gara lalai lupa mengunci pintu, rumah saya kemasukan pencuri.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜だけに",
+    "reading": "〜だけに",
+    "meaning": "justru karena atau sebanding dengan itu",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし/な/である) + だけに · Menyatakan akibat yang sangat wajar dan makin terasa kuat karena sebabnya",
+    "example_sentence": "一生懸命準備しただけに、イベントが中止になって本当に悔しい。",
+    "example_reading": "いっしょうけんめいじゅんびしただけに、イベントがちゅうしになってほんとうにくやしい。",
+    "example_translation": "Justru karena sudah mempersiapkannya mati-matian, saya sungguh kesal acara itu dibatalkan.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜だけあって",
+    "reading": "〜だけあって",
+    "meaning": "memang pantas karena sesuai dengan statusnya",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし/な) + だけあって · Memuji hasil luar biasa yang memang sepadan dengan pengalaman atau reputasi",
+    "example_sentence": "老舗の旅館だけあって、料理もおもてなしも最高だった。",
+    "example_reading": "しにせのりょかんだけあって、りょうりもおもてなしもさいこうだった。",
+    "example_translation": "Memang pantas sebagai penginapan tradisional ternama, baik masakan maupun pelayanannya luar biasa.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜だけのことはある",
+    "reading": "〜だけのことはある",
+    "meaning": "tidak sia-sia atau terbukti sesuai kualitasnya",
+    "grammar_notes": "Bentuk biasa (N/Na-な) + だけのことはある · Menyatakan kekaguman bahwa usaha atau harga tinggi terbukti sepadan dengan hasilnya",
+    "example_sentence": "毎日十キロ走っているだけのことはあって、彼の体力は抜群だ。",
+    "example_reading": "まいにちじゅっきろはしっているだけのことはあって、かれのたいりょくはばつぐんだ。",
+    "example_translation": "Tidak sia-sia berlari sepuluh kilometer setiap hari, staminanya memang luar biasa.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜あまり",
+    "reading": "〜あまり",
+    "meaning": "karena terlalu berlebihan hingga terjadi sesuatu",
+    "grammar_notes": "V-辞書形・V-た／Na-な／N-の + あまり（に） · Menyatakan emosi atau keadaan ekstrem yang memicu tindakan/hasil tak biasa",
+    "example_sentence": "大勢の前で緊張したあまり、用意していたスピーチを忘れてしまった。",
+    "example_reading": "おおぜいのまえできんちょうしたあまり、よういしていたスピーチをわすれてしまった。",
+    "example_translation": "Karena terlalu gugup di depan banyak orang, saya melupakan pidato yang sudah disiapkan.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜につき",
+    "reading": "〜につき",
+    "meaning": "dikarenakan alasan tertentu (pengumuman resmi)",
+    "grammar_notes": "N + につき · Digunakan pada papan pemberitahuan atau surat resmi untuk menyatakan alasan penutupan/larangan",
+    "example_sentence": "現在改修工事中につき、こちらの通路は通行止めとなっております。",
+    "example_reading": "げんざいかいしゅうこうじちゅうにつき、こちらのつうろはつうこうどめとなっております。",
+    "example_translation": "Dikarenakan sedang dalam perbaikan, jalur ini untuk sementara ditutup bagi pejalan kaki.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜せいか",
+    "reading": "〜せいか",
+    "meaning": "mungkin gara-gara suatu faktor tertentu",
+    "grammar_notes": "Bentuk biasa (N-の／Na-な) + せいか · Menyatakan dugaan penyebab secara tidak pasti atas keadaan yang terjadi",
+    "example_sentence": "昨夜あまり眠れなかったせいか、朝から頭がぼんやりしている。",
+    "example_reading": "さくやあまりねむれなかったせいか、あさからあたまがぼんやりしている。",
+    "example_translation": "Mungkin gara-gara semalam kurang tidur, kepala saya terasa melayang sejak pagi.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜つつある",
+    "reading": "〜つつある",
+    "meaning": "sedang berangsur-angsur mengalami perubahan",
+    "grammar_notes": "V-ます (tanpa ます) + つつある · Menyatakan proses perubahan bertahap yang sedang berlangsung dalam ragam formal",
+    "example_sentence": "リモートワークの普及により、人々の働き方は大きく変わりつつある。",
+    "example_reading": "リモートワークのふきゅうにより、ひとびとのはたらきかたはおおきくかわりつつある。",
+    "example_translation": "Berkat meluasnya kerja jarak jauh, cara kerja masyarakat sedang berangsur-angsur berubah besar.",
+    "topic": "Hubungan & Perubahan"
+  },
+  {
+    "term": "〜つつ",
+    "reading": "〜つつ",
+    "meaning": "sambil melakukan hal lain (ragam tulisan)",
+    "grammar_notes": "V-ます (tanpa ます) + つつ · Padanan formal/tulisan dari 〜ながら untuk dua tindakan yang berjalan bersamaan",
+    "example_sentence": "将来の進路について考えつつ、今の仕事に全力で取り組んでいる。",
+    "example_reading": "しょうらいのしんろについてかんがえつつ、いまのしごとにぜんりょくでとりくんでいる。",
+    "example_translation": "Sambil memikirkan arah karier masa depan, saya menekuni pekerjaan saat ini dengan sepenuh tenaga.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜て初めて",
+    "reading": "〜てはじめて",
+    "meaning": "baru setelah melakukan ini akhirnya sadar",
+    "grammar_notes": "V-て + 初めて · Menekankan kesadaran atau pengalaman baru yang tidak mungkin diketahui sebelum melakukannya",
+    "example_sentence": "一人暮らしをして初めて、親のありがたみを心から実感した。",
+    "example_reading": "ひとりぐらしをしてはじめて、おやのありがたみをこころからじっかんした。",
+    "example_translation": "Baru setelah tinggal sendiri, saya sungguh-sungguh merasakan betapa berharganya orang tua.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜て以来",
+    "reading": "〜ていらい",
+    "meaning": "sejak kejadian itu terus berlangsung kini",
+    "grammar_notes": "V-て／N + 以来 · Menyatakan keadaan yang terus berlanjut tanpa henti sejak titik waktu tertentu di masa lalu",
+    "example_sentence": "大学を卒業して以来、彼とは一度も会っていない。",
+    "example_reading": "だいがくをそつぎょうしていらい、かれとはいちどもあっていない。",
+    "example_translation": "Sejak lulus dari universitas, saya belum pernah bertemu dengannya sekali pun.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜を皮切りに",
+    "reading": "〜をかわきりに",
+    "meaning": "dimulai dari satu peristiwa lalu meluas",
+    "grammar_notes": "N + を皮切りに（して） · Menyatakan titik awal dari rangkaian kejadian yang kemudian berkembang berturut-turut",
+    "example_sentence": "東京公演を皮切りに、全国十都市でのコンサートツアーが始まる。",
+    "example_reading": "とうきょうこうえんをかわきりに、ぜんこくじゅっとしでのコンサートツアーがはじまる。",
+    "example_translation": "Dimulai dari pertunjukan di Tokyo, tur konser di sepuluh kota seluruh negeri akan segera dimulai.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜最中に",
+    "reading": "〜さいちゅうに",
+    "meaning": "tepat di tengah-tengah berlangsungnya sesuatu",
+    "grammar_notes": "V-ている／N-の + 最中に · Menyatakan gangguan atau kejadian tak terduga tepat saat kegiatan utama sedang memuncak",
+    "example_sentence": "重要なプレゼンの最中に、突然停電が起きてしまった。",
+    "example_reading": "じゅうようなプレゼンのさいちゅうに、とつぜんていでんがおきてしまった。",
+    "example_translation": "Tepat di tengah-tengah presentasi penting, tiba-tiba terjadi pemadaman listrik.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜にかけては",
+    "reading": "〜にかけては",
+    "meaning": "kalau soal keahlian ini tak tertandingi",
+    "grammar_notes": "N + にかけては · Memuji keunggulan atau bakat seseorang pada satu bidang spesifik",
+    "example_sentence": "デザインのセンスにかけては、社内で彼女の右に出る者はいない。",
+    "example_reading": "デザインのセンスにかけては、しゃないでかのじょのみぎにでるものはいない。",
+    "example_translation": "Kalau soal selera desain, tidak ada seorang pun di perusahaan yang dapat menandinginya.",
+    "topic": "Evaluasi & Pendapat"
+  },
+  {
+    "term": "〜のもとで",
+    "reading": "〜のもとで",
+    "meaning": "di bawah bimbingan, pengaruh, atau kondisi",
+    "grammar_notes": "N + のもとで／のもとに · Menyatakan keadaan berada di bawah pengawasan tokoh, aturan, atau lingkungan tertentu",
+    "example_sentence": "厳しい監督のもとで、選手たちは日々トレーニングに励んでいる。",
+    "example_reading": "きびしいかんとくのもとで、せんしゅたちはひびトレーニングにはげんでいる。",
+    "example_translation": "Di bawah bimbingan pelatih yang ketat, para atlet giat berlatih setiap hari.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜にこたえて",
+    "reading": "〜にこたえて",
+    "meaning": "menjawab harapan, permintaan, atau dukungan",
+    "grammar_notes": "N + にこたえて／にこたえる + N · Menyatakan tindakan sebagai balasan atas ekspektasi atau permintaan banyak pihak",
+    "example_sentence": "多くのファンの期待にこたえて、続編の制作が正式に決定した。",
+    "example_reading": "おおくのファンのきたいにこたえて、ぞくへんのせいさくがせいしきにけっていした。",
+    "example_translation": "Menjawab harapan banyak penggemar, produksi sekuelnya telah diputuskan secara resmi.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜を込めて",
+    "reading": "〜をこめて",
+    "meaning": "dengan mencurahkan sepenuh perasaan",
+    "grammar_notes": "N (perasaan/doa) + を込めて／を込めた + N · Menyatakan suatu perbuatan dilakukan dengan tulus penuh emosi",
+    "example_sentence": "お世話になった先生へ、感謝の気持ちを込めて花束を贈った。",
+    "example_reading": "おせわになったせんせいへ、かんしゃのきもちをこめてはなたばをおくった。",
+    "example_translation": "Kepada guru yang telah banyak membantu, saya menghadiahkan buket bunga dengan penuh rasa terima kasih.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜をよそに",
+    "reading": "〜をよそに",
+    "meaning": "tanpa memedulikan kekhawatiran sekitar",
+    "grammar_notes": "N + をよそに · Menyatakan tindakan yang terus berjalan acuh tak acuh terhadap pendapat atau kecemasan orang lain",
+    "example_sentence": "周囲の反対をよそに、彼は一人で新しい会社を立ち上げた。",
+    "example_reading": "しゅういのはんたいをよそに、かれはひとりであたらしいかいしゃをたちあげた。",
+    "example_translation": "Tanpa memedulikan penolakan orang-orang di sekitarnya, dia mendirikan perusahaan baru seorang diri.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜につけ",
+    "reading": "〜につけ",
+    "meaning": "setiap kali itu terjadi selalu teringat",
+    "grammar_notes": "V-辞書形／N-の + につけ（て） · Menyatakan perasaan atau ingatan yang otomatis muncul setiap kali mengalami pemicu tertentu",
+    "example_sentence": "この曲を聴くにつけ、高校時代の懐かしい思い出がよみがえる。",
+    "example_reading": "このきょくをきくにつけ、こうこうじだいのなつかしいおもいでがよみがえる。",
+    "example_translation": "Setiap kali mendengar lagu ini, kenangan indah masa SMA selalu muncul kembali.",
+    "topic": "Perasaan & Seruan"
+  },
+  {
+    "term": "〜は別として",
+    "reading": "〜はべつとして",
+    "meaning": "mengesampingkan dulu persoalan satu ini",
+    "grammar_notes": "N + は別として（別にしても） · Memisahkan satu hal dari pembahasan utama agar fokus pada poin lain",
+    "example_sentence": "勝敗は別として、最後まで諦めずに戦った姿勢が素晴らしい。",
+    "example_reading": "しょうはいはべつとして、さいごまであきらめずにたたかったしせいがすばらしい。",
+    "example_translation": "Mengesampingkan dulu soal menang atau kalah, sikap pantang menyerah hingga akhir itu luar biasa.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜はともかく",
+    "reading": "〜はともかく",
+    "meaning": "soal itu dikesampingkan dulu, utamanya ini",
+    "grammar_notes": "N + はともかく（として） · Menunda penilaian atas hal pertama karena hal kedua dianggap jauh lebih penting",
+    "example_sentence": "見た目はともかく、この手料理の味は本当に絶品だ。",
+    "example_reading": "みためはともかく、このてりょうりのあじはほんとうにぜっぴんだ。",
+    "example_translation": "Soal tampilannya dikesampingkan dulu, rasa masakan rumahan ini sungguh luar biasa lezat.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜にしろ／にせよ",
+    "reading": "〜にしろ／にせよ",
+    "meaning": "entah pilihan pertama ataupun yang kedua",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし) + にしろ／にせよ · Menyatakan hasil tetap sama atau berlaku pada kedua kondisi yang disebut",
+    "example_sentence": "行くにしろ行かないにしろ、早めに連絡したほうがいいですよ。",
+    "example_reading": "いくにしろいかないにしろ、はやめにれんらくしたほうがいいですよ。",
+    "example_translation": "Entah jadi pergi ataupun tidak, sebaiknya Anda segera memberi kabar.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜にしても",
+    "reading": "〜にしても",
+    "meaning": "kalaupun benar begitu, tetap saja demikian",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし) + にしても · Menerima asumsi atau kondisi tertentu sementara, lalu menyampaikan kritik atau batasan",
+    "example_sentence": "どんなに忙しいにしても、一言連絡するくらいはできただろう。",
+    "example_reading": "どんなにいそがしいにしても、ひとことれんらくするくらいはできただろう。",
+    "example_translation": "Kalaupun sangat sibuk, setidaknya pasti bisa memberi kabar sepatah kata saja.",
+    "topic": "Pertentangan & Kontras"
+  },
+  {
+    "term": "〜としても",
+    "reading": "〜としても",
+    "meaning": "seandainya diasumsikan begitu, tetap tidak berubah",
+    "grammar_notes": "Bentuk biasa + としても · Menyatakan kondisi hipotesis yang bahkan jika terjadi pun tidak akan mengubah kesimpulan",
+    "example_sentence": "今からタクシーに乗ったとしても、終電には間に合わないだろう。",
+    "example_reading": "いまからタクシーにのったとしても、しゅうでんにはまにあわないだろう。",
+    "example_translation": "Seandainya naik taksi dari sekarang pun, mungkin tetap tidak akan sempat mengejar kereta terakhir.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜としたら／とすれば",
+    "reading": "〜としたら／とすれば",
+    "meaning": "jika diasumsikan bahwa hal itu terjadi",
+    "grammar_notes": "Bentuk biasa + としたら／とすれば · Membuat pengandaian atau asumsi awal untuk membahas konsekuensi atau rencana",
+    "example_sentence": "もし一億円当たったとしたら、まず世界一周旅行に行きたい。",
+    "example_reading": "もしいちおくえんあたったとしたら、まずせかいいっしゅうりょこうにいきたい。",
+    "example_translation": "Jika diasumsikan memenangkan seratus juta yen, pertama-tama saya ingin berkeliling dunia.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜となれば／となると",
+    "reading": "〜となれば／となると",
+    "meaning": "kalau sudah menyangkut situasi tersebut",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし) + となれば／となると · Menyatakan perubahan sikap atau kondisi khusus ketika topik tertentu muncul",
+    "example_sentence": "普段はおとなしい彼も、サッカーの話となると急に熱くなる。",
+    "example_reading": "ふだんはおとなしいかれも、サッカーのはなしとなるときゅうにあつくなる。",
+    "example_translation": "Dia yang biasanya pendiam pun, kalau sudah menyangkut pembicaraan sepak bola tiba-tiba menjadi bersemangat.",
+    "topic": "Syarat & Batasan"
+  },
+  {
+    "term": "〜とあって",
+    "reading": "〜とあって",
+    "meaning": "karena memang ada kondisi khusus yang menarik",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→なし) + とあって · Menjelaskan alasan wajar di balik keramaian atau kejadian istimewa",
+    "example_sentence": "年に一度の大セールとあって、開店前から長い行列ができている。",
+    "example_reading": "ねんにいちどのだいセールとあって、かいてんまえからながいぎょうれつができている。",
+    "example_translation": "Karena memang obral besar setahun sekali, antrean panjang sudah terbentuk sejak sebelum toko buka.",
+    "topic": "Sebab & Akibat"
+  },
+  {
+    "term": "〜にしたら／にすれば",
+    "reading": "〜にしたら／にすれば",
+    "meaning": "jika dilihat dari sudut pandang pihak lain",
+    "grammar_notes": "N (orang/pihak) + にしたら／にすれば／にしてみれば · Memahami perasaan atau penilaian dari posisi orang lain",
+    "example_sentence": "親にすれば、子供がいくつになっても心配なものだ。",
+    "example_reading": "おやにすれば、こどもがいくつになってもしんぱいなものだ。",
+    "example_translation": "Jika dilihat dari sudut pandang orang tua, berapa pun usia anaknya tetap saja mengkhawatirkan.",
+    "topic": "Dasar & Acuan"
+  },
+  {
+    "term": "〜に越したことはない",
+    "reading": "〜にこしたことはない",
+    "meaning": "tidak ada yang lebih baik daripada ini",
+    "grammar_notes": "V-辞書形・V-ない／A-い／Na・N + に越したことはない · Menyatakan bahwa suatu langkah pencegahan atau kondisi adalah yang paling aman/ideal",
+    "example_sentence": "海外旅行の保険は、念のため入っておくに越したことはない。",
+    "example_reading": "かいがいりょこうのほけんは、ねんのためはいっておくにこしたことはない。",
+    "example_translation": "Untuk asuransi perjalanan luar negeri, tidak ada yang lebih baik daripada mendaftar untuk berjaga-jaga.",
+    "topic": "Perbandingan & Pilihan"
+  },
+  {
+    "term": "〜くらいなら",
+    "reading": "〜くらいなら",
+    "meaning": "daripada harus begitu, lebih baik memilih lain",
+    "grammar_notes": "V-辞書形 + くらいなら（ぐらいなら） · Menolak opsi pertama yang dibenci dan lebih memilih opsi alternatif yang ekstrem",
+    "example_sentence": "あんな不親切な人に頼むくらいなら、自分でやったほうがましだ。",
+    "example_reading": "あんなふしんせつなひとにたのむくらいなら、じぶんでやったほうがましだ。",
+    "example_translation": "Daripada harus meminta tolong pada orang tidak ramah seperti itu, lebih baik saya kerjakan sendiri.",
+    "topic": "Perbandingan & Pilihan"
+  },
+  {
+    "term": "〜だけましだ",
+    "reading": "〜だけましだ",
+    "meaning": "masih lebih untung daripada keadaan terburuk",
+    "grammar_notes": "Bentuk biasa (N/Na-な) + だけましだ · Menghibur diri bahwa situasi saat ini masih belum seburuk kemungkinan lainnya",
+    "example_sentence": "財布を落としたけれど、現金が少なかっただけましだと思おう。",
+    "example_reading": "さいふをおとしたけれど、げんきんがすくなかっただけましだとおもおう。",
+    "example_translation": "Walau dompet saya hilang, anggap saja masih untung karena uang tunai di dalamnya sedikit.",
+    "topic": "Perbandingan & Pilihan"
+  },
+  {
+    "term": "〜ばかりだ",
+    "reading": "〜ばかりだ",
+    "meaning": "terus-menerus memburuk ke satu arah",
+    "grammar_notes": "V-辞書形 (kata kerja perubahan) + ばかりだ · Menyatakan tren yang kian parah atau tak terkendali secara negatif",
+    "example_sentence": "物価が上がり続けて、家計の負担は増えるばかりだ。",
+    "example_reading": "ぶっかがあがりつづけて、かけいのふたんはふえるばかりだ。",
+    "example_translation": "Harga barang terus naik sehingga beban keuangan rumah tangga kian bertambah.",
+    "topic": "Hubungan & Perubahan"
+  },
+  {
+    "term": "〜一方だ",
+    "reading": "〜いっぽうだ",
+    "meaning": "terus-menerus bergerak menuju satu kecenderungan",
+    "grammar_notes": "V-辞書形 (kata kerja perubahan) + 一方だ · Menyatakan kecenderungan progresif satu arah tanpa tanda berhenti",
+    "example_sentence": "少子化が進み、地方の人口は減少する一方だ。",
+    "example_reading": "しょうしかがすすみ、ちほうのじんこうはげんしょうするいっぽうだ。",
+    "example_translation": "Penurunan angka kelahiran terus berlanjut dan populasi daerah kian menyusut tanpa henti.",
+    "topic": "Hubungan & Perubahan"
+  },
+  {
+    "term": "〜きり",
+    "reading": "〜きり",
+    "meaning": "setelah kejadian terakhir tidak pernah lagi",
+    "grammar_notes": "V-た + きり（っきり） · Menyatakan suatu keadaan terus bertahan sejak terakhir kali terjadi tanpa kelanjutan",
+    "example_sentence": "あの本を友達に貸したきり、まだ返してもらっていない。",
+    "example_reading": "あのほんをともだちにかしたきり、まだかえしてもらっていない。",
+    "example_translation": "Sejak terakhir kali meminjamkan buku itu kepada teman, sampai sekarang belum dikembalikan.",
+    "topic": "Waktu & Urutan"
+  },
+  {
+    "term": "〜っぱなし",
+    "reading": "〜っぱなし",
+    "meaning": "dibiarkan begitu saja tanpa dibereskan",
+    "grammar_notes": "V-ます (tanpa ます) + っぱなし · Menyatakan tindakan yang dibiarkan dalam keadaan semula dengan nuansa ceroboh atau negatif",
+    "example_sentence": "エアコンをつけっぱなしで外出してしまい、電気代が心配だ。",
+    "example_reading": "エアコンをつけっぱなしでがいしゅつしてしまい、でんきだいがしんぱいだ。",
+    "example_translation": "Saya telanjur pergi keluar dengan membiarkan AC menyala terus, jadi khawatir dengan tagihan listrik.",
+    "topic": "Keadaan & Kecenderungan"
+  },
+  {
+    "term": "〜がち",
+    "reading": "〜がち",
+    "meaning": "cenderung sering terjadi hal kurang baik",
+    "grammar_notes": "V-ます (tanpa ます)／N + がちだ／がちな + N · Menyatakan kecenderungan berulang yang biasanya kurang diinginkan",
+    "example_sentence": "季節の変わり目は、体調を崩しがちなので気をつけてください。",
+    "example_reading": "きせつのかわりめは、たいちょうをくずしがちなのできをつけてください。",
+    "example_translation": "Saat pergantian musim kondisi tubuh cenderung mudah menurun, jadi harap berhati-hati.",
+    "topic": "Keadaan & Kecenderungan"
+  },
+  {
+    "term": "〜気味",
+    "reading": "〜ぎみ",
+    "meaning": "agak terasa gejala atau tanda-tanda tertentu",
+    "grammar_notes": "V-ます (tanpa ます)／N + 気味（だ） · Menyatakan sedikit kecenderungan atau gejala awal suatu kondisi (sering kali negatif)",
+    "example_sentence": "最近残業が続いていて、少し疲れ気味です。",
+    "example_reading": "さいきんざんぎょうがつづいていて、すこしつかれぎみです。",
+    "example_translation": "Belakangan ini lembur terus-menerus sehingga saya agak merasa lelah.",
+    "topic": "Keadaan & Kecenderungan"
+  },
+  {
+    "term": "〜だらけ",
+    "reading": "〜だらけ",
+    "meaning": "penuh sesak oleh sesuatu yang mengganggu",
+    "grammar_notes": "N + だらけ（だ） · Menyatakan permukaan atau isi yang dipenuhi banyak hal negatif seperti salah, debu, atau luka",
+    "example_sentence": "急いで書いたレポートなので、誤字脱字だらけになってしまった。",
+    "example_reading": "いそいでかいたレポートなので、ごじだつじだらけになってしまった。",
+    "example_translation": "Karena laporan ditulis terburu-buru, hasilnya menjadi penuh dengan kesalahan ketik.",
+    "topic": "Keadaan & Kecenderungan"
+  },
+  {
+    "term": "〜まみれ",
+    "reading": "〜まみれ",
+    "meaning": "berlumuran kotoran, debu, atau cairan",
+    "grammar_notes": "N (lumpur, keringat, darah, debu) + まみれ（だ） · Menyatakan seluruh permukaan tubuh atau benda tertutup kotoran/cairan",
+    "example_sentence": "子供たちは公園で思い切り遊んで、泥まみれになって帰ってきた。",
+    "example_reading": "こどもたちはこうえんでおもいきりあそんで、どろまみれになってかえってきた。",
+    "example_translation": "Anak-anak bermain sepuasnya di taman lalu pulang dengan tubuh berlumuran lumpur.",
+    "topic": "Keadaan & Kecenderungan"
+  },
+  {
+    "term": "〜切る",
+    "reading": "〜きる",
+    "meaning": "melakukan sampai tuntas sepenuhnya",
+    "grammar_notes": "V-ます (tanpa ます) + 切る · Menyatakan penyelesaian tindakan hingga akhir atau tingkat keadaan yang maksimal",
+    "example_sentence": "苦しい場面もあったが、四十二キロのマラソンを最後まで走り切った。",
+    "example_reading": "くるしいばめんもあったが、よんじゅうにキロのマラソンをさいごまではしりきった。",
+    "example_translation": "Meskipun ada saat-saat berat, saya berhasil berlari menuntaskan maraton empat puluh dua kilometer hingga akhir.",
+    "topic": "Penyelesaian & Tindakan"
+  },
+  {
+    "term": "〜切れない",
+    "reading": "〜きれない",
+    "meaning": "tidak sanggup menyelesaikan semuanya habis",
+    "grammar_notes": "V-ます (tanpa ます) + 切れない · Menyatakan jumlah atau beban terlalu banyak sehingga tidak mampu dituntaskan seluruhnya",
+    "example_sentence": "テーブルに並びきれないほど、たくさんのごちそうが用意されていた。",
+    "example_reading": "テーブルにならびきれないほど、たくさんのごちそうがよういされていた。",
+    "example_translation": "Begitu banyak hidangan lezat yang disiapkan sampai tidak muat seluruhnya ditata di atas meja.",
+    "topic": "Penyelesaian & Tindakan"
+  },
+  {
+    "term": "〜抜く",
+    "reading": "〜ぬく",
+    "meaning": "bertahan melakukan dengan gigih sampai akhir",
+    "grammar_notes": "V-ます (tanpa ます) + 抜く · Menekankan ketekunan dan daya tahan luar biasa hingga tuntas menghadapi kesulitan",
+    "example_sentence": "どんなに厳しい批判を受けても、彼は自分の信念を貫き抜いた。",
+    "example_reading": "どんなにきびしいひはんをうけても、かれはじぶんのしんねんをつらぬきぬいた。",
+    "example_translation": "Seberapa keras pun kritik yang diterimanya, dia tetap teguh mempertahankan keyakinannya sampai akhir.",
+    "topic": "Penyelesaian & Tindakan"
+  },
+  {
+    "term": "〜て済む",
+    "reading": "〜てすむ",
+    "meaning": "cukup selesai hanya dengan cara sederhana",
+    "grammar_notes": "V-て／V-ないで + 済む · Menyatakan masalah tertangani tanpa menimbulkan kerugian besar atau usaha berat",
+    "example_sentence": "幸い小さなけがで済んで、入院せずに帰宅することができた。",
+    "example_reading": "さいわいちいさなけがですんで、にゅういんせずにきたくすることができた。",
+    "example_translation": "Untungnya cukup selesai dengan luka ringan saja sehingga saya bisa pulang tanpa rawat inap.",
+    "topic": "Penyelesaian & Tindakan"
+  },
+  {
+    "term": "〜ようがない",
+    "reading": "〜ようがない",
+    "meaning": "tidak ada cara lagi untuk melakukannya",
+    "grammar_notes": "V-ます (tanpa ます) + ようがない（ようもない） · Menyatakan mustahil dilakukan karena sama sekali tidak tersedia sarana atau metode",
+    "example_sentence": "連絡先を全く知らないので、彼女に知らせようがない。",
+    "example_reading": "れんらくさきをまったくしらないので、かのじょにしらせようがない。",
+    "example_translation": "Karena sama sekali tidak tahu kontak yang bisa dihubungi, tidak ada cara untuk memberi tahu dia.",
+    "topic": "Keharusan & Kemungkinan"
+  },
+  {
+    "term": "〜かのようだ",
+    "reading": "〜かのようだ",
+    "meaning": "seakan-akan persis seperti keadaan tertentu",
+    "grammar_notes": "Bentuk biasa (N/Na-だ→である/な) + かのようだ · Menyatakan perumpamaan kuat padahal kenyataannya tidak demikian",
+    "example_sentence": "彼はまるで昔からそこに住んでいたかのように、街の道に詳しい。",
+    "example_reading": "かれはまるでむかしからそこにすんでいたかのように、まちのみちにくわしい。",
+    "example_translation": "Dia sangat hafal jalanan kota itu seakan-akan sudah tinggal di sana sejak lama.",
+    "topic": "Perbandingan & Pilihan"
+  },
+  {
+    "term": "〜やら〜やら",
+    "reading": "〜やら〜やら",
+    "meaning": "entah ini entah itu secara campur aduk",
+    "grammar_notes": "Bentuk biasa／N + やら + Bentuk biasa／N + やら · Menyebutkan beberapa contoh kejadian atau perasaan yang bercampur dan merepotkan",
+    "example_sentence": "引っ越し前日は、荷造りやら掃除やらで一日中休む暇もなかった。",
+    "example_reading": "ひっこしぜんじつは、にづくりやらそうじやらでいちにちじゅうやすむひまもなかった。",
+    "example_translation": "Sehari sebelum pindah rumah, entah berkemas entah bersih-bersih, seharian tidak ada waktu istirahat.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜なり〜なり",
+    "reading": "〜なり〜なり",
+    "meaning": "entah ini atau itu sebagai contoh saran",
+    "grammar_notes": "N／V-辞書形 + なり + N／V-辞書形 + なり · Menawarkan beberapa contoh pilihan yang cocok untuk dipilih pendengar",
+    "example_sentence": "分からないことがあれば、電話するなりメールするなりして聞いてください。",
+    "example_reading": "わからないことがあれば、でんわするなりメールするなりしてきいてください。",
+    "example_translation": "Jika ada hal yang tidak dipahami, silakan bertanya entah dengan menelepon atau mengirim email.",
+    "topic": "Perbandingan & Pilihan"
+  },
+  {
+    "term": "〜といい〜といい",
+    "reading": "〜といい〜といい",
+    "meaning": "baik aspek pertama maupun kedua sama-sama",
+    "grammar_notes": "N1 + といい + N2 + といい · Menyebutkan dua sisi representatif untuk memberikan penilaian menyeluruh yang sama",
+    "example_sentence": "この旅館は料理といい温泉といい、どれを取っても文句のつけようがない。",
+    "example_reading": "このりょかんはりょうりといいおんせんといい、どれをとってももんくのつけようがない。",
+    "example_translation": "Penginapan ini baik masakannya maupun pemandian air panasnya, semuanya sama sekali tidak ada celanya.",
+    "topic": "Penambahan & Penekanan"
+  },
+  {
+    "term": "〜とのことだ",
+    "reading": "〜とのことだ",
+    "meaning": "menurut informasi atau pesan resmi yang diterima",
+    "grammar_notes": "Bentuk biasa + とのことだ · Menyampaikan kembali berita atau pesan dari pihak lain secara formal dalam bisnis/berita",
+    "example_sentence": "先ほど課長から連絡があり、午後の会議は三時に変更とのことです。",
+    "example_reading": "さきほどかちょうかられんらくがあり、ごごのかいぎはさんじにへんこうとのことです。",
+    "example_translation": "Tadi ada kabar dari kepala bagian bahwa rapat sore diubah menjadi pukul tiga.",
+    "topic": "Evaluasi & Pendapat"
+  }
+]

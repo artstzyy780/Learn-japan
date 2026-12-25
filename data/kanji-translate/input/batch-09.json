@@ -1,0 +1,802 @@
+[
+ {
+  "kanji": "複",
+  "level": "N2",
+  "en": "Duplicate, Double, Compound, Multiple",
+  "on": "ふく",
+  "kun": "",
+  "ex": "複数 = jamak; ganda | 複雑 = rumit; kompleks"
+ },
+ {
+  "kanji": "燃",
+  "level": "N2",
+  "en": "Burn, Blaze, Glow",
+  "on": "ねん",
+  "kun": "も.える・も.やす・も.す",
+  "ex": "燃料 = bahan bakar | 燃える = terbakar; bersemangat"
+ },
+ {
+  "kanji": "預",
+  "level": "N2",
+  "en": "Deposit, Custody, Leave With, Entrust To",
+  "on": "よ",
+  "kun": "あず.ける・あず.かる",
+  "ex": "預ける = menitipkan; mempercayakan | 預かる = menjaga titipan; mengurus"
+ },
+ {
+  "kanji": "群",
+  "level": "N2",
+  "en": "Flock, Group, Crowd, Herd, Swarm",
+  "on": "ぐん",
+  "kun": "む.れる・む.れ・むら",
+  "ex": "群れ = kawanan; gerombolan"
+ },
+ {
+  "kanji": "快",
+  "level": "N2",
+  "en": "Cheerful, Pleasant, Agreeable, Comfortable",
+  "on": "かい",
+  "kun": "こころよ.い",
+  "ex": "不快 = tidak nyaman; tidak senang | 愉快 = menyenangkan; gembira"
+ },
+ {
+  "kanji": "液",
+  "level": "N2",
+  "en": "Fluid, Liquid, Juice, Sap, Secretion",
+  "on": "えき",
+  "kun": "",
+  "ex": "液体 = cairan; zat cair | 血液 = darah"
+ },
+ {
+  "kanji": "鉱",
+  "level": "N2",
+  "en": "Mineral, Ore",
+  "on": "こう",
+  "kun": "あらがね",
+  "ex": ""
+ },
+ {
+  "kanji": "枝",
+  "level": "N2",
+  "en": "Bough, Branch, Twig, Limb, Counter For Branches",
+  "on": "し",
+  "kun": "えだ",
+  "ex": "枝 = ranting; dahan"
+ },
+ {
+  "kanji": "綿",
+  "level": "N2",
+  "en": "Cotton",
+  "on": "めん",
+  "kun": "わた",
+  "ex": "綿毛 = bulu halus; kapas halus"
+ },
+ {
+  "kanji": "銅",
+  "level": "N2",
+  "en": "Copper",
+  "on": "どう",
+  "kun": "あかがね",
+  "ex": ""
+ },
+ {
+  "kanji": "耕",
+  "level": "N2",
+  "en": "Till, Plow, Cultivate",
+  "on": "こう",
+  "kun": "たがや.す",
+  "ex": "耕す = menggarap; membajak"
+ },
+ {
+  "kanji": "党",
+  "level": "N2",
+  "en": "Party, Faction, Clique",
+  "on": "とう",
+  "kun": "なかま・むら",
+  "ex": "党 = partai; kelompok | 政党 = partai politik"
+ },
+ {
+  "kanji": "革",
+  "level": "N2",
+  "en": "Leather, Skin, Reform, Become Serious",
+  "on": "かく",
+  "kun": "かわ",
+  "ex": "革命 = revolusi | 革 = kulit (bahan)"
+ },
+ {
+  "kanji": "補",
+  "level": "N2",
+  "en": "Supplement, Supply, Make Good, Offset, Compensate",
+  "on": "ほ",
+  "kun": "おぎな.う",
+  "ex": "候補 = kandidat; calon | 補う = melengkapi; menutupi kekurangan"
+ },
+ {
+  "kanji": "域",
+  "level": "N2",
+  "en": "Range, Region, Limits, Stage, Level",
+  "on": "いき",
+  "kun": "",
+  "ex": "地域 = wilayah; kawasan | 領域 = wilayah; bidang"
+ },
+ {
+  "kanji": "担",
+  "level": "N2",
+  "en": "Shouldering, Carry, Raise, Bear",
+  "on": "たん",
+  "kun": "かつ.ぐ・にな.う",
+  "ex": "負担 = beban; menanggung | 分担 = pembagian tugas"
+ },
+ {
+  "kanji": "脳",
+  "level": "N2",
+  "en": "Brain, Memory",
+  "on": "のう・どう",
+  "kun": "のうずる",
+  "ex": "脳 = otak"
+ },
+ {
+  "kanji": "蔵",
+  "level": "N2",
+  "en": "Storehouse, Hide, Own, Have, Possess",
+  "on": "ぞう・そう",
+  "kun": "くら・おさ.める・かく.れる",
+  "ex": "内蔵 = tertanam di dalam; built-in | 冷蔵 = pendinginan; penyimpanan dingin"
+ },
+ {
+  "kanji": "針",
+  "level": "N2",
+  "en": "Needle, Pin, Staple, Stinger",
+  "on": "しん",
+  "kun": "はり",
+  "ex": "方針 = kebijakan; arah | 針葉樹 = pohon berdaun jarum; konifer"
+ },
+ {
+  "kanji": "専",
+  "level": "N2",
+  "en": "Specialty, Exclusive, Mainly, Solely",
+  "on": "せん",
+  "kun": "もっぱ.ら",
+  "ex": "専用 = khusus; eksklusif | 専念 = memusatkan perhatian; tekun"
+ },
+ {
+  "kanji": "並",
+  "level": "N2",
+  "en": "Row, And, Besides, As Well As, Line Up",
+  "on": "へい・ほう",
+  "kun": "な.み・なみ・なら.べる",
+  "ex": "並み = setara dengan; biasa | 立ち並ぶ = berjajar; berdiri sejajar"
+ },
+ {
+  "kanji": "将",
+  "level": "N2",
+  "en": "Leader, Commander, General, Admiral, Or",
+  "on": "しょう・そう",
+  "kun": "まさ.に・はた・まさ",
+  "ex": "将棋 = shogi (catur Jepang) | 将来 = masa depan; kelak"
+ },
+ {
+  "kanji": "装",
+  "level": "N2",
+  "en": "Attire, Dress, Pretend, Disguise, Profess",
+  "on": "そう・しょう",
+  "kun": "よそお.う・よそお.い",
+  "ex": "衣装 = kostum; pakaian | 装置 = perangkat; peralatan"
+ },
+ {
+  "kanji": "諸",
+  "level": "N2",
+  "en": "Various, Many, Several, Together",
+  "on": "しょ",
+  "kun": "もろ",
+  "ex": "諸〜 = (prefiks) berbagai ..."
+ },
+ {
+  "kanji": "劇",
+  "level": "N2",
+  "en": "Drama, Play",
+  "on": "げき",
+  "kun": "",
+  "ex": "劇 = drama; sandiwara | 劇的 = dramatis"
+ },
+ {
+  "kanji": "署",
+  "level": "N2",
+  "en": "Signature, Govt Office, Police Station",
+  "on": "しょ",
+  "kun": "",
+  "ex": "部署 = departemen; pos tugas"
+ },
+ {
+  "kanji": "延",
+  "level": "N2",
+  "en": "Prolong, Stretching",
+  "on": "えん",
+  "kun": "の.びる・の.べる・の.べ",
+  "ex": "延長 = perpanjangan; panjang total | 延ばす = memperpanjang; menunda"
+ },
+ {
+  "kanji": "乱",
+  "level": "N2",
+  "en": "Riot, War, Disorder, Disturb",
+  "on": "らん・ろん",
+  "kun": "みだ.れる・みだ.る・みだ.す",
+  "ex": "混乱 = kekacauan; kebingungan | 乱暴 = kasar; brutal; ceroboh"
+ },
+ {
+  "kanji": "庁",
+  "level": "N2",
+  "en": "Government Office",
+  "on": "ちょう・てい",
+  "kun": "やくしょ",
+  "ex": ""
+ },
+ {
+  "kanji": "城",
+  "level": "N2",
+  "en": "Castle",
+  "on": "じょう・せい",
+  "kun": "しろ",
+  "ex": "城 = kastil; benteng"
+ },
+ {
+  "kanji": "層",
+  "level": "N2",
+  "en": "Stratum, Social Class, Layer, Story, Floor",
+  "on": "そう",
+  "kun": "",
+  "ex": "層 = lapisan; golongan; strata | 一層 = lebih lagi; satu lapis; lantai satu"
+ },
+ {
+  "kanji": "裏",
+  "level": "N2",
+  "en": "Back, Amidst, In, Reverse, Inside",
+  "on": "り",
+  "kun": "うら",
+  "ex": "裏切る = mengkhianati; mengecewakan | 裏面 = sisi belakang; di balik layar"
+ },
+ {
+  "kanji": "著",
+  "level": "N2",
+  "en": "Renowned, Publish, Write, Remarkable, Phenomenal",
+  "on": "ちょ・ちゃく",
+  "kun": "あらわ.す・いちじる.しい",
+  "ex": "著しい = mencolok; luar biasa | 著者 = pengarang; penulis"
+ },
+ {
+  "kanji": "誌",
+  "level": "N2",
+  "en": "Document, Records",
+  "on": "し",
+  "kun": "",
+  "ex": "誌 = (sufiks) majalah | 週刊誌 = majalah mingguan"
+ },
+ {
+  "kanji": "宇",
+  "level": "N2",
+  "en": "Eaves, Roof, House, Heaven",
+  "on": "う",
+  "kun": "",
+  "ex": "宇宙 = alam semesta; luar angkasa"
+ },
+ {
+  "kanji": "枚",
+  "level": "N2",
+  "en": "Sheet Of..., Counter For Flat Thin Objects Or Sheets",
+  "on": "まい・ばい",
+  "kun": "",
+  "ex": "枚数 = jumlah lembar | 〜枚 = (sufiks benda tipis) ... lembar; helai"
+ },
+ {
+  "kanji": "郵",
+  "level": "N2",
+  "en": "Mail, Stagecoach Stop",
+  "on": "ゆう",
+  "kun": "",
+  "ex": "郵送 = pengiriman pos | 郵便局 = kantor pos"
+ },
+ {
+  "kanji": "骨",
+  "level": "N2",
+  "en": "Skeleton, Bone, Remains, Frame",
+  "on": "こつ",
+  "kun": "ほね",
+  "ex": "背骨 = tulang punggung; tulang belakang | 骨 = tulang; rangka"
+ },
+ {
+  "kanji": "届",
+  "level": "N2",
+  "en": "Deliver, Reach, Arrive, Report, Notify",
+  "on": "かい",
+  "kun": "とど.ける・-とど.け・とど.く",
+  "ex": "届け出る = melaporkan; mendaftarkan | 届け先 = alamat pengiriman; penerima"
+ },
+ {
+  "kanji": "巻",
+  "level": "N2",
+  "en": "Scroll, Volume, Book, Part, Roll Up",
+  "on": "かん・けん",
+  "kun": "ま.く・まき・ま.き",
+  "ex": "巻き込む = melibatkan; menyeret; menggulung | 巻く = menggulung; melilit; mengelilingi"
+ },
+ {
+  "kanji": "簡",
+  "level": "N2",
+  "en": "Simplicity, Brevity",
+  "on": "かん・けん",
+  "kun": "えら.ぶ・ふだ",
+  "ex": "簡潔 = ringkas; padat | 簡易 = sederhana; praktis"
+ },
+ {
+  "kanji": "臓",
+  "level": "N2",
+  "en": "Entrails, Viscera, Bowels",
+  "on": "ぞう",
+  "kun": "はらわた",
+  "ex": "心臓 = jantung"
+ },
+ {
+  "kanji": "律",
+  "level": "N2",
+  "en": "Rhythm, Law, Regulation, Gauge, Control",
+  "on": "りつ・りち・れつ",
+  "kun": "",
+  "ex": "規律 = disiplin; tata tertib | 自律神経 = saraf otonom"
+ },
+ {
+  "kanji": "純",
+  "level": "N2",
+  "en": "Genuine, Purity, Innocence, Net (profit)",
+  "on": "じゅん",
+  "kun": "",
+  "ex": "単純 = sederhana; polos"
+ },
+ {
+  "kanji": "翌",
+  "level": "N2",
+  "en": "The Following, Next",
+  "on": "よく",
+  "kun": "",
+  "ex": "翌日 = hari berikutnya; keesokan harinya | 翌朝 = keesokan paginya"
+ },
+ {
+  "kanji": "片",
+  "level": "N2",
+  "en": "One-sided, Leaf, Sheet, Right-side Kata Radical (no. 91)",
+  "on": "へん",
+  "kun": "かた-・かた",
+  "ex": "破片 = pecahan; serpihan | 片〜 = (prefiks) sebelah; satu sisi"
+ },
+ {
+  "kanji": "敬",
+  "level": "N2",
+  "en": "Awe, Respect, Honor, Revere",
+  "on": "けい・きょう",
+  "kun": "うやま.う",
+  "ex": "敬意 = rasa hormat | 敬う = menghormati"
+ },
+ {
+  "kanji": "泉",
+  "level": "N2",
+  "en": "Spring, Fountain",
+  "on": "せん",
+  "kun": "いずみ",
+  "ex": "温泉 = pemandian air panas; onsen"
+ },
+ {
+  "kanji": "宝",
+  "level": "N2",
+  "en": "Treasure, Wealth, Valuables",
+  "on": "ほう",
+  "kun": "たから",
+  "ex": "宝 = harta karun; benda berharga"
+ },
+ {
+  "kanji": "胸",
+  "level": "N2",
+  "en": "Bosom, Breast, Chest, Heart, Feelings",
+  "on": "きょう",
+  "kun": "むね・むな-",
+  "ex": "胸 = dada; hati"
+ },
+ {
+  "kanji": "砂",
+  "level": "N2",
+  "en": "Sand",
+  "on": "さ・しゃ",
+  "kun": "すな",
+  "ex": "砂浜 = pantai berpasir | 砂 = pasir"
+ },
+ {
+  "kanji": "尊",
+  "level": "N2",
+  "en": "Revered, Valuable, Precious, Noble, Exalted",
+  "on": "そん",
+  "kun": "たっと.い・とうと.い・たっと.ぶ",
+  "ex": "尊重 = penghormatan; menghormati | 尊い = berharga; mulia; luhur"
+ },
+ {
+  "kanji": "幼",
+  "level": "N2",
+  "en": "Infancy, Childhood",
+  "on": "よう",
+  "kun": "おさな.い",
+  "ex": "幼い = masih kecil; kekanak-kanakan | 幼児 = balita; anak usia dini"
+ },
+ {
+  "kanji": "捨",
+  "level": "N2",
+  "en": "Discard, Throw Away, Abandon, Resign, Reject",
+  "on": "しゃ",
+  "kun": "す.てる",
+  "ex": "切り捨てる = memotong; membuang; mengabaikan | 投げ捨てる = membuang; mencampakkan"
+ },
+ {
+  "kanji": "乳",
+  "level": "N2",
+  "en": "Milk, Breasts",
+  "on": "にゅう",
+  "kun": "ちち・ち",
+  "ex": "乳児 = bayi | 乳製品 = produk olahan susu"
+ },
+ {
+  "kanji": "紅",
+  "level": "N2",
+  "en": "Crimson, Deep Red",
+  "on": "こう・く",
+  "kun": "べに・くれない・あか.い",
+  "ex": "紅葉 = daun musim gugur | 紅茶 = teh hitam"
+ },
+ {
+  "kanji": "冊",
+  "level": "N2",
+  "en": "Tome, Counter For Books, Volume",
+  "on": "さつ・さく",
+  "kun": "ふみ",
+  "ex": "冊子 = buklet; buku kecil | 冊数 = jumlah buku/jilid"
+ },
+ {
+  "kanji": "卵",
+  "level": "N2",
+  "en": "Egg, Ovum, Spawn, Roe",
+  "on": "らん",
+  "kun": "たまご",
+  "ex": "卵 = telur"
+ },
+ {
+  "kanji": "干",
+  "level": "N2",
+  "en": "Dry, Parch, Ebb, Recede, Interfere",
+  "on": "かん",
+  "kun": "ほ.す・ほ.し-・-ぼ.し",
+  "ex": "干渉 = campur tangan; intervensi | 干す = menjemur; mengeringkan"
+ },
+ {
+  "kanji": "拝",
+  "level": "N2",
+  "en": "Worship, Adore, Pray To",
+  "on": "はい",
+  "kun": "おが.む・おろが.む",
+  "ex": "拝む = menyembah; berdoa | 拝啓 = Dengan hormat (pembuka surat)"
+ },
+ {
+  "kanji": "棒",
+  "level": "N2",
+  "en": "Rod, Stick, Cane, Pole, Club",
+  "on": "ぼう",
+  "kun": "",
+  "ex": "泥棒 = pencuri; maling | 棒 = tongkat; garis lurus"
+ },
+ {
+  "kanji": "蒸",
+  "level": "N2",
+  "en": "Steam, Heat, Sultry, Foment, Get Musty",
+  "on": "じょう・せい",
+  "kun": "む.す・む.れる・む.らす",
+  "ex": "蒸発 = menguap; menghilang | 蒸し暑い = panas dan lembap; pengap"
+ },
+ {
+  "kanji": "詞",
+  "level": "N2",
+  "en": "Part Of Speech, Words, Poetry",
+  "on": "し",
+  "kun": "ことば",
+  "ex": "台詞[せりふ] = dialog; ucapan | 歌詞 = lirik lagu"
+ },
+ {
+  "kanji": "机",
+  "level": "N2",
+  "en": "Desk, Table",
+  "on": "き",
+  "kun": "つくえ",
+  "ex": "机 = meja; meja belajar"
+ },
+ {
+  "kanji": "灰",
+  "level": "N2",
+  "en": "Ashes, Puckery Juice, Cremate",
+  "on": "かい",
+  "kun": "はい",
+  "ex": ""
+ },
+ {
+  "kanji": "欧",
+  "level": "N2",
+  "en": "Europe",
+  "on": "おう",
+  "kun": "うた.う・は.く",
+  "ex": "欧米 = Eropa dan Amerika; Barat"
+ },
+ {
+  "kanji": "被",
+  "level": "N2",
+  "en": "Incur, Cover, Veil, Brood Over, Shelter",
+  "on": "ひ",
+  "kun": "こうむ.る・おお.う・かぶ.る",
+  "ex": "被害 = kerugian; dampak buruk | 被写体 = objek foto; subjek pemotretan"
+ },
+ {
+  "kanji": "含",
+  "level": "N2",
+  "en": "Contain, Include, Hold In The Mouth, Bear In Mind, Understand",
+  "on": "がん",
+  "kun": "ふく.む・ふく.める",
+  "ex": "含める = memasukkan; mengikutsertakan | 含む = mengandung; termasuk"
+ },
+ {
+  "kanji": "況",
+  "level": "N2",
+  "en": "Condition, Situation",
+  "on": "きょう",
+  "kun": "まし.て・いわ.んや・おもむき",
+  "ex": "状況 = situasi; keadaan; kondisi"
+ },
+ {
+  "kanji": "湾",
+  "level": "N2",
+  "en": "Gulf, Bay, Inlet",
+  "on": "わん",
+  "kun": "いりえ",
+  "ex": ""
+ },
+ {
+  "kanji": "捜",
+  "level": "N2",
+  "en": "Search, Look For, Locate",
+  "on": "そう・しゅ・しゅう",
+  "kun": "さが.す",
+  "ex": "捜す = mencari; menggeledah"
+ },
+ {
+  "kanji": "超",
+  "level": "N2",
+  "en": "Transcend, Super-, Ultra-",
+  "on": "ちょう",
+  "kun": "こ.える・こ.す",
+  "ex": "超える = melampaui; melebihi"
+ },
+ {
+  "kanji": "療",
+  "level": "N2",
+  "en": "Heal, Cure",
+  "on": "りょう",
+  "kun": "",
+  "ex": "治療 = pengobatan; perawatan medis | 医療 = medis; perawatan kesehatan"
+ },
+ {
+  "kanji": "介",
+  "level": "N2",
+  "en": "Jammed In, Shellfish, Mediate, Concern Oneself With",
+  "on": "かい",
+  "kun": "",
+  "ex": "厄介 = merepotkan; rumit; bergantung | 介護 = perawatan (lansia/sakit)"
+ },
+ {
+  "kanji": "販",
+  "level": "N2",
+  "en": "Marketing, Sell, Trade",
+  "on": "はん",
+  "kun": "",
+  "ex": "市販 = dijual bebas; komersial | 通信販売 = penjualan via pos/daring"
+ },
+ {
+  "kanji": "幅",
+  "level": "N2",
+  "en": "Hanging Scroll, Width",
+  "on": "ふく",
+  "kun": "はば",
+  "ex": "幅 = lebar; cakupan | 大幅 = skala besar; drastis"
+ },
+ {
+  "kanji": "般",
+  "level": "N2",
+  "en": "Carrier, Carry, All, General, Sort",
+  "on": "はん",
+  "kun": "",
+  "ex": "全般 = keseluruhan; secara umum | 一般 = umum; biasa"
+ },
+ {
+  "kanji": "換",
+  "level": "N2",
+  "en": "Interchange, Period, Change, Convert, Replace",
+  "on": "かん",
+  "kun": "か.える・-か.える・か.わる",
+  "ex": "転換 = perubahan; konversi | 変換 = perubahan; konversi"
+ },
+ {
+  "kanji": "占",
+  "level": "N2",
+  "en": "Fortune-telling, Divining, Forecasting, Occupy, Hold",
+  "on": "せん",
+  "kun": "し.める・うらな.う",
+  "ex": "占める = menempati; mencakup | 独占 = monopoli; eksklusif"
+ },
+ {
+  "kanji": "伸",
+  "level": "N2",
+  "en": "Expand, Stretch, Extend, Lengthen, Increase",
+  "on": "しん",
+  "kun": "の.びる・の.ばす・の.べる",
+  "ex": "背伸び = berjinjit; memaksakan diri | 差し伸べる = mengulurkan (tangan); menawarkan"
+ },
+ {
+  "kanji": "爆",
+  "level": "N2",
+  "en": "Bomb, Burst Open, Pop, Split",
+  "on": "ばく",
+  "kun": "は.ぜる",
+  "ex": ""
+ },
+ {
+  "kanji": "普",
+  "level": "N2",
+  "en": "Universal, Wide(ly), Generally, Prussia",
+  "on": "ふ",
+  "kun": "あまね.く・あまねし",
+  "ex": "普及 = penyebaran; populer | 普遍的 = universal; umum"
+ },
+ {
+  "kanji": "齢",
+  "level": "N2",
+  "en": "Age",
+  "on": "れい",
+  "kun": "よわい・とし",
+  "ex": "高齢 = usia lanjut; lansia | 高齢化 = penuaan (penduduk)"
+ },
+ {
+  "kanji": "了",
+  "level": "N2",
+  "en": "Complete, Finish",
+  "on": "りょう",
+  "kun": "",
+  "ex": "了解 = pemahaman; persetujuan; mengerti | 了承 = persetujuan; pengertian"
+ },
+ {
+  "kanji": "患",
+  "level": "N2",
+  "en": "Afflicted, Disease, Suffer From, Be Ill",
+  "on": "かん",
+  "kun": "わずら.う",
+  "ex": "患者 = pasien"
+ },
+ {
+  "kanji": "絡",
+  "level": "N2",
+  "en": "Entwine, Coil Around, Get Caught In",
+  "on": "らく",
+  "kun": "から.む・から.まる",
+  "ex": "絡む = melilit; terlibat; mencari gara-gara | 絡まる = terbelit; kusut; terlibat"
+ },
+ {
+  "kanji": "募",
+  "level": "N2",
+  "en": "Recruit, Campaign, Gather (contributions), Enlist, Grow Violent",
+  "on": "ぼ",
+  "kun": "つの.る",
+  "ex": "募金 = penggalangan dana; donasi | 募集 = merekrut; menggalang"
+ },
+ {
+  "kanji": "昇",
+  "level": "N2",
+  "en": "Rise Up",
+  "on": "しょう",
+  "kun": "のぼ.る",
+  "ex": "上昇 = kenaikan; peningkatan"
+ },
+ {
+  "kanji": "香",
+  "level": "N2",
+  "en": "Incense, Smell, Perfume",
+  "on": "こう・きょう",
+  "kun": "か・かお.り・かお.る",
+  "ex": "香水 = parfum | 香り = aroma; keharuman"
+ },
+ {
+  "kanji": "巨",
+  "level": "N2",
+  "en": "Gigantic, Big, Large, Great",
+  "on": "きょ",
+  "kun": "",
+  "ex": "巨大 = raksasa; sangat besar"
+ },
+ {
+  "kanji": "震",
+  "level": "N2",
+  "en": "Quake, Shake, Tremble, Quiver, Shiver",
+  "on": "しん",
+  "kun": "ふる.う・ふる.える",
+  "ex": "震える = gemetar; bergetar | 地震 = gempa bumi"
+ },
+ {
+  "kanji": "触",
+  "level": "N2",
+  "en": "Contact, Touch, Feel, Hit, Proclaim",
+  "on": "しょく",
+  "kun": "ふ.れる・さわ.る・さわ",
+  "ex": "触れ合う = bersentuhan; berinteraksi | 触れ合い = kontak; interaksi"
+ },
+ {
+  "kanji": "依",
+  "level": "N2",
+  "en": "Reliant, Depend On, Consequently, Therefore, Due To",
+  "on": "い・え",
+  "kun": "よ.る",
+  "ex": "依頼 = permintaan; titipan; bergantung | 依然 = tetap; masih seperti dulu"
+ },
+ {
+  "kanji": "籍",
+  "level": "N2",
+  "en": "Enroll, Domiciliary Register, Membership",
+  "on": "せき",
+  "kun": "",
+  "ex": "書籍 = buku; pustaka"
+ },
+ {
+  "kanji": "汚",
+  "level": "N2",
+  "en": "Dirty, Pollute, Disgrace, Rape, Defile",
+  "on": "お",
+  "kun": "けが.す・けが.れる・けが.らわしい",
+  "ex": "汚染 = pencemaran; polusi | 汚す = mengotori"
+ },
+ {
+  "kanji": "傾",
+  "level": "N2",
+  "en": "Lean, Incline, Tilt, Trend, Wane",
+  "on": "けい",
+  "kun": "かたむ.く・かたむ.ける・かたぶ.く",
+  "ex": "傾向 = kecenderungan; tren | 傾く = miring; cenderung; merosot"
+ },
+ {
+  "kanji": "跡",
+  "level": "N2",
+  "en": "Tracks, Mark, Print, Impression",
+  "on": "せき",
+  "kun": "あと",
+  "ex": "旧跡 = situs bersejarah; peninggalan kuno | 足跡 = jejak kaki; jejak"
+ },
+ {
+  "kanji": "駐",
+  "level": "N2",
+  "en": "Stop-over, Reside In, Resident",
+  "on": "ちゅう",
+  "kun": "",
+  "ex": "駐輪場 = tempat parkir sepeda | 駐車場 = tempat parkir"
+ },
+ {
+  "kanji": "紹",
+  "level": "N2",
+  "en": "Introduce, Inherit, Help",
+  "on": "しょう",
+  "kun": "",
+  "ex": "紹介 = memperkenalkan; perkenalan | 自己紹介 = perkenalan diri"
+ },
+ {
+  "kanji": "雇",
+  "level": "N2",
+  "en": "Employ, Hire",
+  "on": "こ",
+  "kun": "やと.う",
+  "ex": "雇う = mempekerjakan; menyewa"
+ }
+]

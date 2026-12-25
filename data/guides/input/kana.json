@@ -1,0 +1,1709 @@
+[
+ {
+  "lesson_id": "98fefb3d-8550-4311-a873-f3094bb782a5",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 1,
+  "title": "Lesson 1: Vokal (あ い う え お)",
+  "items": [
+   {
+    "term": "あ",
+    "reading": "a",
+    "meaning": "Bunyi \"a\" (seperti \"a\" pada kata \"api\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "い",
+    "reading": "i",
+    "meaning": "Bunyi \"i\" (seperti \"i\" pada kata \"ikan\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "う",
+    "reading": "u",
+    "meaning": "Bunyi \"u\" (seperti \"u\" pada kata \"ular\" tanpa memonyongkan bibir)",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "え",
+    "reading": "e",
+    "meaning": "Bunyi \"e\" (seperti \"e\" pada kata \"ekor\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "お",
+    "reading": "o",
+    "meaning": "Bunyi \"o\" (seperti \"o\" pada kata \"obat\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "5d892bfa-85b2-47ad-accc-873b6f0727e8",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 2,
+  "title": "Lesson 2: Baris K (か き く け こ)",
+  "items": [
+   {
+    "term": "か",
+    "reading": "ka",
+    "meaning": "Bunyi \"ka\" (seperti \"ka\" pada kata \"kaki\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "き",
+    "reading": "ki",
+    "meaning": "Bunyi \"ki\" (seperti \"ki\" pada kata \"kiri\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "く",
+    "reading": "ku",
+    "meaning": "Bunyi \"ku\" (seperti \"ku\" pada kata \"kuku\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "け",
+    "reading": "ke",
+    "meaning": "Bunyi \"ke\" (seperti \"ke\" pada kata \"keju\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "こ",
+    "reading": "ko",
+    "meaning": "Bunyi \"ko\" (seperti \"ko\" pada kata \"kopi\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "4b41017c-0716-4c42-a956-4e597afae45f",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 3,
+  "title": "Lesson 3: Baris S (さ し す せ そ)",
+  "items": [
+   {
+    "term": "さ",
+    "reading": "sa",
+    "meaning": "Bunyi \"sa\" (seperti \"sa\" pada kata \"satu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "し",
+    "reading": "shi",
+    "meaning": "Bunyi \"shi\" (seperti \"syi\" lembut pada kata \"syiar\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "す",
+    "reading": "su",
+    "meaning": "Bunyi \"su\" (seperti \"su\" pada kata \"susu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "せ",
+    "reading": "se",
+    "meaning": "Bunyi \"se\" (seperti \"se\" pada kata \"seni\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "そ",
+    "reading": "so",
+    "meaning": "Bunyi \"so\" (seperti \"so\" pada kata \"soto\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "eb2e3364-2913-4880-afda-fdd7e83de699",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 4,
+  "title": "Lesson 4: Baris T (た ち つ て と)",
+  "items": [
+   {
+    "term": "た",
+    "reading": "ta",
+    "meaning": "Bunyi \"ta\" (seperti \"ta\" pada kata \"tali\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ち",
+    "reading": "chi",
+    "meaning": "Bunyi \"chi\" (seperti \"ci\" pada kata \"cinta\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "つ",
+    "reading": "tsu",
+    "meaning": "Bunyi \"tsu\" (gabungan cepat \"ts\" + \"u\" seperti pada kata \"tsunami\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "て",
+    "reading": "te",
+    "meaning": "Bunyi \"te\" (seperti \"te\" pada kata \"tempe\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "と",
+    "reading": "to",
+    "meaning": "Bunyi \"to\" (seperti \"to\" pada kata \"topi\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "1003f2a1-7d4c-4b02-a023-14b96396dc0a",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 5,
+  "title": "Lesson 5: Baris N (な に ぬ ね の)",
+  "items": [
+   {
+    "term": "な",
+    "reading": "na",
+    "meaning": "Bunyi \"na\" (seperti \"na\" pada kata \"nasi\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "に",
+    "reading": "ni",
+    "meaning": "Bunyi \"ni\" (seperti \"ni\" pada kata \"nila\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぬ",
+    "reading": "nu",
+    "meaning": "Bunyi \"nu\" (seperti \"nu\" pada kata \"nuri\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ね",
+    "reading": "ne",
+    "meaning": "Bunyi \"ne\" (seperti \"ne\" pada kata \"nenek\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "の",
+    "reading": "no",
+    "meaning": "Bunyi \"no\" (seperti \"no\" pada kata \"nomor\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "523f91e3-81db-41d0-a90a-a044ed2db52f",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 6,
+  "title": "Lesson 6: Baris H (は ひ ふ へ ほ)",
+  "items": [
+   {
+    "term": "は",
+    "reading": "ha",
+    "meaning": "Bunyi \"ha\" (seperti \"ha\" pada kata \"hari\" (dibaca \"wa\" jika sebagai partikel))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ひ",
+    "reading": "hi",
+    "meaning": "Bunyi \"hi\" (seperti \"hi\" pada kata \"hijau\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ふ",
+    "reading": "fu",
+    "meaning": "Bunyi \"fu\" (hembusan lembut di antara \"fu\" dan \"hu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "へ",
+    "reading": "he",
+    "meaning": "Bunyi \"he\" (seperti \"he\" pada kata \"helai\" (dibaca \"e\" jika sebagai partikel))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ほ",
+    "reading": "ho",
+    "meaning": "Bunyi \"ho\" (seperti \"ho\" pada kata \"hotel\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "9323acd5-47dd-4d7e-a937-580d6f7b21d2",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 7,
+  "title": "Lesson 7: Baris M (ま み む め も)",
+  "items": [
+   {
+    "term": "ま",
+    "reading": "ma",
+    "meaning": "Bunyi \"ma\" (seperti \"ma\" pada kata \"mata\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "み",
+    "reading": "mi",
+    "meaning": "Bunyi \"mi\" (seperti \"mi\" pada kata \"minum\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "む",
+    "reading": "mu",
+    "meaning": "Bunyi \"mu\" (seperti \"mu\" pada kata \"muka\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "め",
+    "reading": "me",
+    "meaning": "Bunyi \"me\" (seperti \"me\" pada kata \"meja\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "も",
+    "reading": "mo",
+    "meaning": "Bunyi \"mo\" (seperti \"mo\" pada kata \"mobil\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "ee5d1da2-5c88-4399-a114-f653e217a127",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 8,
+  "title": "Lesson 8: Baris Y, W & N (や ゆ よ わ を ん)",
+  "items": [
+   {
+    "term": "や",
+    "reading": "ya",
+    "meaning": "Bunyi \"ya\" (seperti \"ya\" pada kata \"yakin\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ゆ",
+    "reading": "yu",
+    "meaning": "Bunyi \"yu\" (seperti \"yu\" pada kata \"yuran\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "よ",
+    "reading": "yo",
+    "meaning": "Bunyi \"yo\" (seperti \"yo\" pada kata \"yoyo\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "わ",
+    "reading": "wa",
+    "meaning": "Bunyi \"wa\" (seperti \"wa\" pada kata \"warna\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "を",
+    "reading": "wo",
+    "meaning": "Bunyi \"wo\" (dibaca \"o\", khusus digunakan sebagai partikel objek)",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ん",
+    "reading": "n",
+    "meaning": "Bunyi \"n\" (konsonan sengau \"n/m/ng\" di akhir suku kata)",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "f47fffb0-0692-4a1a-a387-95abdce37924",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 1,
+  "unit_title": "Unit 1: Hiragana Dasar (46 Huruf)",
+  "lesson_order": 9,
+  "title": "Lesson 9: Baris R (ら り る れ ろ)",
+  "items": [
+   {
+    "term": "ら",
+    "reading": "ra",
+    "meaning": "Bunyi \"ra\" (ketukan lidah tunggal ringan antara \"r\" dan \"l\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "り",
+    "reading": "ri",
+    "meaning": "Bunyi \"ri\" (seperti \"ri\" ringan pada kata \"rindu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "る",
+    "reading": "ru",
+    "meaning": "Bunyi \"ru\" (seperti \"ru\" ringan pada kata \"rumah\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "れ",
+    "reading": "re",
+    "meaning": "Bunyi \"re\" (seperti \"re\" ringan pada kata \"rehat\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ろ",
+    "reading": "ro",
+    "meaning": "Bunyi \"ro\" (seperti \"ro\" ringan pada kata \"roti\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "62bcf6c3-9fd2-42d8-a513-8318da4cfd6f",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 2,
+  "unit_title": "Unit 2: Hiragana Lanjutan — Dakuten, Handakuten & Yōon",
+  "lesson_order": 1,
+  "title": "Lesson 1: Dakuten G & Z (が〜ご, ざ〜ぞ)",
+  "items": [
+   {
+    "term": "が",
+    "reading": "ga",
+    "meaning": "Bunyi \"ga\" (seperti \"ga\" pada kata \"gajah\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぎ",
+    "reading": "gi",
+    "meaning": "Bunyi \"gi\" (seperti \"gi\" pada kata \"gigi\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぐ",
+    "reading": "gu",
+    "meaning": "Bunyi \"gu\" (seperti \"gu\" pada kata \"gula\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "げ",
+    "reading": "ge",
+    "meaning": "Bunyi \"ge\" (seperti \"ge\" pada kata \"gelas\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ご",
+    "reading": "go",
+    "meaning": "Bunyi \"go\" (seperti \"go\" pada kata \"gosok\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ざ",
+    "reading": "za",
+    "meaning": "Bunyi \"za\" (seperti \"za\" pada kata \"zaman\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "じ",
+    "reading": "ji",
+    "meaning": "Bunyi \"ji\" (seperti \"ji\" pada kata \"jika\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ず",
+    "reading": "zu",
+    "meaning": "Bunyi \"zu\" (seperti \"zu\" pada kata \"zumba\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぜ",
+    "reading": "ze",
+    "meaning": "Bunyi \"ze\" (seperti \"ze\" pada kata \"zebra\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぞ",
+    "reading": "zo",
+    "meaning": "Bunyi \"zo\" (seperti \"zo\" pada kata \"zona\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "97506b1d-cd47-495b-a12c-7e114626d891",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 2,
+  "unit_title": "Unit 2: Hiragana Lanjutan — Dakuten, Handakuten & Yōon",
+  "lesson_order": 2,
+  "title": "Lesson 2: Dakuten D & B (だ〜ど, ば〜ぼ)",
+  "items": [
+   {
+    "term": "だ",
+    "reading": "da",
+    "meaning": "Bunyi \"da\" (seperti \"da\" pada kata \"dada\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぢ",
+    "reading": "ji (di)",
+    "meaning": "Bunyi \"ji (di)\" (pelafalan sama dengan \"ji\" (じ), jarang dipakai)",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "づ",
+    "reading": "zu (du)",
+    "meaning": "Bunyi \"zu (du)\" (pelafalan sama dengan \"zu\" (ず), untuk kata gabungan)",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "で",
+    "reading": "de",
+    "meaning": "Bunyi \"de\" (seperti \"de\" pada kata \"desa\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ど",
+    "reading": "do",
+    "meaning": "Bunyi \"do\" (seperti \"do\" pada kata \"doa\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ば",
+    "reading": "ba",
+    "meaning": "Bunyi \"ba\" (seperti \"ba\" pada kata \"batu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "び",
+    "reading": "bi",
+    "meaning": "Bunyi \"bi\" (seperti \"bi\" pada kata \"biru\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぶ",
+    "reading": "bu",
+    "meaning": "Bunyi \"bu\" (seperti \"bu\" pada kata \"buku\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "べ",
+    "reading": "be",
+    "meaning": "Bunyi \"be\" (seperti \"be\" pada kata \"becak\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぼ",
+    "reading": "bo",
+    "meaning": "Bunyi \"bo\" (seperti \"bo\" pada kata \"bola\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "44d584ef-ef86-4a96-a22a-708cf81b614a",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 2,
+  "unit_title": "Unit 2: Hiragana Lanjutan — Dakuten, Handakuten & Yōon",
+  "lesson_order": 3,
+  "title": "Lesson 3: Handakuten P (ぱ ぴ ぷ ぺ ぽ)",
+  "items": [
+   {
+    "term": "ぱ",
+    "reading": "pa",
+    "meaning": "Bunyi \"pa\" (seperti \"pa\" pada kata \"pagi\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぴ",
+    "reading": "pi",
+    "meaning": "Bunyi \"pi\" (seperti \"pi\" pada kata \"pipi\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぷ",
+    "reading": "pu",
+    "meaning": "Bunyi \"pu\" (seperti \"pu\" pada kata \"pulau\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぺ",
+    "reading": "pe",
+    "meaning": "Bunyi \"pe\" (seperti \"pe\" pada kata \"peta\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ぽ",
+    "reading": "po",
+    "meaning": "Bunyi \"po\" (seperti \"po\" pada kata \"pohon\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "b9bf2a1f-520b-413f-a47f-4fdb4c8a9662",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 2,
+  "unit_title": "Unit 2: Hiragana Lanjutan — Dakuten, Handakuten & Yōon",
+  "lesson_order": 4,
+  "title": "Lesson 4: Bunyi Gabung Yōon 1 (きゃ, しゃ, ちゃ)",
+  "items": [
+   {
+    "term": "きゃ",
+    "reading": "kya",
+    "meaning": "Bunyi \"kya\" (gabungan1 ketuk \"kya\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "きゅ",
+    "reading": "kyu",
+    "meaning": "Bunyi \"kyu\" (gabungan 1 ketuk \"kyu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "きょ",
+    "reading": "kyo",
+    "meaning": "Bunyi \"kyo\" (gabungan 1 ketuk \"kyo\" (seperti \"Kyoto\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "しゃ",
+    "reading": "sha",
+    "meaning": "Bunyi \"sha\" (seperti \"sya\" pada kata \"syarat\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "しゅ",
+    "reading": "shu",
+    "meaning": "Bunyi \"shu\" (seperti \"syu\" pada kata \"syukur\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "しょ",
+    "reading": "sho",
+    "meaning": "Bunyi \"sho\" (seperti \"syo\" dalam 1 ketuk)",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ちゃ",
+    "reading": "cha",
+    "meaning": "Bunyi \"cha\" (seperti \"ca\" pada kata \"cari\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ちゅ",
+    "reading": "chu",
+    "meaning": "Bunyi \"chu\" (seperti \"cu\" pada kata \"cucu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ちょ",
+    "reading": "cho",
+    "meaning": "Bunyi \"cho\" (seperti \"co\" pada kata \"coba\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "41477aa9-fddd-4558-abc3-081d7d4e8339",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 2,
+  "unit_title": "Unit 2: Hiragana Lanjutan — Dakuten, Handakuten & Yōon",
+  "lesson_order": 5,
+  "title": "Lesson 5: Bunyi Gabung Yōon 2 (にゃ, ひゃ, みゃ, りゃ)",
+  "items": [
+   {
+    "term": "にゃ",
+    "reading": "nya",
+    "meaning": "Bunyi \"nya\" (seperti \"nya\" pada kata \"nyanyi\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "にゅ",
+    "reading": "nyu",
+    "meaning": "Bunyi \"nyu\" (seperti \"nyu\" pada kata \"penyu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "にょ",
+    "reading": "nyo",
+    "meaning": "Bunyi \"nyo\" (seperti \"nyo\" pada kata \"nyonya\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ひゃ",
+    "reading": "hya",
+    "meaning": "Bunyi \"hya\" (gabungan 1 ketuk \"hya\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ひゅ",
+    "reading": "hyu",
+    "meaning": "Bunyi \"hyu\" (gabungan 1 ketuk \"hyu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ひょ",
+    "reading": "hyo",
+    "meaning": "Bunyi \"hyo\" (gabungan 1 ketuk \"hyo\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "みゃ",
+    "reading": "mya",
+    "meaning": "Bunyi \"mya\" (gabungan 1 ketuk \"mya\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "みゅ",
+    "reading": "myu",
+    "meaning": "Bunyi \"myu\" (gabungan 1 ketuk \"myu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "みょ",
+    "reading": "myo",
+    "meaning": "Bunyi \"myo\" (gabungan 1 ketuk \"myo\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "りゃ",
+    "reading": "rya",
+    "meaning": "Bunyi \"rya\" (gabungan 1 ketuk \"rya\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "りゅ",
+    "reading": "ryu",
+    "meaning": "Bunyi \"ryu\" (gabungan 1 ketuk \"ryu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "りょ",
+    "reading": "ryo",
+    "meaning": "Bunyi \"ryo\" (gabungan 1 ketuk \"ryo\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "729199b4-293e-425a-a66e-7c45145ad113",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 3,
+  "unit_title": "Unit 3: Katakana Dasar (46 Huruf)",
+  "lesson_order": 1,
+  "title": "Lesson 1: Vokal Katakana (ア イ ウ エ オ)",
+  "items": [
+   {
+    "term": "ア",
+    "reading": "a",
+    "meaning": "Bunyi \"a\" (Katakana \"a\" (seperti \"アイス / aisu\" = es))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "イ",
+    "reading": "i",
+    "meaning": "Bunyi \"i\" (Katakana \"i\" (seperti \"インドネシア / Indonesia\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ウ",
+    "reading": "u",
+    "meaning": "Bunyi \"u\" (Katakana \"u\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "エ",
+    "reading": "e",
+    "meaning": "Bunyi \"e\" (Katakana \"e\" (seperti \"エアコン / eakon\" = AC))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "オ",
+    "reading": "o",
+    "meaning": "Bunyi \"o\" (Katakana \"o\" (seperti \"オレンジ / orenji\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "51e2197f-24b2-439f-a694-ed0463366845",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 3,
+  "unit_title": "Unit 3: Katakana Dasar (46 Huruf)",
+  "lesson_order": 2,
+  "title": "Lesson 2: Baris K (カ キ ク ケ コ)",
+  "items": [
+   {
+    "term": "カ",
+    "reading": "ka",
+    "meaning": "Bunyi \"ka\" (Katakana \"ka\" (seperti \"カメラ / kamera\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "キ",
+    "reading": "ki",
+    "meaning": "Bunyi \"ki\" (Katakana \"ki\" (seperti \"キロ / kiro\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ク",
+    "reading": "ku",
+    "meaning": "Bunyi \"ku\" (Katakana \"ku\" (seperti \"クラス / kurasu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ケ",
+    "reading": "ke",
+    "meaning": "Bunyi \"ke\" (Katakana \"ke\" (seperti \"ケーキ / keeki\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "コ",
+    "reading": "ko",
+    "meaning": "Bunyi \"ko\" (Katakana \"ko\" (seperti \"コーヒー / koohii\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "ea54d1e8-9b86-4361-a58c-ae34f1add7c2",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 3,
+  "unit_title": "Unit 3: Katakana Dasar (46 Huruf)",
+  "lesson_order": 3,
+  "title": "Lesson 3: Baris S (サ シ ス セ ソ)",
+  "items": [
+   {
+    "term": "サ",
+    "reading": "sa",
+    "meaning": "Bunyi \"sa\" (Katakana \"sa\" (seperti \"サラダ / sarada\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "シ",
+    "reading": "shi",
+    "meaning": "Bunyi \"shi\" (Katakana \"shi\" (garis condong naik dari kiri bawah))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ス",
+    "reading": "su",
+    "meaning": "Bunyi \"su\" (Katakana \"su\" (seperti \"スポーツ / supootsu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "セ",
+    "reading": "se",
+    "meaning": "Bunyi \"se\" (Katakana \"se\" (seperti \"セーター / seetaa\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ソ",
+    "reading": "so",
+    "meaning": "Bunyi \"so\" (Katakana \"so\" (garis condong turun dari atas))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "70dde6ac-9439-4147-a82f-dcc341eeb3df",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 3,
+  "unit_title": "Unit 3: Katakana Dasar (46 Huruf)",
+  "lesson_order": 4,
+  "title": "Lesson 4: Baris T (タ チ ツ テ ト)",
+  "items": [
+   {
+    "term": "タ",
+    "reading": "ta",
+    "meaning": "Bunyi \"ta\" (Katakana \"ta\" (seperti \"タクシー / takushii\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "チ",
+    "reading": "chi",
+    "meaning": "Bunyi \"chi\" (Katakana \"chi\" (seperti \"チーズ / chiizu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ツ",
+    "reading": "tsu",
+    "meaning": "Bunyi \"tsu\" (Katakana \"tsu\" (mirip シ tapi goresan dari atas))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "テ",
+    "reading": "te",
+    "meaning": "Bunyi \"te\" (Katakana \"te\" (seperti \"テスト / tesuto\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ト",
+    "reading": "to",
+    "meaning": "Bunyi \"to\" (Katakana \"to\" (seperti \"トイレ / toire\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "b27f6a01-8973-4670-aa45-0870c365d446",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 3,
+  "unit_title": "Unit 3: Katakana Dasar (46 Huruf)",
+  "lesson_order": 5,
+  "title": "Lesson 5: Baris N (ナ ニ ヌ ネ ノ)",
+  "items": [
+   {
+    "term": "ナ",
+    "reading": "na",
+    "meaning": "Bunyi \"na\" (Katakana \"na\" (seperti \"ナイフ / naifu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ニ",
+    "reading": "ni",
+    "meaning": "Bunyi \"ni\" (Katakana \"ni\" (seperti \"ニュース / nyuusu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ヌ",
+    "reading": "nu",
+    "meaning": "Bunyi \"nu\" (Katakana \"nu\" (seperti \"ヌードル / nuudoru\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ネ",
+    "reading": "ne",
+    "meaning": "Bunyi \"ne\" (Katakana \"ne\" (seperti \"ネクタイ / nekutai\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ノ",
+    "reading": "no",
+    "meaning": "Bunyi \"no\" (Katakana \"no\" (seperti \"ノート / nooto\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "d136e586-49b3-4a6c-aa9a-cb89a315a57b",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 3,
+  "unit_title": "Unit 3: Katakana Dasar (46 Huruf)",
+  "lesson_order": 6,
+  "title": "Lesson 6: Baris H (ハ ヒ フ ヘ ホ)",
+  "items": [
+   {
+    "term": "ハ",
+    "reading": "ha",
+    "meaning": "Bunyi \"ha\" (Katakana \"ha\" (seperti \"ハンバーガー / hanbaagaa\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ヒ",
+    "reading": "hi",
+    "meaning": "Bunyi \"hi\" (Katakana \"hi\" (seperti \"ヒント / hinto\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "フ",
+    "reading": "fu",
+    "meaning": "Bunyi \"fu\" (Katakana \"fu\" (seperti \"フォーク / fooku\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ヘ",
+    "reading": "he",
+    "meaning": "Bunyi \"he\" (Katakana \"he\" (bentuknya identik dengan Hiragana へ))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ホ",
+    "reading": "ho",
+    "meaning": "Bunyi \"ho\" (Katakana \"ho\" (seperti \"ホテル / hoteru\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "65889ae4-09f7-44b6-a016-8176d006006c",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 3,
+  "unit_title": "Unit 3: Katakana Dasar (46 Huruf)",
+  "lesson_order": 7,
+  "title": "Lesson 7: Baris M (マ ミ ム メ モ)",
+  "items": [
+   {
+    "term": "マ",
+    "reading": "ma",
+    "meaning": "Bunyi \"ma\" (Katakana \"ma\" (seperti \"マイク / maiku\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ミ",
+    "reading": "mi",
+    "meaning": "Bunyi \"mi\" (Katakana \"mi\" (seperti \"ミルク / miruku\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ム",
+    "reading": "mu",
+    "meaning": "Bunyi \"mu\" (Katakana \"mu\" (seperti \"ゲーム / geemu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "メ",
+    "reading": "me",
+    "meaning": "Bunyi \"me\" (Katakana \"me\" (seperti \"メニュー / menyuu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "モ",
+    "reading": "mo",
+    "meaning": "Bunyi \"mo\" (Katakana \"mo\" (seperti \"モデル / moderu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "3219cb6f-c491-497b-a0a9-4dfbb78c630b",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 3,
+  "unit_title": "Unit 3: Katakana Dasar (46 Huruf)",
+  "lesson_order": 8,
+  "title": "Lesson 8: Baris Y, R, W, N (ヤ〜ヨ, ラ〜ロ, ワ ヲ ン)",
+  "items": [
+   {
+    "term": "ヤ",
+    "reading": "ya",
+    "meaning": "Bunyi \"ya\" (Katakana \"ya\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ユ",
+    "reading": "yu",
+    "meaning": "Bunyi \"yu\" (Katakana \"yu\" (seperti \"ユニーク / yuniiku\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ヨ",
+    "reading": "yo",
+    "meaning": "Bunyi \"yo\" (Katakana \"yo\" (seperti \"ヨーロッパ / Yooroppa\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ラ",
+    "reading": "ra",
+    "meaning": "Bunyi \"ra\" (Katakana \"ra\" (seperti \"ラジオ / rajio\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "リ",
+    "reading": "ri",
+    "meaning": "Bunyi \"ri\" (Katakana \"ri\" (seperti \"リモコン / rimokon\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ル",
+    "reading": "ru",
+    "meaning": "Bunyi \"ru\" (Katakana \"ru\" (seperti \"ルール / ruuru\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "レ",
+    "reading": "re",
+    "meaning": "Bunyi \"re\" (Katakana \"re\" (seperti \"レストラン / resutoran\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ロ",
+    "reading": "ro",
+    "meaning": "Bunyi \"ro\" (Katakana \"ro\" (seperti \"ロボット / robotto\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ワ",
+    "reading": "wa",
+    "meaning": "Bunyi \"wa\" (Katakana \"wa\" (seperti \"ワイン / wain\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ヲ",
+    "reading": "wo",
+    "meaning": "Bunyi \"wo\" (Katakana \"wo\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ン",
+    "reading": "n",
+    "meaning": "Bunyi \"n\" (Katakana \"n\" (mirip ソ tapi goresan naik dari bawah))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "2d6a11de-4e17-4caa-a3d1-fd05f8425aa7",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 4,
+  "unit_title": "Unit 4: Katakana Lanjutan — Dakuten, Handakuten & Bunyi Khusus",
+  "lesson_order": 1,
+  "title": "Lesson 1: Dakuten G, Z, D, B (20 Huruf)",
+  "items": [
+   {
+    "term": "ガ",
+    "reading": "ga",
+    "meaning": "Bunyi \"ga\" (Katakana \"ga\" (seperti \"ガラス / garasu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ギ",
+    "reading": "gi",
+    "meaning": "Bunyi \"gi\" (Katakana \"gi\" (seperti \"ギター / gitaa\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "グ",
+    "reading": "gu",
+    "meaning": "Bunyi \"gu\" (Katakana \"gu\" (seperti \"グループ / guruupu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ゲ",
+    "reading": "ge",
+    "meaning": "Bunyi \"ge\" (Katakana \"ge\" (seperti \"ゲーム / geemu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ゴ",
+    "reading": "go",
+    "meaning": "Bunyi \"go\" (Katakana \"go\" (seperti \"ゴルフ / gorufu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ザ",
+    "reading": "za",
+    "meaning": "Bunyi \"za\" (Katakana \"za\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ジ",
+    "reading": "ji",
+    "meaning": "Bunyi \"ji\" (Katakana \"ji\" (seperti \"ジュース / juusu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ズ",
+    "reading": "zu",
+    "meaning": "Bunyi \"zu\" (Katakana \"zu\" (seperti \"ズボン / zubon\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ゼ",
+    "reading": "ze",
+    "meaning": "Bunyi \"ze\" (Katakana \"ze\" (seperti \"ゼロ / zero\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ゾ",
+    "reading": "zo",
+    "meaning": "Bunyi \"zo\" (Katakana \"zo\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ダ",
+    "reading": "da",
+    "meaning": "Bunyi \"da\" (Katakana \"da\" (seperti \"ダンス / dansu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ヂ",
+    "reading": "ji (di)",
+    "meaning": "Bunyi \"ji (di)\" (Katakana \"di/ji\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ヅ",
+    "reading": "zu (du)",
+    "meaning": "Bunyi \"zu (du)\" (Katakana \"du/zu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "デ",
+    "reading": "de",
+    "meaning": "Bunyi \"de\" (Katakana \"de\" (seperti \"データ / deeta\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ド",
+    "reading": "do",
+    "meaning": "Bunyi \"do\" (Katakana \"do\" (seperti \"ドア / doa\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "バ",
+    "reading": "ba",
+    "meaning": "Bunyi \"ba\" (Katakana \"ba\" (seperti \"バス / basu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ビ",
+    "reading": "bi",
+    "meaning": "Bunyi \"bi\" (Katakana \"bi\" (seperti \"ビル / biru\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ブ",
+    "reading": "bu",
+    "meaning": "Bunyi \"bu\" (Katakana \"bu\" (seperti \"テーブル / teeburu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ベ",
+    "reading": "be",
+    "meaning": "Bunyi \"be\" (Katakana \"be\" (seperti \"ベッド / beddo\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ボ",
+    "reading": "bo",
+    "meaning": "Bunyi \"bo\" (Katakana \"bo\" (seperti \"ボタン / botan\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "f86df5b1-9efc-43ae-a132-2c597060e254",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 4,
+  "unit_title": "Unit 4: Katakana Lanjutan — Dakuten, Handakuten & Bunyi Khusus",
+  "lesson_order": 2,
+  "title": "Lesson 2: Handakuten P (パ ピ プ ペ ポ)",
+  "items": [
+   {
+    "term": "パ",
+    "reading": "pa",
+    "meaning": "Bunyi \"pa\" (Katakana \"pa\" (seperti \"パソコン / pasokon\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ピ",
+    "reading": "pi",
+    "meaning": "Bunyi \"pi\" (Katakana \"pi\" (seperti \"ピアノ / piano\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "プ",
+    "reading": "pu",
+    "meaning": "Bunyi \"pu\" (Katakana \"pu\" (seperti \"プレゼント / purezento\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ペ",
+    "reading": "pe",
+    "meaning": "Bunyi \"pe\" (Katakana \"pe\" (seperti \"ペン / pen\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ポ",
+    "reading": "po",
+    "meaning": "Bunyi \"po\" (Katakana \"po\" (seperti \"ポケット / poketto\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ },
+ {
+  "lesson_id": "54508386-9baf-4ca3-a58b-595942999bd9",
+  "stage_code": "0",
+  "lesson_type": "kana",
+  "unit_order": 4,
+  "unit_title": "Unit 4: Katakana Lanjutan — Dakuten, Handakuten & Bunyi Khusus",
+  "lesson_order": 3,
+  "title": "Lesson 3: Katakana Yōon & Bunyi Serapan (キャ, ティ, ファ, ヴァ)",
+  "items": [
+   {
+    "term": "キャ",
+    "reading": "kya",
+    "meaning": "Bunyi \"kya\" (Katakana \"kya\" (seperti \"キャンプ / kyanpu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "キュ",
+    "reading": "kyu",
+    "meaning": "Bunyi \"kyu\" (Katakana \"kyu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "キョ",
+    "reading": "kyo",
+    "meaning": "Bunyi \"kyo\" (Katakana \"kyo\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "シャ",
+    "reading": "sha",
+    "meaning": "Bunyi \"sha\" (Katakana \"sha\" (seperti \"シャツ / shatsu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "シュ",
+    "reading": "shu",
+    "meaning": "Bunyi \"shu\" (Katakana \"shu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ショ",
+    "reading": "sho",
+    "meaning": "Bunyi \"sho\" (Katakana \"sho\" (seperti \"ショップ / shoppu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "チャ",
+    "reading": "cha",
+    "meaning": "Bunyi \"cha\" (Katakana \"cha\" (seperti \"チャンス / chansu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "チュ",
+    "reading": "chu",
+    "meaning": "Bunyi \"chu\" (Katakana \"chu\")",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "チョ",
+    "reading": "cho",
+    "meaning": "Bunyi \"cho\" (Katakana \"cho\" (seperti \"チョコ / choko\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ティ",
+    "reading": "ti",
+    "meaning": "Bunyi \"ti\" (Bunyi serapan \"ti\" (seperti \"パーティー / paatii\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ディ",
+    "reading": "di",
+    "meaning": "Bunyi \"di\" (Bunyi serapan \"di\" (seperti \"ディナー / dinaa\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ファ",
+    "reading": "fa",
+    "meaning": "Bunyi \"fa\" (Bunyi serapan \"fa\" (seperti \"ファイル / fairu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "フィ",
+    "reading": "fi",
+    "meaning": "Bunyi \"fi\" (Bunyi serapan \"fi\" (seperti \"オフィス / ofisu\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "フェ",
+    "reading": "fe",
+    "meaning": "Bunyi \"fe\" (Bunyi serapan \"fe\" (seperti \"カフェ / kafe\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "フォ",
+    "reading": "fo",
+    "meaning": "Bunyi \"fo\" (Bunyi serapan \"fo\" (seperti \"フォーク / fooku\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   },
+   {
+    "term": "ヴァ",
+    "reading": "va",
+    "meaning": "Bunyi \"va\" (Bunyi serapan \"va\" (seperti \"ヴァイオリン / vaiorin\"))",
+    "notes": "",
+    "ex": "",
+    "ex_id": ""
+   }
+  ]
+ }
+]

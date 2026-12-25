@@ -1,0 +1,802 @@
+[
+ {
+  "kanji": "争",
+  "level": "N3",
+  "en": "Contend, Dispute, Argue",
+  "on": "そう",
+  "kun": "あらそ.う・いか.でか",
+  "ex": "競争 = persaingan; kompetisi | 争う = memperebutkan; berselisih"
+ },
+ {
+  "kanji": "位",
+  "level": "N3",
+  "en": "Rank, Grade, Throne, Crown, About",
+  "on": "い",
+  "kun": "くらい・ぐらい",
+  "ex": "単位 = satuan; SKS | 一位 = peringkat pertama; posisi teratas"
+ },
+ {
+  "kanji": "置",
+  "level": "N3",
+  "en": "Placement, Put, Set, Deposit, Leave Behind",
+  "on": "ち",
+  "kun": "お.く・-お.き",
+  "ex": "位置 = posisi; letak; kedudukan | 設置 = pemasangan; pendirian"
+ },
+ {
+  "kanji": "費",
+  "level": "N3",
+  "en": "Expense, Cost, Spend, Consume, Waste",
+  "on": "ひ",
+  "kun": "つい.やす・つい.える",
+  "ex": "消費 = konsumsi; pengeluaran | 費 = biaya ..."
+ },
+ {
+  "kanji": "付",
+  "level": "N3",
+  "en": "Adhere, Attach, Refer To, Append",
+  "on": "ふ",
+  "kun": "つ.ける・-つ.ける・-づ.ける",
+  "ex": "付き合う = bergaul; berpacaran; menemani | 付き = daya rekat; nyala; keberuntungan"
+ },
+ {
+  "kanji": "説",
+  "level": "N3",
+  "en": "Opinion, Theory, Explanation, Rumor",
+  "on": "せつ・ぜい",
+  "kun": "と.く",
+  "ex": "小説 = novel | 説明 = penjelasan; menerangkan"
+ },
+ {
+  "kanji": "夫",
+  "level": "N3",
+  "en": "Husband, Man",
+  "on": "ふ・ふう・ぶ",
+  "kun": "おっと・それ",
+  "ex": "夫婦 = pasangan suami istri | 工夫 = berupaya; memutar otak"
+ },
+ {
+  "kanji": "害",
+  "level": "N3",
+  "en": "Harm, Injury",
+  "on": "がい",
+  "kun": "",
+  "ex": "被害 = kerugian; dampak buruk | 障害 = hambatan; gangguan; disabilitas"
+ },
+ {
+  "kanji": "席",
+  "level": "N3",
+  "en": "Seat, Mat, Occasion, Place",
+  "on": "せき",
+  "kun": "むしろ",
+  "ex": "出席 = hadir; kehadiran | 同席 = duduk bersama; hadir bersama"
+ },
+ {
+  "kanji": "残",
+  "level": "N3",
+  "en": "Remainder, Leftover, Balance",
+  "on": "ざん・さん",
+  "kun": "のこ.る・のこ.す・そこな.う",
+  "ex": "残業 = lembur | 売れ残る = tersisa (tidak laku)"
+ },
+ {
+  "kanji": "念",
+  "level": "N3",
+  "en": "Wish, Sense, Idea, Thought, Feeling",
+  "on": "ねん",
+  "kun": "",
+  "ex": "記念 = peringatan; kenang-kenangan | 記念品 = suvenir; cenderamata"
+ },
+ {
+  "kanji": "労",
+  "level": "N3",
+  "en": "Labor, Thank For, Reward For, Toil, Trouble",
+  "on": "ろう",
+  "kun": "ろう.する・いたわ.る・いた.ずき",
+  "ex": "苦労 = kesulitan; kerja keras; penderitaan | 疲労 = kelelahan"
+ },
+ {
+  "kanji": "例",
+  "level": "N3",
+  "en": "Example, Custom, Usage, Precedent",
+  "on": "れい",
+  "kun": "たと.える",
+  "ex": "例文 = kalimat contoh | 例 = contoh"
+ },
+ {
+  "kanji": "然",
+  "level": "N3",
+  "en": "Sort Of Thing, So, If So, In That Case, Well",
+  "on": "ぜん・ねん",
+  "kun": "しか・しか.り・しか.し",
+  "ex": "突然 = tiba-tiba | 偶然 = kebetulan; tidak terduga"
+ },
+ {
+  "kanji": "伝",
+  "level": "N3",
+  "en": "Transmit, Go Along, Walk Along, Follow, Report",
+  "on": "でん・てん",
+  "kun": "つた.わる・つた.える・つた.う",
+  "ex": "伝わる = menyebar; tersampaikan | 伝う = mengalir di sepanjang; menyusuri"
+ },
+ {
+  "kanji": "働",
+  "level": "N3",
+  "en": "Work, (kokuji)",
+  "on": "どう",
+  "kun": "はたら.く",
+  "ex": "働き = pekerjaan; fungsi; jasa | 労働 = tenaga kerja; bekerja"
+ },
+ {
+  "kanji": "景",
+  "level": "N3",
+  "en": "Scenery, View",
+  "on": "けい",
+  "kun": "",
+  "ex": "景色 = pemandangan | 光景 = pemandangan; suasana"
+ },
+ {
+  "kanji": "好",
+  "level": "N3",
+  "en": "Fond, Pleasing, Like Something",
+  "on": "こう",
+  "kun": "この.む・す.く・よ.い",
+  "ex": "好物 = makanan kesukaan; hal yang disukai | 格好 = penampilan; bentuk; gaya"
+ },
+ {
+  "kanji": "失",
+  "level": "N3",
+  "en": "Lose, Error, Fault, Disadvantage, Loss",
+  "on": "しつ",
+  "kun": "うしな.う・う.せる",
+  "ex": "失礼 = tidak sopan; permisi | 失敗 = gagal; kegagalan"
+ },
+ {
+  "kanji": "差",
+  "level": "N3",
+  "en": "Distinction, Difference, Variation, Discrepancy, Margin",
+  "on": "さ",
+  "kun": "さ.す・さ.し",
+  "ex": "人差し指 = jari telunjuk | 差し上げる = mempersembahkan; memberikan (hormat)"
+ },
+ {
+  "kanji": "末",
+  "level": "N3",
+  "en": "End, Close, Tip, Powder, Posterity",
+  "on": "まつ・ばつ",
+  "kun": "すえ",
+  "ex": "〜末 = (sufiks) akhir ... | 月末 = akhir bulan"
+ },
+ {
+  "kanji": "種",
+  "level": "N3",
+  "en": "Species, Kind, Class, Variety, Seed",
+  "on": "しゅ",
+  "kun": "たね・-ぐさ",
+  "ex": "種類 = jenis; macam | 種 = benih; bibit; bahan"
+ },
+ {
+  "kanji": "望",
+  "level": "N3",
+  "en": "Ambition, Full Moon, Hope, Desire, Aspire To",
+  "on": "ぼう・もう",
+  "kun": "のぞ.む・もち",
+  "ex": "希望 = harapan; keinginan | 望む = memandang; mengharapkan"
+ },
+ {
+  "kanji": "観",
+  "level": "N3",
+  "en": "Outlook, Look, Appearance, Condition, View",
+  "on": "かん",
+  "kun": "み.る・しめ.す",
+  "ex": "観察 = pengamatan; mengamati | 観客 = penonton"
+ },
+ {
+  "kanji": "察",
+  "level": "N3",
+  "en": "Guess, Presume, Surmise, Judge, Understand",
+  "on": "さつ",
+  "kun": "",
+  "ex": "察する = menyadari; memaklumi | 観察 = pengamatan; mengamati"
+ },
+ {
+  "kanji": "達",
+  "level": "N3",
+  "en": "Accomplished, Reach, Arrive, Attain",
+  "on": "たつ・だ",
+  "kun": "-たち",
+  "ex": "達する = mencapai; tiba | 配達 = pengantaran; pengiriman"
+ },
+ {
+  "kanji": "良",
+  "level": "N3",
+  "en": "Good, Pleasing, Skilled",
+  "on": "りょう",
+  "kun": "よ.い・-よ.い・い.い",
+  "ex": "仲良く = dengan akur; rukun | 不良 = buruk; nakal"
+ },
+ {
+  "kanji": "候",
+  "level": "N3",
+  "en": "Climate, Season, Weather, Wait For, Expect",
+  "on": "こう",
+  "kun": "そうろう",
+  "ex": "候補 = kandidat; calon | 天候 = cuaca"
+ },
+ {
+  "kanji": "満",
+  "level": "N3",
+  "en": "Full, Fullness, Enough, Satisfy",
+  "on": "まん・ばん",
+  "kun": "み.ちる・み.つ・み.たす",
+  "ex": "満足 = puas; memuaskan | 満点 = nilai sempurna; nilai penuh"
+ },
+ {
+  "kanji": "敗",
+  "level": "N3",
+  "en": "Failure, Defeat, Reversal",
+  "on": "はい",
+  "kun": "やぶ.れる",
+  "ex": "失敗 = gagal; kegagalan | 敗れる = kalah; gagal"
+ },
+ {
+  "kanji": "積",
+  "level": "N3",
+  "en": "Volume, Product (x*y), Acreage, Contents, Pile Up",
+  "on": "せき",
+  "kun": "つ.む・-づ.み・つ.もる",
+  "ex": "積極的 = aktif; positif | 積む = memuat; menumpuk; mengumpulkan"
+ },
+ {
+  "kanji": "飛",
+  "level": "N3",
+  "en": "Fly, Skip (pages), Scatter",
+  "on": "ひ",
+  "kun": "と.ぶ・と.ばす・-と.ばす",
+  "ex": "飛び出す = melompat keluar; muncul tiba-tiba | 飛ばす = menerbangkan; memercikkan; melompati"
+ },
+ {
+  "kanji": "殺",
+  "level": "N3",
+  "en": "Kill, Murder, Butcher, Slice Off, Split",
+  "on": "さつ・さい・せつ",
+  "kun": "ころ.す・-ごろ.し・そ.ぐ",
+  "ex": ""
+ },
+ {
+  "kanji": "単",
+  "level": "N3",
+  "en": "Simple, One, Single, Merely",
+  "on": "たん",
+  "kun": "ひとえ",
+  "ex": "単純 = sederhana; polos | 単に = hanya; sekadar"
+ },
+ {
+  "kanji": "完",
+  "level": "N3",
+  "en": "Perfect, Completion, End",
+  "on": "かん",
+  "kun": "",
+  "ex": "完全 = sempurna; sepenuhnya | 完成 = selesai; rampung"
+ },
+ {
+  "kanji": "給",
+  "level": "N3",
+  "en": "Salary, Wage, Gift, Allow, Grant",
+  "on": "きゅう",
+  "kun": "たま.う・たも.う・-たま.え",
+  "ex": "給料 = gaji; upah | 支給 = membayarkan; memberikan (tunjangan)"
+ },
+ {
+  "kanji": "辞",
+  "level": "N3",
+  "en": "Resign, Word, Term, Expression",
+  "on": "じ",
+  "kun": "や.める・いな.む",
+  "ex": "お辞儀 = membungkuk hormat | 辞める = berhenti (bekerja); mengundurkan diri"
+ },
+ {
+  "kanji": "愛",
+  "level": "N3",
+  "en": "Love, Affection, Favourite",
+  "on": "あい",
+  "kun": "いと.しい・かな.しい・め.でる",
+  "ex": "愛用 = sering memakai; favorit | 愛着 = keterikatan emosional; rasa sayang"
+ },
+ {
+  "kanji": "未",
+  "level": "N3",
+  "en": "Un-, Not Yet, Hitherto, Still, Even Now",
+  "on": "み・び",
+  "kun": "いま.だ・ま.だ・ひつじ",
+  "ex": "未来 = masa depan | 未〜 = (prefiks) belum..."
+ },
+ {
+  "kanji": "冷",
+  "level": "N3",
+  "en": "Cool, Cold (beer, Person), Chill",
+  "on": "れい",
+  "kun": "つめ.たい・ひ.える・ひ.や",
+  "ex": "冷める = menjadi dingin; mereda | 冷える = menjadi dingin; mendingin"
+ },
+ {
+  "kanji": "類",
+  "level": "N3",
+  "en": "Sort, Kind, Variety, Class, Genus",
+  "on": "るい",
+  "kun": "たぐ.い",
+  "ex": "書類 = dokumen; berkas | 分類 = klasifikasi; pengelompokan"
+ },
+ {
+  "kanji": "熱",
+  "level": "N3",
+  "en": "Heat, Temperature, Fever, Mania, Passion",
+  "on": "ねつ",
+  "kun": "あつ.い",
+  "ex": "熱 = panas; demam | 熱心 = antusias; tekun; bersemangat"
+ },
+ {
+  "kanji": "覚",
+  "level": "N3",
+  "en": "Memorize, Learn, Remember, Awake, Sober Up",
+  "on": "かく",
+  "kun": "おぼ.える・さ.ます・さ.める",
+  "ex": "感覚 = indera; perasaan; sensasi | 目覚める = terbangun; tersadar"
+ },
+ {
+  "kanji": "便",
+  "level": "N3",
+  "en": "Convenience, Facility, Excrement, Feces, Letter",
+  "on": "べん・びん",
+  "kun": "たよ.り",
+  "ex": "不便 = tidak praktis; tidak nyaman | 便箋 = kertas surat"
+ },
+ {
+  "kanji": "努",
+  "level": "N3",
+  "en": "Toil, Diligent, As Much As Possible",
+  "on": "ど",
+  "kun": "つと.める",
+  "ex": "努力 = usaha; berupaya keras | 努める = berusaha keras; berupaya"
+ },
+ {
+  "kanji": "散",
+  "level": "N3",
+  "en": "Scatter, Disperse, Spend, Squander",
+  "on": "さん",
+  "kun": "ち.る・ち.らす・-ち.らす",
+  "ex": "散らし = selebaran; brosur | 散る = gugur; berserakan; bubar"
+ },
+ {
+  "kanji": "静",
+  "level": "N3",
+  "en": "Quiet",
+  "on": "せい・じょう",
+  "kun": "しず-・しず.か・しず.まる",
+  "ex": "冷静 = tenang; berkepala dingin | 静的 = statis"
+ },
+ {
+  "kanji": "喜",
+  "level": "N3",
+  "en": "Rejoice, Take Pleasure In",
+  "on": "き",
+  "kun": "よろこ.ぶ・よろこ.ばす",
+  "ex": "喜ぶ = senang; gembira | 喜び = kegembiraan; kebahagiaan"
+ },
+ {
+  "kanji": "老",
+  "level": "N3",
+  "en": "Old Man, Old Age, Grow Old",
+  "on": "ろう",
+  "kun": "お.いる・ふ.ける",
+  "ex": "老人 = lansia; orang tua | 老化 = penuaan; pelapukan"
+ },
+ {
+  "kanji": "徒",
+  "level": "N3",
+  "en": "On Foot, Junior, Emptiness, Vanity, Futility",
+  "on": "と",
+  "kun": "いたずら・あだ",
+  "ex": "徒歩 = berjalan kaki | 徒競走 = lomba lari"
+ },
+ {
+  "kanji": "欠",
+  "level": "N3",
+  "en": "Lack, Gap, Fail, Yawning Radical (no. 76)",
+  "on": "けつ・けん",
+  "kun": "か.ける・か.く",
+  "ex": "欠点 = kekurangan; kelemahan | 欠席 = tidak hadir; absen"
+ },
+ {
+  "kanji": "願",
+  "level": "N3",
+  "en": "Petition, Request, Vow, Wish, Hope",
+  "on": "がん",
+  "kun": "ねが.う・-ねがい",
+  "ex": "願う = berharap; mendoakan; memohon | 願望 = harapan; keinginan"
+ },
+ {
+  "kanji": "笑",
+  "level": "N3",
+  "en": "Laugh",
+  "on": "しょう",
+  "kun": "わら.う・え.む",
+  "ex": "笑い = tawa; tertawa | 笑わせる = membuat tertawa"
+ },
+ {
+  "kanji": "束",
+  "level": "N3",
+  "en": "Bundle, Sheaf, Ream, Tie In Bundles, Govern",
+  "on": "そく",
+  "kun": "たば・たば.ねる・つか",
+  "ex": "束 = ikat; buket | 花束 = buket bunga"
+ },
+ {
+  "kanji": "折",
+  "level": "N3",
+  "en": "Fold, Break, Fracture, Bend, Yield",
+  "on": "せつ・しゃく",
+  "kun": "お.る・おり・お.り",
+  "ex": "折れる = patah; berbelok; mengalah | 折る = melipat; mematahkan"
+ },
+ {
+  "kanji": "政",
+  "level": "N3",
+  "en": "Politics, Government",
+  "on": "せい・しょう",
+  "kun": "まつりごと・まん",
+  "ex": "政治 = politik | 政治家 = politikus"
+ },
+ {
+  "kanji": "経",
+  "level": "N3",
+  "en": "Sutra, Longitude, Pass Thru, Expire, Warp",
+  "on": "けい・きょう・きん",
+  "kun": "へ.る・た.つ・たていと",
+  "ex": "経つ = berlalu (waktu) | 経る = melewati; mengalami"
+ },
+ {
+  "kanji": "現",
+  "level": "N3",
+  "en": "Present, Existing, Actual",
+  "on": "げん",
+  "kun": "あらわ.れる・あらわ.す・うつつ",
+  "ex": "現れる = muncul; tampak | 表現 = ekspresi; ungkapan"
+ },
+ {
+  "kanji": "性",
+  "level": "N3",
+  "en": "Sex, Gender, Nature",
+  "on": "せい・しょう",
+  "kun": "さが",
+  "ex": "可能性 = kemungkinan | 性 = (sufiks) sifat; jenis kelamin"
+ },
+ {
+  "kanji": "制",
+  "level": "N3",
+  "en": "System, Law, Rule",
+  "on": "せい",
+  "kun": "",
+  "ex": "制服 = seragam | 制限 = batasan; membatasi"
+ },
+ {
+  "kanji": "務",
+  "level": "N3",
+  "en": "Task, Duties",
+  "on": "む",
+  "kun": "つと.める",
+  "ex": "事務 = urusan kantor; administrasi | 公務員 = pegawai negeri sipil"
+ },
+ {
+  "kanji": "支",
+  "level": "N3",
+  "en": "Branch, Support, Sustain, Branch Radical (no. 65)",
+  "on": "し",
+  "kun": "ささ.える・つか.える・か.う",
+  "ex": "支払う = membayar | 支払い = pembayaran"
+ },
+ {
+  "kanji": "報",
+  "level": "N3",
+  "en": "Report, News, Reward, Retribution",
+  "on": "ほう",
+  "kun": "むく.いる",
+  "ex": "報告 = melaporkan; laporan | 天気予報 = prakiraan cuaca"
+ },
+ {
+  "kanji": "解",
+  "level": "N3",
+  "en": "Unravel, Notes, Key, Explanation, Understanding",
+  "on": "かい・げ",
+  "kun": "と.く・と.かす・と.ける",
+  "ex": "解決 = menyelesaikan; solusi | 解く = melepas; memecahkan (soal)"
+ },
+ {
+  "kanji": "資",
+  "level": "N3",
+  "en": "Assets, Resources, Capital, Funds, Data",
+  "on": "し",
+  "kun": "",
+  "ex": "資源 = sumber daya | 資料 = bahan; data; materi"
+ },
+ {
+  "kanji": "際",
+  "level": "N3",
+  "en": "Occasion, Side, Edge, Verge, Dangerous",
+  "on": "さい",
+  "kun": "きわ・-ぎわ",
+  "ex": "実際 = kenyataan; sebenarnya; memang | 国際 = internasional"
+ },
+ {
+  "kanji": "判",
+  "level": "N3",
+  "en": "Judgement, Signature, Stamp, Seal",
+  "on": "はん・ばん",
+  "kun": "わか.る",
+  "ex": "判子 = stempel; cap nama | 判断 = penilaian; keputusan"
+ },
+ {
+  "kanji": "在",
+  "level": "N3",
+  "en": "Exist, Outskirts, Suburbs, Located In",
+  "on": "ざい",
+  "kun": "あ.る",
+  "ex": "滞在 = tinggal sementara; menetap | 現在 = sekarang; saat ini"
+ },
+ {
+  "kanji": "件",
+  "level": "N3",
+  "en": "Affair, Case, Matter, Item",
+  "on": "けん",
+  "kun": "くだん",
+  "ex": "件 = perkara; hal; (sufiks) ... buah | 件名 = subjek email; judul perkara"
+ },
+ {
+  "kanji": "任",
+  "level": "N3",
+  "en": "Responsibility, Duty, Term, Entrust To, Appoint",
+  "on": "にん",
+  "kun": "まか.せる・まか.す",
+  "ex": "担任 = penanggung jawab; wali kelas | 任せる = menyerahkan; mempercayakan"
+ },
+ {
+  "kanji": "増",
+  "level": "N3",
+  "en": "Increase, Add, Augment, Gain, Promote",
+  "on": "ぞう",
+  "kun": "ま.す・ま.し・ふ.える",
+  "ex": "増やす = menambah; memperbanyak | 増加 = meningkat; bertambah"
+ },
+ {
+  "kanji": "情",
+  "level": "N3",
+  "en": "Feelings, Emotion, Passion, Sympathy, Circumstances",
+  "on": "じょう・せい",
+  "kun": "なさ.け",
+  "ex": "感情 = perasaan; emosi | 事情 = keadaan; alasan"
+ },
+ {
+  "kanji": "示",
+  "level": "N3",
+  "en": "Show, Indicate, Point Out, Express, Display",
+  "on": "じ・し",
+  "kun": "しめ.す",
+  "ex": "示す = menunjukkan; memperlihatkan | 指示 = instruksi; arahan"
+ },
+ {
+  "kanji": "確",
+  "level": "N3",
+  "en": "Assurance, Firm, Tight, Hard, Solid",
+  "on": "かく・こう",
+  "kun": "たし.か・たし.かめる",
+  "ex": "確かめる = memastikan; mengecek | 確実 = pasti; meyakinkan"
+ },
+ {
+  "kanji": "容",
+  "level": "N3",
+  "en": "Contain, Form, Looks",
+  "on": "よう",
+  "kun": "い.れる",
+  "ex": "容器 = wadah | 美容 = kecantikan"
+ },
+ {
+  "kanji": "演",
+  "level": "N3",
+  "en": "Performance, Act, Play, Render, Stage",
+  "on": "えん",
+  "kun": "",
+  "ex": "演奏 = memainkan musik; pertunjukan musik | 講演 = ceramah; kuliah umum"
+ },
+ {
+  "kanji": "能",
+  "level": "N3",
+  "en": "Ability, Talent, Skill, Capacity",
+  "on": "のう",
+  "kun": "よ.く",
+  "ex": "可能性 = kemungkinan | 可能 = mungkin; dapat dilakukan"
+ },
+ {
+  "kanji": "格",
+  "level": "N3",
+  "en": "Status, Rank, Capacity, Character, Case (law, Grammar)",
+  "on": "かく・こう・きゃく",
+  "kun": "",
+  "ex": "合格 = lulus; memenuhi syarat | 価格 = harga"
+ },
+ {
+  "kanji": "過",
+  "level": "N3",
+  "en": "Overdo, Exceed, Go Beyond, Error",
+  "on": "か",
+  "kun": "す.ぎる・-す.ぎる・-す.ぎ",
+  "ex": "通り過ぎる = melewati | 〜過ぎ = (sufiks) lewat; terlalu ..."
+ },
+ {
+  "kanji": "常",
+  "level": "N3",
+  "en": "Usual, Ordinary, Normal, Common, Regular",
+  "on": "じょう",
+  "kun": "つね・とこ-",
+  "ex": "常に = selalu; senantiasa | 非常 = darurat; luar biasa; sangat"
+ },
+ {
+  "kanji": "状",
+  "level": "N3",
+  "en": "Status Quo, Conditions, Circumstances, Form, Appearance",
+  "on": "じょう",
+  "kun": "",
+  "ex": "状態 = keadaan; kondisi; situasi | 状況 = situasi; keadaan; kondisi"
+ },
+ {
+  "kanji": "職",
+  "level": "N3",
+  "en": "Post, Employment, Work",
+  "on": "しょく・そく",
+  "kun": "",
+  "ex": "職人 = perajin; tukang | 就職 = mendapat pekerjaan"
+ },
+ {
+  "kanji": "構",
+  "level": "N3",
+  "en": "Posture, Build, Pretend",
+  "on": "こう",
+  "kun": "かま.える・かま.う",
+  "ex": "構わない = tidak masalah; tidak peduli | 結構 = bagus; cukup; tidak perlu (menolak)"
+ },
+ {
+  "kanji": "断",
+  "level": "N3",
+  "en": "Severance, Decline, Refuse, Apologize, Warn",
+  "on": "だん",
+  "kun": "た.つ・ことわ.る・さだ.める",
+  "ex": "診断 = diagnosis; pemeriksaan | 横断 = menyeberang; melintang"
+ },
+ {
+  "kanji": "規",
+  "level": "N3",
+  "en": "Standard, Measure",
+  "on": "き",
+  "kun": "",
+  "ex": "規則 = peraturan; aturan | 不規則 = tidak teratur"
+ },
+ {
+  "kanji": "術",
+  "level": "N3",
+  "en": "Art, Technique, Skill, Means, Trick",
+  "on": "じゅつ",
+  "kun": "すべ",
+  "ex": "手術 = operasi (medis) | 芸術 = seni; kesenian"
+ },
+ {
+  "kanji": "備",
+  "level": "N3",
+  "en": "Equip, Provision, Preparation",
+  "on": "び",
+  "kun": "そな.える・そな.わる・つぶさ.に",
+  "ex": "準備 = persiapan; menyiapkan | 備える = mempersiapkan; melengkapi; memiliki"
+ },
+ {
+  "kanji": "限",
+  "level": "N3",
+  "en": "Limit, Restrict, To Best Of Ability",
+  "on": "げん",
+  "kun": "かぎ.る・かぎ.り・-かぎ.り",
+  "ex": "制限 = batasan; membatasi | 期限 = batas waktu; masa berlaku"
+ },
+ {
+  "kanji": "退",
+  "level": "N3",
+  "en": "Retreat, Withdraw, Retire, Resign, Repel",
+  "on": "たい",
+  "kun": "しりぞ.く・しりぞ.ける・ひ.く",
+  "ex": "退屈 = membosankan; bosan | 退院 = keluar dari rumah sakit"
+ },
+ {
+  "kanji": "非",
+  "level": "N3",
+  "en": "Un-, Mistake, Negative, Injustice, Non-",
+  "on": "ひ",
+  "kun": "あら.ず",
+  "ex": "非常 = darurat; luar biasa; sangat | 非難 = kecaman; celaan"
+ },
+ {
+  "kanji": "財",
+  "level": "N3",
+  "en": "Property, Money, Wealth, Assets",
+  "on": "ざい・さい・ぞく",
+  "kun": "たから",
+  "ex": "財産 = harta; kekayaan; aset | 財布 = dompet"
+ },
+ {
+  "kanji": "識",
+  "level": "N3",
+  "en": "Discriminating, Know, Write",
+  "on": "しき",
+  "kun": "し.る・しる.す",
+  "ex": "意識 = kesadaran | 知識 = pengetahuan"
+ },
+ {
+  "kanji": "程",
+  "level": "N3",
+  "en": "Extent, Degree, Law, Formula, Distance",
+  "on": "てい",
+  "kun": "ほど・-ほど",
+  "ex": "程度 = tingkat; kadar; sekitar | 程 = tingkat; batas; sekitar"
+ },
+ {
+  "kanji": "師",
+  "level": "N3",
+  "en": "Expert, Teacher, Master, Model, Exemplar",
+  "on": "し",
+  "kun": "いくさ",
+  "ex": "教師 = guru; pengajar | 医師 = dokter"
+ },
+ {
+  "kanji": "易",
+  "level": "N3",
+  "en": "Easy, Ready To, Simple, Fortune-telling, Divination",
+  "on": "えき・い",
+  "kun": "やさ.しい・やす.い",
+  "ex": "易しい = mudah; sederhana | 貿易 = perdagangan"
+ },
+ {
+  "kanji": "破",
+  "level": "N3",
+  "en": "Rend, Rip, Tear, Break, Destroy",
+  "on": "は",
+  "kun": "やぶ.る・やぶ.れる・わ.れる",
+  "ex": "破る = merobek; melanggar; memecahkan (rekor) | 破れる = sobek; pecah; retak"
+ },
+ {
+  "kanji": "責",
+  "level": "N3",
+  "en": "Blame, Condemn, Censure",
+  "on": "せき",
+  "kun": "せ.める",
+  "ex": "責任 = tanggung jawab | 責める = menyalahkan; menegur; menyiksa"
+ },
+ {
+  "kanji": "因",
+  "level": "N3",
+  "en": "Cause, Factor, Be Associated With, Depend On, Be Limited To",
+  "on": "いん",
+  "kun": "よ.る・ちな.む",
+  "ex": "原因 = penyebab; sebab | 要因 = faktor utama; penyebab utama"
+ },
+ {
+  "kanji": "富",
+  "level": "N3",
+  "en": "Wealth, Enrich, Abundant",
+  "on": "ふ・ふう",
+  "kun": "と.む・とみ",
+  "ex": "豊富 = melimpah; kaya"
+ },
+ {
+  "kanji": "適",
+  "level": "N3",
+  "en": "Suitable, Occasional, Rare, Qualified, Capable",
+  "on": "てき",
+  "kun": "かな.う",
+  "ex": "適当 = sesuai; cocok; asal-asalan | 適切 = tepat; sesuai"
+ }
+]

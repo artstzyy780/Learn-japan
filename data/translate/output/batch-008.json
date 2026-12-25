@@ -1,0 +1,602 @@
+{
+  "0b76ae10-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membangunkan; menimbulkan",
+    "ex": "Tolong bangunkan saya besok jam 6."
+  },
+  "0b7c6062-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tersisa; tertinggal",
+    "ex": "Masih banyak masakan yang tersisa."
+  },
+  "0b7e9486-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sekeliling; sekitar",
+    "ex": "Silakan berkumpul di sekitar guru."
+  },
+  "0b898652-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "teks; kalimat; tulisan",
+    "ex": "Bacalah teks berikut dan jawablah pertanyaannya."
+  },
+  "0bb7bf22-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "barang; martabat",
+    "ex": "barang dagangan"
+  },
+  "0b89d134-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terdengar",
+    "ex": "Tidak terdengar apa pun."
+  },
+  "0b89e1ba-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dinding; tembok; rintangan",
+    "ex": "Di dinding tergantung lukisan."
+  },
+  "0b89ea02-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berbeda; lain; perpisahan",
+    "ex": "berdasarkan jenis kelamin"
+  },
+  "0b89f510-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berpisah; putus; bercerai",
+    "ex": "Saya berpisah dengan teman di stasiun."
+  },
+  "0b89fdb2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "aneh; ganjil",
+    "ex": "Terdengar suara yang aneh."
+  },
+  "0bb4f6ca-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sampai; diterima; terjangkau",
+    "ex": "Surat darinya sudah sampai."
+  },
+  "0b8a05dc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengubah; mengganti",
+    "ex": "Saya mengubah jadwal perjalanan."
+  },
+  "0b8a0e10-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berubah; berganti; berpindah",
+    "ex": "Lampu lalu lintas berubah menjadi hijau."
+  },
+  "0b8a4042-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sekitar; dekat sini",
+    "ex": "Tidak ada siapa pun di sekitar situ."
+  },
+  "0bb41318-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanah",
+    "ex": "menginjakkan kaki di tanah air"
+  },
+  "0b8a6996-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hidup; menjalani hidup",
+    "ex": "hidup dengan uang pensiun"
+  },
+  "0b897dce-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membagi; memisahkan",
+    "ex": "membagi kelas menjadi tiga tim"
+  },
+  "0b8a72c4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membungkus; menyelimuti",
+    "ex": "Saya membungkus hadiah dengan kertas yang cantik."
+  },
+  "0bbbcb1c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengajak; mengundang; memicu",
+    "ex": "mengajak jalan-jalan"
+  },
+  "0b86ff90-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bergerak; beroperasi",
+    "ex": "Mesinnya berhenti bekerja."
+  },
+  "0bb46e3a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menggerakkan; menjalankan",
+    "ex": "menyalakan motor"
+  },
+  "0b87211e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terutama; khususnya",
+    "ex": "Musim dingin tahun ini sangat dingin."
+  },
+  "0b874234-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengantarkan; melaporkan",
+    "ex": "Tolong antarkan ini kepadanya."
+  },
+  "0b8773c6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bau; aroma",
+    "ex": "tercium bau yang harum"
+  },
+  "0b8823a2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "laris; terkenal",
+    "ex": "Musim panas tahun ini AC terjual sangat laris."
+  },
+  "0b882be0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menginap; berlabuh",
+    "ex": "menginap di hotel"
+  },
+  "0b888e96-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membandingkan",
+    "ex": "membandingkan dulu dan sekarang"
+  },
+  "0b88c276-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pasti; selalu",
+    "ex": "Pastikan datang sebelum jam 7."
+  },
+  "0b88d2ca-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bagian depan; permukaan",
+    "ex": "bagian depan dan belakang koin"
+  },
+  "0b88ec10-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "botol",
+    "ex": "vas bunga"
+  },
+  "0bbd60b2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "harmoni; damai; Jepang",
+    "ex": "keharmonisan suami istri"
+  },
+  "0bbc983a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengalirkan; menghanyutkan",
+    "ex": "meneteskan air mata"
+  },
+  "0b896d3e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membayar; menepis",
+    "ex": "membayar tagihan listrik"
+  },
+  "0b8ab5a4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengunjungi; bertamu",
+    "ex": "mengunjungi rumah teman"
+  },
+  "0b8ace18-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "meninggal dunia",
+    "ex": "Kemarin lusa, seorang teman lama meninggal dunia."
+  },
+  "0b8aff5a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "rasa",
+    "ex": "Masakan ini rasanya hambar."
+  },
+  "0babb8d0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menyentuh",
+    "ex": "Mohon jangan menyentuh lukisan."
+  },
+  "0baaf9d6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "rinci; menguasai",
+    "ex": "Tolong jelaskan lebih rinci lagi."
+  },
+  "0ba830de-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "meminta maaf",
+    "ex": "menundukkan kepala dan meminta maaf"
+  },
+  "0ba63310-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "meninggalkan; menyisakan",
+    "ex": "meninggalkan harta warisan"
+  },
+  "0ba51f8e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "selisih; perbedaan",
+    "ex": "Selisih antara lima dan tiga adalah dua."
+  },
+  "0ba4662a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menggabungkan; menyesuaikan",
+    "ex": "menyatukan tenaga"
+  },
+  "0ba08564-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sakit; sulit; sesak",
+    "ex": "Karena makan terlalu banyak, perut terasa sesak."
+  },
+  "0b9e8fb6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mendekat; mampir; berkumpul",
+    "ex": "Silakan mendekat lagi ke sini."
+  },
+  "0b9d19d8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "nyaman; mudah; santai",
+    "ex": "pekerjaan yang ringan"
+  },
+  "0b9c4120-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melepas; mencabut; meleset",
+    "ex": "melepas kacamata"
+  },
+  "0b9aac52-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "apa pun",
+    "ex": "Ada segalanya."
+  },
+  "0b9a1b8e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bagian dalam; terdalam",
+    "ex": "Gunting ada di bagian dalam meja."
+  },
+  "0b99b612-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terpantul; tercermin",
+    "ex": "Bulan terpantul di sungai."
+  },
+  "0b980a74-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menggenggam; mengepal",
+    "ex": "menggenggam tangan"
+  },
+  "0b96a422-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sepenuhnya; sama sekali",
+    "ex": "sama persis"
+  },
+  "0bace1d8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tubuh; diri sendiri; kedudukan",
+    "ex": "merasa terancam keselamatannya"
+  },
+  "0bad5f0a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menghitung",
+    "ex": "menghitung jumlah orang"
+  },
+  "0b8d355e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sopan santun; hormat; terima kasih",
+    "ex": "sangat sopan dan penuh hormat"
+  },
+  "0b8b0798-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengantuk",
+    "ex": "Musim semi adalah musim yang membuat mengantuk."
+  },
+  "0b8b0fae-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tidur",
+    "ex": "Kemarin saya tidur selama 8 jam."
+  },
+  "0b8b202a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hilang; habis",
+    "ex": "Dompet hilang."
+  },
+  "0b8b38da-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "nyawa; kehidupan",
+    "ex": "Tidak ada yang lebih berharga daripada nyawa."
+  },
+  "0b8b494c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tersesat; ragu-ragu",
+    "ex": "tersesat di jalan"
+  },
+  "0b8ba518-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kembali; pulang",
+    "ex": "Tadi malam saya pulang ke rumah larut malam."
+  },
+  "0b8c45c2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "urusan; kegunaan; (sufiks) untuk",
+    "ex": "urusan selesai"
+  },
+  "0b86f70c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melarikan diri; kabur",
+    "ex": "melarikan diri ke luar negeri"
+  },
+  "0bb297b8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "langka; jarang",
+    "ex": "pengalaman yang langka"
+  },
+  "0b8c8eec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jatuh; turun; tidak lulus",
+    "ex": "Batu berjatuhan dari atas gunung."
+  },
+  "0b8c96f8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menjatuhkan; menghilangkan",
+    "ex": "menjatuhkan burung yang sedang terbang"
+  },
+  "0baf7ce0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bergabung; menyusun; menyilangkan",
+    "ex": "bekerja sama dengannya"
+  },
+  "0b8cd064-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengalir; berlalu",
+    "ex": "Air mata mengalir."
+  },
+  "0baf150c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bertarung; bertanding; berjuang",
+    "ex": "bertarung melawan musuh"
+  },
+  "0b8cfbd4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tenaga; kekuatan; kemampuan",
+    "ex": "bertenaga kuat"
+  },
+  "0b8d0c46-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "contoh",
+    "ex": "Tolong berikan satu contoh."
+  },
+  "0b8d1498-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "misalnya; contohnya",
+    "ex": "Misalnya, Anda dapat belajar bahasa Jepang menggunakan Anki."
+  },
+  "0b86d844-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengenai; menebak",
+    "ex": "memukul bola dengan raket"
+  },
+  "0b86aba8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "air panas",
+    "ex": "merebus air"
+  },
+  "0b7f5a7e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membantu; menolong; menyelamatkan",
+    "ex": "membantu dia membawa barang"
+  },
+  "0b7f8490-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "luka; cacat",
+    "ex": "Luka di kaki saya terasa sakit."
+  },
+  "0b7f8ddc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menang",
+    "ex": "memenangkan pertandingan"
+  },
+  "0b6428f8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kalah; menyerah",
+    "ex": "kalah dari lawan"
+  },
+  "0b7fd012-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lantai",
+    "ex": "menyapu lantai"
+  },
+  "0b7ffa06-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memanggang; membakar",
+    "ex": "memanggang roti"
+  },
+  "0be09e4c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengembalikan",
+    "ex": "mengembalikan buku ke perpustakaan"
+  },
+  "0b807d6e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menghias; memajang",
+    "ex": "menghias kamar dengan bunga"
+  },
+  "0bdee52a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tidak terlalu; biasa saja",
+    "ex": "Saya tidak terlalu memikirkannya."
+  },
+  "0bdaca44-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gerakan; pergerakan; tren",
+    "ex": "Mari kita lihat pergerakan lawan terlebih dahulu."
+  },
+  "0bd96b04-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melewatkan; meloloskan; mempersilakan",
+    "ex": "Tolong buka jendela agar angin masuk."
+  },
+  "0b80e9de-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dalam; lebat; erat",
+    "ex": "Salju menumpuk sangat tebal."
+  },
+  "0b8123e0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "maju; berkembang",
+    "ex": "Maju!"
+  },
+  "0b812c14-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "orang-orang",
+    "ex": "meneliti kehidupan orang-orang zaman dahulu"
+  },
+  "0b814cbc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menanyakan; mencari tahu",
+    "ex": "mencari tahu kebenaran"
+  },
+  "0bd86772-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menolak; memberitahu sebelumnya",
+    "ex": "menolak pesanan"
+  },
+  "0bf350dc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mencintai; menyayangi",
+    "ex": "menyayangi anak"
+  },
+  "0bf72a72-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pasti; kalau tidak salah",
+    "ex": "Memang benar saya yang melakukannya."
+  },
+  "0b491d6a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "permen",
+    "ex": "permen pelega tenggorokan"
+  },
+  "0b7cccb4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "anak",
+    "ex": "membesarkan anak"
+  },
+  "0b7cd4fc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kota",
+    "ex": "Kota Yokohama"
+  },
+  "0b7d1750-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menghentikan; memarkir",
+    "ex": "menghentikan mobil"
+  },
+  "0b7d678c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hal; urusan; kejadian",
+    "ex": "hal yang menakutkan"
+  },
+  "0b7d891a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mirip; menyerupai",
+    "ex": "Anak kembar itu sangat mirip."
+  },
+  "0b7d913a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "huruf; tulisan",
+    "ex": "menulis huruf"
+  },
+  "0b7d995a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kuil Buddha",
+    "ex": "berziarah ke kuil"
+  },
+  "0b7db16a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sembuh",
+    "ex": "penyakitnya sembuh"
+  },
+  "0b6baf92-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "luka; cedera",
+    "ex": "lukanya cukup parah"
+  },
+  "0bb2a848-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "rasa sakit; nyeri",
+    "ex": "Rasa sakit pada lukanya semakin parah."
+  },
+  "0b87b8ea-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "panas; demam",
+    "ex": "memanaskan"
+  },
+  "0b640828-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "penyakit",
+    "ex": "penyakit yang sulit disembuhkan"
+  },
+  "0c15bb40-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "daun",
+    "ex": "Daun pohon ginkgo berubah menjadi kuning keemasan."
+  },
+  "0b7dfb70-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menyalin; memotret",
+    "ex": "menyalin catatan"
+  },
+  "0c13757e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "nama; sebutan",
+    "ex": "dipanggil namanya sendiri"
+  },
+  "0c01534e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lepas; hilang; dipanen",
+    "ex": "Kancing kemejanya lepas."
+  },
+  "0b7e1434-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membuang; meninggalkan",
+    "ex": "membuang sampah"
+  },
+  "0b7e7910-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menerima; mengikuti (ujian)",
+    "ex": "menangkap bola"
+  },
+  "0b7e9c9c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memungut; mencegat (taksi)",
+    "ex": "Saya menemukan dompet di jalan."
+  },
+  "0b7ec5b4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berkumpul",
+    "ex": "Orang-orang berkumpul di depan stasiun."
+  },
+  "0bf9c23c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengerikan; menakutkan",
+    "ex": "Tadi malam saya bermimpi buruk."
+  },
+  "0b7ecde8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengumpulkan; menghimpun",
+    "ex": "mengumpulkan seluruh siswa sekolah"
+  },
+  "0b81d970-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hidup; bertahan hidup",
+    "ex": "hidup sampai usia 100 tahun"
+  },
+  "0b599dca-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "meninggal; mati",
+    "ex": "meninggal karena kecelakaan lalu lintas"
+  },
+  "0b8214b2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "masa lalu; dahulu",
+    "ex": "Saya teringat kejadian masa lalu."
+  },
+  "0b854c2c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memperbaiki; mengoreksi",
+    "ex": "memperbaiki kesalahan"
+  },
+  "0b8554d8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "diperbaiki; terkoreksi",
+    "ex": "Kesalahan dalam kalimat telah diperbaiki."
+  },
+  "0bd0d700-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebenarnya; sejujurnya",
+    "ex": "Sebenarnya, saya berbohong kepada ibu."
+  },
+  "0bd0ac3a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berhenti (bekerja); mengundurkan diri",
+    "ex": "berhenti dari perusahaan dan pergi belajar ke luar negeri"
+  },
+  "0b856db0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jalan; lalu lintas; sama",
+    "ex": "Rumah saya menghadap ke jalan."
+  },
+  "0b857602-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melewati; lulus",
+    "ex": "melewati depan rumah"
+  },
+  "0bccc5b6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berkurang; menyusut",
+    "ex": "berat badan berkurang"
+  },
+  "0bc87b8c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menghabiskan (waktu); menjalani",
+    "ex": "menghabiskan liburan musim dingin"
+  },
+  "0b85f5f0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "titik; nilai; poin",
+    "ex": "memberi tanda baca pada kalimat"
+  },
+  "0b860626-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sawah",
+    "ex": "mengaliri sawah dengan air"
+  },
+  "0b866008-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "marah; memarahi",
+    "ex": "marah karena dijelek-jelekkan"
+  },
+  "0b8672aa-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jatuh; roboh",
+    "ex": "Rumah roboh karena gempa bumi."
+  },
+  "0bc731c8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengangkut; membawa",
+    "ex": "Tolong bawa kursi ke lantai 2."
+  },
+  "0b86933e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melempar; menyerah",
+    "ex": "melempar bola"
+  },
+  "0b86a3c4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mencuri",
+    "ex": "mencuri uang"
+  },
+  "0b853bec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "panjang; kepala; pemimpin",
+    "ex": "waktu yang lama"
+  },
+  "0b852954-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memeriksa; menyelidiki",
+    "ex": "mencari nomor telepon"
+  },
+  "0bd3f98a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memajukan; melanjutkan",
+    "ex": "memajukan mobil"
+  },
+  "0b8225a6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "batu",
+    "ex": "Saya tersandung batu."
+  },
+  "0b829b44-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "garis; jalur",
+    "ex": "menarik garis"
+  },
+  "0b82b39a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "semua; segalanya",
+    "ex": "Saya sudah menceritakan semuanya kepadanya."
+  },
+  "0bd741da-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kantong; tas",
+    "ex": "memasukkan ke dalam kantong"
+  },
+  "0b8316c8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bertambah; meningkat",
+    "ex": "Penduduk kota ini bertambah."
+  },
+  "0b834814-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "cukup",
+    "ex": "Kalau ada 10.000 yen, sudah cukup."
+  },
+  "0bd5f67c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "(prefiks) seluruh",
+    "ex": "seluruh dunia"
+  },
+  "0b835048-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berlanjut; terus-menerus",
+    "ex": "Hari hujan terus berlanjut."
+  },
+  "0b86b3f0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengenai; tepat; setara",
+    "ex": "Bola yang terbang mengenai kepala."
+  },
+  "0b835890-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melanjutkan",
+    "ex": "melanjutkan rapat"
+  },
+  "0b83836a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memukul; mengetik; terbentur",
+    "ex": "Saya terjatuh dan lutut saya terbentur."
+  },
+  "0b83ad68-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menggantikan; bertukar",
+    "ex": "Uang kertas seribu yen ditukar menjadi koin."
+  },
+  "0b845970-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pemberitahuan; kabar",
+    "ex": "Hari ini saya mendapat kabar kelulusan."
+  },
+  "0b8463b6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memberitahukan; mengabarkan",
+    "ex": "memberitahukan hasil wawancara"
+  },
+  "0bd555f0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "putus; habis; kedaluwarsa",
+    "ex": "Talinya putus."
+  }
+}

@@ -1,0 +1,848 @@
+[
+ {
+  "lesson_id": "be103c1f-855a-5c5c-946e-aa31e222f9ad",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 9,
+  "unit_title": "Tata Bahasa N5 — Unit 1",
+  "lesson_order": 1,
+  "title": "Grammar 1: 〜は〜です・〜ではありません・〜でした…",
+  "items": [
+   {
+    "term": "〜は〜です",
+    "reading": "〜は〜です",
+    "meaning": "menyatakan A adalah B (sopan)",
+    "notes": "N1 + は + N2 + です · Menyatakan identitas, profesi, atau status topik secara sopan",
+    "ex": "私は学生です。",
+    "ex_id": "Saya adalah seorang pelajar."
+   },
+   {
+    "term": "〜ではありません",
+    "reading": "〜ではありません",
+    "meaning": "bukan ... (bentuk negatif sopan)",
+    "notes": "N / な-Adj + ではありません（じゃありません） · Bentuk negatif sopan dari です",
+    "ex": "田中さんは先生ではありません。",
+    "ex_id": "Pak Tanaka bukan seorang guru."
+   },
+   {
+    "term": "〜でした",
+    "reading": "〜でした",
+    "meaning": "adalah ... di masa lalu",
+    "notes": "N / な-Adj + でした · Bentuk lampau sopan dari です untuk menyatakan keadaan masa lalu",
+    "ex": "昨日は日曜日でした。",
+    "ex_id": "Kemarin adalah hari Minggu."
+   },
+   {
+    "term": "〜ではありませんでした",
+    "reading": "〜ではありませんでした",
+    "meaning": "bukan ... di masa lalu",
+    "notes": "N / な-Adj + ではありませんでした · Bentuk lampau negatif sopan dari です",
+    "ex": "昨日は雨ではありませんでした。",
+    "ex_id": "Kemarin tidak hujan."
+   },
+   {
+    "term": "〜か",
+    "reading": "〜か",
+    "meaning": "apakah ... (penanda kalimat tanya)",
+    "notes": "Kalimat sopan + か · Diletakkan di akhir kalimat untuk mengubahnya menjadi pertanyaan",
+    "ex": "あなたは日本人ですか。",
+    "ex_id": "Apakah Anda orang Jepang?"
+   },
+   {
+    "term": "〜ね",
+    "reading": "〜ね",
+    "meaning": "... ya / ... kan (mencari persetujuan)",
+    "notes": "Kalimat + ね · Digunakan di akhir kalimat untuk mengonfirmasi atau meminta persetujuan lawan bicara",
+    "ex": "今日はいい天気ですね。",
+    "ex_id": "Hari ini cuacanya bagus, ya."
+   },
+   {
+    "term": "〜よ",
+    "reading": "〜よ",
+    "meaning": "... lho (menegaskan informasi baru)",
+    "notes": "Kalimat + よ · Digunakan di akhir kalimat untuk memberi tahu informasi baru atau penekanan",
+    "ex": "この映画はとても面白いですよ。",
+    "ex_id": "Film ini sangat menarik, lho."
+   },
+   {
+    "term": "これ / それ / あれ",
+    "reading": "これ / それ / あれ",
+    "meaning": "ini / itu / itu di sana (kata benda)",
+    "notes": "これ・それ・あれ + は + N + です · Kata ganti penunjuk benda sesuai jarak dari pembicara dan lawan bicara",
+    "ex": "これは私の本です。",
+    "ex_id": "Ini adalah buku saya."
+   },
+   {
+    "term": "この / その / あの",
+    "reading": "この / その / あの",
+    "meaning": "ini / itu / itu di sana (+ benda)",
+    "notes": "この・その・あの + N · Selalu diikuti kata benda untuk menunjuk objek secara spesifik",
+    "ex": "あの人は誰ですか。",
+    "ex_id": "Siapa orang yang di sana itu?"
+   },
+   {
+    "term": "ここ / そこ / あそこ",
+    "reading": "ここ / そこ / あそこ",
+    "meaning": "di sini / di situ / di sana (tempat)",
+    "notes": "ここ・そこ・あそこ + は + Tempat + です · Menunjukkan lokasi relatif terhadap pembicara dan lawan bicara",
+    "ex": "ここは図書館です。",
+    "ex_id": "Di sini adalah perpustakaan."
+   }
+  ]
+ },
+ {
+  "lesson_id": "071807cd-1582-5521-a064-4cf86d02f332",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 9,
+  "unit_title": "Tata Bahasa N5 — Unit 1",
+  "lesson_order": 2,
+  "title": "Grammar 2: こちら / そちら / あちら・は・が…",
+  "items": [
+   {
+    "term": "こちら / そちら / あちら",
+    "reading": "こちら / そちら / あちら",
+    "meaning": "sebelah sini / situ / sana (sopan)",
+    "notes": "こちら・そちら・あちら + は + N + です · Bentuk sopan untuk menunjuk arah, tempat, atau memperkenalkan orang",
+    "ex": "こちらは佐藤さんです。",
+    "ex_id": "Perkenalkan, ini adalah Pak Sato."
+   },
+   {
+    "term": "は",
+    "reading": "は",
+    "meaning": "penanda topik utama kalimat",
+    "notes": "N + は · Menandai topik yang sedang dibicarakan dalam kalimat (dibaca 'wa')",
+    "ex": "明日は休みです。",
+    "ex_id": "Besok adalah hari libur."
+   },
+   {
+    "term": "が",
+    "reading": "が",
+    "meaning": "penanda subjek dan fokus kalimat",
+    "notes": "N + が · Menandai subjek kalimat, terutama informasi baru, keberadaan, atau objek kata sifat",
+    "ex": "雨が降っています。",
+    "ex_id": "Hujan sedang turun."
+   },
+   {
+    "term": "の",
+    "reading": "の",
+    "meaning": "milik / dari (penghubung kata benda)",
+    "notes": "N1 + の + N2 · Menghubungkan dua kata benda untuk menyatakan kepemilikan, asal, atau keterangan",
+    "ex": "これは日本語の辞書です。",
+    "ex_id": "Ini adalah kamus bahasa Jepang."
+   },
+   {
+    "term": "も",
+    "reading": "も",
+    "meaning": "juga / pun (menyatakan kesamaan)",
+    "notes": "N + も · Menggantikan は/が/を untuk menyatakan hal yang sama berlaku bagi kata benda tersebut",
+    "ex": "私もコーヒーを飲みます。",
+    "ex_id": "Saya juga minum kopi."
+   },
+   {
+    "term": "を",
+    "reading": "を",
+    "meaning": "penanda objek langsung kata kerja",
+    "notes": "N + を + V-他動詞 · Menandai objek yang dikenai langsung oleh kata kerja transitif (dibaca 'o')",
+    "ex": "毎朝パンを食べます。",
+    "ex_id": "Setiap pagi saya makan roti."
+   },
+   {
+    "term": "に（時間）",
+    "reading": "に",
+    "meaning": "pada (penanda waktu spesifik)",
+    "notes": "Waktu spesifik (jam/tanggal/hari) + に · Menandai titik waktu terjadinya suatu aktivitas",
+    "ex": "毎日七時に起きます。",
+    "ex_id": "Setiap hari saya bangun pada pukul tujuh."
+   },
+   {
+    "term": "に（目的地）",
+    "reading": "に",
+    "meaning": "ke / menuju (tujuan pergerakan)",
+    "notes": "Tempat + に + 行く・来る・帰る · Menandai tempat tujuan dari kata kerja perpindahan",
+    "ex": "来年日本に行きます。",
+    "ex_id": "Tahun depan saya akan pergi ke Jepang."
+   },
+   {
+    "term": "へ",
+    "reading": "へ",
+    "meaning": "ke arah (menekankan arah tujuan)",
+    "notes": "Tempat + へ + 行く・来る・帰る · Menandai arah pergerakan (dibaca 'e')",
+    "ex": "これから学校へ行きます。",
+    "ex_id": "Mulai sekarang saya pergi menuju sekolah."
+   },
+   {
+    "term": "で（場所）",
+    "reading": "で",
+    "meaning": "di (tempat berlangsungnya aktivitas)",
+    "notes": "Tempat + で + V · Menandai lokasi tempat dilakukannya suatu tindakan atau aktivitas",
+    "ex": "図書館で勉強します。",
+    "ex_id": "Saya belajar di perpustakaan."
+   }
+  ]
+ },
+ {
+  "lesson_id": "5d143cf3-d702-563c-9d50-60cbf45587e9",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 9,
+  "unit_title": "Tata Bahasa N5 — Unit 1",
+  "lesson_order": 3,
+  "title": "Grammar 3: で（手段・道具）・と（並列・相手）・や〜など…",
+  "items": [
+   {
+    "term": "で（手段・道具）",
+    "reading": "で",
+    "meaning": "dengan / memakai (alat atau cara)",
+    "notes": "Alat / Transportasi / Bahasa + で + V · Menandai sarana, alat, atau cara melakukan sesuatu",
+    "ex": "電車で会社へ行きます。",
+    "ex_id": "Saya pergi ke kantor dengan kereta."
+   },
+   {
+    "term": "と（並列・相手）",
+    "reading": "と",
+    "meaning": "dan (lengkap) / bersama seseorang",
+    "notes": "N1 + と + N2 / Orang + と + V · Menghubungkan semua benda dalam daftar atau menyatakan partner kegiatan",
+    "ex": "友達と映画を見ました。",
+    "ex_id": "Saya menonton film bersama teman."
+   },
+   {
+    "term": "や〜など",
+    "reading": "や〜など",
+    "meaning": "dan lain-lain (menyebut sebagian)",
+    "notes": "N1 + や + N2 + など · Menyebutkan beberapa contoh benda secara tidak menyeluruh",
+    "ex": "机の上に本やペンなどがあります。",
+    "ex_id": "Di atas meja ada buku, pena, dan lain-lain."
+   },
+   {
+    "term": "〜か〜",
+    "reading": "〜か〜",
+    "meaning": "pilihan A atau B (kata benda)",
+    "notes": "N1 + か + N2 · Menyatakan pilihan di antara dua atau lebih kata benda",
+    "ex": "コーヒーかお茶を飲みます。",
+    "ex_id": "Saya minum kopi atau teh."
+   },
+   {
+    "term": "から〜まで",
+    "reading": "から〜まで",
+    "meaning": "dari ... sampai ... (waktu/tempat)",
+    "notes": "N1 + から + N2 + まで · Menyatakan titik awal hingga titik akhir suatu waktu atau jarak",
+    "ex": "仕事は九時から五時までです。",
+    "ex_id": "Pekerjaan dari pukul sembilan sampai pukul lima."
+   },
+   {
+    "term": "だけ",
+    "reading": "だけ",
+    "meaning": "hanya / cuma (pembatasan jumlah)",
+    "notes": "N / Bilangan + だけ · Membatasi jumlah atau ruang lingkup pada hal yang disebutkan saja",
+    "ex": "水だけ飲みました。",
+    "ex_id": "Saya hanya minum air saja."
+   },
+   {
+    "term": "ぐらい / くらい",
+    "reading": "ぐらい / くらい",
+    "meaning": "kira-kira / sekitar (durasi/jumlah)",
+    "notes": "Bilangan / Durasi + ぐらい（くらい） · Menyatakan perkiraan jumlah atau lama waktu",
+    "ex": "家から駅まで十分ぐらいかかります。",
+    "ex_id": "Dari rumah ke stasiun memakan waktu sekitar sepuluh menit."
+   },
+   {
+    "term": "ごろ",
+    "reading": "ごろ",
+    "meaning": "sekitar (perkiraan titik waktu)",
+    "notes": "Titik waktu + ごろ · Menyatakan perkiraan jam, hari, bulan, atau tahun tertentu",
+    "ex": "いつも十一時ごろ寝ます。",
+    "ex_id": "Saya biasanya tidur sekitar pukul sebelas."
+   },
+   {
+    "term": "〜の（代名詞）",
+    "reading": "〜の",
+    "meaning": "yang ... (pengganti kata benda)",
+    "notes": "い-Adj / な-Adjな / Nの + の · Menggantikan kata benda yang sudah jelas konteksnya agar tidak diulang",
+    "ex": "大きいりんごより小さいのが好きです。",
+    "ex_id": "Dibanding apel besar, saya lebih suka yang kecil."
+   },
+   {
+    "term": "〜があります",
+    "reading": "〜があります",
+    "meaning": "ada (untuk benda mati/tumbuhan)",
+    "notes": "Tempat + に + Benda + が + あります · Menyatakan keberadaan benda mati, tumbuhan, atau acara",
+    "ex": "部屋に大きいテレビがあります。",
+    "ex_id": "Di kamar ada televisi yang besar."
+   }
+  ]
+ },
+ {
+  "lesson_id": "4fc93920-94d4-569f-8d5a-83597c358669",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 9,
+  "unit_title": "Tata Bahasa N5 — Unit 1",
+  "lesson_order": 4,
+  "title": "Grammar 4: 〜がいます・〜は〜にあります / います・〜くないです…",
+  "items": [
+   {
+    "term": "〜がいます",
+    "reading": "〜がいます",
+    "meaning": "ada (untuk manusia dan hewan)",
+    "notes": "Tempat + に + Orang/Hewan + が + います · Menyatakan keberadaan makhluk hidup yang bergerak",
+    "ex": "公園に犬が二匹います。",
+    "ex_id": "Di taman ada dua ekor anjing."
+   },
+   {
+    "term": "〜は〜にあります / います",
+    "reading": "〜は〜にあります / います",
+    "meaning": "... berada di ... (lokasi topik)",
+    "notes": "Subjek + は + Tempat + に + あります / います · Menjelaskan letak suatu benda atau orang yang sudah menjadi topik",
+    "ex": "銀行は駅の前にあります。",
+    "ex_id": "Bank berada di depan stasiun."
+   },
+   {
+    "term": "〜くないです",
+    "reading": "〜くないです",
+    "meaning": "tidak ... (negatif kata sifat-い)",
+    "notes": "い-Adj (buang い) + くないです（くありません） · Bentuk negatif sopan untuk kata sifat golongan い",
+    "ex": "この料理は辛くないです。",
+    "ex_id": "Masakan ini tidak pedas."
+   },
+   {
+    "term": "〜かったです",
+    "reading": "〜かったです",
+    "meaning": "dulu ... (lampau kata sifat-い)",
+    "notes": "い-Adj (buang い) + かったです · Bentuk lampau positif sopan untuk kata sifat golongan い",
+    "ex": "昨日のテストは難しかったです。",
+    "ex_id": "Ujian kemarin sulit."
+   },
+   {
+    "term": "〜くなかったです",
+    "reading": "〜くなかったです",
+    "meaning": "dulu tidak ... (lampau negatif sifat-い)",
+    "notes": "い-Adj (buang い) + くなかったです · Bentuk lampau negatif sopan untuk kata sifat golongan い",
+    "ex": "去年の冬はあまり寒くなかったです。",
+    "ex_id": "Musim dingin tahun lalu tidak terlalu dingin."
+   },
+   {
+    "term": "〜な + 名詞",
+    "reading": "〜な + めいし",
+    "meaning": "kata sifat-な penerang kata benda",
+    "notes": "な-Adj + な + N · Membutuhkan partikel な ketika kata sifat golongan な diletakkan sebelum kata benda",
+    "ex": "京都は静かな町です。",
+    "ex_id": "Kyoto adalah kota yang tenang."
+   },
+   {
+    "term": "〜くて",
+    "reading": "〜くて",
+    "meaning": "dan ... (sambungan kata sifat-い)",
+    "notes": "い-Adj (buang い) + くて + Kata sifat/Kalimat · Menghubungkan dua atau lebih kata sifat-い secara sejajar",
+    "ex": "このかばんは軽くて便利です。",
+    "ex_id": "Tas ini ringan dan praktis."
+   },
+   {
+    "term": "〜で（形容詞・名詞）",
+    "reading": "〜で",
+    "meaning": "dan ... (sambungan sifat-な/benda)",
+    "notes": "な-Adj / N + で + Kata sifat/Kalimat · Menghubungkan kata sifat-な atau kata benda secara sejajar",
+    "ex": "田中さんは親切で優しいです。",
+    "ex_id": "Pak Tanaka ramah dan baik hati."
+   },
+   {
+    "term": "〜ます",
+    "reading": "〜ます",
+    "meaning": "bentuk sopan kata kerja (kini/depan)",
+    "notes": "V-ます形 · Bentuk sopan standar untuk kebiasaan, fakta sekarang, atau rencana masa depan",
+    "ex": "毎日日本語を勉強します。",
+    "ex_id": "Setiap hari saya belajar bahasa Jepang."
+   },
+   {
+    "term": "〜ません",
+    "reading": "〜ません",
+    "meaning": "tidak ... (negatif sopan kata kerja)",
+    "notes": "V-ます (ubah ます→ません) · Menyatakan tindakan yang tidak dilakukan pada masa kini atau depan",
+    "ex": "私はお酒を飲みません。",
+    "ex_id": "Saya tidak minum minuman beralkohol."
+   }
+  ]
+ },
+ {
+  "lesson_id": "bb70e971-82e0-5394-8c7a-b3510862e711",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 9,
+  "unit_title": "Tata Bahasa N5 — Unit 1",
+  "lesson_order": 5,
+  "title": "Grammar 5: 〜ました・〜ませんでした・〜ませんか…",
+  "items": [
+   {
+    "term": "〜ました",
+    "reading": "〜ました",
+    "meaning": "sudah ... (lampau sopan kata kerja)",
+    "notes": "V-ます (ubah ます→ました) · Menyatakan tindakan yang sudah selesai dilakukan di masa lalu",
+    "ex": "昨日新しい靴を買いました。",
+    "ex_id": "Kemarin saya membeli sepatu baru."
+   },
+   {
+    "term": "〜ませんでした",
+    "reading": "〜ませんでした",
+    "meaning": "tidak ... (lampau negatif sopan)",
+    "notes": "V-ます (ubah ます→ませんでした) · Menyatakan tindakan yang tidak dilakukan di masa lalu",
+    "ex": "今朝は朝ごはんを食べませんでした。",
+    "ex_id": "Tadi pagi saya tidak makan sarapan."
+   },
+   {
+    "term": "〜ませんか",
+    "reading": "〜ませんか",
+    "meaning": "maukah ... (ajakan sopan)",
+    "notes": "V-ます (ubah ます→ませんか) · Mengajak lawan bicara melakukan sesuatu bersama secara halus",
+    "ex": "一緒に昼ごはんを食べませんか。",
+    "ex_id": "Maukah makan siang bersama?"
+   },
+   {
+    "term": "〜ましょう",
+    "reading": "〜ましょう",
+    "meaning": "ayo / mari kita ...",
+    "notes": "V-ます (ubah ます→ましょう) · Mengajak secara langsung atau menyetujui ajakan lawan bicara",
+    "ex": "少し休みましょう。",
+    "ex_id": "Ayo kita istirahat sebentar."
+   },
+   {
+    "term": "〜ましょうか",
+    "reading": "〜ましょうか",
+    "meaning": "bolehkah saya bantu ... / bagaimana kalau ...",
+    "notes": "V-ます (ubah ます→ましょうか) · Menawarkan bantuan kepada lawan bicara atau mengusulkan kegiatan bersama",
+    "ex": "荷物を持ちましょうか。",
+    "ex_id": "Bolehkah saya bantu membawakan barangnya?"
+   },
+   {
+    "term": "〜に行く / 〜に来る",
+    "reading": "〜にいく / 〜にくる",
+    "meaning": "pergi / datang untuk melakukan ...",
+    "notes": "V-ます (buang ます) / N + に + 行く・来る・帰る · Menyatakan tujuan dari suatu pergerakan",
+    "ex": "デパートへ靴を買いに行きます。",
+    "ex_id": "Saya pergi ke toserba untuk membeli sepatu."
+   },
+   {
+    "term": "〜て〜",
+    "reading": "〜て〜",
+    "meaning": "lalu / kemudian (urutan tindakan)",
+    "notes": "V1-て形 + V2 · Menghubungkan dua atau lebih tindakan yang terjadi secara berurutan",
+    "ex": "朝起きて、顔を洗います。",
+    "ex_id": "Pagi hari saya bangun lalu mencuci muka."
+   },
+   {
+    "term": "〜てください",
+    "reading": "〜てください",
+    "meaning": "tolong lakukan ... (permintaan sopan)",
+    "notes": "V-て形 + ください · Meminta atau menyuruh lawan bicara melakukan sesuatu dengan sopan",
+    "ex": "ここに名前を書いてください。",
+    "ex_id": "Tolong tulis nama Anda di sini."
+   },
+   {
+    "term": "〜ないでください",
+    "reading": "〜ないでください",
+    "meaning": "tolong jangan melakukan ...",
+    "notes": "V-ない形 + でください · Meminta lawan bicara agar tidak melakukan sesuatu dengan sopan",
+    "ex": "ここでタバコを吸わないでください。",
+    "ex_id": "Tolong jangan merokok di sini."
+   },
+   {
+    "term": "〜ています（進行）",
+    "reading": "〜ています",
+    "meaning": "sedang melakukan sesuatu",
+    "notes": "V-て形 + います · Menyatakan aksi yang sedang berlangsung pada saat dibicarakan",
+    "ex": "今、母は料理を作っています。",
+    "ex_id": "Sekarang ibu sedang memasak."
+   }
+  ]
+ },
+ {
+  "lesson_id": "3f1b9239-70c2-5acd-b0cd-6e5524b07036",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 9,
+  "unit_title": "Tata Bahasa N5 — Unit 1",
+  "lesson_order": 6,
+  "title": "Grammar 6: 〜ています（状態・習慣）・〜てもいいです・〜てはいけません…",
+  "items": [
+   {
+    "term": "〜ています（状態・習慣）",
+    "reading": "〜ています",
+    "meaning": "dalam keadaan ... / rutin melakukan",
+    "notes": "V-て形 + います · Menyatakan hasil perubahan yang masih bertahan (menikah, tinggal) atau kebiasaan rutin",
+    "ex": "私は東京に住んでいます。",
+    "ex_id": "Saya tinggal di Tokyo."
+   },
+   {
+    "term": "〜てもいいです",
+    "reading": "〜てもいいです",
+    "meaning": "boleh melakukan ... (izin)",
+    "notes": "V-て形 + もいいです · Menyatakan atau menanyakan izin untuk melakukan sesuatu",
+    "ex": "ここで写真を撮ってもいいですか。",
+    "ex_id": "Bolehkah saya mengambil foto di sini?"
+   },
+   {
+    "term": "〜てはいけません",
+    "reading": "〜てはいけません",
+    "meaning": "tidak boleh melakukan ... (larangan)",
+    "notes": "V-て形 + はいけません · Menyatakan larangan atau aturan yang tidak boleh dilanggar",
+    "ex": "美術館で走ってはいけません。",
+    "ex_id": "Tidak boleh berlari di dalam museum seni."
+   },
+   {
+    "term": "〜なければなりません",
+    "reading": "〜なければなりません",
+    "meaning": "harus melakukan sesuatu (kewajiban)",
+    "notes": "V-ない形 (buang い) + ければなりません · Menyatakan keharusan atau kewajiban yang mesti dilakukan",
+    "ex": "明日までにレポートを出さなければなりません。",
+    "ex_id": "Saya harus mengumpulkan laporan paling lambat besok."
+   },
+   {
+    "term": "〜なくてもいいです",
+    "reading": "〜なくてもいいです",
+    "meaning": "tidak perlu melakukan sesuatu",
+    "notes": "V-ない形 (buang い) + くてもいいです · Menyatakan bahwa suatu tindakan tidak wajib dilakukan",
+    "ex": "明日は早く起きなくてもいいです。",
+    "ex_id": "Besok tidak perlu bangun pagi-pagi."
+   },
+   {
+    "term": "〜てから",
+    "reading": "〜てから",
+    "meaning": "setelah melakukan ... baru ...",
+    "notes": "V1-て形 + から + V2 · Menekankan bahwa aksi kedua dilakukan setelah aksi pertama benar-benar selesai",
+    "ex": "手を洗ってからご飯を食べます。",
+    "ex_id": "Setelah mencuci tangan, saya baru makan."
+   },
+   {
+    "term": "〜たいです",
+    "reading": "〜たいです",
+    "meaning": "ingin melakukan sesuatu",
+    "notes": "V-ます (buang ます) + たいです · Menyatakan keinginan pembicara untuk melakukan suatu tindakan",
+    "ex": "日本の温泉に入りたいです。",
+    "ex_id": "Saya ingin berendam di pemandian air panas Jepang."
+   },
+   {
+    "term": "〜がほしいです",
+    "reading": "〜がほしいです",
+    "meaning": "ingin memiliki suatu benda",
+    "notes": "N + が + ほしいです · Menyatakan keinginan untuk memiliki suatu benda atau objek",
+    "ex": "新しいパソコンがほしいです。",
+    "ex_id": "Saya ingin memiliki komputer baru."
+   },
+   {
+    "term": "〜つもりです",
+    "reading": "〜つもりです",
+    "meaning": "berencana / berniat melakukan ...",
+    "notes": "V-辞書形 / V-ない形 + つもりです · Menyatakan niat atau rencana yang sudah dipikirkan pembicara",
+    "ex": "夏休みに国へ帰るつもりです。",
+    "ex_id": "Saya berencana pulang ke negara asal pada liburan musim panas."
+   },
+   {
+    "term": "〜ことができます",
+    "reading": "〜ことができます",
+    "meaning": "bisa / mampu melakukan sesuatu",
+    "notes": "V-辞書形 + ことができます · Menyatakan kemampuan pribadi atau kemungkinan suatu hal dilakukan",
+    "ex": "私は少し日本語を話すことができます。",
+    "ex_id": "Saya bisa berbicara bahasa Jepang sedikit."
+   }
+  ]
+ },
+ {
+  "lesson_id": "4db7c0a6-75f8-52b6-9b92-801c7b43628c",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 9,
+  "unit_title": "Tata Bahasa N5 — Unit 1",
+  "lesson_order": 7,
+  "title": "Grammar 7: 〜たことがあります・〜のが好きです・〜のが上手です…",
+  "items": [
+   {
+    "term": "〜たことがあります",
+    "reading": "〜たことがあります",
+    "meaning": "pernah melakukan sesuatu",
+    "notes": "V-た形 + ことがあります · Menyatakan pengalaman yang pernah dialami di masa lalu",
+    "ex": "富士山に登ったことがあります。",
+    "ex_id": "Saya pernah mendaki Gunung Fuji."
+   },
+   {
+    "term": "〜のが好きです",
+    "reading": "〜のがすきです",
+    "meaning": "suka melakukan sesuatu",
+    "notes": "V-辞書形 + のが好きです · Mengubah kata kerja menjadi kata benda dengan の untuk menyatakan hobi atau kesukaan",
+    "ex": "音楽を聞くのが好きです。",
+    "ex_id": "Saya suka mendengarkan musik."
+   },
+   {
+    "term": "〜のが上手です",
+    "reading": "〜のがじょうずです",
+    "meaning": "pandai / mahir melakukan sesuatu",
+    "notes": "V-辞書形 + のが上手です · Menyatakan keahlian seseorang dalam melakukan suatu aktivitas",
+    "ex": "山田さんは絵を描くのが上手です。",
+    "ex_id": "Yamada pandai menggambar."
+   },
+   {
+    "term": "〜のが下手です",
+    "reading": "〜のがへたです",
+    "meaning": "kurang pandai melakukan sesuatu",
+    "notes": "V-辞書形 + のが下手です · Menyatakan ketidakmahiran dalam melakukan suatu aktivitas",
+    "ex": "私は歌を歌うのが下手です。",
+    "ex_id": "Saya kurang pandai bernyanyi."
+   },
+   {
+    "term": "〜前に",
+    "reading": "〜まえに",
+    "meaning": "sebelum melakukan sesuatu",
+    "notes": "V-辞書形 / Nの / Durasi + 前に · Menyatakan tindakan yang dilakukan sebelum aksi atau waktu tertentu",
+    "ex": "寝る前に本を読みます。",
+    "ex_id": "Sebelum tidur saya membaca buku."
+   },
+   {
+    "term": "〜後で",
+    "reading": "〜あとで",
+    "meaning": "setelah melakukan sesuatu",
+    "notes": "V-た形 / Nの + 後で · Menyatakan tindakan yang dilakukan sesudah suatu kejadian atau aktivitas selesai",
+    "ex": "仕事の後で友達と食事します。",
+    "ex_id": "Setelah bekerja saya makan bersama teman."
+   },
+   {
+    "term": "〜とき",
+    "reading": "〜とき",
+    "meaning": "ketika / pada saat ...",
+    "notes": "V-普通形 / い-Adj / な-Adjな / Nの + とき · Menjelaskan situasi atau waktu terjadinya aksi di klausa utama",
+    "ex": "暇なとき、よくゲームをします。",
+    "ex_id": "Saat senggang, saya sering bermain gim."
+   },
+   {
+    "term": "〜ながら",
+    "reading": "〜ながら",
+    "meaning": "sambil melakukan sesuatu bersamaan",
+    "notes": "V1-ます (buang ます) + ながら + V2 · Menyatakan dua tindakan yang dilakukan bersamaan (V2 adalah aksi utama)",
+    "ex": "音楽を聞きながら勉強します。",
+    "ex_id": "Saya belajar sambil mendengarkan musik."
+   },
+   {
+    "term": "〜たり〜たりする",
+    "reading": "〜たり〜たりする",
+    "meaning": "melakukan ini dan itu bergantian",
+    "notes": "V1-た形 + り + V2-た形 + り + する · Menyebutkan beberapa contoh aktivitas yang dilakukan secara tidak berurutan",
+    "ex": "週末は掃除をしたり、買い物をしたりします。",
+    "ex_id": "Pada akhir pekan saya bersih-bersih, berbelanja, dan sebagainya."
+   },
+   {
+    "term": "〜に〜回",
+    "reading": "〜に〜かい",
+    "meaning": "berapa kali dalam jangka waktu",
+    "notes": "Periode waktu + に + Jumlah回 · Menyatakan frekuensi terjadinya suatu aktivitas dalam periode tertentu",
+    "ex": "一週間に二回ジムへ行きます。",
+    "ex_id": "Saya pergi ke pusat kebugaran dua kali dalam seminggu."
+   }
+  ]
+ },
+ {
+  "lesson_id": "92f6b400-d6ab-525f-8bee-d7a6622da28e",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 9,
+  "unit_title": "Tata Bahasa N5 — Unit 1",
+  "lesson_order": 8,
+  "title": "Grammar 8: もう〜ました・まだ〜ていません・まだ〜です…",
+  "items": [
+   {
+    "term": "もう〜ました",
+    "reading": "もう〜ました",
+    "meaning": "sudah selesai melakukan sesuatu",
+    "notes": "もう + V-ました · Menyatakan bahwa suatu tindakan telah selesai dilakukan",
+    "ex": "もう昼ごはんを食べました。",
+    "ex_id": "Saya sudah makan siang."
+   },
+   {
+    "term": "まだ〜ていません",
+    "reading": "まだ〜ていません",
+    "meaning": "belum melakukan sesuatu",
+    "notes": "まだ + V-て形 + いません · Menyatakan bahwa suatu tindakan belum selesai atau belum terjadi hingga kini",
+    "ex": "まだ宿題が終わっていません。",
+    "ex_id": "Saya belum menyelesaikan pekerjaan rumah."
+   },
+   {
+    "term": "まだ〜です",
+    "reading": "まだ〜です",
+    "meaning": "masih ... (keadaan berlanjut)",
+    "notes": "まだ + N / Adj + です · Menyatakan suatu keadaan atau waktu yang masih berlangsung",
+    "ex": "外はまだ暗いです。",
+    "ex_id": "Di luar masih gelap."
+   },
+   {
+    "term": "あまり〜ない",
+    "reading": "あまり〜ない",
+    "meaning": "tidak terlalu ... (negatif lunak)",
+    "notes": "あまり + Bentuk negatif · Memperhalus penyangkalan untuk menyatakan tingkat atau frekuensi yang rendah",
+    "ex": "私はあまりテレビを見ません。",
+    "ex_id": "Saya tidak terlalu sering menonton televisi."
+   },
+   {
+    "term": "ぜんぜん〜ない",
+    "reading": "ぜんぜん〜ない",
+    "meaning": "sama sekali tidak ...",
+    "notes": "ぜんぜん + Bentuk negatif · Menekankan penyangkalan total terhadap suatu tindakan atau keadaan",
+    "ex": "昨日はぜんぜん寝ませんでした。",
+    "ex_id": "Kemarin saya sama sekali tidak tidur."
+   },
+   {
+    "term": "〜より〜のほうが",
+    "reading": "〜より〜のほうが",
+    "meaning": "lebih ... daripada ... (perbandingan)",
+    "notes": "N1 + より + N2 + のほうが + Adj · Membandingkan dua hal dengan menyatakan N2 lebih unggul dari N1",
+    "ex": "バスより電車のほうが速いです。",
+    "ex_id": "Kereta lebih cepat daripada bus."
+   },
+   {
+    "term": "〜と〜とどちらが",
+    "reading": "〜と〜とどちらが",
+    "meaning": "antara A dan B mana yang lebih ...",
+    "notes": "N1 + と + N2 + と + どちらが + Adj + ですか · Menanyakan perbandingan antara dua pilihan",
+    "ex": "夏と冬とどちらが好きですか。",
+    "ex_id": "Antara musim panas dan musim dingin, mana yang lebih Anda suka?"
+   },
+   {
+    "term": "〜のほうが〜",
+    "reading": "〜のほうが〜",
+    "meaning": "yang ini lebih ... (menjawab pilihan)",
+    "notes": "N + のほうが + Adj · Digunakan untuk menjawab pertanyaan どちら atau menekankan satu sisi perbandingan",
+    "ex": "冬のほうが好きです。",
+    "ex_id": "Saya lebih suka musim dingin."
+   },
+   {
+    "term": "〜の中で〜がいちばん",
+    "reading": "〜のなかで〜がいちばん",
+    "meaning": "yang paling ... di antara semua",
+    "notes": "Kategori + の中で + N + がいちばん + Adj · Menyatakan tingkat superlatif (paling) dalam suatu kelompok",
+    "ex": "果物の中でいちごがいちばん好きです。",
+    "ex_id": "Di antara buah-buahan, saya paling suka stroberi."
+   },
+   {
+    "term": "〜になる",
+    "reading": "〜になる",
+    "meaning": "menjadi ... (kata benda/sifat-な)",
+    "notes": "N / な-Adj + に + なる · Menyatakan perubahan keadaan menjadi suatu sifat-な atau kata benda",
+    "ex": "部屋がきれいになりました。",
+    "ex_id": "Kamarnya menjadi bersih."
+   }
+  ]
+ },
+ {
+  "lesson_id": "112eb820-85a6-5490-a040-4fc1c4fb739b",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 10,
+  "unit_title": "Tata Bahasa N5 — Unit 2",
+  "lesson_order": 1,
+  "title": "Grammar 9: 〜くなる・〜にする・〜から（理由）…",
+  "items": [
+   {
+    "term": "〜くなる",
+    "reading": "〜くなる",
+    "meaning": "menjadi ... (kata sifat-い)",
+    "notes": "い-Adj (buang い) + く + なる · Menyatakan perubahan sifat secara alami untuk kata sifat golongan い",
+    "ex": "だんだん暖かくなりました。",
+    "ex_id": "Cuacanya lambat laun menjadi hangat."
+   },
+   {
+    "term": "〜にする",
+    "reading": "〜にする",
+    "meaning": "memilih / memutuskan untuk ...",
+    "notes": "N + に + する · Menyatakan keputusan atau pilihan sadar, sering dipakai saat memesan makanan",
+    "ex": "私はラーメンにします。",
+    "ex_id": "Saya memilih ramen saja."
+   },
+   {
+    "term": "〜から（理由）",
+    "reading": "〜から",
+    "meaning": "karena ... (alasan subjektif)",
+    "notes": "Alasan (Kalimat) + から + Akibat · Menyatakan sebab atau alasan, cocok untuk pendapat, permintaan, atau ajakan",
+    "ex": "時間がないから、タクシーで行きましょう。",
+    "ex_id": "Karena tidak ada waktu, ayo pergi dengan taksi."
+   },
+   {
+    "term": "〜ので",
+    "reading": "〜ので",
+    "meaning": "karena ... (alasan sopan/objektif)",
+    "notes": "V-普通形 / い-Adj / な-Adjな / Nな + ので · Menyatakan alasan objektif dengan nuansa lebih lembut dan sopan dari から",
+    "ex": "頭が痛いので、今日は帰ります。",
+    "ex_id": "Karena kepala saya sakit, hari ini saya pulang lebih dulu."
+   },
+   {
+    "term": "だから",
+    "reading": "だから",
+    "meaning": "oleh karena itu / jadi",
+    "notes": "Kalimat 1。だから + Kalimat 2 · Kata penghubung di awal kalimat kedua untuk menyatakan kesimpulan atau akibat",
+    "ex": "明日は試験があります。だから今晩勉強します。",
+    "ex_id": "Besok ada ujian. Oleh karena itu, malam ini saya belajar."
+   },
+   {
+    "term": "〜が（逆接）",
+    "reading": "〜が",
+    "meaning": "tetapi ... (pertentangan formal)",
+    "notes": "Kalimat 1 + が + Kalimat 2 · Menghubungkan dua klausa yang berlawanan atau sebagai pembuka kalimat sopan",
+    "ex": "この店は高いですが、とてもおいしいです。",
+    "ex_id": "Restoran ini mahal, tetapi sangat enak."
+   },
+   {
+    "term": "〜けど",
+    "reading": "〜けど",
+    "meaning": "tapi / namun ... (bahasa percakapan)",
+    "notes": "Kalimat 1 + けど + Kalimat 2 · Versi percakapan dari が untuk menyatakan pertentangan atau informasi pembuka",
+    "ex": "日本語は難しいけど、面白いです。",
+    "ex_id": "Bahasa Jepang sulit, tapi menarik."
+   },
+   {
+    "term": "〜でしょう",
+    "reading": "〜でしょう",
+    "meaning": "mungkin ... / bukan? (dugaan sopan)",
+    "notes": "V-普通形 / い-Adj / な-Adj / N + でしょう · Menyatakan dugaan pembicara atau meminta konfirmasi lawan bicara",
+    "ex": "明日は晴れるでしょう。",
+    "ex_id": "Besok mungkin akan cerah."
+   },
+   {
+    "term": "〜と思います",
+    "reading": "〜とおもいます",
+    "meaning": "saya rasa / menurut saya ...",
+    "notes": "Kalimat bentuk biasa (普通形) + と思います · Menyatakan pendapat, dugaan, atau pandangan pribadi pembicara",
+    "ex": "この映画は面白いと思います。",
+    "ex_id": "Menurut saya film ini menarik."
+   },
+   {
+    "term": "〜と言います",
+    "reading": "〜といいます",
+    "meaning": "berkata bahwa ... / disebut ...",
+    "notes": "Kutipan / 普通形 + と言います · Mengutip ucapan seseorang atau menyebutkan nama/istilah suatu hal",
+    "ex": "田中さんは明日来ると言いました。",
+    "ex_id": "Pak Tanaka berkata bahwa besok ia akan datang."
+   }
+  ]
+ },
+ {
+  "lesson_id": "ed6c58ec-bbb9-517c-a896-00332b5e70db",
+  "stage_code": "N5",
+  "lesson_type": "grammar",
+  "unit_order": 10,
+  "unit_title": "Tata Bahasa N5 — Unit 2",
+  "lesson_order": 2,
+  "title": "Grammar 10: 〜はどうですか・〜あげる / 〜もらう…",
+  "items": [
+   {
+    "term": "〜はどうですか",
+    "reading": "〜はどうですか",
+    "meaning": "bagaimana dengan ...? (tanya/saran)",
+    "notes": "N + はどうですか · Menanyakan pendapat lawan bicara atau menawarkan sesuatu secara sopan",
+    "ex": "お茶はどうですか。",
+    "ex_id": "Bagaimana kalau minum teh?"
+   },
+   {
+    "term": "〜あげる / 〜もらう",
+    "reading": "〜あげる / 〜もらう",
+    "meaning": "memberi kepada / menerima dari",
+    "notes": "Orang + に + N + をあげる・もらう · Menyatakan aktivitas memberi barang kepada orang lain atau menerimanya",
+    "ex": "母に花をあげました。",
+    "ex_id": "Saya memberi bunga kepada ibu."
+   }
+  ]
+ }
+]

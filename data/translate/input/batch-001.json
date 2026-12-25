@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0cf8b148-2ed7-11ef-a183-99ad05e145f0",
+  "term": "一",
+  "reading": "いち",
+  "pos": "名・接頭",
+  "zh": "一；第一；最初；全部",
+  "en": "one, 1; best; first, foremost",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf8f306-2ed7-11ef-a183-99ad05e145f0",
+  "term": "二",
+  "reading": "に",
+  "pos": "名",
+  "zh": "二",
+  "en": "two, 2",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf8ca5c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "三",
+  "reading": "さん",
+  "pos": "名",
+  "zh": "三",
+  "en": "three, 3",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf8d25e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "四",
+  "reading": "よん",
+  "pos": "名",
+  "zh": "四",
+  "en": "four, 4",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf8c19c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "五",
+  "reading": "ご",
+  "pos": "名",
+  "zh": "五",
+  "en": "five, 5",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf916a6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "六",
+  "reading": "ろく",
+  "pos": "名",
+  "zh": "六",
+  "en": "six, 6",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf8da74-2ed7-11ef-a183-99ad05e145f0",
+  "term": "七",
+  "reading": "なな",
+  "pos": "名",
+  "zh": "七",
+  "en": "seven",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf9047c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "八",
+  "reading": "はち",
+  "pos": "名",
+  "zh": "八",
+  "en": "eight, 8",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf8b9a4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "九",
+  "reading": "きゅう",
+  "pos": "名",
+  "zh": "九",
+  "en": "nine, 9",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0cf8e2c6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "十",
+  "reading": "じゅう",
+  "pos": "名",
+  "zh": "十",
+  "en": "ten, 10; ten years of age",
+  "ex": "一・二・三・四・五・六・七・八・九・十",
+  "ex_zh": "数字1〜10的叫法"
+ },
+ {
+  "id": "0b6274f4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "二十",
+  "reading": "にじゅう",
+  "pos": "名",
+  "zh": "二十",
+  "en": "twenty, 20",
+  "ex": "二十人",
+  "ex_zh": "二十人"
+ },
+ {
+  "id": "0b63f86a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "百",
+  "reading": "ひゃく",
+  "pos": "名",
+  "zh": "百",
+  "en": "hundred, 100",
+  "ex": "私の祖母は百歳です",
+  "ex_zh": "我的祖母一百岁了"
+ },
+ {
+  "id": "0b5e531a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "千",
+  "reading": "せん",
+  "pos": "名",
+  "zh": "千",
+  "en": "thousand, 1,000",
+  "ex": "千円貸してください",
+  "ex_zh": "请借我一千日元"
+ },
+ {
+  "id": "0b658630-2ed7-11ef-a183-99ad05e145f0",
+  "term": "万",
+  "reading": "まん",
+  "pos": "名",
+  "zh": "（数量）万",
+  "en": "10,000, ten thousand; myriad; everything, all",
+  "ex": "この靴は1万円です",
+  "ex_zh": "这双鞋要一万日元"
+ },
+ {
+  "id": "0b51b59c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "一つ",
+  "reading": "ひとつ",
+  "pos": "名",
+  "zh": "一个；一岁",
+  "en": "one; for one thing; only",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b626c84-2ed7-11ef-a183-99ad05e145f0",
+  "term": "二つ",
+  "reading": "ふたつ",
+  "pos": "名",
+  "zh": "两个；两岁",
+  "en": "two",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b591fee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "三つ",
+  "reading": "みっつ",
+  "pos": "名",
+  "zh": "三个；三岁",
+  "en": "three; three years of age",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b59647c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "四つ",
+  "reading": "よっつ",
+  "pos": "名",
+  "zh": "四个；四岁",
+  "en": "four, 4; four years of age; ten o'clock (in the old time system)",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b573814-2ed7-11ef-a183-99ad05e145f0",
+  "term": "五つ",
+  "reading": "いつつ",
+  "pos": "名",
+  "zh": "五个；五岁",
+  "en": "five; five years of age; eight o'clock (old time system)",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b67a78a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "六つ",
+  "reading": "むっつ",
+  "pos": "名",
+  "zh": "六个；六岁",
+  "en": "six; six years of age; six o'clock (old time system)",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b5a56e8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "七つ",
+  "reading": "ななつ",
+  "pos": "名",
+  "zh": "七个；七岁",
+  "en": "seven; seven years of age; four o'clock (old time system)",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b636c56-2ed7-11ef-a183-99ad05e145f0",
+  "term": "八つ",
+  "reading": "やっつ",
+  "pos": "名",
+  "zh": "八个；八岁",
+  "en": "eight; eight years of age; two o'clock (old time system)",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b563216-2ed7-11ef-a183-99ad05e145f0",
+  "term": "九つ",
+  "reading": "ここのつ",
+  "pos": "名",
+  "zh": "九个；九岁",
+  "en": "nine; nine years of age; twelve o'clock (old time system)",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "9eeed41a-1437-11f0-82f9-432c3c480d85",
+  "term": "十",
+  "reading": "とお",
+  "pos": "名",
+  "zh": "十；十个；十岁",
+  "en": "ten, 10; ten years of age",
+  "ex": "一つ・二つ・三つ・四つ・五つ・六つ・七つ・八つ・九つ・十",
+  "ex_zh": "1〜10个的说法"
+ },
+ {
+  "id": "0b51d662-2ed7-11ef-a183-99ad05e145f0",
+  "term": "一日",
+  "reading": "いちにち",
+  "pos": "名",
+  "zh": "一天；一整天；某一天",
+  "en": "one day; all day (long), the whole day, from morning till night; first day of the month",
+  "ex": "一日ごとに寒くなってきた",
+  "ex_zh": "天气一天比一天冷了"
+ },
+ {
+  "id": "0b51de96-2ed7-11ef-a183-99ad05e145f0",
+  "term": "一日",
+  "reading": "ついたち",
+  "pos": "名",
+  "zh": "一号，一个月的第一天",
+  "en": "first day of the month, the first of the month",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b6297c2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "二日",
+  "reading": "ふつか",
+  "pos": "名",
+  "zh": "二号，二日；两天",
+  "en": "2nd day of the month; two days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b5928a4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "三日",
+  "reading": "みっか",
+  "pos": "名",
+  "zh": "三号，三日；三天",
+  "en": "3rd day of the month; three days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b596c9c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "四日",
+  "reading": "よっか",
+  "pos": "名",
+  "zh": "四天；四号",
+  "en": "4th day of the month; four days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b574886-2ed7-11ef-a183-99ad05e145f0",
+  "term": "五日",
+  "reading": "いつか",
+  "pos": "名",
+  "zh": "五号；五天",
+  "en": "5th day of the month; five days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b67bc84-2ed7-11ef-a183-99ad05e145f0",
+  "term": "六日",
+  "reading": "むいか",
+  "pos": "名",
+  "zh": "六天；六号",
+  "en": "6th day of the month; six days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b5a6782-2ed7-11ef-a183-99ad05e145f0",
+  "term": "七日",
+  "reading": "なのか",
+  "pos": "名",
+  "zh": "七号；七天",
+  "en": "7th day of the month; seven days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b637494-2ed7-11ef-a183-99ad05e145f0",
+  "term": "八日",
+  "reading": "ようか",
+  "pos": "名",
+  "zh": "八天；八号",
+  "en": "8th day of the month; eight days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b563a40-2ed7-11ef-a183-99ad05e145f0",
+  "term": "九日",
+  "reading": "ここのか",
+  "pos": "名",
+  "zh": "九号；九天",
+  "en": "9th day of the month; nine days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b5b4580-2ed7-11ef-a183-99ad05e145f0",
+  "term": "十日",
+  "reading": "とおか",
+  "pos": "名",
+  "zh": "十号；十天",
+  "en": "10th day of the month; ten days",
+  "ex": "一日・二日・三日・四日・五日・六日・七日・八日・九日・十日",
+  "ex_zh": "1〜10日的叫法"
+ },
+ {
+  "id": "0b628534-2ed7-11ef-a183-99ad05e145f0",
+  "term": "二十日",
+  "reading": "はつか",
+  "pos": "名",
+  "zh": "二十号，二十日；二十天",
+  "en": "20th day of the month; 20 days",
+  "ex": "来月の二十日は弟の誕生日です",
+  "ex_zh": "下个月二十日是我弟弟的生日"
+ },
+ {
+  "id": "0b51ce38-2ed7-11ef-a183-99ad05e145f0",
+  "term": "一人",
+  "reading": "ひとり",
+  "pos": "名",
+  "zh": "一个人；独自",
+  "en": "one person; being alone, being by oneself; being single, being unmarried",
+  "ex": "そこには私一人しかいなかった",
+  "ex_zh": "那里只有我一个人"
+ },
+ {
+  "id": "0b628f48-2ed7-11ef-a183-99ad05e145f0",
+  "term": "二人",
+  "reading": "ふたり",
+  "pos": "名",
+  "zh": "两个人",
+  "en": "two persons, two people, pair",
+  "ex": "今日は妻と二人で食事をします",
+  "ex_zh": "今天和妻子两个人一起吃饭"
+ },
+ {
+  "id": "0b56ab1a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "月曜日",
+  "reading": "げつようび",
+  "pos": "名",
+  "zh": "周一",
+  "en": "Monday",
+  "ex": "月曜日・火曜日・水曜日・木曜日・金曜日・土曜日・日曜日",
+  "ex_zh": "周一到周日的叫法"
+ },
+ {
+  "id": "0b53c846-2ed7-11ef-a183-99ad05e145f0",
+  "term": "火曜日",
+  "reading": "かようび",
+  "pos": "名",
+  "zh": "周二",
+  "en": "Tuesday",
+  "ex": "月曜日・火曜日・水曜日・木曜日・金曜日・土曜日・日曜日",
+  "ex_zh": "周一到周日的叫法"
+ },
+ {
+  "id": "0b5d5064-2ed7-11ef-a183-99ad05e145f0",
+  "term": "水曜日",
+  "reading": "すいようび",
+  "pos": "名",
+  "zh": "周三",
+  "en": "Wednesday",
+  "ex": "月曜日・火曜日・水曜日・木曜日・金曜日・土曜日・日曜日",
+  "ex_zh": "周一到周日的叫法"
+ },
+ {
+  "id": "0b65ea08-2ed7-11ef-a183-99ad05e145f0",
+  "term": "木曜日",
+  "reading": "もくようび",
+  "pos": "名",
+  "zh": "周四",
+  "en": "Thursday",
+  "ex": "月曜日・火曜日・水曜日・木曜日・金曜日・土曜日・日曜日",
+  "ex_zh": "周一到周日的叫法"
+ },
+ {
+  "id": "0b560f20-2ed7-11ef-a183-99ad05e145f0",
+  "term": "金曜日",
+  "reading": "きんようび",
+  "pos": "名",
+  "zh": "周五",
+  "en": "Friday",
+  "ex": "月曜日・火曜日・水曜日・木曜日・金曜日・土曜日・日曜日",
+  "ex_zh": "周一到周日的叫法"
+ },
+ {
+  "id": "0b61c900-2ed7-11ef-a183-99ad05e145f0",
+  "term": "土曜日",
+  "reading": "どようび",
+  "pos": "名",
+  "zh": "周六",
+  "en": "Saturday",
+  "ex": "月曜日・火曜日・水曜日・木曜日・金曜日・土曜日・日曜日",
+  "ex_zh": "周一到周日的叫法"
+ },
+ {
+  "id": "0b62c0ee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "日曜日",
+  "reading": "にちようび",
+  "pos": "名",
+  "zh": "周日",
+  "en": "Sunday",
+  "ex": "月曜日・火曜日・水曜日・木曜日・金曜日・土曜日・日曜日",
+  "ex_zh": "周一到周日的叫法"
+ },
+ {
+  "id": "6760a674-6693-11ef-a5bb-d570c87de451",
+  "term": "一月",
+  "reading": "いちがつ",
+  "pos": "名",
+  "zh": "一月",
+  "en": "January; first month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "65623c00-679e-11ef-89c9-3b0955f1365d",
+  "term": "二月",
+  "reading": "にがつ",
+  "pos": "名",
+  "zh": "二月",
+  "en": "February; second month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "656f04a8-679e-11ef-89c9-3b0955f1365d",
+  "term": "三月",
+  "reading": "さんがつ",
+  "pos": "名",
+  "zh": "三月",
+  "en": "March; third month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "657bb644-679e-11ef-89c9-3b0955f1365d",
+  "term": "四月",
+  "reading": "しがつ",
+  "pos": "名",
+  "zh": "四月",
+  "en": "April; fourth month in the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "658873ca-679e-11ef-89c9-3b0955f1365d",
+  "term": "五月",
+  "reading": "ごがつ",
+  "pos": "名",
+  "zh": "五月",
+  "en": "May; fifth month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "65952d22-679e-11ef-89c9-3b0955f1365d",
+  "term": "六月",
+  "reading": "ろくがつ",
+  "pos": "名",
+  "zh": "六月",
+  "en": "June; sixth month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "65a1e076-679e-11ef-89c9-3b0955f1365d",
+  "term": "七月",
+  "reading": "しちがつ",
+  "pos": "名",
+  "zh": "七月",
+  "en": "July; seventh month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "65ae992e-679e-11ef-89c9-3b0955f1365d",
+  "term": "八月",
+  "reading": "はちがつ",
+  "pos": "名",
+  "zh": "八月",
+  "en": "August; eighth month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "65bb426e-679e-11ef-89c9-3b0955f1365d",
+  "term": "九月",
+  "reading": "くがつ",
+  "pos": "名",
+  "zh": "九月",
+  "en": "September; ninth month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "65c809fe-679e-11ef-89c9-3b0955f1365d",
+  "term": "十月",
+  "reading": "じゅうがつ",
+  "pos": "名",
+  "zh": "十月",
+  "en": "October; tenth month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "65d4c7f2-679e-11ef-89c9-3b0955f1365d",
+  "term": "十一月",
+  "reading": "じゅういちがつ",
+  "pos": "名",
+  "zh": "十一月",
+  "en": "November; eleventh month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "65e18802-679e-11ef-89c9-3b0955f1365d",
+  "term": "十二月",
+  "reading": "じゅうにがつ",
+  "pos": "名",
+  "zh": "十二月",
+  "en": "December; twelfth month of the lunar calendar",
+  "ex": "一月・二月・三月・四月・五月・六月・七月・八月・九月・十月・十一月・十二月",
+  "ex_zh": "1～12月的叫法"
+ },
+ {
+  "id": "0b4f7a02-2ed7-11ef-a183-99ad05e145f0",
+  "term": "はい",
+  "reading": "はい",
+  "pos": "感",
+  "zh": "是的，对的",
+  "en": "yes, that is correct; understood, I see, OK; present, here",
+  "ex": "わかりましたか——はい",
+  "ex_zh": "明白了吗？——明白了"
+ },
+ {
+  "id": "0b49e0d8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "うん",
+  "reading": "うん",
+  "pos": "感",
+  "zh": "是，是的",
+  "en": "yes, yeah, uh huh; hum, hmmm, well; oof",
+  "ex": "うん、わかった",
+  "ex_zh": "嗯，知道了"
+ },
+ {
+  "id": "0b49f136-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ええ",
+  "reading": "ええ",
+  "pos": "感",
+  "zh": "（表示肯定、同意）嗯，诶；（表示疑问）啊？；（表示迟疑）嗯",
+  "en": "yes, that is correct, right; um, errr, well; huh?",
+  "ex": "ええ、いいですよ",
+  "ex_zh": "欸，好的"
+ },
+ {
+  "id": "0b50e66c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "もしもし",
+  "reading": "もしもし",
+  "pos": "感",
+  "zh": "（打电话时）喂；（对不认识的人的称呼）喂",
+  "en": "hello (e.g. on phone); excuse me! (when calling out to someone)",
+  "ex": "もしもし、田中さんのお宅ですか",
+  "ex_zh": "喂，请问是田中先生家吗？"
+ },
+ {
+  "id": "66ec9e26-679e-11ef-89c9-3b0955f1365d",
+  "term": "ありがとう",
+  "reading": "ありがとう",
+  "pos": "感",
+  "zh": "谢谢",
+  "en": "thank you, thanks",
+  "ex": "ありがとうございます",
+  "ex_zh": "（礼貌说法）谢谢您"
+ },
+ {
+  "id": "0b4e9312-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どうも",
+  "reading": "どうも",
+  "pos": "副",
+  "zh": "非常，很；怎么也（不）；总觉得",
+  "en": "thank you, thanks; much (thanks), very (sorry), quite (regret); quite, really, mostly",
+  "ex": "どうもありがとう",
+  "ex_zh": "非常感谢"
+ },
+ {
+  "id": "6cd73fc4-b061-11ef-b775-e7560ea47657",
+  "term": "どういたしまして",
+  "reading": "どういたしまして",
+  "pos": "連語",
+  "zh": "不客气",
+  "en": "you're welcome, don't mention it, not at all",
+  "ex": "「プレゼントをありがとう」「どういたしまして」",
+  "ex_zh": "“谢谢你的礼物”“不客气”"
+ },
+ {
+  "id": "685e0a2e-679e-11ef-89c9-3b0955f1365d",
+  "term": "すみません",
+  "reading": "すみません",
+  "pos": "連語",
+  "zh": "对不起，抱歉；麻烦你，不好意思；请问，问一下",
+  "en": "excuse me, pardon me, I'm sorry; thank you, you shouldn't have, it's too much",
+  "ex": "おくれてすみません",
+  "ex_zh": "对不起，我迟到了"
+ },
+ {
+  "id": "6660b5a0-679e-11ef-89c9-3b0955f1365d",
+  "term": "ごめんなさい",
+  "reading": "ごめんなさい",
+  "pos": "連語",
+  "zh": "对不起，抱歉",
+  "en": "I'm sorry, my apologies, excuse me",
+  "ex": "遅くなってごめんなさい",
+  "ex_zh": "对不起，我迟到了"
+ },
+ {
+  "id": "79b6923c-679e-11ef-89c9-3b0955f1365d",
+  "term": "おはよう",
+  "reading": "おはよう",
+  "pos": "感",
+  "zh": "早上好",
+  "en": "good morning",
+  "ex": "おはようございます",
+  "ex_zh": "（礼貌的说法）早上好"
+ },
+ {
+  "id": "79afe1d0-679e-11ef-89c9-3b0955f1365d",
+  "term": "こんにちは",
+  "reading": "こんにちは",
+  "pos": "感",
+  "zh": "你好，您好",
+  "en": "hello, good day, good afternoon",
+  "ex": "先生こんにちは",
+  "ex_zh": "老师您好"
+ },
+ {
+  "id": "79c97ece-679e-11ef-89c9-3b0955f1365d",
+  "term": "こんばんは",
+  "reading": "こんばんは",
+  "pos": "感",
+  "zh": "晚上好",
+  "en": "good evening",
+  "ex": "こんばんは。お邪魔します",
+  "ex_zh": "晚上好，打扰了"
+ },
+ {
+  "id": "79c5b852-679e-11ef-89c9-3b0955f1365d",
+  "term": "さようなら",
+  "reading": "さようなら",
+  "pos": "感",
+  "zh": "再见，告别",
+  "en": "farewell, adieu, goodbye",
+  "ex": "みなさん、さようなら",
+  "ex_zh": "各位，再见"
+ },
+ {
+  "id": "79cfff42-679e-11ef-89c9-3b0955f1365d",
+  "term": "初めまして",
+  "reading": "はじめまして",
+  "pos": "感",
+  "zh": "初次见面",
+  "en": "nice to meet you, I'm glad to make your acquaintance, how do you do?",
+  "ex": "初めまして、田中と申します",
+  "ex_zh": "初次见面，我叫田中"
+ },
+ {
+  "id": "7ae438ee-679e-11ef-89c9-3b0955f1365d",
+  "term": "いらっしゃいませ",
+  "reading": "いらっしゃいませ",
+  "pos": "感",
+  "zh": "欢迎光临",
+  "en": "welcome",
+  "ex": "いらっしゃいませ。どうぞ中へ",
+  "ex_zh": "欢迎光临，请进"
+ },
+ {
+  "id": "6cd22142-b061-11ef-b775-e7560ea47657",
+  "term": "おめでとう",
+  "reading": "おめでとう",
+  "pos": "感",
+  "zh": "恭喜",
+  "en": "congratulations!, well done!, best wishes!",
+  "ex": "新年おめでとう",
+  "ex_zh": "新年快乐"
+ },
+ {
+  "id": "0b48efca-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あなた",
+  "reading": "あなた",
+  "pos": "代",
+  "zh": "你",
+  "en": "you; dear, honey",
+  "ex": "これはあなたのかばんですか",
+  "ex_zh": "这是你的包吗？"
+ },
+ {
+  "id": "0b63ade2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "彼",
+  "reading": "かれ",
+  "pos": "代・名",
+  "zh": "他；男朋友",
+  "en": "he, him; boyfriend",
+  "ex": "彼は絵がうまい",
+  "ex_zh": "他擅长画画"
+ },
+ {
+  "id": "0b63b5ee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "彼女",
+  "reading": "かのじょ",
+  "pos": "名・代",
+  "zh": "她；女朋友",
+  "en": "she, her; girlfriend",
+  "ex": "彼女はクラスメートです",
+  "ex_zh": "她是我的同班同学"
+ },
+ {
+  "id": "0b4b96da-2ed7-11ef-a183-99ad05e145f0",
+  "term": "これ",
+  "reading": "これ",
+  "pos": "代",
+  "zh": "（指代靠近说话者的事物）这个",
+  "en": "this, this one; this person; now, this point (in time)",
+  "ex": "これをください",
+  "ex_zh": "请给我这个"
+ },
+ {
+  "id": "0b4d2252-2ed7-11ef-a183-99ad05e145f0",
+  "term": "それ",
+  "reading": "それ",
+  "pos": "代",
+  "zh": "（表示离对方近的东西）那个",
+  "en": "that, it; then, that point (in time), that time; there",
+  "ex": "それどこで買ったの",
+  "ex_zh": "那是在哪儿买的？"
+ },
+ {
+  "id": "0b493e76-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あれ",
+  "reading": "あれ",
+  "pos": "代",
+  "zh": "（表示离双方都有距离的）那个；（指之前发生过的，你和对方都熟悉的事情）那时",
+  "en": "that, that thing; that person; then, that time",
+  "ex": "あれは何ですか",
+  "ex_zh": "那是什么？"
+ },
+ {
+  "id": "0b4edc64-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どれ",
+  "reading": "どれ",
+  "pos": "代",
+  "zh": "哪一个",
+  "en": "which (of three or more); well, now, c'mon",
+  "ex": "この中でどれが好きですか",
+  "ex_zh": "这里面你最喜欢哪个？"
+ },
+ {
+  "id": "0b4b664c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "この",
+  "reading": "この",
+  "pos": "連体",
+  "zh": "（指代靠近说话者的事物）这个",
+  "en": "this; last (couple of years, etc.), these, past; you (as in \"you liar\")",
+  "ex": "このシャツ",
+  "ex_zh": "这件衬衫"
+ },
+ {
+  "id": "0b4d018c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "その",
+  "reading": "その",
+  "pos": "連体",
+  "zh": "（指代对方附近的物品）那个",
+  "en": "that, the; part (as in \"part two\"); um ..., er ..., uh ...",
+  "ex": "そのえんぴつを取ってください",
+  "ex_zh": "请拿那支铅笔"
+ },
+ {
+  "id": "0b48fc04-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あの",
+  "reading": "あの",
+  "pos": "連体",
+  "zh": "（指代远处事物）那个；（指代自己和对方都知道的事物）那个",
+  "en": "that, those, the",
+  "ex": "あの黒いカバンは誰のですか？",
+  "ex_zh": "那个黑色的包是谁的？"
+ },
+ {
+  "id": "0b4ecc4c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どの",
+  "reading": "どの",
+  "pos": "連体",
+  "zh": "哪一个",
+  "en": "which, what (way)",
+  "ex": "どの花が好きですか",
+  "ex_zh": "你喜欢哪朵花？"
+ },
+ {
+  "id": "0b4b4554-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ここ",
+  "reading": "ここ",
+  "pos": "代",
+  "zh": "（指代自己附近的事物）这里；（自己所指的地方）这里",
+  "en": "here, this place; this point, here, now; these past ... (e.g. three years), these last ...",
+  "ex": "ここに本があります",
+  "ex_zh": "这里有本书"
+ },
+ {
+  "id": "0b4cdc34-2ed7-11ef-a183-99ad05e145f0",
+  "term": "そこ",
+  "reading": "そこ",
+  "pos": "代",
+  "zh": "（指代对方附近）那里；指刚才提及的事情或状态",
+  "en": "there (place relatively near listener); there (place just mentioned), that place; then (of some incident just spoken of), that (of point just raised)",
+  "ex": "そこに座ってください",
+  "ex_zh": "请坐在那里"
+ },
+ {
+  "id": "0b48cf04-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あそこ",
+  "reading": "あそこ",
+  "pos": "代",
+  "zh": "（指代远处）那里；（指代自己和对方都知道的地方）那里",
+  "en": "there, over there, that place; genitals, private parts, nether regions; that far, that much, that point",
+  "ex": "あそこにバス停があります",
+  "ex_zh": "那里有公交车站"
+ },
+ {
+  "id": "0b4ea398-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どこ",
+  "reading": "どこ",
+  "pos": "代",
+  "zh": "哪里",
+  "en": "where, what place; how much (long, far), what extent",
+  "ex": "あの本をどこに置きましたか",
+  "ex_zh": "那本书放在哪里？"
+ },
+ {
+  "id": "0b4b55a8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "こっち",
+  "reading": "こっち",
+  "pos": "代",
+  "zh": "这边；这个；我，我们",
+  "en": "this way, this direction; here; this (one)",
+  "ex": "こっちに来てください",
+  "ex_zh": "请到这边来"
+ },
+ {
+  "id": "0b4cf782-2ed7-11ef-a183-99ad05e145f0",
+  "term": "そっち",
+  "reading": "そっち",
+  "pos": "代",
+  "zh": "那边；那个，那个人",
+  "en": "that way, that direction; there; that (one)",
+  "ex": "そっちが私の部屋です",
+  "ex_zh": "那是我的房间"
+ },
+ {
+  "id": "0b48e796-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あっち",
+  "reading": "あっち",
+  "pos": "代",
+  "zh": "那边；那个人",
+  "en": "that way, that direction, over there; that (one); that person",
+  "ex": "郵便局はあっちです",
+  "ex_zh": "邮局在那边"
+ },
+ {
+  "id": "0b4eb400-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どっち",
+  "reading": "どっち",
+  "pos": "代",
+  "zh": "哪边；哪个，哪个人",
+  "en": "which way, which direction, where; which one (esp. of two alternatives); who",
+  "ex": "西はどっちですか",
+  "ex_zh": "哪个方向是西边呢？"
+ },
+ {
+  "id": "0b4b4d60-2ed7-11ef-a183-99ad05e145f0",
+  "term": "こちら",
+  "reading": "こちら",
+  "pos": "代",
+  "zh": "（指示说话者所在的方向或地点）这里；（说话者或说话者旁边的人）这个，这位",
+  "en": "this way, this direction; here; this (one)",
+  "ex": "受付はこちらです",
+  "ex_zh": "接待处在这里"
+ },
+ {
+  "id": "0b4cef26-2ed7-11ef-a183-99ad05e145f0",
+  "term": "そちら",
+  "reading": "そちら",
+  "pos": "代",
+  "zh": "（指代离对方近的事物）那里；指代对方或对方那边的人",
+  "en": "that way, that direction; there; that (one)",
+  "ex": "夕方そちらに着きます",
+  "ex_zh": "傍晚会抵达那边"
+ },
+ {
+  "id": "0b48df3a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あちら",
+  "reading": "あちら",
+  "pos": "代",
+  "zh": "（远处）那边；那个人，那位",
+  "en": "that way, that direction, over there; that (one); that person",
+  "ex": "あちらに行ってみよう",
+  "ex_zh": "去那边看看吧"
+ },
+ {
+  "id": "0b4eabea-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どちら",
+  "reading": "どちら",
+  "pos": "代",
+  "zh": "哪里；哪个；哪位",
+  "en": "which way, which direction, where; which one (esp. of two alternatives); who",
+  "ex": "どちらへ行きましたか",
+  "ex_zh": "往哪边去了？"
+ },
+ {
+  "id": "0b4b9ec8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "こんな",
+  "reading": "こんな",
+  "pos": "連体・ナ形",
+  "zh": "这样，这种",
+  "en": "this sort of, this kind of, like this",
+  "ex": "こんなに面白い本は初めて読んだ",
+  "ex_zh": "我第一次读到这么有趣的书"
+ },
+ {
+  "id": "0b6e513e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "そんな",
+  "reading": "そんな",
+  "pos": "ナ形・連体・感",
+  "zh": "那样；（不）那样",
+  "en": "such, that sort of, that kind of; no way!, never!",
+  "ex": "そんなやり方ではだめだ",
+  "ex_zh": "那样做是不行的"
+ },
+ {
+  "id": "0b695d78-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あんな",
+  "reading": "あんな",
+  "pos": "連体・ナ形",
+  "zh": "那样；那种",
+  "en": "that sort of, that kind of, like that",
+  "ex": "彼があんな人だとは思わなかった",
+  "ex_zh": "没想到他是那样的人"
+ },
+ {
+  "id": "0b4eec90-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どんな",
+  "reading": "どんな",
+  "pos": "ナ形・連体",
+  "zh": "什么样的，哪种",
+  "en": "what kind of, what sort of, what; no matter what (kind of), whatever, any",
+  "ex": "どんなご用ですか",
+  "ex_zh": "您有什么事？"
+ },
+ {
+  "id": "0b48b5e6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ああ",
+  "reading": "ああ",
+  "pos": "感",
+  "zh": "（悲伤、快乐或惊讶时）啊，哎呀；（答应时）啊",
+  "en": "like that, so",
+  "ex": "ああ、そうでしたか",
+  "ex_zh": "啊！是吗！"
+ },
+ {
+  "id": "0b6bc07c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "こう",
+  "reading": "こう",
+  "pos": "副",
+  "zh": "这样，这么",
+  "en": "in this way, like this, so; this (much), so; uh, er, mm",
+  "ex": "こう小さい字は読めない",
+  "ex_zh": "这么小的字我读不了"
+ },
+ {
+  "id": "0b4ccb7c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "そう",
+  "reading": "そう",
+  "pos": "副・感",
+  "zh": "（表示同意、肯定）对，嗯；（突然想到）啊；那样，那么",
+  "en": "appearing that, seeming that, looking like",
+  "ex": "私もそう思います",
+  "ex_zh": "我也是这样想；我也有同感"
+ },
+ {
+  "id": "0bc18d04-2ed7-11ef-a183-99ad05e145f0",
+  "term": "こういう",
+  "reading": "こういう",
+  "pos": "連体",
+  "zh": "这种，这样",
+  "en": "such, this sort of, like this",
+  "ex": "こういうこと",
+  "ex_zh": "这种事"
+ },
+ {
+  "id": "6607a65e-679e-11ef-89c9-3b0955f1365d",
+  "term": "どういう",
+  "reading": "どういう",
+  "pos": "連体",
+  "zh": "什么样的，怎么样的",
+  "en": "what kind of, what sort of, what",
+  "ex": "その人はどういう人か",
+  "ex_zh": "那个人是什么样的人？"
+ },
+ {
+  "id": "0b4ee43e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どれぐらい",
+  "reading": "どれぐらい",
+  "pos": "成句",
+  "zh": "多少",
+  "en": "how long, how far, how much",
+  "ex": "このゾウの重さはどれぐらいありますか",
+  "ex_zh": "这头象有多重"
+ },
+ {
+  "id": "0b4f0d6a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "なぜ",
+  "reading": "なぜ",
+  "pos": "副",
+  "zh": "为什么，为何",
+  "en": "why, how, for what reason",
+  "ex": "なぜ来なかったの",
+  "ex_zh": "你为什么没来？"
+ },
+ {
+  "id": "0b4e727e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どう",
+  "reading": "どう",
+  "pos": "副",
+  "zh": "怎么样",
+  "en": "how, in what way, how about",
+  "ex": "あなたはどう思いますか",
+  "ex_zh": "你有什么想法？"
+ },
+ {
+  "id": "0b4e8336-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どうして",
+  "reading": "どうして",
+  "pos": "副",
+  "zh": "为什么",
+  "en": "how, in what way, by what means; why, for what reason, for what purpose; cannot possibly",
+  "ex": "どうして泣いているの",
+  "ex_zh": "你为什么在哭呢？"
+ },
+ {
+  "id": "0b498214-2ed7-11ef-a183-99ad05e145f0",
+  "term": "いつ",
+  "reading": "いつ",
+  "pos": "代",
+  "zh": "什么时候",
+  "en": "when, at what time, how soon; normal times, ordinary days",
+  "ex": "彼女はいつ来ますか",
+  "ex_zh": "她什么时候会来呢？"
+ },
+ {
+  "id": "0b497896-2ed7-11ef-a183-99ad05e145f0",
+  "term": "いくら",
+  "reading": "いくら",
+  "pos": "名・副",
+  "zh": "（数量或价钱）多少；即使……也……",
+  "en": "salted salmon roe",
+  "ex": "この靴はいくらですか",
+  "ex_zh": "这双鞋子多少钱？"
+ },
+ {
+  "id": "0b497026-2ed7-11ef-a183-99ad05e145f0",
+  "term": "いくつ",
+  "reading": "いくつ",
+  "pos": "名",
+  "zh": "几个；几岁",
+  "en": "how many; how old",
+  "ex": "いくつありますか",
+  "ex_zh": "有几个？"
+ },
+ {
+  "id": "0b4ec422-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どなた",
+  "reading": "どなた",
+  "pos": "代",
+  "zh": "谁，哪位",
+  "en": "who",
+  "ex": "失礼ですが、どなたですか",
+  "ex_zh": "不好意思，请问你是哪位？"
+ },
+ {
+  "id": "79cfb35c-679e-11ef-89c9-3b0955f1365d",
+  "term": "何日",
+  "reading": "なんにち",
+  "pos": "名",
+  "zh": "多少天，几天；几号，哪一天",
+  "en": "what day; how many days",
+  "ex": "何日かかりますか",
+  "ex_zh": "需要几天？"
+ },
+ {
+  "id": "79b186b6-679e-11ef-89c9-3b0955f1365d",
+  "term": "何人",
+  "reading": "なんにん",
+  "pos": "名",
+  "zh": "多少人；几个人",
+  "en": "how many people, a number of people",
+  "ex": "教室には何人いますか",
+  "ex_zh": "教室里有几个人？"
+ },
+ {
+  "id": "79b1e782-679e-11ef-89c9-3b0955f1365d",
+  "term": "何年",
+  "reading": "なんねん",
+  "pos": "名",
+  "zh": "多少年，几年；哪一年",
+  "en": "how many years, how long; what year",
+  "ex": "完成に何年かかりましたか",
+  "ex_zh": "花了几年完成？"
+ },
+ {
+  "id": "69b5623c-679e-11ef-89c9-3b0955f1365d",
+  "term": "何回",
+  "reading": "なんかい",
+  "pos": "名",
+  "zh": "几次，多少次",
+  "en": "how many times",
+  "ex": "何回やってもできない",
+  "ex_zh": "不管试多少次都做不到"
+ },
+ {
+  "id": "667a24e0-679e-11ef-89c9-3b0955f1365d",
+  "term": "何度",
+  "reading": "なんど",
+  "pos": "名",
+  "zh": "多少次，几次；多少度，几度",
+  "en": "how many times; how many degrees (temperature, angle, etc.)",
+  "ex": "何度やってもだめだった",
+  "ex_zh": "试了几次都不行"
+ },
+ {
+  "id": "0b5ddd72-2ed7-11ef-a183-99ad05e145f0",
+  "term": "赤",
+  "reading": "あか",
+  "pos": "名",
+  "zh": "红色；完全",
+  "en": "red, crimson, scarlet; red-containing colour (e.g. brown, pink, orange); Red (i.e. communist)",
+  "ex": "信号が赤に変わりました",
+  "ex_zh": "红灯亮了"
+ },
+ {
+  "id": "0b5dbcca-2ed7-11ef-a183-99ad05e145f0",
+  "term": "青",
+  "reading": "あお",
+  "pos": "名",
+  "zh": "蓝色；青色，绿色；绿灯",
+  "en": "blue, azure; green; green light (traffic)",
+  "ex": "青空",
+  "ex_zh": "蓝天"
+ },
+ {
+  "id": "0b634b72-2ed7-11ef-a183-99ad05e145f0",
+  "term": "白",
+  "reading": "しろ",
+  "pos": "名",
+  "zh": "白，白色",
+  "en": "white; innocence, innocent person; blank space",
+  "ex": "白のブラウス",
+  "ex_zh": "白色女衬衫"
+ },
+ {
+  "id": "0b580df2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "黒",
+  "reading": "くろ",
+  "pos": "名",
+  "zh": "黑色",
+  "en": "black; black stone; guilt, guilty person",
+  "ex": "黒のボールペンはありますか",
+  "ex_zh": "有黑色的圆珠笔吗？"
+ },
+ {
+  "id": "0b673be2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "緑",
+  "reading": "みどり",
+  "pos": "名",
+  "zh": "绿色",
+  "en": "green; greenery, verdure",
+  "ex": "緑の木々",
+  "ex_zh": "绿色的树木"
+ },
+ {
+  "id": "0b60840a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "茶色",
+  "reading": "ちゃいろ",
+  "pos": "ナ形・名",
+  "zh": "茶色，褐色",
+  "en": "brown, light brown, tawny",
+  "ex": "茶色の服",
+  "ex_zh": "茶色衣服"
+ },
+ {
+  "id": "0b5de5ce-2ed7-11ef-a183-99ad05e145f0",
+  "term": "赤い",
+  "reading": "あかい",
+  "pos": "イ形",
+  "zh": "红色的",
+  "en": "red, crimson, scarlet; Red, communist",
+  "ex": "夕焼けが赤い",
+  "ex_zh": "夕阳是红色的"
+ },
+ {
+  "id": "0b5dc4f4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "青い",
+  "reading": "あおい",
+  "pos": "イ形",
+  "zh": "蓝色的；绿色的；苍白的；不成熟的",
+  "en": "blue, azure; green; pale (facial color), gray, grey",
+  "ex": "青い空",
+  "ex_zh": "蓝天"
+ },
+ {
+  "id": "0b635374-2ed7-11ef-a183-99ad05e145f0",
+  "term": "白い",
+  "reading": "しろい",
+  "pos": "イ形",
+  "zh": "白色的；空白的",
+  "en": "white; blank (e.g. paper), uncolored, unmarked; innocent, not guilty, pure",
+  "ex": "肌が白い",
+  "ex_zh": "皮肤白；长得白净"
+ },
+ {
+  "id": "0b581860-2ed7-11ef-a183-99ad05e145f0",
+  "term": "黒い",
+  "reading": "くろい",
+  "pos": "イ形",
+  "zh": "黑色的；脏的；邪恶的",
+  "en": "black; dark, blackish, sun-tanned (skin); suspicious, criminal, illicit",
+  "ex": "彼女は黒いドレスを着ています",
+  "ex_zh": "她穿着黑色的礼服"
+ },
+ {
+  "id": "0b52fa06-2ed7-11ef-a183-99ad05e145f0",
+  "term": "黄色い",
+  "reading": "きいろい",
+  "pos": "イ形",
+  "zh": "黄色的",
+  "en": "yellow; high-pitched (voice), shrill",
+  "ex": "彼女に黄色いバラを買いました",
+  "ex_zh": "我买了一朵黄玫瑰送给她"
+ },
+ {
+  "id": "0b84adee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "茶色い",
+  "reading": "ちゃいろい",
+  "pos": "イ形",
+  "zh": "茶色的，褐色的",
+  "en": "light brown, tawny",
+  "ex": "泥で手が茶色くなる",
+  "ex_zh": "手上沾满了泥土，变成了褐色"
+ },
+ {
+  "id": "0b6420f6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "父",
+  "reading": "ちち",
+  "pos": "名",
+  "zh": "（跟别人提及时）爸爸，父亲",
+  "en": "father; father (e.g. of a discipline), pioneer (e.g. of field of research), founder; God, Father",
+  "ex": "父の友人",
+  "ex_zh": "父亲的友人"
+ },
+ {
+  "id": "67461604-679e-11ef-89c9-3b0955f1365d",
+  "term": "母",
+  "reading": "はは",
+  "pos": "名",
+  "zh": "母，母亲，妈妈",
+  "en": "mother",
+  "ex": "昨日、母と話をしました",
+  "ex_zh": "昨天和妈妈聊了天"
+ },
+ {
+  "id": "0b566268-2ed7-11ef-a183-99ad05e145f0",
+  "term": "兄",
+  "reading": "あに",
+  "pos": "名",
+  "zh": "（自己的）哥哥，姐夫",
+  "en": "older brother, elder brother; brother-in-law (spouse's older brother or older sister's husband)",
+  "ex": "兄は水泳が得意です",
+  "ex_zh": "哥哥很擅长游泳"
+ },
+ {
+  "id": "0b7cbc56-2ed7-11ef-a183-99ad05e145f0",
+  "term": "姉",
+  "reading": "あね",
+  "pos": "名",
+  "zh": "（自己的）姐姐；嫂子",
+  "en": "older sister, elder sister",
+  "ex": "姉は大学生です",
+  "ex_zh": "姐姐是大学生"
+ },
+ {
+  "id": "0b61542a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "弟",
+  "reading": "おとうと",
+  "pos": "名",
+  "zh": "（自己的）弟弟",
+  "en": "younger brother, little brother, kid brother; brother-in-law (spouse's younger brother or younger sister's husband); pupil, apprentice",
+  "ex": "弟は野球が好きです",
+  "ex_zh": "弟弟喜欢棒球"
+ },
+ {
+  "id": "0b6544ae-2ed7-11ef-a183-99ad05e145f0",
+  "term": "妹",
+  "reading": "いもうと",
+  "pos": "名",
+  "zh": "（自己的）妹妹",
+  "en": "younger sister",
+  "ex": "私の妹は小学生です",
+  "ex_zh": "我的妹妹是小学生"
+ },
+ {
+  "id": "0b671068-2ed7-11ef-a183-99ad05e145f0",
+  "term": "両親",
+  "reading": "りょうしん",
+  "pos": "名",
+  "zh": "双亲，父母",
+  "en": "parents, both parents",
+  "ex": "私の両親は大阪に住んでいます",
+  "ex_zh": "我的父母住在大阪"
+ },
+ {
+  "id": "0b5cfede-2ed7-11ef-a183-99ad05e145f0",
+  "term": "親",
+  "reading": "おや",
+  "pos": "名",
+  "zh": "父母",
+  "en": "parent, parents, mother and father; dealer, banker; founder, inventor",
+  "ex": "親を失う",
+  "ex_zh": "失去双亲"
+ },
+ {
+  "id": "0b539538-2ed7-11ef-a183-99ad05e145f0",
+  "term": "家族",
+  "reading": "かぞく",
+  "pos": "名",
+  "zh": "家族，家属",
+  "en": "family",
+  "ex": "何人家族ですか",
+  "ex_zh": "你们家有几口人？"
+ },
+ {
+  "id": "0b64189a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "夫",
+  "reading": "おっと",
+  "pos": "名",
+  "zh": "丈夫",
+  "en": "husband",
+  "ex": "私の夫はサラリーマンです",
+  "ex_zh": "我的丈夫是上班族"
+ },
+ {
+  "id": "0b7bd46c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "妻",
+  "reading": "つま",
+  "pos": "名",
+  "zh": "妻子",
+  "en": "wife; garnish (esp. one served with sashimi), trimmings; accompaniment, side (remark)",
+  "ex": "今日は妻の誕生日だ",
+  "ex_zh": "今天是妻子的生日"
+ },
+ {
+  "id": "0b52d63e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "奥さん",
+  "reading": "おくさん",
+  "pos": "名",
+  "zh": "您妻子，夫人，太太",
+  "en": "wife, your wife, his wife",
+  "ex": "昨日、君の奥さんに会ったよ",
+  "ex_zh": "昨天我见到你太太了"
+ },
+ {
+  "id": "0b82cd26-2ed7-11ef-a183-99ad05e145f0",
+  "term": "祖父",
+  "reading": "そふ",
+  "pos": "名",
+  "zh": "祖父；外祖父",
+  "en": "grandfather; old man; kyogen mask used for the role of an old man",
+  "ex": "祖父は元気です",
+  "ex_zh": "爷爷很健康"
+ },
+ {
+  "id": "0b82d550-2ed7-11ef-a183-99ad05e145f0",
+  "term": "祖母",
+  "reading": "そぼ",
+  "pos": "名",
+  "zh": "祖母；外祖母",
+  "en": "grandmother",
+  "ex": "祖母は京都で生まれました",
+  "ex_zh": "祖母在京都出生"
+ },
+ {
+  "id": "0b4a9776-2ed7-11ef-a183-99ad05e145f0",
+  "term": "お父さん",
+  "reading": "おとうさん",
+  "pos": "名",
+  "zh": "爸爸；父亲",
+  "en": "father, dad, papa; husband; you (of an elderly person older than the speaker), he, him",
+  "ex": "お父さんは会社員です",
+  "ex_zh": "爸爸是公司职员"
+ },
+ {
+  "id": "0b4a9fbe-2ed7-11ef-a183-99ad05e145f0",
+  "term": "お母さん",
+  "reading": "おかあさん",
+  "pos": "名",
+  "zh": "妈妈，母亲",
+  "en": "mother, mom, mum; wife; you (of an elderly person older than the speaker), she, her",
+  "ex": "彼女はもうお母さんになったよ",
+  "ex_zh": "她已经做母亲了"
+ },
+ {
+  "id": "0b4a6eae-2ed7-11ef-a183-99ad05e145f0",
+  "term": "お兄さん",
+  "reading": "おにいさん",
+  "pos": "名",
+  "zh": "哥哥；对年轻男子的称呼",
+  "en": "older brother, elder brother; young man, buddy, fella",
+  "ex": "あなたのお兄さんは何歳？",
+  "ex_zh": "你的哥哥几岁？"
+ },
+ {
+  "id": "0b4a7f5c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "お姉さん",
+  "reading": "おねえさん",
+  "pos": "名",
+  "zh": "姐姐；对年轻女子的称呼",
+  "en": "older sister, elder sister; young lady; miss",
+  "ex": "昨日、あなたのお姉さんに会ったよ",
+  "ex_zh": "昨天我见到你姐姐了"
+ },
+ {
+  "id": "0b4a09e6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "おじ",
+  "reading": "おじ",
+  "pos": "名",
+  "zh": "（伯父）父母的哥哥；（叔父）父母的弟弟",
+  "en": "uncle",
+  "ex": "おじは銀行につとめています",
+  "ex_zh": "叔叔在银行上班"
+ },
+ {
+  "id": "0b4a1cec-2ed7-11ef-a183-99ad05e145f0",
+  "term": "おじさん",
+  "reading": "おじさん",
+  "pos": "名",
+  "zh": "叔叔，伯伯；对其他成年男性的昵称",
+  "en": "uncle; old man, mister; manybar goatfish (Parupeneus multifasciatus)",
+  "ex": "昨日おじさんに会いました",
+  "ex_zh": "昨天我见了叔叔"
+ }
+]

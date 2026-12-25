@@ -1,0 +1,802 @@
+[
+ {
+  "kanji": "自",
+  "level": "N4",
+  "en": "Oneself",
+  "on": "じ・し",
+  "kun": "みずか.ら・おの.ずから・おの.ずと",
+  "ex": "自由 = bebas; kebebasan | 自動 = otomatis"
+ },
+ {
+  "kanji": "社",
+  "level": "N4",
+  "en": "Company, Firm, Office, Association, Shrine",
+  "on": "しゃ",
+  "kun": "やしろ",
+  "ex": "社長 = direktur utama; presiden direktur | 神社 = kuil Shinto"
+ },
+ {
+  "kanji": "地",
+  "level": "N4",
+  "en": "Ground, Earth",
+  "on": "ち・じ",
+  "kun": "",
+  "ex": "地 = tanah; bumi; tempat | 地図 = peta"
+ },
+ {
+  "kanji": "方",
+  "level": "N4",
+  "en": "Direction, Person, Alternative",
+  "on": "ほう",
+  "kun": "かた・-かた・-がた",
+  "ex": "〜方 = (sufiks) cara ... | やり方 = cara melakukan; metode"
+ },
+ {
+  "kanji": "新",
+  "level": "N4",
+  "en": "New",
+  "on": "しん",
+  "kun": "あたら.しい・あら.た・あら-",
+  "ex": "新幹線 = Shinkansen; kereta cepat | 新しい = baru"
+ },
+ {
+  "kanji": "場",
+  "level": "N4",
+  "en": "Location, Place",
+  "on": "じょう・ちょう",
+  "kun": "ば",
+  "ex": "場 = tempat; situasi | 工場 = pabrik"
+ },
+ {
+  "kanji": "明",
+  "level": "N4",
+  "en": "Bright, Light",
+  "on": "めい・みょう・みん",
+  "kun": "あ.かり・あか.るい・あか.るむ",
+  "ex": "説明 = penjelasan; menerangkan | 明日 = besok"
+ },
+ {
+  "kanji": "京",
+  "level": "N4",
+  "en": "Capital, 10**16",
+  "on": "きょう・けい・きん",
+  "kun": "みやこ",
+  "ex": ""
+ },
+ {
+  "kanji": "通",
+  "level": "N4",
+  "en": "Traffic, Pass Through, Avenue, Commute, Counter For Letters, Notes, Documents, Etc.",
+  "on": "つう・つ",
+  "kun": "とお.る・とお.り・-とお.り",
+  "ex": "通す = melewatkan; meloloskan; mempersilakan | 通り = jalan; lalu lintas; sama"
+ },
+ {
+  "kanji": "言",
+  "level": "N4",
+  "en": "Say, Word",
+  "on": "げん・ごん",
+  "kun": "い.う・こと",
+  "ex": "言う = berkata; menyebut | 言葉 = bahasa; kata"
+ },
+ {
+  "kanji": "理",
+  "level": "N4",
+  "en": "Logic, Arrangement, Reason, Justice, Truth",
+  "on": "り",
+  "kun": "ことわり",
+  "ex": "理由 = alasan; dalih | 無理 = tidak masuk akal; memaksakan; sulit"
+ },
+ {
+  "kanji": "体",
+  "level": "N4",
+  "en": "Body, Substance, Object, Reality, Counter For Images",
+  "on": "たい・てい",
+  "kun": "からだ・かたち",
+  "ex": "体育館 = gedung olahraga | 体育 = pendidikan jasmani; olahraga"
+ },
+ {
+  "kanji": "作",
+  "level": "N4",
+  "en": "Make, Production, Prepare, Build",
+  "on": "さく・さ",
+  "kun": "つく.る・つく.り・-づく.り",
+  "ex": "作る = membuat | 作文 = karangan; menulis karangan"
+ },
+ {
+  "kanji": "用",
+  "level": "N4",
+  "en": "Utilize, Business, Service, Use, Employ",
+  "on": "よう",
+  "kun": "もち.いる",
+  "ex": "用 = urusan; kegunaan; (sufiks) untuk | 信用 = kepercayaan; kredit; reputasi"
+ },
+ {
+  "kanji": "強",
+  "level": "N4",
+  "en": "Strong",
+  "on": "きょう・ごう",
+  "kun": "つよ.い・つよ.まる・つよ.める",
+  "ex": "強い = kuat; hebat | 勉強 = belajar"
+ },
+ {
+  "kanji": "公",
+  "level": "N4",
+  "en": "Public, Prince, Official, Governmental",
+  "on": "こう・く",
+  "kun": "おおやけ",
+  "ex": "公園 = taman | 公共 = umum; publik"
+ },
+ {
+  "kanji": "野",
+  "level": "N4",
+  "en": "Plains, Field, Rustic, Civilian Life",
+  "on": "や・しょ",
+  "kun": "の・の-",
+  "ex": "野球 = bisbol | 野菜 = sayuran"
+ },
+ {
+  "kanji": "思",
+  "level": "N4",
+  "en": "Think",
+  "on": "し",
+  "kun": "おも.う・おもえら.く・おぼ.す",
+  "ex": "思う = berpikir; mengira | 思い出 = kenangan; memori"
+ },
+ {
+  "kanji": "家",
+  "level": "N4",
+  "en": "House, Home, Family, Professional, Expert",
+  "on": "か・け",
+  "kun": "いえ・や・うち",
+  "ex": "家具 = perabotan; furnitur | 家族 = keluarga"
+ },
+ {
+  "kanji": "多",
+  "level": "N4",
+  "en": "Many, Frequent, Much",
+  "on": "た",
+  "kun": "おお.い・まさ.に・まさ.る",
+  "ex": "多く = banyak; sebagian besar | 多い = banyak"
+ },
+ {
+  "kanji": "心",
+  "level": "N4",
+  "en": "Heart, Mind, Spirit, Heart Radical (no. 61)",
+  "on": "しん",
+  "kun": "こころ・-ごころ",
+  "ex": "安心 = lega; tenang | 心配 = khawatir; cemas"
+ },
+ {
+  "kanji": "教",
+  "level": "N4",
+  "en": "Teach, Faith, Doctrine",
+  "on": "きょう",
+  "kun": "おし.える・おそ.わる",
+  "ex": "教育 = pendidikan; edukasi | 教科書 = buku pelajaran"
+ },
+ {
+  "kanji": "元",
+  "level": "N4",
+  "en": "Beginning, Former Time, Origin",
+  "on": "げん・がん",
+  "kun": "もと",
+  "ex": "元気 = sehat; bersemangat | 元 = asal; semula; dasar"
+ },
+ {
+  "kanji": "近",
+  "level": "N4",
+  "en": "Near, Early, Akin, Tantamount",
+  "on": "きん・こん",
+  "kun": "ちか.い",
+  "ex": "近所 = lingkungan sekitar; tetangga | 最近 = baru-baru ini; akhir-akhir ini"
+ },
+ {
+  "kanji": "考",
+  "level": "N4",
+  "en": "Consider, Think Over",
+  "on": "こう",
+  "kun": "かんが.える・かんが.え",
+  "ex": "考える = berpikir; memikirkan | 考え = pikiran; ide; pendapat"
+ },
+ {
+  "kanji": "画",
+  "level": "N4",
+  "en": "Brush-stroke, Picture",
+  "on": "が・かく・え",
+  "kun": "えが.く・かく.する・かぎ.る",
+  "ex": "計画 = rencana; perencanaan | 漫画 = komik; manga"
+ },
+ {
+  "kanji": "海",
+  "level": "N4",
+  "en": "Sea, Ocean",
+  "on": "かい",
+  "kun": "うみ",
+  "ex": "海岸 = pantai; pesisir | 海 = laut"
+ },
+ {
+  "kanji": "売",
+  "level": "N4",
+  "en": "Sell",
+  "on": "ばい",
+  "kun": "う.る・う.れる",
+  "ex": "売れる = laris; terkenal | 売り場 = bagian penjualan; konter"
+ },
+ {
+  "kanji": "知",
+  "level": "N4",
+  "en": "Know, Wisdom",
+  "on": "ち",
+  "kun": "し.る・し.らせる",
+  "ex": "知らせ = pemberitahuan; kabar | 知らせる = memberitahukan; mengabarkan"
+ },
+ {
+  "kanji": "道",
+  "level": "N4",
+  "en": "Road-way, Street, District, Journey, Course",
+  "on": "どう・とう",
+  "kun": "みち・いう",
+  "ex": "道具 = alat; perkakas | 道 = jalan"
+ },
+ {
+  "kanji": "計",
+  "level": "N4",
+  "en": "Plot, Plan, Scheme, Measure",
+  "on": "けい",
+  "kun": "はか.る・はか.らう",
+  "ex": "計画 = rencana; perencanaan | 腕時計 = jam tangan"
+ },
+ {
+  "kanji": "朝",
+  "level": "N4",
+  "en": "Morning, Dynasty, Regime, Epoch, Period",
+  "on": "ちょう",
+  "kun": "あさ",
+  "ex": "今朝 = tadi pagi; pagi ini | 朝 = pagi"
+ },
+ {
+  "kanji": "台",
+  "level": "N4",
+  "en": "Pedestal, A Stand, Counter For Machines And Vehicles",
+  "on": "だい・たい",
+  "kun": "うてな・われ・つかさ",
+  "ex": "台 = (sufiks) unit mesin/kendaraan; meja | 台所 = dapur"
+ },
+ {
+  "kanji": "広",
+  "level": "N4",
+  "en": "Wide, Broad, Spacious",
+  "on": "こう",
+  "kun": "ひろ.い・ひろ.まる・ひろ.める",
+  "ex": "広い = luas; lebar | 広がる = meluas; menyebar"
+ },
+ {
+  "kanji": "少",
+  "level": "N4",
+  "en": "Few, Little",
+  "on": "しょう",
+  "kun": "すく.ない・すこ.し",
+  "ex": "少年 = remaja laki-laki; anak laki-laki | 少女 = gadis remaja; anak perempuan"
+ },
+ {
+  "kanji": "工",
+  "level": "N4",
+  "en": "Craft, Construction, Katakana E Radical (no. 48)",
+  "on": "こう・く・ぐ",
+  "kun": "",
+  "ex": "工場 = pabrik | 工事 = konstruksi; pekerjaan bangunan"
+ },
+ {
+  "kanji": "止",
+  "level": "N4",
+  "en": "Stop, Halt",
+  "on": "し",
+  "kun": "と.まる・-ど.まり・と.める",
+  "ex": "止める = menghentikan; memarkir | 止まる = berhenti"
+ },
+ {
+  "kanji": "切",
+  "level": "N4",
+  "en": "Cut, Cutoff, Be Sharp",
+  "on": "せつ・さい",
+  "kun": "き.る・-き.る・き.り",
+  "ex": "切れる = putus; habis; kedaluwarsa | 親切 = ramah; baik hati"
+ },
+ {
+  "kanji": "楽",
+  "level": "N4",
+  "en": "Music, Comfort, Ease",
+  "on": "がく・らく・ごう",
+  "kun": "たの.しい・たの.しむ・この.む",
+  "ex": "楽しむ = menikmati; menantikan | 楽しみ = kesenangan; hal yang dinantikan"
+ },
+ {
+  "kanji": "店",
+  "level": "N4",
+  "en": "Store, Shop",
+  "on": "てん",
+  "kun": "みせ・たな",
+  "ex": "店員 = pelayan toko; pegawai toko | 店 = toko; kedai"
+ },
+ {
+  "kanji": "親",
+  "level": "N4",
+  "en": "Parent, Intimacy, Relative, Familiarity, Dealer (cards)",
+  "on": "しん",
+  "kun": "おや・おや-・した.しい",
+  "ex": "母親 = ibu | 父親 = ayah"
+ },
+ {
+  "kanji": "答",
+  "level": "N4",
+  "en": "Solution, Answer",
+  "on": "とう",
+  "kun": "こた.える・こた.え",
+  "ex": "答え = jawaban; balasan | 答える = menjawab; membalas"
+ },
+ {
+  "kanji": "夜",
+  "level": "N4",
+  "en": "Night, Evening",
+  "on": "や",
+  "kun": "よ・よる",
+  "ex": "今夜 = malam ini | 夜 = malam"
+ },
+ {
+  "kanji": "帰",
+  "level": "N4",
+  "en": "Homecoming, Arrive At, Lead To, Result In",
+  "on": "き",
+  "kun": "かえ.る・かえ.す・おく.る",
+  "ex": "帰国 = pulang ke negara asal | 帰る = pulang; kembali"
+ },
+ {
+  "kanji": "古",
+  "level": "N4",
+  "en": "Old",
+  "on": "こ",
+  "kun": "ふる.い・ふる-・-ふる.す",
+  "ex": "古い = tua; lama; kuno | 中古 = bekas; tangan kedua"
+ },
+ {
+  "kanji": "歌",
+  "level": "N4",
+  "en": "Song, Sing",
+  "on": "か",
+  "kun": "うた・うた.う",
+  "ex": "歌 = lagu | 歌う = menyanyi"
+ },
+ {
+  "kanji": "買",
+  "level": "N4",
+  "en": "Buy",
+  "on": "ばい",
+  "kun": "か.う",
+  "ex": "買う = membeli | 買い物 = belanja; berbelanja"
+ },
+ {
+  "kanji": "図",
+  "level": "N4",
+  "en": "Map, Drawing, Plan, Extraordinary, Audacious",
+  "on": "ず・と",
+  "kun": "え・はか.る",
+  "ex": "図書館 = perpustakaan | 地図 = peta"
+ },
+ {
+  "kanji": "週",
+  "level": "N4",
+  "en": "Week",
+  "on": "しゅう",
+  "kun": "",
+  "ex": "週末 = akhir pekan | 今週 = minggu ini"
+ },
+ {
+  "kanji": "室",
+  "level": "N4",
+  "en": "Room, Apartment, Chamber, Greenhouse, Cellar",
+  "on": "しつ",
+  "kun": "むろ",
+  "ex": "会議室 = ruang rapat | 教室 = ruang kelas"
+ },
+ {
+  "kanji": "歩",
+  "level": "N4",
+  "en": "Walk, Counter For Steps",
+  "on": "ほ・ぶ・ふ",
+  "kun": "ある.く・あゆ.む",
+  "ex": "歩 = langkah | 歩く = berjalan kaki"
+ },
+ {
+  "kanji": "風",
+  "level": "N4",
+  "en": "Wind, Air, Style, Manner",
+  "on": "ふう・ふ",
+  "kun": "かぜ・かざ-・-かぜ",
+  "ex": "風邪 = masuk angin; pilek | 風 = angin"
+ },
+ {
+  "kanji": "紙",
+  "level": "N4",
+  "en": "Paper",
+  "on": "し",
+  "kun": "かみ",
+  "ex": "折り紙 = origami; seni melipat kertas | 紙 = kertas"
+ },
+ {
+  "kanji": "黒",
+  "level": "N4",
+  "en": "Black",
+  "on": "こく",
+  "kun": "くろ・くろ.ずむ・くろ.い",
+  "ex": "黒板 = papan tulis | 黒 = hitam; warna hitam"
+ },
+ {
+  "kanji": "春",
+  "level": "N4",
+  "en": "Springtime, Spring (season)",
+  "on": "しゅん",
+  "kun": "はる",
+  "ex": "春休み = libur musim semi | 春 = musim semi"
+ },
+ {
+  "kanji": "色",
+  "level": "N4",
+  "en": "Color",
+  "on": "しょく・しき",
+  "kun": "いろ",
+  "ex": "景色 = pemandangan | 茶色 = cokelat; warna cokelat"
+ },
+ {
+  "kanji": "走",
+  "level": "N4",
+  "en": "Run",
+  "on": "そう",
+  "kun": "はし.る",
+  "ex": "走る = berlari; melaju | 走り回る = berlari-lari; sibuk kesana kemari"
+ },
+ {
+  "kanji": "秋",
+  "level": "N4",
+  "en": "Autumn",
+  "on": "しゅう",
+  "kun": "あき・とき",
+  "ex": "秋 = musim gugur | 初秋 = awal musim gugur"
+ },
+ {
+  "kanji": "夏",
+  "level": "N4",
+  "en": "Summer",
+  "on": "か・が・げ",
+  "kun": "なつ",
+  "ex": "夏 = musim panas | 夏休み = liburan musim panas"
+ },
+ {
+  "kanji": "曜",
+  "level": "N4",
+  "en": "Weekday",
+  "on": "よう",
+  "kun": "",
+  "ex": "月曜日 = hari Senin | 火曜日 = hari Selasa"
+ },
+ {
+  "kanji": "肉",
+  "level": "N4",
+  "en": "Meat",
+  "on": "にく",
+  "kun": "しし",
+  "ex": "鳥肉 = daging ayam | 肉 = daging"
+ },
+ {
+  "kanji": "鳥",
+  "level": "N4",
+  "en": "Bird, Chicken",
+  "on": "ちょう",
+  "kun": "とり",
+  "ex": "鳥肉 = daging ayam | 鳥 = burung; ayam; daging ayam"
+ },
+ {
+  "kanji": "冬",
+  "level": "N4",
+  "en": "Winter",
+  "on": "とう",
+  "kun": "ふゆ",
+  "ex": "冬 = musim dingin | 冬休み = liburan musim dingin"
+ },
+ {
+  "kanji": "昼",
+  "level": "N4",
+  "en": "Daytime, Noon",
+  "on": "ちゅう",
+  "kun": "ひる",
+  "ex": "昼寝 = tidur siang | お昼 = siang; makan siang"
+ },
+ {
+  "kanji": "茶",
+  "level": "N4",
+  "en": "Tea",
+  "on": "ちゃ・さ",
+  "kun": "",
+  "ex": "茶色 = cokelat; warna cokelat | 茶色い = cokelat"
+ },
+ {
+  "kanji": "弟",
+  "level": "N4",
+  "en": "Younger Brother, Faithful Service To Elders",
+  "on": "てい・だい・で",
+  "kun": "おとうと",
+  "ex": "弟 = adik laki-laki (sendiri) | 兄弟 = saudara kandung"
+ },
+ {
+  "kanji": "牛",
+  "level": "N4",
+  "en": "Cow",
+  "on": "ぎゅう",
+  "kun": "うし",
+  "ex": "牛 = sapi | 牛乳 = susu sapi"
+ },
+ {
+  "kanji": "魚",
+  "level": "N4",
+  "en": "Fish",
+  "on": "ぎょ",
+  "kun": "うお・さかな・-ざかな",
+  "ex": "魚 = ikan | 金魚 = ikan mas koki"
+ },
+ {
+  "kanji": "兄",
+  "level": "N4",
+  "en": "Elder Brother, Big Brother",
+  "on": "けい・きょう",
+  "kun": "あに",
+  "ex": "兄 = kakak laki-laki (sendiri) | お兄さん = kakak laki-laki; mas"
+ },
+ {
+  "kanji": "妹",
+  "level": "N4",
+  "en": "Younger Sister",
+  "on": "まい",
+  "kun": "いもうと",
+  "ex": "妹 = adik perempuan (sendiri) | 姉妹 = saudari"
+ },
+ {
+  "kanji": "姉",
+  "level": "N4",
+  "en": "Elder Sister",
+  "on": "し",
+  "kun": "あね・はは",
+  "ex": "姉 = kakak perempuan (sendiri) | お姉さん = kakak perempuan; mbak"
+ },
+ {
+  "kanji": "事",
+  "level": "N4",
+  "en": "Matter, Thing, Fact, Business, Reason",
+  "on": "じ・ず",
+  "kun": "こと・つか.う・つか.える",
+  "ex": "事 = hal; urusan; kejadian | 無事 = selamat; aman; baik-baik saja"
+ },
+ {
+  "kanji": "発",
+  "level": "N4",
+  "en": "Departure, Discharge, Publish, Emit, Start From",
+  "on": "はつ・ほつ",
+  "kun": "た.つ・あば.く・おこ.る",
+  "ex": "発 = berangkat dari ...; dikirim dari ... | 発見 = penemuan; menemukan"
+ },
+ {
+  "kanji": "者",
+  "level": "N4",
+  "en": "Someone, Person",
+  "on": "しゃ",
+  "kun": "もの",
+  "ex": "歯医者 = dokter gigi | 医者 = dokter"
+ },
+ {
+  "kanji": "業",
+  "level": "N4",
+  "en": "Business, Vocation, Arts, Performance",
+  "on": "ぎょう・ごう",
+  "kun": "わざ",
+  "ex": "営業 = beroperasi; berbisnis; penjualan | 卒業 = lulus; kelulusan"
+ },
+ {
+  "kanji": "員",
+  "level": "N4",
+  "en": "Employee, Member, Number, The One In Charge",
+  "on": "いん",
+  "kun": "",
+  "ex": "駅員 = petugas stasiun | 一員 = anggota; salah satu anggota"
+ },
+ {
+  "kanji": "開",
+  "level": "N4",
+  "en": "Open, Unfold, Unseal",
+  "on": "かい",
+  "kun": "ひら.く・ひら.き・-びら.き",
+  "ex": "開く = terbuka; buka (toko) | 開く = terbuka; membuka (rapat/toko)"
+ },
+ {
+  "kanji": "問",
+  "level": "N4",
+  "en": "Question, Ask, Problem",
+  "on": "もん",
+  "kun": "と.う・と.い・とん",
+  "ex": "疑問 = keraguan; pertanyaan | 問題 = masalah; soal"
+ },
+ {
+  "kanji": "代",
+  "level": "N4",
+  "en": "Substitute, Change, Convert, Replace, Period",
+  "on": "だい・たい",
+  "kun": "か.わる・かわ.る・かわ.り",
+  "ex": "代わる = menggantikan; bertukar | 時代 = zaman; era; masa"
+ },
+ {
+  "kanji": "動",
+  "level": "N4",
+  "en": "Move, Motion, Change, Confusion, Shift",
+  "on": "どう",
+  "kun": "うご.く・うご.かす",
+  "ex": "動く = bergerak; beroperasi | 動かす = menggerakkan; menjalankan"
+ },
+ {
+  "kanji": "主",
+  "level": "N4",
+  "en": "Lord, Chief, Master, Main Thing, Principal",
+  "on": "しゅ・す・しゅう",
+  "kun": "ぬし・おも・あるじ",
+  "ex": "主人 = kepala rumah tangga; pemilik; suami | 主張 = pendapat; argumen; menuntut"
+ },
+ {
+  "kanji": "題",
+  "level": "N4",
+  "en": "Topic, Subject",
+  "on": "だい",
+  "kun": "",
+  "ex": "問題 = masalah; soal | 宿題 = pekerjaan rumah (PR)"
+ },
+ {
+  "kanji": "意",
+  "level": "N4",
+  "en": "Idea, Mind, Heart, Taste, Thought",
+  "on": "い",
+  "kun": "",
+  "ex": "意味 = arti; makna; maksud | 得意 = mahir; pandai; unggul"
+ },
+ {
+  "kanji": "度",
+  "level": "N4",
+  "en": "Degrees, Occurrence, Time, Counter For Occurrences, Consider",
+  "on": "ど・と・たく",
+  "kun": "たび・-た.い",
+  "ex": "度 = derajat; kali; tingkat | 今度 = kali ini; lain kali; baru-baru ini"
+ },
+ {
+  "kanji": "持",
+  "level": "N4",
+  "en": "Hold, Have",
+  "on": "じ",
+  "kun": "も.つ・-も.ち・も.てる",
+  "ex": "気持ち = perasaan; suasana hati; sensasi | 持つ = memegang; membawa; memiliki"
+ },
+ {
+  "kanji": "世",
+  "level": "N4",
+  "en": "Generation, World, Society, Public",
+  "on": "せい・せ・そう",
+  "kun": "よ",
+  "ex": "世話 = merawat; membantu | 世界 = dunia; masyarakat"
+ },
+ {
+  "kanji": "安",
+  "level": "N4",
+  "en": "Relax, Cheap, Low, Quiet, Rested",
+  "on": "あん",
+  "kun": "やす.い・やす.まる・やす",
+  "ex": "安心 = lega; tenang | 安全 = aman; keselamatan"
+ },
+ {
+  "kanji": "院",
+  "level": "N4",
+  "en": "Inst., Institution, Temple, Mansion, School",
+  "on": "いん",
+  "kun": "",
+  "ex": "大学院 = sekolah pascasarjana | 入院 = rawat inap; masuk rumah sakit"
+ },
+ {
+  "kanji": "界",
+  "level": "N4",
+  "en": "World, Boundary",
+  "on": "かい",
+  "kun": "",
+  "ex": "世界 = dunia; masyarakat | 限界 = batas; limit"
+ },
+ {
+  "kanji": "重",
+  "level": "N4",
+  "en": "Heavy, Important, Esteem, Respect, Heap Up",
+  "on": "じゅう・ちょう",
+  "kun": "え・おも.い・おも.り",
+  "ex": "重い = berat; parah | 重ねる = menumpuk; mengulang"
+ },
+ {
+  "kanji": "集",
+  "level": "N4",
+  "en": "Gather, Meet, Congregate, Swarm, Flock",
+  "on": "しゅう",
+  "kun": "あつ.まる・あつ.める・つど.う",
+  "ex": "集まる = berkumpul | 集める = mengumpulkan; menghimpun"
+ },
+ {
+  "kanji": "物",
+  "level": "N4",
+  "en": "Thing, Object, Matter",
+  "on": "ぶつ・もつ",
+  "kun": "もの・もの-",
+  "ex": "忘れ物 = barang tertinggal | 動物園 = kebun binatang"
+ },
+ {
+  "kanji": "使",
+  "level": "N4",
+  "en": "Use, Send On A Mission, Order, Messenger, Envoy",
+  "on": "し",
+  "kun": "つか.う・つか.い・-つか.い",
+  "ex": "使い方 = cara menggunakan; penggunaan | 大使館 = kedutaan besar"
+ },
+ {
+  "kanji": "品",
+  "level": "N4",
+  "en": "Goods, Refinement, Dignity, Article, Counter For Meal Courses",
+  "on": "ひん・ほん",
+  "kun": "しな",
+  "ex": "品 = barang; martabat | 品物 = barang; barang dagangan"
+ },
+ {
+  "kanji": "死",
+  "level": "N4",
+  "en": "Death, Die",
+  "on": "し",
+  "kun": "し.ぬ・し.に-",
+  "ex": "死 = kematian | 死ぬ = meninggal; mati"
+ },
+ {
+  "kanji": "始",
+  "level": "N4",
+  "en": "Commence, Begin",
+  "on": "し",
+  "kun": "はじ.める・-はじ.める・はじ.まる",
+  "ex": "始まる = mulai (intransitif) | 始める = memulai (transitif)"
+ },
+ {
+  "kanji": "運",
+  "level": "N4",
+  "en": "Carry, Luck, Destiny, Fate, Lot",
+  "on": "うん",
+  "kun": "はこ.ぶ",
+  "ex": "運ぶ = mengangkut; membawa | 運転 = mengemudi; mengoperasikan"
+ },
+ {
+  "kanji": "終",
+  "level": "N4",
+  "en": "End, Finish",
+  "on": "しゅう",
+  "kun": "お.わる・-お.わる・おわ.る",
+  "ex": "終える = menyelesaikan; berakhir | 終わり = akhir; selesai"
+ },
+ {
+  "kanji": "住",
+  "level": "N4",
+  "en": "Dwell, Reside, Live, Inhabit",
+  "on": "じゅう・ぢゅう・ちゅう",
+  "kun": "す.む・す.まう・-ず.まい",
+  "ex": "住所 = alamat | 住む = tinggal; menetap"
+ },
+ {
+  "kanji": "真",
+  "level": "N4",
+  "en": "True, Reality, Buddhist Sect",
+  "on": "しん",
+  "kun": "ま・ま-・まこと",
+  "ex": "真面目 = serius; jujur | 写真 = foto"
+ }
+]

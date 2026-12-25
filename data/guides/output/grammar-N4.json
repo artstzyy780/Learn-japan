@@ -1,0 +1,431 @@
+[
+  {
+    "lesson_id": "c0944652-8843-5750-826a-21c98048d763",
+    "summary": "Mempelajari pola kemampuan (potensial), tingkat kemudahan atau kesulitan, kadar berlebihan, cara melakukan tindakan, serta fase awal, berlanjut, dan selesainya suatu aksi.",
+    "content_md": "## Gambaran Umum\nPelajaran ini menggabungkan dua kelompok besar tata bahasa JLPT N4 yang sangat produktif dalam percakapan sehari-hari: (1) menyatakan **kemampuan dan sifat tindakan** (`〜ことができる`, `〜(ら)れる`, `〜やすい`, `〜にくい`, `〜すぎる`, `〜かた`), serta (2) menyatakan **tahapan berlangsungnya tindakan** (`〜はじめる`, `〜おわる`, `〜つづける`, `〜だす`). Sebagian besar pola di bab ini menempel pada **bentuk ます tanpa ます (V-ます stem)** sehingga sangat mudah dirangkai begitu Anda hafal bentuk ます kata kerja.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜ことができる** | V-辞書形 + ことができる | bisa / mampu melakukan (formal) |\n| **〜(ら)れる（可能）** | V-可能形 (Gol. I: u→eru, Gol. II: る→られる, する→できる, 来る→来られる) | bisa melakukan (bentuk potensial) |\n| **〜やすい** | V-ます(tanpa ます) + やすい | mudah dilakukan / cenderung terjadi |\n| **〜にくい** | V-ます(tanpa ます) + にくい | sulit dilakukan / tidak mudah terjadi |\n| **〜すぎる** | V-ます(tanpa ます) / いAdj(tanpa い) / なAdj + すぎる | terlalu berlebihan |\n| **〜かた** | V-ます(tanpa ます) + 方（かた） | cara melakukan sesuatu (menjadi kata benda) |\n| **〜はじめる** | V-ます(tanpa ます) + 始める | mulai melakukan / mulai terjadi |\n| **〜おわる** | V-ます(tanpa ます) + 終わる | selesai melakukan hingga tuntas |\n| **〜つづける** | V-ます(tanpa ます) + 続ける | terus-menerus melakukan |\n| **〜だす** | V-ます(tanpa ます) + 出す | tiba-tiba mulai melakukan / terjadi |\n\n## Penjelasan Penggunaan\n- **〜ことができる & 〜(ら)れる（可能）**: Keduanya menyatakan kemampuan (bakat/keterampilan) atau kemungkinan situasi. Pada bentuk potensial `〜(ら)れる`, objek yang biasanya memakai partikel **を** umumnya berubah menjadi **が** (contoh: 辛い料理**が**食べられます). Bentuk potensial berubah menjadi kata kerja Golongan II.\n- **〜やすい & 〜にくい**: Berfungsi sebagai **Kata Sifat-い**. Selain berarti mudah/sulit secara fisik (このペンは書きやすい), keduanya juga bisa menyatakan kecenderungan (このグラスは割れやすい = gelas ini mudah pecah).\n- **〜すぎる**: Menyatakan melewati batas wajar dan biasanya bernuansa negatif/kurang baik. Untuk kata sifat `いい` (baik), bentuknya menjadi **よすぎる** (bukan いすぎる).\n- **〜かた（方）**: Mengubah kata kerja menjadi kata benda yang berarti \"cara\". Jika ada objek sebelumnya, partikel `を` berubah menjadi **の** (contoh: 漢字**の**読み方 = cara membaca kanji).\n- **〜はじめる / 〜おわる / 〜つづける / 〜だす**: Keempatnya adalah kata kerja majemuk (複合動詞) untuk menunjukkan fase aksi:\n  - 雨が降り**始めました** (Hujan mulai turun).\n  - 本を読み**終わりました** (Saya selesai membaca buku).\n  - 毎日勉強し**続けています** (Saya terus belajar setiap hari).\n  - 赤ちゃんが急に泣き**出しました** (Bayi itu tiba-tiba menangis).\n\n## Perbandingan Nuansa Pola Mirip\n- **〜ことができる vs 〜(ら)れる**: `〜ことができる` terdengar lebih resmi, tertulis, atau sopan (sering muncul di pengumuman/buku panduan). `〜(ら)れる` jauh lebih ringkas dan umum dipakai dalam percakapan sehari-hari.\n- **〜はじめる vs 〜だす**: `〜はじめる` bersifat netral untuk aksi yang dimulai secara bertahap atau direncanakan (mulai belajar, mulai makan). Sebaliknya, `〜だす` menekankan kemunculan yang **tiba-tiba dan tak terduga** (tiba-tiba hujan turun deras, tiba-tiba tertawa), sehingga sering dipakai bersama kata `急に` (tiba-tiba).",
+    "tips": "Kesalahan paling umum pemula adalah tetap memakai partikel を pada pola 〜かた (salah: 漢字を読み方, benar: 漢字の読み方) serta salah menyambungkan kata sifat いい dengan 〜すぎる (harus menjadi よすぎる). Selain itu, jangan lupa bahwa pada bentuk potensial Golongan I, bunyi akhiran u berubah ke deret e lalu ditambah る (書く→書ける, 読む→読める), bukan ditambah られる.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Rina)",
+        "jp": "佐藤さん、日本語の新聞が読めますか。私はまだ漢字が難しくて読みにくいんです。",
+        "reading": "さとうさん、にほんごの しんぶんが よめますか。わたしは まだ かんじが むずかしくて よみにくいんです。",
+        "id": "Sato, apakah kamu bisa membaca koran bahasa Jepang? Bagi saya kanjinya masih susah jadi sulit dibaca."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "少しずつ読めるようになりましたよ。毎日読み続けると、だんだん読みやすくなります。",
+        "reading": "すこしずつ よめるように なりましたよ。まいにち よみつづけると、だんだん よみやすくなります。",
+        "id": "Sedikit demi sedikit saya sudah bisa membacanya, kok. Kalau terus membaca setiap hari, lama-lama akan jadi mudah dibaca."
+      },
+      {
+        "speaker": "A (Rina)",
+        "jp": "すごいですね！いい勉強の仕方を教えてください。昨日、頑張りすぎて頭が痛くなりました。",
+        "reading": "すごいですね！いい べんきょうの しかたを おしえてください。きのう、がんばりすぎて あたまが いたくなりました。",
+        "id": "Hebat ya! Tolong ajari saya cara belajar yang bagus. Kemarin saya belajar terlalu keras sampai kepala saya sakit."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "無理はしないで、まず短い記事から読み始めるといいですよ。あ、急に雨が降り出しましたね。",
+        "reading": "むりは しないで、まず みじかい きじから よみはじめると いいですよ。あ、きゅうに あめが ふりだしましたね。",
+        "id": "Jangan memaksakan diri, sebaiknya mulai membaca dari artikel pendek dulu. Eh, tiba-tiba hujan mulai turun ya."
+      }
+    ],
+    "youtube_query": "JLPT N4 tata bahasa ことができる られる やすい にくい すぎる bahasa indonesia"
+  },
+  {
+    "lesson_id": "09cf5254-9178-542e-a6a2-338919efb4cc",
+    "summary": "Mempelajari kata kerja bantu bentuk て untuk menyatakan mencoba, selesai/tak sengaja, persiapan, kondisi hasil, arah perubahan, serta memberi dan menerima bantuan.",
+    "content_md": "## Gambaran Umum\nBentuk **V-て形** di level N4 berkembang menjadi berbagai **kata kerja bantu (補助動詞)** yang memperkaya nuansa kalimat. Di pelajaran ini Anda akan menguasai tiga kelompok penting: (1) sikap dan kondisi tindakan (`〜てみる`, `〜てしまう`, `〜ておく`, `〜てある`), (2) arah ruang dan perubahan waktu (`〜てくる`, `〜ていく`), serta (3) hubungan memberi dan menerima bantuan (`〜てあげる`, `〜てくれる`, `〜てもらう`, `〜てやる`).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜てみる** | V-て形 + みる | mencoba melakukan untuk melihat hasilnya |\n| **〜てしまう** | V-て形 + しまう | selesai tuntas / terjadi tanpa sengaja (menyesal) |\n| **〜ておく** | V-て形 + おく | melakukan terlebih dahulu (persiapan) / membiarkan tetap begitu |\n| **〜てある** | V(transitif)-て形 + ある | berada dalam keadaan sudah dilakukan seseorang |\n| **〜てくる** | V-て形 + くる | pergi melakukan lalu kembali / mendekat / mulai berubah hingga kini |\n| **〜ていく** | V-て形 + いく | melakukan lalu pergi / menjauh / terus berlanjut ke masa depan |\n| **〜てあげる** | V-て形 + あげる | melakukan sesuatu untuk orang lain |\n| **〜てくれる** | V-て形 + くれる | orang lain melakukan sesuatu untuk saya (atau pihak saya) |\n| **〜てもらう** | V-て形 + もらう | menerima bantuan / meminta seseorang melakukan sesuatu |\n| **〜てやる** | V-て形 + やる | melakukan untuk adik, anak kecil, hewan, atau tanaman |\n\n## Penjelasan Penggunaan\n- **〜てみる**: Dipakai saat mencoba sesuatu yang belum diketahui hasilnya (この靴をはいてみてもいいですか = Bolehkah saya mencoba memakai sepatu ini?).\n- **〜てしまう**: Memiliki dua arti: (a) **selesai sepenuhnya** (宿題を全部やってしまった = PR sudah selesai semua), dan (b) **tidak disengaja/menyesal** (傘を忘れてしまった = Tidak sengaja lupa payung). Dalam percakapan kasual sering disingkat menjadi **〜ちゃう / 〜じゃう**.\n- **〜ておく**: Menyatakan persiapan sebelum acara/kejadian (ホテルを予約しておく = memesan hotel dulu) atau membiarkan kondisi tetap demikian (窓を開けておいてください = biarkan jendelanya tetap terbuka). Bentuk kasualnya sering disingkat menjadi **〜とく**.\n- **〜てある**: Hanya memakai **kata kerja transitif (他動詞)** dan partikel objek `を` biasanya berubah menjadi **が** (料理**が**並べてあります = masakan sudah tertata). Menekankan hasil dari tindakan sengaja seseorang.\n- **〜てくる & 〜ていく**: Selain arah fisik (membeli lalu kembali: ちょっと買ってきます), keduanya sangat sering dipakai untuk perubahan waktu: `〜てくる` = perubahan dari masa lalu menuju sekarang (涼しくなってきた = mulai jadi sejuk), sedangkan `〜ていく` = perubahan dari sekarang ke masa depan (これからも勉強していく = akan terus belajar).\n- **〜てあげる / 〜てくれる / 〜てもらう / 〜てやる**:\n  - Subjek `〜てあげる` adalah pemberi bantuan (私**は**弟**に**自転車を直してあげた).\n  - Subjek `〜てくれる` adalah orang lain yang membantu saya/keluarga saya (友達**が**迎えに来てくれた).\n  - Subjek `〜てもらう` adalah penerima bantuan, dan pemberi ditandai partikel **に** atau **から** (先生**に**作文を直してもらった).\n\n## Perbandingan Nuansa Pola Mirip\n- **〜ておく vs 〜てある**: `〜ておく` berfokus pada **tindakan persiapan** yang dilakukan subjek (Saya memesan hotel lebih dulu). `〜てある` berfokus pada **keadaan hasil yang terlihat sekarang** (Hotel sudah dalam keadaan terpesan / Masakan sudah tertata di meja).\n- **〜てくれる vs 〜てもらう**: Keduanya berarti pembicara menerima kebaikan, tetapi sudut pandangnya berbeda. `〜てくれる` menyoroti **inisiatif dan kebaikan si pemberi** (Teman saya berbaik hati menjemput saya), sedangkan `〜てもらう` menyoroti **penerima yang menerima atau meminta bantuan** (Saya dibantu guru mengoreksi karangan).\n- **〜てあげる vs 〜てやる**: Hindari memakai `〜てあげる` langsung kepada atasan atau orang yang tidak akrab karena bisa terkesan menggurui/sombong. `〜てやる` hanya dipakai kepada pihak yang lebih rendah (adik kecil, hewan peliharaan, tanaman).",
+    "tips": "Pemula sering tertukar memakai 〜てあげる dan 〜てくれる saat membicarakan bantuan. Ingat aturan emasnya: jika 'saya' (atau keluarga saya) adalah pihak yang MENERIMA bantuan, jangan pernah pakai 〜てあげる—gunakan 〜てくれる (jika subjeknya pemberi) atau 〜てもらう (jika subjeknya saya).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "明日パーティーですね。料理はもう作ってありますか。",
+        "reading": "あした パーティーですね。りょうりは もう つくってありますか。",
+        "id": "Besok pestanya ya. Apakah masakannya sudah dalam keadaan siap dimasak?"
+      },
+      {
+        "speaker": "B (Yuki)",
+        "jp": "ええ、材料を買っておきました。田中さんが手伝ってくれるそうですよ。",
+        "reading": "ええ、ざいりょうを かっておきました。たなかさんが てつだってくれる そうですよ。",
+        "id": "Ya, saya sudah membeli bahan-bahannya terlebih dahulu. Katanya Tanaka mau membantu kita, lho."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "それは助かりますね！あ、ジュースを買い忘れてしまいました。今すぐ買ってきます。",
+        "reading": "それは たすかりますね！あ、ジュースを かいわすれて しまいました。いますぐ かってきます。",
+        "id": "Wah, sangat terbantu ya! Eh, saya tidak sengaja lupa membeli jus. Saya pergi beli sekarang juga lalu kembali."
+      },
+      {
+        "speaker": "B (Yuki)",
+        "jp": "ありがとうございます。この新しいケーキも後で食べてみてくださいね。",
+        "reading": "ありがとうございます。この あたらしい ケーキも あとで たべてみて くださいね。",
+        "id": "Terima kasih. Nanti coba cicipi juga kue baru ini, ya."
+      }
+    ],
+    "youtube_query": "JLPT N4 tata bahasa てみる てしまう ておく てある てあげる てくれる てもらう bahasa indonesia"
+  },
+  {
+    "lesson_id": "1769818f-c97c-565e-bb30-00d3491e7129",
+    "summary": "Mempelajari ungkapan harapan kepada orang lain, rasa syukur, permintaan maaf, aksi tanpa melakukan sesuatu, kebiasaan berlebihan, serta bentuk niat (volisional) dan rencana.",
+    "content_md": "## Gambaran Umum\nPelajaran ini mencakup dua area utama dalam komunikasi sehari-hari: (1) **ekspresi perasaan dan cara melakukan tindakan** (`〜てほしい`, `〜てよかった`, `〜てすみません`, `〜ないで`, `〜ずに`, `〜てばかりいる`), serta (2) **menyatakan ajakan, niat, upaya, dan rencana** menggunakan bentuk **意向形 (volisional)** (`〜よう`, `〜ようと思う`, `〜ようとする`) dan `〜つもりだ`.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜てほしい** | V-て形 + ほしい (negatif: V-ないでほしい) | ingin orang lain melakukan / tidak melakukan sesuatu |\n| **〜てよかった** | V-て形 / Adj-て形 + よかった | syukurlah / lega telah melakukan sesuatu |\n| **〜てすみません** | V-て形 / V-なくて + すみません | maaf karena telah / tidak melakukan sesuatu |\n| **〜ないで** | V-ない形 + で + V2 | melakukan V2 tanpa melakukan V1 |\n| **〜ずに** | V-ない形(tanpa ない) + ずに (する→せずに) | tanpa melakukan (gaya lebih formal/tertulis) |\n| **〜てばかりいる** | V-て形 + ばかりいる | terus-menerus hanya melakukan hal itu saja |\n| **〜よう（意向形）** | V-意向形 (Gol. I: u→ou, Gol. II: る→よう, する→しよう, 来る→来よう) | ayo ... / mari ... / aku akan ... (kasual) |\n| **〜ようと思う** | V-意向形 + と思う / と思っている | berniat / berpikir akan melakukan |\n| **〜ようとする** | V-意向形 + とする | berusaha melakukan / tepat hendak terjadi |\n| **〜つもりだ** | V-辞書形 / V-ない形 + つもりだ | berencana / bermaksud melakukan |\n\n## Penjelasan Penggunaan\n- **〜てほしい**: Menyatakan keinginan pembicara agar **orang lain** bertindak. Pelaku yang diharapkan ditandai partikel **に** (あなた**に**来てほしい = Saya ingin kamu datang). Untuk meminta atasan, pola ini terlalu langsung—gunakan `〜ていただきたいです`.\n- **〜てよかった & 〜てすみません**: Bentuk `て` di sini menyatakan penyebab rasa lega atau alasan meminta maaf. Jika alasannya negatif, gunakan `〜なくて` (連絡し**なくて**すみませんでした = Maaf karena tidak menghubungi).\n- **〜ないで & 〜ずに**: Menunjukkan kondisi tidak dilakukannya aksi pertama saat aksi kedua terjadi (朝ご飯を食べ**ないで**行った / 辞書を使わ**ずに**読んだ). Perhatikan pengecualian wajib: `する` → **せずに**.\n- **〜てばかりいる**: Selalu membawa nuansa **kritik atau keluhan** pembicara terhadap kebiasaan yang berlebihan (弟はゲームをしてばかりいます = Adik main gim melulu).\n- **〜よう（意向形）, 〜ようと思う, 〜ようとする, 〜つもりだ**:\n  - `〜よう`: Bentuk kasual dari `〜ましょう` (少し休もう = Ayo istirahat sebentar).\n  - `〜ようと思う`: Niat yang baru saja diputuskan saat berbicara. Jika sudah dipikirkan sejak lama, pakai **〜ようと思っている**.\n  - `〜ようとする`: Bisa berarti **berusaha keras** (何度開けようとしても開かない = seberapa pun dicoba dibuka tidak terbuka) atau **momen tepat sebelum aksi** (家を出ようとしたとき = tepat saat hendak keluar rumah).\n  - `〜つもりだ`: Rencana yang sudah cukup mantap (日本で働くつもりです).\n\n## Perbandingan Nuansa Pola Mirip\n- **〜ないで vs 〜ずに**: Artinya sama (\"tanpa\"), tetapi `〜ないで` dipakai dalam percakapan sehari-hari, sedangkan `〜ずに` bernuansa lebih formal, rapi, dan sering muncul dalam bahasa tulisan atau pidato.\n- **〜ようと思う vs 〜つもりだ**: `〜ようと思う` lebih lembut dan fleksibel (masih berupa niat di pikiran, bisa berubah), sedangkan `〜つもりだ` menunjukkan **tekad/rencana yang lebih kuat dan pasti**. Selain itu, `〜ようと思う` hanya memakai bentuk volisional, sedangkan `〜つもりだ` memakai bentuk kamus atau bentuk ない.",
+    "tips": "Hati-hati saat membentuk 〜ずに dari kata kerja する: banyak pemula menulis 'しずに', padahal yang benar mutlak adalah 'せずに' (contoh: 予約せずに = tanpa reservasi). Juga bedakan 〜たい (ingin melakukan sendiri) dengan 〜てほしい (ingin orang lain yang melakukan).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Dina)",
+        "jp": "遅れてすみませんでした！急いで家を出ようとしたとき、鍵が見つからなくて。",
+        "reading": "おくれて すみませんでした！いそいで いえを でようとしたとき、かぎが みつからなくて。",
+        "id": "Maaf saya terlambat! Tepat saat hendak buru-buru keluar rumah, kuncinya tidak ketemu."
+      },
+      {
+        "speaker": "B (Kenji)",
+        "jp": "大丈夫ですよ。間に合ってよかったですね。朝ご飯は食べましたか。",
+        "reading": "だいじょうぶですよ。まにあって よかったですね。あさごはんは たべましたか。",
+        "id": "Tidak apa-apa, kok. Syukurlah kamu sempat ya. Apakah sudah sarapan?"
+      },
+      {
+        "speaker": "A (Dina)",
+        "jp": "いいえ、食べないで来ました。後で何か食べようと思っています。",
+        "reading": "いいえ、たべないで きました。あとで なにか たべようと おもっています。",
+        "id": "Belum, saya datang tanpa sarapan. Nanti saya berniat makan sesuatu."
+      },
+      {
+        "speaker": "B (Kenji)",
+        "jp": "じゃあ、会議が終わったら一緒にランチに行こう。それまで頑張ってね。",
+        "reading": "じゃあ、かいぎが おわったら いっしょに ランチに いこう。それまで がんばってね。",
+        "id": "Kalau begitu, setelah rapat selesai ayo kita makan siang bareng. Semangat sampai saat itu ya."
+      }
+    ],
+    "youtube_query": "JLPT N4 tata bahasa てほしい ないで ずに ようと思う つもりだ bahasa indonesia"
+  },
+  {
+    "lesson_id": "0ec59c88-56b8-52ba-80a2-095bfe641fb9",
+    "summary": "Mempelajari pola jadwal dan keputusan (sendiri vs pihak luar), pembiasaan serta perubahan kemampuan, hingga ungkapan kewajiban, izin, larangan, dan saran.",
+    "content_md": "## Gambaran Umum\nPelajaran ini membahas dua topik inti JLPT N4 yang sering keluar dalam soal perbandingan nuansa: (1) **jadwal, keputusan, dan perubahan kebiasaan** (`〜予定だ`, `〜ことにする`, `〜ことになる`, `〜ようにする`, `〜ようになる`), serta (2) **aturan, kewajiban, izin, dan saran** (`〜なければならない`, `〜なくてもいい`, `〜てはいけない`, `〜てもかまわない`, `〜たほうがいい`).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜予定だ** | V-辞書形 / N + の + 予定だ | dijadwalkan / direncanakan |\n| **〜ことにする** | V-辞書形 / V-ない形 + ことにする | memutuskan sendiri untuk ... |\n| **〜ことになる** | V-辞書形 / V-ない形 + ことになる | telah diputuskan (oleh pihak luar/aturan) |\n| **〜ようにする** | V-辞書形 / V-ない形 + ようにする | berusaha membiasakan diri agar ... |\n| **〜ようになる** | V-辞書形 / V-可能形 / V-ない形 + ようになる | menjadi bisa / berubah kebiasaan |\n| **〜なければならない** | V-ない形(tanpa い) + ければならない | harus / wajib melakukan |\n| **〜なくてもいい** | V-ない形(tanpa い) + くてもいい | tidak perlu / tidak harus melakukan |\n| **〜てはいけない** | V-て形 + はいけない | dilarang / tidak boleh melakukan |\n| **〜てもかまわない** | V-て形 + もかまわない | tidak masalah jika melakukan (izin) |\n| **〜たほうがいい** | V-た形 + ほうがいい | sebaiknya melakukan (saran kuat) |\n\n## Penjelasan Penggunaan\n- **〜予定だ**: Menyatakan jadwal yang sudah ditetapkan secara konkret (会議は午後三時に始まる予定です = Rapat dijadwalkan mulai pukul 3 sore). Tidak digunakan untuk hal yang sepenuhnya di luar kendali manusia seperti cuaca.\n- **〜ことにする & 〜ことになる**:\n  - `〜ことにする` = keputusan datang dari **kehendak subjek sendiri** (毎日走ることにしました = Saya memutuskan berlari setiap hari). Bentuk `〜ことにしている` berarti sudah menjadi aturan/kebiasaan pribadi.\n  - `〜ことになる` = keputusan datang dari **pihak luar, organisasi, atau keadaan** (大阪で働くことになりました = Diputuskan saya bekerja di Osaka).\n- **〜ようにする & 〜ようになる**:\n  - `〜ようにする` = **usaha sadar** agar suatu perilaku terjadi (十二時前に寝るようにしています = Saya berusaha tidur sebelum jam 12).\n  - `〜ようになる` = **hasil perubahan** dari sebelumnya tidak bisa/tidak melakukannya menjadi bisa/melakukannya (泳げるようになりました = Saya jadi bisa berenang).\n- **〜なければならない / 〜なくてもいい / 〜てはいけない / 〜てもかまわない**:\n  - `〜なければならない` menyatakan kewajiban (レポートを出さなければなりません). Lawannya adalah `〜なくてもいい` (tidak perlu), **bukan** `〜てはいけない` (dilarang).\n  - `〜てもかまわない` memberi izin dengan nuansa \"saya tidak keberatan\" (ここに荷物を置いてもかまいませんか).\n- **〜たほうがいい**: Memberikan saran atau nasihat yang cukup kuat (病院へ行ったほうがいいですよ). Perhatikan bahwa bentuk positifnya memakai **V-た形**, bukan bentuk kamus.\n\n## Perbandingan Nuansa Pola Mirip\n- **〜ことにする vs 〜ことになる**: Keduanya sering muncul berpasangan dalam ujian JLPT. Jika Anda sendiri yang memutuskan (misalnya diet, menabung), pakai `〜ことにする`. Jika perusahaan, sekolah, atau hasil rapat yang memutuskan (misalnya mutasi kerja, pembatalan acara), pakai `〜ことになる`.\n- **〜ようにする vs 〜ようになる**: `〜ようにする` fokus pada **proses berusaha** (aktif), sedangkan `〜ようになる` fokus pada **perubahan keadaan/kemampuan** (hasil alami setelah berlatih atau seiring waktu).\n- **〜なくてもいい vs 〜てはいけない**: `〜なくてもいい` = tidak wajib (boleh dilakukan, boleh tidak). `〜てはいけない` = dilarang keras (sama sekali tidak boleh dilakukan).",
+    "tips": "Kesalahan klasik pemula adalah menyambungkan 〜たほうがいい dengan bentuk kamus (salah: 行くほうがいい, benar: 行ったほうがいい) serta tertukar antara 〜なくてもいい (tidak perlu) dan 〜てはいけない (dilarang). Untuk saran kepada atasan, hindari 〜たほうがいい karena terkesan menggurui—gunakan 〜たらどうですか atau ungkapan yang lebih halus.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Andi)",
+        "jp": "来月から東京の本社で働くことになりました。",
+        "reading": "らいげつから とうきょうの ほんしゃで はたらくことに なりました。",
+        "id": "Diputuskan bahwa mulai bulan depan saya akan bekerja di kantor pusat Tokyo."
+      },
+      {
+        "speaker": "B (Mika)",
+        "jp": "本当ですか！おめでとうございます。じゃあ、もっと日本語を勉強しなければなりませんね。",
+        "reading": "ほんとうですか！おめでとうございます。じゃあ、もっと にほんごを べんきょうしなければ なりませんね。",
+        "id": "Benarkah?! Selamat ya! Kalau begitu, kamu harus belajar bahasa Jepang lebih giat lagi ya."
+      },
+      {
+        "speaker": "A (Andi)",
+        "jp": "はい。それで、毎日ニュースを聞くようにしています。少しずつ聞き取れるようになりました。",
+        "reading": "はい。それで、まいにち ニュースを きくように しています。すこしずつ ききとれるように なりました。",
+        "id": "Iya. Karena itu, saya berusaha mendengarkan berita setiap hari. Sedikit demi sedikit saya jadi bisa menyimak dengan jelas."
+      },
+      {
+        "speaker": "B (Mika)",
+        "jp": "素晴らしいですね。引っ越しの準備は早めに始めたほうがいいですよ。",
+        "reading": "すばらしいですね。ひっこしの じゅんびは はやめに はじめたほうが いいですよ。",
+        "id": "Hebat sekali. Persiapan pindahnya sebaiknya mulai dilakukan lebih awal, lho."
+      }
+    ],
+    "youtube_query": "JLPT N4 tata bahasa ことにする ことになる ようにする ようになる たほうがいい bahasa indonesia"
+  },
+  {
+    "lesson_id": "cca1c630-ddf7-5b0d-aec2-c46db2f5ea85",
+    "summary": "Mempelajari pola saran dan kebutuhan, serta menguasai keempat bentuk pengandaian utama bahasa Jepang (と・ば・たら・なら) beserta bentuk kontras 〜ても.",
+    "content_md": "## Gambaran Umum\nIni adalah salah satu bab terpenting di JLPT N4 karena membahas **empat pola pengandaian utama** (`〜と`, `〜ば`, `〜たら`, `〜なら`) yang sering membingungkan pembelajar bahasa Indonesia karena semuanya bisa diterjemahkan \"kalau/jika\". Selain itu, bab ini juga melengkapi ungkapan saran (`〜ないほうがいい`, `〜必要がある`, `〜たらどうですか`, `〜ばいい`) serta konsesi (`〜ても`, `もし〜たら`).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜ないほうがいい** | V-ない形 + ほうがいい | sebaiknya tidak melakukan |\n| **〜必要がある** | V-辞書形 + 必要がある | perlu melakukan (kebutuhan objektif) |\n| **〜たらどうですか** | V-たら形 + どうですか | bagaimana kalau ...? (usulan ringan) |\n| **〜と** | V-辞書形 / V-ない形 + と | kalau / setiap kali ... pasti terjadi |\n| **〜ば** | V-ば形 / いAdj(tanpa い)ければ / なAdj・N + なら | jika syarat terpenuhi, maka ... |\n| **〜たら** | V-た形 / いAdj-かった / なAdj・N-だった + ら | kalau sudah / apabila ... |\n| **〜なら** | Bentuk biasa (tanpa だ) + なら | kalau memang soal ... (menanggapi topik) |\n| **〜ばいい** | V-ば形 + いい | cukup melakukan / sebaiknya ... |\n| **〜ても** | V-て形 / いAdj-くて / なAdj・N-で + も | meskipun / walaupun ... |\n| **もし〜たら** | もし + Kalimat + たら / ば | seandainya / jika saja ... |\n\n## Penjelasan Penggunaan\n- **〜ないほうがいい / 〜必要がある / 〜たらどうですか / 〜ばいい**:\n  - `〜ないほうがいい`: Nasihat agar menghindari aksi (夜遅くにコーヒーを飲まないほうがいいです).\n  - `〜必要がある`: Kebutuhan faktual/objektif (もっと詳しく調べる必要があります).\n  - `〜たらどうですか`: Usulan yang lebih ringan dan tidak memaksa (先生に聞いたらどうですか).\n  - `〜ばいい`: Menunjukkan syarat minimal yang sudah cukup, atau dipakai dalam kalimat tanya untuk meminta saran (何時に行けばいいですか = Sebaiknya pergi jam berapa?).\n- **〜と**: Menyatakan akibat **otomatis/pasti terjadi** (hukum alam, mesin, petunjuk jalan, kebiasaan). Kalimat di belakang `と` **tidak boleh** berisi ajakan, perintah, permintaan, atau keinginan.\n- **〜ば**: Menekankan **syarat hipotesis umum** (安く買えれば欲しいです). Jika klausa depan dan belakang memakai subjek yang sama, klausa belakang umumnya tidak berisi perintah/ajakan kecuali predikat depan berupa kata sifat atau kata kerja keadaan.\n- **〜たら**: Bentuk pengandaian **paling fleksibel**. Bisa diikuti perintah, permintaan, ajakan, keinginan, dan juga menyatakan urutan waktu \"kalau sudah selesai\" (駅に着いたら、電話をください).\n- **〜なら**: Dipakai untuk **menanggapi topik atau informasi dari lawan bicara** (A: 日本料理を食べたいです。B: 日本料理なら、お寿司がいいですよ).\n- **〜ても & もし〜たら**: `〜ても` menyatakan hasil yang tetap sama meski ada hambatan (雨が降っても行きます). `もし` ditambahkan di awal untuk menekankan bahwa syaratnya masih berupa **pengandaian** yang belum tentu terjadi.\n\n## Perbandingan Nuansa 4 Pengandaian (と・ば・たら・なら)\n- **〜と**: Akibat otomatis/pasti (tombol ditekan → kembalian keluar; musim semi tiba → sakura mekar). **Tidak boleh** diikuti perintah/ajakan.\n- **〜ば**: Syarat umum atau peribahasa (jika syarat A terpenuhi, hasil B tercapai).\n- **〜たら**: Paling aman untuk kejadian satu kali di masa depan, urutan waktu, dan boleh diikuti permintaan/ajakan.\n- **〜なら**: Menanggapi pernyataan lawan bicara atau memberikan saran berdasarkan kondisi yang sudah diangkat.",
+    "tips": "Aturan cepat agar tidak salah di ujian JLPT: jangan pernah menaruh perintah (〜てください), ajakan (〜ましょう), atau keinginan (〜たい) setelah 〜と! Jika kalimat belakangnya berupa permintaan atau ajakan (seperti 'Kalau sampai, telepon saya ya'), gunakan 〜たら.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Taro)",
+        "jp": "京都へ旅行に行きたいんですが、いつ行けばいいですか。",
+        "reading": "きょうとへ りょこうに いきたいんですが、いつ いけば いいですか。",
+        "id": "Saya ingin berwisata ke Kyoto, sebaiknya pergi kapan ya?"
+      },
+      {
+        "speaker": "B (Siti)",
+        "jp": "京都なら、秋が一番きれいですよ。でも、人気があるから早めにホテルを予約する必要がありますね。",
+        "reading": "きょうとなら、あきが いちばん きれいですよ。でも、にんきが あるから はやめに ホテルを よやくする ひつようが ありますね。",
+        "id": "Kalau Kyoto, musim gugur yang paling indah, lho. Tapi karena populer, perlu memesan hotel lebih awal ya."
+      },
+      {
+        "speaker": "A (Taro)",
+        "jp": "そうですか。もし雨が降っても楽しめますか。",
+        "reading": "そうですか。もし あめが ふっても たのしめますか。",
+        "id": "Begitu ya. Seandainya turun hujan pun, apakah tetap bisa dinikmati?"
+      },
+      {
+        "speaker": "B (Siti)",
+        "jp": "ええ、雨のお寺もすてきですよ。ただ、歩きやすい靴で行ったほうがいいし、重い荷物は持って行かないほうがいいですよ。",
+        "reading": "ええ、あめの おてらも すてきですよ。ただ、あるきやすい くつで いったほうが いいし、おもい にもつは もっていかないほうが いいですよ。",
+        "id": "Ya, kuil saat hujan juga indah. Hanya saja, sebaiknya pergi dengan sepatu yang nyaman dipakai jalan, dan sebaiknya tidak membawa barang berat."
+      }
+    ],
+    "youtube_query": "JLPT N4 perbedaan と ば たら なら pengandaian bahasa jepang bahasa indonesia"
+  },
+  {
+    "lesson_id": "9670ad2d-6481-5bf3-88f5-9cfc17e13edd",
+    "summary": "Mempelajari pola penekanan konsesi, perbandingan berbanding lurus, tujuan, penyampaian pesan tidak langsung, serta ragam pola sebab-akibat dan kontras.",
+    "content_md": "## Gambaran Umum\nPelajaran ini melatih Anda menghubungkan dua klausa secara logis dengan nuansa yang tepat: menyatakan **usaha sia-sia** (`いくら〜ても`), **hubungan berbanding lurus** (`〜ば〜ほど`), **tujuan** (`〜ために`, `〜ように`), **pesan tidak langsung** (`〜ように言う`), serta **sebab-akibat dan kontras** (`〜ので`, `〜のに`, `〜し`, `〜のおかげで`, `〜のせいで`).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **いくら〜ても** | いくら + V-て形 / Adj-くて + も | seberapa pun ... tetap ... |\n| **〜ば〜ほど** | V-ば形 + V-辞書形 + ほど / Adj-ければ + Adj + ほど | semakin ... semakin ... |\n| **〜ために** | V-辞書形 / N + の + ために | demi / untuk (tujuan sengaja) |\n| **〜ように（目的）** | V-可能形 / V-ない形 / V(non-kehendak) + ように | agar / supaya (keadaan yang diharapkan) |\n| **〜ように言う** | V-辞書形 / V-ない形 + ように言う / 頼む / 注意する | menyuruh / berpesan agar ... |\n| **〜ので** | V・いAdj(biasa) + ので / なAdj・N + なので | karena (objektif, sopan) |\n| **〜のに** | V・いAdj(biasa) + のに / なAdj・N + なのに | padahal / meskipun (kecewa/heran) |\n| **〜し** | Bentuk biasa + し | selain ... juga ... (menyebut banyak alasan) |\n| **〜のおかげで** | V・いAdj(biasa) / なAdj+な / N+の + おかげで | berkat ... (hasil positif) |\n| **〜のせいで** | V・いAdj(biasa) / なAdj+な / N+の + せいで | gara-gara ... (hasil negatif) |\n\n## Penjelasan Penggunaan\n- **いくら〜ても**: Memperkuat pola `〜ても` untuk menegaskan bahwa usaha atau tingkat sebesar apa pun tidak mengubah hasil (いくら考えても分からない = Seberapa pun dipikirkan tetap tidak tahu).\n- **〜ば〜ほど**: Kata kerja atau kata sifat yang sama diulang dalam bentuk `ば` lalu bentuk kamus + `ほど` (勉強すれば勉強するほど面白くなる = Semakin dipelajari semakin menarik). Bentuk singkatnya boleh menghilangkan kata pertama (勉強するほど面白くなる).\n- **〜ために & 〜ように（目的）**: Keduanya berarti \"agar/untuk\", tetapi jenis kata kerjanya berbeda (lihat perbandingan di bawah).\n- **〜ように言う**: Dipakai untuk melaporkan perintah, peringatan, atau permintaan seseorang secara tidak langsung (医者に薬を飲むように言われました = Saya disuruh dokter agar minum obat).\n- **〜ので & 〜のに**: Hati-hati dengan sambungan kata benda dan kata sifat-な—keduanya wajib memakai **な** (`なので` / `なのに`).\n- **〜し**: Dipakai untuk menderetkan beberapa alasan atau sifat (安いし、美味しいし、よく来ます). Bisa juga dipakai sekali saja untuk memberi kesan \"masih ada alasan lain lagi\".\n- **〜のおかげで & 〜のせいで**: Keduanya menunjukkan penyebab utama, namun `〜のおかげで` membawa rasa syukur (hasil baik), sedangkan `〜のせいで` menyalahkan penyebabnya (hasil buruk).\n\n## Perbandingan Nuansa Pola Mirip\n- **〜ために vs 〜ように（目的）**:\n  - `〜ために` memakai **kata kerja berkehendak** (意志動詞: 買う, 行く, 勉強する) dan subjek klausa depan-belakang harus sama (車を買うために貯金する).\n  - `〜ように` memakai **kata kerja non-kehendak**, **bentuk potensial**, atau **bentuk negatif 〜ない** (遅刻しないように, 日本語が話せるように).\n- **〜ので vs 〜から**: `〜ので` terasa lebih objektif, lembut, dan sopan—sangat cocok untuk meminta izin atau menyampaikan alasan kepada atasan. `〜から` lebih subjektif dan kuat.\n- **〜のに vs 〜ても**: `〜のに` selalu digunakan untuk fakta yang sudah terjadi dan disertai **perasaan kecewa, heran, atau tidak puas** dari pembicara. `〜ても` lebih netral dan bisa untuk pengandaian masa depan.",
+    "tips": "Perbedaan 〜ために dan 〜ように adalah langganan soal JLPT N4! Trik cepatnya: jika sebelum titik-titik ada bentuk potensial (〜られる/〜える) atau bentuk negatif (〜ない), jawabannya hampir pasti 〜ように (contoh: 忘れないように, 聞こえるように), bukan 〜ために.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Rizal)",
+        "jp": "先生のおかげで、JLPT N4に合格できました！",
+        "reading": "せんせいの おかげで、JLPT N4に ごうかくできました！",
+        "id": "Berkat Sensei, saya berhasil lulus JLPT N4!"
+      },
+      {
+        "speaker": "B (Sensei)",
+        "jp": "おめでとうございます！リザルさんが毎日一生懸命勉強したからですよ。",
+        "reading": "おめでとうございます！リザルさんが まいにち いっしょうけんめい べんきょうしたからですよ。",
+        "id": "Selamat ya! Itu karena Rizal belajar dengan sungguh-sungguh setiap hari, kok."
+      },
+      {
+        "speaker": "A (Rizal)",
+        "jp": "いいえ、最初はいくら覚えても忘れてしまったのに、練習すればするほど楽しくなりました。",
+        "reading": "いいえ、さいしょは いくら おぼえても わすれてしまったのに、れんしゅうすれば するほど たのしくなりました。",
+        "id": "Tidak, awalnya padahal seberapa pun saya hafalkan tetap lupa, tapi semakin berlatih malah semakin menyenangkan."
+      },
+      {
+        "speaker": "B (Sensei)",
+        "jp": "次はN3に合格するために、漢字もたくさん読めるように頑張りましょうね。",
+        "reading": "つぎは N3に ごうかくするために、かんじも たくさん よめるように がんばりましょうね。",
+        "id": "Selanjutnya, untuk lulus N3, mari berjuang agar bisa membaca banyak kanji juga ya."
+      }
+    ],
+    "youtube_query": "JLPT N4 perbedaan ために dan ように ので のに おかげで せいで bahasa indonesia"
+  },
+  {
+    "lesson_id": "83b0f54e-df49-5abb-9b35-763b08d40d7f",
+    "summary": "Mempelajari pola sebab emosi (〜て), fungsi/kegunaan (〜のに), topik (〜について), aksi bersamaan (〜ながら), kondisi tetap (〜まま), rentang waktu (〜あいだ・うちに), dan aspek waktu (〜ところだ).",
+    "content_md": "## Gambaran Umum\nPelajaran ini memperkaya kemampuan Anda menjelaskan **hubungan waktu, keadaan yang bertahan, topik, dan kegunaan**. Pola-pola seperti `〜あいだ` vs `〜あいだに` vs `〜うちに` serta seri `〜ところだ` sangat penting untuk mendeskripsikan kronologi peristiwa secara akurat.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜て（原因）** | V-て形 / Adj-て形 / N-で + (emosi/akibat) | karena ... (menyebabkan perasaan/kondisi) |\n| **〜のに（用途）** | V-辞書形 + のに + 使う / 便利だ / 時間がかかる | untuk (kegunaan, biaya, atau waktu) |\n| **〜について** | N + について / についての + N | tentang / mengenai |\n| **〜ながら** | V-ます(tanpa ます) + ながら + V2 | sambil melakukan V1, melakukan V2 |\n| **〜まま** | V-た形 / V-ない形 / N+の / いAdj / なAdj+な + まま | tetap dalam keadaan semula tanpa berubah |\n| **〜あいだに** | V-ている / Adj / N+の + 間に | di sela waktu ketika ... (aksi selesai di satu titik) |\n| **〜あいだ** | V-ている / Adj / N+の + 間 | sepanjang seluruh rentang waktu ... |\n| **〜うちに** | V-辞書形 / V-ている / V-ない形 / Adj / N+の + うちに | selagi / mumpung keadaan belum berubah |\n| **〜るところだ** | V-辞書形 + ところだ | baru akan tepat memulai |\n| **〜ているところだ** | V-ている形 + ところだ | sedang tepat berada di tengah prosesnya |\n\n## Penjelasan Penggunaan\n- **〜て（原因）**: Menyatakan penyebab yang menimbulkan **perasaan** (びっくりする, 安心する, うれしい) atau **kondisi tak disengaja** (遅れてすみません, 頭が痛くて勉強できない). Tidak boleh diikuti kalimat perintah atau ajakan.\n- **〜のに（用途）**: Berbeda dari `〜のに` (padahal)! Di sini `の` mengubah kata kerja menjadi kata benda + partikel `に` (tujuan/fungsi). Selalu diikuti kata seperti `使う` (memakai), `便利だ` (praktis), `必要だ` (perlu), atau `時間がかかる` (memakan waktu).\n- **〜について**: Menunjukkan topik bahasan, diskusi, atau penelitian (日本の文化について調べています). Jika menerangkan kata benda, berubah menjadi **〜についての + N** (日本文化についての本).\n- **〜ながら**: Dua tindakan dilakukan serentak oleh **subjek yang sama**. Tindakan yang lebih utama selalu diletakkan di belakang (音楽を聞きながら、掃除をします = fokus utamanya bersih-bersih).\n- **〜まま**: Menunjukkan suatu keadaan dibiarkan tidak berubah, sering kali bernuansa kurang lazim atau tak disengaja (テレビをつけたまま寝てしまった = ketiduran dengan TV tetap menyala).\n- **〜るところだ & 〜ているところだ**: `ところ` secara harfiah berarti \"titik/momen\". `今から食べるところです` = tepat sesaat sebelum mulai makan; `今コピーしているところです` = tepat sedang berlangsung sekarang.\n\n## Perbandingan Nuansa Pola Mirip\n- **〜あいだ vs 〜あいだに vs 〜うちに**:\n  - `〜あいだ` (tanpa に): Aksi di belakang berlangsung **terus-menerus sepanjang rentang waktu** tersebut (夏休みの間、ずっと実家にいました).\n  - `〜あいだに` (dengan に): Aksi di belakang terjadi/selesai **di satu titik di dalam rentang waktu** itu (子供が寝ている間に、晩ご飯を作りました).\n  - `〜うちに`: Mengandung nuansa **\"mumpung masih...\"**—sebaiknya dilakukan sekarang sebelum kondisinya berubah (温かいうちに召し上がってください = makanlah selagi masih hangat; 忘れないうちにメモします = mencatat sebelum lupa).",
+    "tips": "Jangan tertukar antara 〜のに (padahal) dan 〜のに (untuk kegunaan)! Cek predikat di belakangnya: jika belakangnya adalah 便利だ, 役に立つ, 使う, かかる, atau 必要だ, maka artinya adalah 'untuk (fungsi/keperluan)'. Juga ingat: 〜まま memakai bentuk lampau V-た形 (つけたまま), bukan bentuk kamus.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Hana)",
+        "jp": "今、何をしているところですか。",
+        "reading": "いま、なにを しているところですか。",
+        "id": "Sekarang kamu sedang melakukan apa?"
+      },
+      {
+        "speaker": "B (Dedi)",
+        "jp": "日本の祭りについて調べているところです。このサイトは調べるのにとても便利ですよ。",
+        "reading": "にほんの まつりに ついて しらべているところです。この サイトは しらべるのに とても べんりですよ。",
+        "id": "Saya sedang meneliti tentang festival Jepang. Situs ini sangat praktis untuk mencari informasi, lho."
+      },
+      {
+        "speaker": "A (Hana)",
+        "jp": "へえ、いいですね。私は昨日、電気をつけたまま寝てしまって、朝びっくりしました。",
+        "reading": "へえ、いいですね。わたしは きのう、でんきを つけたまま ねてしまって、あさ びっくりしました。",
+        "id": "Wah, bagus ya. Kemarin saya ketiduran dengan lampu tetap menyala, pagi-pagi kaget sekali."
+      },
+      {
+        "speaker": "B (Dedi)",
+        "jp": "疲れていたんですね。コーヒーを入れましたから、温かいうちに飲んでください。",
+        "reading": "つかれていたんですね。コーヒーを いれましたから、あたたかいうちに のんでください。",
+        "id": "Pasti lelah sekali ya. Saya sudah menyeduh kopi, silakan diminum selagi masih hangat."
+      }
+    ],
+    "youtube_query": "JLPT N4 perbedaan あいだ あいだに うちに まま ところだ bahasa indonesia"
+  },
+  {
+    "lesson_id": "9cd9fddf-46c8-55fd-aa7c-47fa81f93146",
+    "summary": "Mempelajari ungkapan baru saja selesai, syarat urutan wajib, serta berbagai tingkat dugaan, kabar dari orang lain, dan kemungkinan dalam bahasa Jepang.",
+    "content_md": "## Gambaran Umum\nPelajaran ini menuntaskan seri waktu (`〜たところだ`, `〜たばかり`, `〜てからでないと`) lalu memperkenalkan salah satu inti tata bahasa JLPT N4: **pola dugaan dan penyampaian informasi** (`〜そうだ` tampak vs kabarnya, `〜ようだ`, `〜みたいだ`, `〜らしい`, `〜かもしれない`, `〜でしょう`). Memahami perbedaan sumber bukti di balik tiap pola adalah kunci menguasai bab ini.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜たところだ** | V-た形 + ところだ | baru saja selesai (secara faktual barusan) |\n| **〜たばかり** | V-た形 + ばかりだ | baru saja (menurut perasaan pembicara) |\n| **〜てからでないと** | V-て形 + からでないと + (negatif) | jika belum selesai ..., maka belum bisa ... |\n| **〜そうだ（様態）** | V-ます(tanpa ます) / いAdj(tanpa い) / なAdj + そうだ | kelihatannya / tampaknya akan ... |\n| **〜そうだ（伝聞）** | Bentuk biasa + そうだ | kabarnya / katanya (dari sumber lain) |\n| **〜ようだ** | V・いAdj(biasa) / なAdj+な / N+の + ようだ | sepertinya (dugaan dari bukti pancaindra) |\n| **〜みたいだ** | V・いAdj(biasa) / なAdj / N + みたいだ | seperti / kelihatannya (gaya kasual dari ようだ) |\n| **〜らしい** | V・いAdj(biasa) / なAdj / N + らしい | konon / sepertinya (info luar) atau \"khas\" |\n| **〜かもしれない** | V・いAdj(biasa) / なAdj / N + かもしれない | mungkin / barangkali |\n| **〜でしょう** | V・いAdj(biasa) / なAdj / N + でしょう | sepertinya / kira-kira (dugaan sopan) |\n\n## Penjelasan Penggunaan\n- **〜たところだ & 〜たばかり**: Keduanya berarti \"baru saja\", namun berbeda rentang waktunya (lihat perbandingan di bawah).\n- **〜てからでないと**: Menyatakan syarat urutan mutlak sebelum aksi berikutnya diizinkan atau bisa terjadi. Klausa belakangnya **selalu negatif** (宿題が終わってからでないと、遊べません = Kalau PR belum selesai, tidak bisa bermain).\n- **〜そうだ（様態 / Tampak）**: Kesan langsung dari penglihatan mata. Pengecualian wajib: `いい` → **よさそうだ**, `ない` → **なさそうだ**. Contoh: 雨が降りそうです (Tampaknya mau hujan), このケーキはおいしそうです (Kue ini kelihatannya enak).\n- **〜そうだ（伝聞 / Kabar）**: Menyampaikan berita/ucapan yang didengar dari orang lain atau media. Sering berpasangan dengan `〜によると` (天気予報によると、明日は晴れるそうです).\n- **〜ようだ & 〜みたいだ**: Dugaan subjektif pembicara berdasarkan apa yang dilihat, didengar, atau dicium (部屋が静かだ。誰もいないようだ). `〜みたいだ` lebih kasual dan langsung menempel pada kata benda/kata sifat-な tanpa `の/な`.\n- **〜らしい**: Menyatakan dugaan berdasarkan informasi tidak langsung/rumor (田中さんは結婚するらしい). Jika menempel pada kata benda, juga bisa berarti \"memiliki ciri khas\" (今日は春らしい天気ですね = Hari ini cuacanya khas musim semi).\n- **〜かもしれない & 〜でしょう**: `〜かもしれない` menyatakan kemungkinan sekitar 30–50% (遅れるかもしれません = mungkin terlambat). `〜でしょう` menyatakan dugaan yang lebih yakin (~70–80%) atau meminta persetujuan jika intonasinya naik.\n\n## Perbandingan Nuansa Pola Mirip\n- **〜たところだ vs 〜たばかり**: `〜たところだ` hanya untuk hal yang **benar-benar baru terjadi beberapa detik/menit lalu** (たった今帰ったところです). `〜たばかり` bersifat **subjektif**—bisa dipakai untuk kejadian bulan lalu atau tahun lalu selama pembicara merasa masih baru (先月日本に来たばかりです).\n- **〜そうだ（様態） vs 〜そうだ（伝聞）**: Perhatikan rumus sambungannya! `おいしい` + そうだ（様態） = **おいしそうだ** (kelihatannya enak, belum makan). `おいしい` + そうだ（伝聞） = **おいしいそうだ** (katanya enak, dengar dari orang).\n- **〜ようだ vs 〜らしい**: `〜ようだ` berdasar bukti langsung dari pancaindra pembicara sendiri; `〜らしい` berdasar informasi yang didengar/dibaca dari pihak luar.",
+    "tips": "Perhatikan baik-baik perbedaan sambungan 〜そうだ (tampak) vs 〜そうだ (kabarnya)! Jika huruf い pada kata sifat-い HILANG (おいしそうだ, さむそうだ), artinya 'kelihatannya'. Jika huruf い TETAP ADA (おいしいそうだ, さむいそうだ), artinya 'katanya/kabarnya'.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Nadia)",
+        "jp": "空が暗くなってきましたね。もうすぐ雨が降りそうですよ。",
+        "reading": "そらが くらくなって きましたね。もうすぐ あめが ふりそうですよ。",
+        "id": "Langitnya mulai gelap ya. Tampaknya sebentar lagi akan turun hujan."
+      },
+      {
+        "speaker": "B (Ken)",
+        "jp": "本当ですね。天気予報によると、夕方から強くなるそうです。",
+        "reading": "ほんとうですね。てんきよほうによると、ゆうがたから つよくなる そうです。",
+        "id": "Benar juga. Menurut prakiraan cuaca, kabarnya mulai sore akan semakin deras."
+      },
+      {
+        "speaker": "A (Nadia)",
+        "jp": "傘を持ってきませんでした。帰るときに濡れるかもしれません。",
+        "reading": "かさを もってきませんでした。かえるときに ぬれるかも しれません。",
+        "id": "Saya tidak membawa payung. Saat pulang nanti mungkin saya akan kehujanan."
+      },
+      {
+        "speaker": "B (Ken)",
+        "jp": "私は先月買ったばかりの折りたたみ傘がありますから、一緒に使いましょう。",
+        "reading": "わたしは せんげつ かったばかりの おりたたみがさが ありますから、いっしょに つかいましょう。",
+        "id": "Saya punya payung lipat yang baru saja dibeli bulan lalu, jadi mari kita pakai bersama."
+      }
+    ],
+    "youtube_query": "JLPT N4 perbedaan そうだ ようだ みたいだ らしい たところ たばかり bahasa indonesia"
+  },
+  {
+    "lesson_id": "378539e1-7e38-522d-8207-45c848febd58",
+    "summary": "Mempelajari pola keyakinan logis dan sumber informasi, cara mengungkapkan perasaan/keinginan orang ketiga, menyisipkan kalimat tanya, serta memperkenalkan istilah.",
+    "content_md": "## Gambaran Umum\nMemasuki Unit 2 Tata Bahasa N4, pelajaran ini melatih Anda mengekspresikan **keyakinan kuat** (`〜はずだ`, `〜はずがない`, `〜にちがいない`) dan **mengutip sumber** (`〜によると`), **mendeskripsikan emosi orang lain** (`〜がる`, `〜たがる`), **menyisipkan pertanyaan ke dalam kalimat** (`〜かどうか`, `〜疑問詞〜か`), serta **menyebutkan nama dan definisi** (`〜という`, `〜というのは〜のことだ`).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜はずだ** | V・いAdj(biasa) / なAdj+な / N+の + はずだ | seharusnya ... (berdasarkan alasan logis) |\n| **〜はずがない** | V・いAdj(biasa) / なAdj+な / N+の + はずがない | tidak mungkin ... (menurut logika) |\n| **〜によると** | N + によると + 〜そうだ / 〜らしい | menurut (sumber informasi) |\n| **〜にちがいない** | V・いAdj(biasa) / なAdj / N + にちがいない | pasti / tidak salah lagi |\n| **〜がる** | いAdj(tanpa い) / なAdj + がる | tampak merasakan (emosi orang ketiga) |\n| **〜たがる** | V-ます(tanpa ます) + たがる | tampak ingin melakukan (orang ketiga) |\n| **〜かどうか** | V・いAdj(biasa) / なAdj / N + かどうか | apakah ... atau tidak |\n| **〜（疑問詞）〜か** | Kata tanya + ... + bentuk biasa(tanpa だ) + か | menyisipkan kalimat tanya (siapa/kapan/di mana/dll.) |\n| **〜という** | N1 + という + N2 | N2 yang bernama / disebut N1 |\n| **〜というのは〜のことだ** | N + というのは + penjelasan + のことだ | yang dimaksud dengan N adalah ... |\n\n## Penjelasan Penggunaan\n- **〜はずだ & 〜はずがない**: Menyatakan kesimpulan logis yang didasari bukti, jadwal, atau pengetahuan (彼女はもう会社に着いているはずです = Dia seharusnya sudah tiba di kantor; あの人が嘘をつくはずがありません = Dia tidak mungkin berbohong).\n- **〜によると**: Menyebutkan sumber berita, laporan, atau cerita. Akhir kalimatnya **wajib** memakai bentuk penyampaian kabar seperti `〜そうだ`, `〜らしい`, atau `〜ということだ`.\n- **〜にちがいない**: Keyakinan sangat kuat (hampir 100%) dari penilaian pembicara (鍵はかばんの中にあるにちがいありません = Kuncinya pasti ada di dalam tas).\n- **〜がる & 〜たがる**: Dalam bahasa Jepang, kata sifat perasaan (嬉しい, 寂しい, 欲しい) dan `〜たい` tidak boleh dipakai langsung untuk orang ketiga sebagai fakta mutlak. Ubahlah menjadi kata kerja Golongan I dengan `〜がる / 〜たがる` (sering dalam bentuk `〜がっている` = tampak sedang merasakan/menginginkan). Catatan: untuk `〜たがる`, partikel objek memakai **を** (新しいスマホ**を**買いたがっています).\n- **〜かどうか & 〜（疑問詞）〜か**: Keduanya menyisipkan pertanyaan sebagai klausa di dalam kalimat utama (diikuti `分かります`, `知っています`, `調べます`, dll.). Gunakan `〜かどうか` untuk pertanyaan Ya/Tidak, dan `〜疑問詞〜か` untuk pertanyaan dengan kata tanya (いつ, どこ, だれ, なに, どう).\n- **〜という & 〜というのは〜のことだ**: `〜という` memperkenalkan nama yang belum dikenal lawan bicara (「さくら」という喫茶店). `〜というのは〜のことだ` menjelaskan definisi suatu istilah (「お盆」というのは、夏の伝統的な休みのことです).\n\n## Perbandingan Nuansa Pola Mirip\n- **〜はずだ vs 〜にちがいない**: `〜はずだ` menekankan **alasan objektif/logis** (karena jadwalnya jam 9, seharusnya sudah sampai). `〜にちがいない` menekankan **keyakinan kuat/intuisi subjektif** pembicara (\"pasti begitu, tak salah lagi!\").\n- **〜たい vs 〜たがる**: `〜たい` dipakai untuk diri sendiri (私は日本へ行きたい) atau bertanya langsung ke lawan bicara (日本へ行きたいですか). `〜たがる` dipakai untuk **orang ketiga** (妹は日本へ行きたがっています).",
+    "tips": "Kesalahan sangat umum pada pola 〜かどうか dan 〜疑問詞〜か adalah membiarkan kopula だ sebelum か untuk kata benda/kata sifat-な (salah: 彼が学生だかどうか, benar: 彼が学生かどうか). Selain itu, jangan lupa bahwa kalimat yang diawali 〜によると harus ditutup dengan 〜そうだ atau 〜らしい, bukan 〜と思います.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Fajar)",
+        "jp": "ニュースによると、明日「はるか」という台風が近づくそうですよ。",
+        "reading": "ニュースによると、あした「はるか」という たいふうが ちかづく そうですよ。",
+        "id": "Menurut berita, kabarnya besok topan bernama 'Haruka' akan mendekat, lho."
+      },
+      {
+        "speaker": "B (Yuna)",
+        "jp": "えっ、明日の試合が行われるかどうか分かりませんね。",
+        "reading": "えっ、あしたの しあいが おこなわれるかどうか わかりませんね。",
+        "id": "Hah, kita jadi tidak tahu apakah pertandingan besok akan dilaksanakan atau tidak ya."
+      },
+      {
+        "speaker": "A (Fajar)",
+        "jp": "こんなに風が強いなら、中止になるにちがいありません。でも、弟はすごく行きたがっているんです。",
+        "reading": "こんなに かぜが つよいなら、ちゅうしに なるに ちがいありません。でも、おとうとは すごく いきたがっているんです。",
+        "id": "Kalau anginnya sekencang ini, pasti akan dibatalkan. Tapi adik laki-laki saya tampak ingin sekali pergi."
+      },
+      {
+        "speaker": "B (Yuna)",
+        "jp": "夕方までには公式サイトにお知らせが出るはずですから、いつ発表されるか確認しましょう。",
+        "reading": "ゆうがたまでには こうしきサイトに おしらせが でるはずですから、いつ はっぴょうされるか かくにんしましょう。",
+        "id": "Menjelang sore seharusnya ada pengumuman di situs resmi, jadi mari kita cek kapan diumumkannya."
+      }
+    ],
+    "youtube_query": "JLPT N4 tata bahasa はずだ にちがいない がる たがる かどうか という bahasa indonesia"
+  },
+  {
+    "lesson_id": "5ee26b22-6b15-5470-848a-40c15fb7e3af",
+    "summary": "Mempelajari pola perbandingan negatif, perumpamaan, batasan dan penekanan, contoh kasual, pembentukan kata benda sifat, variasi berdasarkan faktor, serta bentuk pasif (受身形).",
+    "content_md": "## Gambaran Umum\nPelajaran ini menggabungkan berbagai ekspresi perbandingan, pembatasan, dan deskripsi yang sangat sering muncul dalam bacaan maupun percakapan N4 (`〜ほど〜ない`, `〜ように`, `〜しか〜ない`, `〜ばかり`, `〜でも`, `〜とか〜とか`, `〜さ`, `〜によって`, `〜なかなか〜ない`), serta memperkenalkan **bentuk pasif (`〜(ら)れる（受身）`)** yang menjadi fondasi tata bahasa menengah.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜ほど〜ない** | N + ほど + Adj/V(negatif) | tidak se-... (pembanding) |\n| **〜ように（例え）** | N + のように (+ V/Adj) / のような (+ N) | seperti / bagaikan (perumpamaan/contoh) |\n| **〜しか〜ない** | N + しか + V/Adj(negatif) | hanya ... (nuansa sedikit/kurang) |\n| **〜ばかり** | N + ばかり | hanya itu-itu saja / melulu |\n| **〜でも（例示）** | N + でも | ... atau semacamnya (saran ringan) |\n| **〜とか〜とか** | N1 / V1 + とか + N2 / V2 + とか | seperti ... dan ... (kasual) |\n| **〜さ** | いAdj(tanpa い) / なAdj + さ | ukuran/tingkat sifat (menjadi kata benda) |\n| **〜によって** | N + によって / による (+ N) | tergantung pada / oleh (pelaku pasif) |\n| **〜なかなか〜ない** | なかなか + V(negatif) | tidak kunjung ... / sulit sekali ... |\n| **〜(ら)れる（受身）** | V-受身形 (Gol. I: u→areru, Gol. II: る→られる, する→される, 来る→来られる) | di-... / terkena aksi (bentuk pasif) |\n\n## Penjelasan Penggunaan\n- **〜ほど〜ない**: Membandingkan dua hal dengan menyatakan subjek tidak mencapai level pembandingnya (今年の冬は去年ほど寒くありません = Musim dingin tahun ini tidak sedingin tahun lalu).\n- **〜ように（例え）**: Menyatakan kemiripan sifat atau contoh. Pakai **〜のように** jika menerangkan kata kerja/kata sifat (スポーツ選手のように速い), dan **〜のような** jika menerangkan kata benda (あなたのような人 = orang sepertimu).\n- **〜しか〜ない & 〜ばかり**: `〜しか` selalu wajib ditutup dengan bentuk negatif (五百円しかありません = cuma ada 500 yen). `〜ばかり` menyoroti dominasi satu hal secara berlebihan (甘い物ばかり食べる = makan makanan manis melulu).\n- **〜でも（例示） & 〜とか〜とか**: `〜でも` memberi satu contoh santai saat mengajak (お茶でも飲みませんか = mau minum teh atau semacamnya?). `〜とか〜とか` adalah versi kasual dari `〜や〜など` yang bisa dipakai baik untuk kata benda maupun kata kerja.\n- **〜さ**: Mengubah kata sifat menjadi kata benda ukuran (高い→高さ = ketinggian, 長い→長さ = panjang, 親切→親切さ = kebaikan hati). Pengecualian: `いい` → **よさ**.\n- **〜によって**: Di N4 paling sering berarti **\"tergantung pada\"** (国によって習慣が違う = tergantung negaranya, kebiasaannya berbeda) atau **\"oleh\"** dalam kalimat pasif untuk karya/penemuan (この本は夏目漱石によって書かれました).\n- **〜なかなか〜ない**: Jika diikuti bentuk negatif, `なかなか` berarti \"tidak kunjung / sulit terjadi\" (バスがなかなか来ません = busnya tidak kunjung datang). *(Jika diikuti bentuk positif, artinya berbeda: \"lumayan/cukup bagus\".)*\n- **〜(ら)れる（受身）**: Menyatakan subjek dikenai tindakan. Pelaku ditandai partikel **に** (私は先生**に**褒められました = Saya dipuji guru). Dalam bahasa Jepang ada juga **pasif merugikan (迷惑の受身)** seperti 雨に降られました (Saya kehujanan).\n\n## Perbandingan Nuansa Pola Mirip\n- **〜しか〜ない vs 〜だけ**: Keduanya berarti \"hanya\", tetapi `〜だけ` bersifat netral (500 yen saja sudah cukup: 五百円だけでいい), sedangkan `〜しか〜ない` membawa **nuansa kurang/sedikit/kecewa** dari pembicara (五百円しかない = cuma ada 500 yen!).\n- **〜(ら)れる（受身） vs 〜(ら)れる（可能）**: Bentuk Golongan II (`食べられる`, `見られる`) dan `来られる` persis sama untuk pasif maupun potensial! Bedakan dari konteks dan partikel pelakunya: jika ada pelaku bertanda **に** (犬**に**食べられた = dimakan anjing), itu bentuk **pasif**.",
+    "tips": "Waspadai dua jebakan umum di bab ini: pertama, jangan menggabungkan 〜しか dengan kalimat positif (salah: 五百円しかあります, benar: 五百円しかありません). Kedua, untuk kata kerja Golongan I berakhiran う (seperti 買う, 言う), bentuk pasifnya berubah menjadi わ + れる (買われる, 言われる), bukan あれる!",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Putri)",
+        "jp": "待っていますが、バスがなかなか来ませんね。少し寒いし、喫茶店でコーヒーでも飲みませんか。",
+        "reading": "まっていますが、バスが なかなか きませんね。すこし さむいし、きっさてんで コーヒーでも のみませんか。",
+        "id": "Sudah ditunggu, tapi busnya tidak kunjung datang ya. Agak dingin juga, mau minum kopi atau semacamnya di kedai kopi?"
+      },
+      {
+        "speaker": "B (Satoshi)",
+        "jp": "いいですね！でも、財布に三百円しか入っていません。今日は去年ほど寒くないから、歩きましょうか。",
+        "reading": "いいですね！でも、さいふに さんびゃくえんしか はいっていません。きょうは きょねんほど さむくないから、あるきましょうか。",
+        "id": "Boleh juga! Tapi di dompet saya hanya ada 300 yen. Hari ini tidak sedingin tahun lalu, bagaimana kalau kita jalan kaki saja?"
+      },
+      {
+        "speaker": "A (Putri)",
+        "jp": "そうですね。あ、私、さっき知らない人に道を聞かれたんですよ。",
+        "reading": "そうですね。あ、わたし、さっき しらない ひとに みちを きかれたんですよ。",
+        "id": "Betul juga. Oh ya, tadi saya ditanya jalan oleh orang yang tidak saya kenal, lho."
+      },
+      {
+        "speaker": "B (Satoshi)",
+        "jp": "へえ、プトリさんは日本人のように日本語が上手ですからね。休みの日は映画を見るとか買い物するとか、よく出かけますか。",
+        "reading": "へえ、プトリさんは にほんじんのように にほんごが じょうずですからね。やすみの ひは えいがを みるとか かいものするとか、よく でかけますか。",
+        "id": "Wah, soalnya Putri pintar bahasa Jepang seperti orang Jepang sih. Di hari libur, apakah kamu sering keluar seperti nonton film atau belanja?"
+      }
+    ],
+    "youtube_query": "JLPT N4 tata bahasa ほどない しかない によって なかなか 受身形 pasif bahasa indonesia"
+  },
+  {
+    "lesson_id": "b861700b-5002-58e9-a4e6-d4665b2ec853",
+    "summary": "Mempelajari bentuk kausatif (menyuruh/mengizinkan), kausatif-pasif (terpaksa), permintaan izin sopan, serta pengantar bahasa hormat (Keigo: Sonkeigo dan Kenjougo).",
+    "content_md": "## Gambaran Umum\nPelajaran ini membahas dua tonggak penting di akhir level N4: (1) **bentuk kausatif (`〜(さ)せる`) dan kausatif-pasif (`〜(さ)せられる`)** beserta bentuk izin sopannya (`〜(さ)せてください`), dan (2) **dasar-dasar Keigo (敬語 / bahasa sopan-hormat)** meliputi pola umum (`お〜になる`, `お〜する`, `お〜ください`, `ご〜ください`) serta kata kerja khusus Sonkeigo (`いらっしゃる`, `おっしゃる`, `召し上がる`).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Arti Utama |\n| :--- | :--- | :--- |\n| **〜(さ)せる（使役）** | V-使役形 (Gol. I: u→aseru, Gol. II: る→させる, する→させる, 来る→来させる) | menyuruh / membiarkan / mengizinkan |\n| **〜(さ)せられる（使役受身）** | V-使役受身形 (Gol. I: u→aserareru / asareru, Gol. II: る→させられる) | dipaksa / terpaksa melakukan |\n| **〜(さ)せてください** | V-使役て形 + ください | izinkan saya melakukan ... (sopan) |\n| **お〜になる** | お + V-ます(tanpa ます) + になる | Sonkeigo umum (meninggikan aksi orang lain) |\n| **お〜する** | お + V-ます(tanpa ます) + する | Kenjougo umum (merendahkan aksi sendiri) |\n| **お〜ください** | お + V-ます(tanpa ます) + ください | silakan ... (permintaan sopan kata kerja asli) |\n| **ご〜ください** | ご + N(kata kerja する) + ください | silakan ... (permintaan sopan kata Sino-Jepang) |\n| **いらっしゃる** | Sonkeigo dari 行く / 来る / いる | pergi / datang / berada (hormat) |\n| **おっしゃる** | Sonkeigo dari 言う | berkata / mengatakan (hormat) |\n| **召し上がる** | Sonkeigo dari 食べる / 飲む | makan / minum (hormat) |\n\n## Penjelasan Penggunaan\n- **〜(さ)せる（使役 / Kausatif）**: Mempunyai dua arti tergantung konteks: **menyuruh** (母は私に野菜を食べさせます = Ibu menyuruh saya makan sayur) atau **mengizinkan/membiarkan** (子供に好きなことをさせます = Membiarkan anak melakukan hal yang disukainya). Untuk kata kerja intransitif, orang yang disuruh memakai partikel **を** atau **に**; untuk kata kerja transitif (sudah ada `を`), orang yang disuruh wajib memakai partikel **に**.\n- **〜(さ)せられる（使役受身）**: Menyatakan subjek **terpaksa/disuruh** melakukan sesuatu. Pada Golongan I (kecuali yang berakhiran す), bentuk pendek `〜される` jauh lebih sering dipakai dalam percakapan (飲む→飲まされる, 待つ→待たされる).\n- **〜(さ)せてください**: Sangat sopan untuk meminta izin melakukan sesuatu demi keperluan pribadi (今日は早退させてください = Izinkan saya pulang lebih awal hari ini).\n- **Konsep Dasar Keigo (Sonkeigo vs Kenjougo)**:\n  - **Sonkeigo (尊敬語 / Bahasa Meninggikan)**: Dipakai **hanya untuk tindakan atasan, guru, tamu, atau orang yang dihormati** (`お〜になる`, `お〜ください`, `いらっしゃる`, `おっしゃる`, `召し上がる`). **Jangan pernah dipakai untuk diri sendiri!**\n  - **Kenjougo (謙譲語 / Bahasa Merendahkan)**: Dipakai **hanya untuk tindakan diri sendiri** (atau keluarga/perusahaan sendiri) yang ditujukan kepada orang yang dihormati (`お〜する`: お荷物をお持ちします = Biar saya bawakan barang Anda).\n\n## Perbandingan Nuansa Pola Mirip\n- **お〜ください vs ご〜ください**: `お〜ください` menempel pada **kata kerja asli Jepang (和語)** dalam bentuk V-ます tanpa ます (お座りください, お待ちください). `ご〜ください` menempel pada **kata benda Sino-Jepang (漢語)** yang biasanya digabung dengan `する` (ご注意ください, ご確認(かくにん)ください).\n- **〜てもいいですか vs 〜(さ)せてください**: `〜てもいいですか` adalah meminta izin secara umum (Bolehkah saya...?). `〜(さ)せてください` lebih hormat dan formal (Mohon izinkan saya...), sering dipakai di lingkungan kerja atau kampus.",
+    "tips": "Perhatikan konjugasi bentuk ます dari いらっしゃる dan おっしゃる! Meski berakhiran る, bentuk sopannya tidak memakai り, melainkan い: いらっしゃいます (bukan いらっしゃります) dan おっしゃいます (bukan おっしゃります). Dan ingat aturan mutlak Keigo: jangan pernah memakai Sonkeigo (seperti お帰りになる atau 召し上がる) untuk diri sendiri!",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "すみません、山田部長はいらっしゃいますか。",
+        "reading": "すみません、やまだぶちょうは いらっしゃいますか。",
+        "id": "Permisi, apakah Kepala Bagian Yamada ada di tempat?"
+      },
+      {
+        "speaker": "B (Resepsionis)",
+        "jp": "ただいま会議中でございます。どうぞこちらの椅子にお座りください。お茶をお持ちします。",
+        "reading": "ただいま かいぎちゅうで ございます。どうぞ こちらの いすに おすわりください。おちゃを おもちします。",
+        "id": "Saat ini beliau sedang dalam rapat. Silakan duduk di kursi sebelah sini. Biar saya bawakan teh untuk Anda."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "ありがとうございます。部長がお帰りになったら、一言お話しさせてください。",
+        "reading": "ありがとうございます。ぶちょうが おかえりになったら、ひとこと おはなしさせて ください。",
+        "id": "Terima kasih. Kalau Kepala Bagian sudah kembali, mohon izinkan saya berbicara sepatah dua patah kata."
+      },
+      {
+        "speaker": "B (Resepsionis)",
+        "jp": "承知いたしました。部長が「少し遅れる」とおっしゃっていましたので、どうぞお茶を召し上がってお待ちください。",
+        "reading": "しょうちいたしました。ぶちょうが「すこし おくれる」と おっしゃっていましたので、どうぞ おちゃを めしあがって おまちください。",
+        "id": "Baik, saya mengerti. Karena Kepala Bagian tadi mengatakan akan sedikit terlambat, silakan nikmati tehnya sambil menunggu."
+      }
+    ],
+    "youtube_query": "JLPT N4 tata bahasa 使役形 使役受身 敬語 sonkeigo kenjougo bahasa indonesia"
+  },
+  {
+    "lesson_id": "8ae5cef4-f7cf-5916-859d-a025805c5ee8",
+    "summary": "Melengkapi kosakata khusus Keigo tingkat N4, baik kata kerja hormat (Sonkeigo) maupun kata kerja merendah (Kenjougo) yang wajib dikuasai untuk situasi formal dan dunia kerja.",
+    "content_md": "## Gambaran Umum\nMelanjutkan pelajaran Keigo sebelumnya, bab ini merangkum **kata kerja khusus Sonkeigo dan Kenjougo** yang bentuknya berubah total (tidak memakai pola umum `お〜になる` atau `お〜する`). Menguasai pasangan kata kerja ini sangat krusial untuk lulus JLPT N4 maupun berkomunikasi sopan di Jepang.\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Jenis Keigo | Padanan Kata Kerja Biasa | Arti Utama |\n| :--- | :--- | :--- | :--- |\n| **ご覧になる** | Sonkeigo | 見る | melihat / menonton (hormat) |\n| **なさる** | Sonkeigo | する | melakukan (hormat) |\n| **くださる** | Sonkeigo | くれる | memberi kepada saya (hormat) |\n| **〜てくださる** | Sonkeigo | 〜てくれる | berkenan melakukan bantuan untuk saya |\n| **いたす** | Kenjougo | する | melakukan (merendah) |\n| **まいる** | Kenjougo | 行く / 来る | pergi / datang (merendah) |\n| **申す（もうす）** | Kenjougo | 言う | mengatakan / bernama (merendah) |\n| **いただく** | Kenjougo | もらう / 食べる / 飲む | menerima / makan / minum (merendah) |\n| **〜ていただく** | Kenjougo | 〜てもらう | menerima / memohon bantuan atasan |\n| **おる** | Kenjougo | いる / 〜ている | berada / sedang melakukan (merendah) |\n\n## Penjelasan Penggunaan\n- **Sonkeigo (untuk tindakan atasan, guru, tamu)**:\n  - `ご覧になる`: Dipakai saat menanyakan atau mempersilakan tamu melihat sesuatu (こちらの資料をご覧になりましたか = Apakah Anda sudah melihat dokumen ini?). Bentuk permintaannya adalah **ご覧ください**.\n  - `なさる`: Sama seperti `いらっしゃる`, bentuk sopannya berakhiran **います** → **なさいます** (休日は何をなさいますか = Hari libur Anda melakukan apa?).\n  - `くださる` & `〜てくださる`: Bentuk sopannya adalah **くださいます** (先生が推薦状をくださいました / 社長が送ってくださいました).\n- **Kenjougo (untuk tindakan diri sendiri)**:\n  - `いたす`: Bentuk merendah dari `する`, sangat sering dipakai bersama kata benda Sino-Jepang (確認いたします = saya akan memeriksa; 連絡いたします = saya akan menghubungi).\n  - `まいる`: Bentuk merendah dari `行く` dan `来る` (明日十時にそちらへまいります = Besok jam 10 saya akan datang ke tempat Anda).\n  - `申す`: Bentuk merendah dari `言う`, paling terkenal saat memperkenalkan diri secara resmi (田中と申します = Nama saya Tanaka).\n  - `いただく` & `〜ていただく`: Dipakai saat menerima sesuatu atau bantuan dari orang yang dihormati (部長からお土産をいただきました / 先生に教えていただいています). Juga menjadi asal ungkapan **いただきます** sebelum makan.\n  - `おる`: Bentuk merendah dari `いる`, sering digabung dengan bentuk `て` menjadi **〜ております** (ただいま担当者を探しております = Saat ini saya sedang mencari penanggung jawabnya).\n\n## Perbandingan Nuansa Pola Mirip\n- **くださる vs いただく（〜てくださる vs 〜ていただく）**:\n  - Jika **atasan/guru adalah subjek** (`先生が`), wajib pakai Sonkeigo: **〜てくださる** (先生が教えてくださいました).\n  - Jika **saya adalah subjek** (`私は先生に`), wajib pakai Kenjougo: **〜ていただく** (私は先生に教えていただきました).\n- **いらっしゃる vs まいる・おる**: Untuk `行く/来る/いる`, jika pelakunya orang yang dihormati pakai `いらっしゃる`; jika pelakunya diri sendiri, pakai `まいる` (pergi/datang) atau `おる` (berada/sedang).",
+    "tips": "Cara termudah agar tidak tertukar di soal Keigo JLPT adalah selalu cek SIAPA SUBJEK kalimatnya terlebih dahulu! Jika subjeknya atasan/guru/tamu → pilih Sonkeigo (ご覧になる, なさる, くださる). Jika subjeknya 'saya' atau pihak perusahaan sendiri → pilih Kenjougo (いたす, まいる, 申す, いただく, おる). Jangan lupa bentuk ます dari なさる dan くださる adalah なさいます dan くださいます.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Raka)",
+        "jp": "初めまして、ラカと申します。本日、東京からまいりました。",
+        "reading": "はじめまして、ラカと もうします。ほんじつ、とうきょうから まいりました。",
+        "id": "Perkenalkan, nama saya Raka. Hari ini saya datang dari Tokyo."
+      },
+      {
+        "speaker": "B (Klien)",
+        "jp": "よくいらっしゃいました。お送りした資料はもうご覧になりましたか。",
+        "reading": "よく いらっしゃいました。おおくりした しりょうは もう ごらんに なりましたか。",
+        "id": "Selamat datang. Apakah Anda sudah melihat dokumen yang saya kirimkan?"
+      },
+      {
+        "speaker": "A (Raka)",
+        "jp": "はい、確認いたしました。先ほど佐藤部長にも詳しく教えていただきました。",
+        "reading": "はい、かくにんいたしました。さきほど さとうぶちょうにも くわしく おしえていただきました。",
+        "id": "Ya, saya sudah memeriksanya. Tadi saya juga sudah diajari secara rinci oleh Kepala Bagian Sato."
+      },
+      {
+        "speaker": "B (Klien)",
+        "jp": "それはよかったです。では、会議室へご案内いたします。",
+        "reading": "それは よかったです。では、かいぎしつへ ごあんないいたします。",
+        "id": "Syukurlah kalau begitu. Baik, saya akan mengantar Anda ke ruang rapat."
+      }
+    ],
+    "youtube_query": "JLPT N4 keigo khusus ご覧になる なさる くださる いたす まいる 申す いただく おる bahasa indonesia"
+  },
+  {
+    "lesson_id": "bbd7ffc6-4e40-57c4-9eb4-eae2fa978435",
+    "summary": "Menuntaskan materi Keigo N4 dengan bentuk hormat untuk 'mengetahui' (ご存じだ) serta bentuk sangat sopan dari kopula です (〜でございます).",
+    "content_md": "## Gambaran Umum\nSebagai penutup seluruh rangkaian tata bahasa JLPT N4, pelajaran singkat ini memperkenalkan dua ungkapan kesopanan tingkat tinggi yang sangat sering Anda dengar dalam pelayanan pelanggan (toko, hotel, restoran), pengumuman stasiun/bandara, serta percakapan bisnis di Jepang: **ご存じだ** (Sonkeigo dari 知っている) dan **〜でございます** (Teineigo tingkat tinggi dari です).\n\n## Ringkasan Pola & Rumus Sambungan\n| Pola | Rumus Sambungan | Jenis Keigo | Arti Utama |\n| :--- | :--- | :--- | :--- |\n| **ご存じだ** | N + を + ご存じです / ご存じですか | Sonkeigo (untuk 知っている) | mengetahui (bentuk hormat) |\n| **〜でございます** | N / なAdj + でございます | Teineigo tingkat tinggi (untuk です) | adalah / merupakan (sangat sopan) |\n\n## Penjelasan Penggunaan\n- **ご存じだ（ご存じです）**: Merupakan bentuk hormat (Sonkeigo) untuk **知っている** (mengetahui), sehingga **hanya dipakai untuk menanyakan atau menyebut pengetahuan orang yang dihormati** (山田さんの連絡先をご存じですか = Apakah Anda mengetahui kontak saudara Yamada?). Untuk menyatakan diri sendiri tahu/tidak tahu secara merendah (Kenjougo), gunakan **存じております** (saya mengetahui) atau **存じません** (saya tidak mengetahui).\n- **〜でございます**: Merupakan bentuk sangat sopan (丁寧語 tingkat tinggi) dari **です** (dan bentuk sopan dari `ある` adalah **ございます**). Dipakai oleh staf layanan pelanggan, resepsionis, pembawa acara, atau saat berbicara resmi kepada klien (こちらが受付でございます = Sebelah sini adalah meja resepsionis; お待たせいたしました、コーヒーでございます = Terima kasih sudah menunggu, ini kopinya).\n\n## Perbandingan Nuansa Pola Mirip\n- **ご存じですか vs 知っていますか**: `知っていますか` adalah bentuk sopan standar untuk teman, rekan sejawat, atau percakapan biasa. Saat bertanya kepada guru, atasan, atau tamu, gunakan **ご存じですか** agar terdengar hormat dan profesional.\n- **ご存じです vs 存じております**: Hati-hati! Keduanya memakai kanji `存`, tetapi **ご存じです** adalah Sonkeigo (untuk lawan bicara/atasan), sedangkan **存じております / 存じません** adalah Kenjougo (untuk diri sendiri). Jangan pernah menjawab pertanyaan dengan 「はい、ご存じです」!\n- **〜です vs 〜でございます**: `〜です` sopan untuk percakapan umum sehari-hari, sedangkan `〜でございます` memberikan kesan sangat resmi, halus, dan penuh pelayanan.",
+    "tips": "Kesalahan paling klasik pada ご存じだ adalah memakainya untuk diri sendiri saat menjawab pertanyaan (salah: はい、ご存じです). Jika ditanya '〜をご存じですか', jawablah dengan 'はい、存じております' (Ya, saya tahu) atau 'いいえ、存じません' (Tidak, saya tidak tahu) dalam situasi formal, atau cukup 'はい、知っています' dalam situasi semi-formal.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Tamu)",
+        "jp": "すみません、こちらの近くに郵便局があるかご存じですか。",
+        "reading": "すみません、こちらの ちかくに ゆうびんきょくが あるか ごぞんじですか。",
+        "id": "Permisi, apakah Anda tahu apakah ada kantor pos di dekat sini?"
+      },
+      {
+        "speaker": "B (Staf Hotel)",
+        "jp": "はい、存じております。ホテルを出て右へ三分ほど歩いたところにございます。",
+        "reading": "はい、ぞんじております。ホテルを でて みぎへ さんぷんほど あるいた ところに ございます。",
+        "id": "Ya, saya tahu. Letaknya sekitar tiga menit berjalan kaki ke kanan setelah keluar dari hotel."
+      },
+      {
+        "speaker": "A (Tamu)",
+        "jp": "ありがとうございます。あと、チェックアウトは何時までですか。",
+        "reading": "ありがとうございます。あと、チェックアウトは なんじまでですか。",
+        "id": "Terima kasih. Lalu, check-out sampai jam berapa ya?"
+      },
+      {
+        "speaker": "B (Staf Hotel)",
+        "jp": "チェックアウトは午前十一時まででございます。ほかに何かご質問はございますか。",
+        "reading": "チェックアウトは ごぜん じゅういちじまでで ございます。ほかに なにか ごしつもんは ございますか。",
+        "id": "Check-out sampai pukul sebelas pagi. Apakah ada pertanyaan lain?"
+      }
+    ],
+    "youtube_query": "JLPT N4 keigo ご存じです でございます 存じております bahasa indonesia"
+  }
+]

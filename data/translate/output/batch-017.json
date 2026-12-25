@@ -1,0 +1,602 @@
+{
+  "0b799332-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berwisata; melihat-lihat",
+    "ex": "berwisata ke Kyoto"
+  },
+  "0b840704-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jalan raya; jalan utama",
+    "ex": "ujung jalan raya"
+  },
+  "0bbcaac8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "populer; tren; mewabah",
+    "ex": "lagu populer"
+  },
+  "0babd1a8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "peralatan makan",
+    "ex": "peralatan makan ala Barat"
+  },
+  "0c28f41c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "keluhan; gerutu",
+    "ex": "menggerutu; mengeluh"
+  },
+  "0ba38b2e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "seberang; depan",
+    "ex": "Guru tinggal di seberang rumah saya."
+  },
+  "0bc0caf4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menggaruk; mengorek; berkeringat",
+    "ex": "menggaruk punggung"
+  },
+  "0b7caba8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "awal; permulaan",
+    "ex": "Dalam segala hal, permulaan itu paling penting."
+  },
+  "0b94451a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "drama; serial TV",
+    "ex": "drama televisi"
+  },
+  "0b914a2c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "seprai",
+    "ex": "memasang seprai"
+  },
+  "0c15dbf2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "musim yang nyaman; ceria",
+    "ex": "Sudah masuk musim yang hangat dan nyaman."
+  },
+  "0c061ba4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "abad",
+    "ex": "penemuan besar abad ini"
+  },
+  "0b9a2426-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pulang-pergi; bolak-balik",
+    "ex": "tiket pulang-pergi"
+  },
+  "6cd52d56-b061-11ef-b775-e7560ea47657": {
+    "m": "bereinkarnasi; terlahir kembali",
+    "ex": "Lain kali ingin terlahir kembali menjadi burung."
+  },
+  "0b7e039a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terpotret; terpantul",
+    "ex": "Kamera ini memotret dengan baik."
+  },
+  "0b99be5a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gizi; nutrisi",
+    "ex": "kekurangan gizi"
+  },
+  "0c46c0be-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sisi belakang; bagian balik",
+    "ex": "Silakan tanda tangani bagian belakang kartu."
+  },
+  "0bd4f11e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "normal",
+    "ex": "keadaan normal"
+  },
+  "0b680c02-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tahun ajaran; tingkat kelas",
+    "ex": "ujian akhir tahun ajaran"
+  },
+  "0bbea5e4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "(sufiks) kantor; tempat",
+    "ex": "kantor"
+  },
+  "0b4c706e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sendok",
+    "ex": "Nasi kari dimakan dengan sendok."
+  },
+  "0bb90062-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terpisah; masing-masing",
+    "ex": "menaruh barang secara terpisah"
+  },
+  "0bd8cabe-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berbaikan; berdamai",
+    "ex": "Sudah berbaikan dengannya."
+  },
+  "0b6a9512-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bertemu; menghadap (hormat)",
+    "ex": "menghadap guru"
+  },
+  "0b7474d8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kebakaran",
+    "ex": "kehilangan rumah karena kebakaran"
+  },
+  "0bf650d4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jumlah kali; frekuensi",
+    "ex": "frekuensi transitnya banyak"
+  },
+  "0bfcfc7c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berupaya; memutar otak",
+    "ex": "berupaya keras; memutar otak"
+  },
+  "0bbd0d4c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mendinginkan; menenangkan",
+    "ex": "mendinginkan semangka"
+  },
+  "23206f54-4b5b-11f1-a630-0ddc817ad47e": {
+    "m": "garpu",
+    "ex": "menggulung spageti dengan garpu"
+  },
+  "0b77c1d8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "orang kaya",
+    "ex": "menjadi orang kaya"
+  },
+  "0cbd623c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "di kemudian hari; nanti",
+    "ex": "Saya akan berkunjung lagi di kemudian hari."
+  },
+  "0bcdce0c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tujuan; tempat tujuan",
+    "ex": "pergi tanpa memberi tahu tujuan"
+  },
+  "0b820c9c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "langit biru",
+    "ex": "langit biru yang cerah bersih"
+  },
+  "0b7aeb42-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kuliah; perkuliahan",
+    "ex": "menghadiri kuliah"
+  },
+  "0be4f44c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melewati; melampaui",
+    "ex": "melewati celah gunung; melewati masa sulit"
+  },
+  "0ba8b720-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengikuti ujian",
+    "ex": "mengikuti ujian masuk universitas"
+  },
+  "0b95f4a0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "acara; jadwal; program",
+    "ex": "Apa acara hari ini?"
+  },
+  "0b943cd2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "truk",
+    "ex": "truk besar"
+  },
+  "0c176f1c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berbau ...; mencurigakan",
+    "ex": "bau alkohol"
+  },
+  "0bdab9c8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kacang; kecil",
+    "ex": "biji kopi"
+  },
+  "0b794936-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lembaga penelitian",
+    "ex": "mendirikan lembaga penelitian"
+  },
+  "0b7faf38-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "burung kecil",
+    "ex": "memelihara burung kecil"
+  },
+  "b9389d6a-692e-11ef-95f0-b30e867324a9": {
+    "m": "pengertian; dugaan",
+    "ex": "seperti yang Anda duga"
+  },
+  "0c84227e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "miskin",
+    "ex": "lahir di keluarga miskin"
+  },
+  "0bdf314c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berjalan berkeliling",
+    "ex": "berkeliling dunia"
+  },
+  "0c08f040-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sabuk kimono; pita",
+    "ex": "mengikat sabuk"
+  },
+  "0b9d9804-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menjemur; mengeringkan",
+    "ex": "menjemur cucian"
+  },
+  "0b80754e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tatami; tikar jerami",
+    "ex": "memasang tatami"
+  },
+  "0be76ee8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pesan lisan; titip pesan",
+    "ex": "meminta orang lain menyampaikan pesan"
+  },
+  "0c01f786-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sari; jus; kuah sup",
+    "ex": "air perasan lemon"
+  },
+  "0b78ff08-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berdiri; dibangun",
+    "ex": "gedung dibangun"
+  },
+  "0bc29eba-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jadwal",
+    "ex": "membuat jadwal"
+  },
+  "0bbad0f4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "fajar menyingsing; berakhir",
+    "ex": "fajar menyingsing; hari mulai terang"
+  },
+  "0ba8e902-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mendapat pekerjaan",
+    "ex": "kegiatan mencari kerja"
+  },
+  "0c68664c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terbaru",
+    "ex": "teknologi terbaru"
+  },
+  "0cf0a4d0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "semua orang; khalayak ramai",
+    "ex": "Film ini dicintai oleh semua orang."
+  },
+  "0b6e623c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "biasanya; umumnya; sebagian besar",
+    "ex": "Sebagian besar orang mengerti."
+  },
+  "0b61b8a2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kota besar",
+    "ex": "pergi ke kota besar untuk bekerja"
+  },
+  "0baefc5c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "promosi; iklan; propaganda",
+    "ex": "mempromosikan produk baru"
+  },
+  "0b8f078a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membungkuk hormat",
+    "ex": "membungkuk dengan sopan"
+  },
+  "0bd64b54-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berlari-lari; sibuk kesana kemari",
+    "ex": "Anak-anak berlari-lari di taman."
+  },
+  "0b97184e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "patut dirayakan; berbahagia",
+    "ex": "hari yang berbahagia"
+  },
+  "0bddaffc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "(prefiks) tidak ...",
+    "ex": "tidak sehat"
+  },
+  "0bb8d3e4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "setara; adil",
+    "ex": "memperlakukan orang secara adil"
+  },
+  "0b788a46-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ekonomi",
+    "ex": "ekonomi global"
+  },
+  "49accab4-b061-11ef-b775-e7560ea47657": {
+    "m": "mendesak; terburu-buru",
+    "ex": "Ada urusan mendadak yang mendesak."
+  },
+  "0b8739e2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membaca buku",
+    "ex": "Hobi saya membaca buku."
+  },
+  "0bcc93ca-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pembangunan; konstruksi",
+    "ex": "membangun bendungan"
+  },
+  "0bb7c74c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "miskin; kekurangan",
+    "ex": "kehidupan yang miskin"
+  },
+  "0bd97360-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kebetulan lewat",
+    "ex": "bertanya kepada orang yang kebetulan lewat"
+  },
+  "0b922ac8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berhenti; halte",
+    "ex": "Mobil berhenti di lampu merah."
+  },
+  "0c5284a8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terbaik",
+    "ex": "Cara itu yang terbaik."
+  },
+  "0bca070e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jilid; volume",
+    "ex": "buku lengkap 3 jilid"
+  },
+  "0b816dd2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "matematika",
+    "ex": "Saya kurang mahir matematika."
+  },
+  "02cf74ce-4b5c-11f1-a630-0ddc817ad47e": {
+    "m": "jejak kaki; jejak",
+    "ex": "meninggalkan jejak kaki"
+  },
+  "0b5a3eec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mobil",
+    "ex": "sekolah mengemudi"
+  },
+  "0c30b418-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memasang; mencapai (kesepakatan)",
+    "ex": "memasang AC"
+  },
+  "0b808584-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menanam",
+    "ex": "menanam pohon di halaman"
+  },
+  "0bb30694-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memancing; uang kembalian",
+    "ex": "pandai memancing"
+  },
+  "0b93a66e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tema; topik",
+    "ex": "memikirkan tema karangan"
+  },
+  "0bd57724-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ahli; pakar",
+    "ex": "pakar keuangan internasional"
+  },
+  "0bb72814-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "belum tentu (dengan negatif)",
+    "ex": "Orang kaya belum tentu bahagia."
+  },
+  "0bb544cc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "orang tua; lansia",
+    "ex": "memperhatikan lansia"
+  },
+  "0bad7f76-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jenis kelamin",
+    "ex": "tanpa memandang jenis kelamin"
+  },
+  "0b9c8568-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berbagai negara; tiap negara",
+    "ex": "perwakilan diplomatik berbagai negara"
+  },
+  "0bbfb81c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menguap",
+    "ex": "menguap lebar"
+  },
+  "0c04e1b2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengajukan; permohonan",
+    "ex": "mengajukan visa"
+  },
+  "0b9dfe52-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "longgar; santai; landai",
+    "ex": "celana longgar"
+  },
+  "0c14d9aa-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "matahari terbenam",
+    "ex": "Matahari sore terbenam."
+  },
+  "0b6f019c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "Jerman",
+    "ex": "bahasa Jerman"
+  },
+  "0b787a06-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bahasa hormat",
+    "ex": "bahasa penghormatan"
+  },
+  "0c5f492c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sudah lama (berlalu)",
+    "ex": "sudah lama tidak bertemu"
+  },
+  "0bad02a8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kemajuan",
+    "ex": "Kemajuan ilmu pengetahuan sangat pesat."
+  },
+  "0b555c9c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "suhu udara",
+    "ex": "suhu udara naik"
+  },
+  "0b82e590-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menjadi kurus; turun berat badan",
+    "ex": "Berolahraga sehingga berat badan turun dari 70 kg ke 60 kg."
+  },
+  "0bfb36ee-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kekurangan; kelemahan",
+    "ex": "memperbaiki kekurangan"
+  },
+  "0be4c6b6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terwujud; terdiri dari",
+    "ex": "Roma tidak dibangun dalam sehari."
+  },
+  "0b9cc7e4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "persegi; sudut",
+    "ex": "memotong bentuk persegi"
+  },
+  "0b95b1b6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tambah; positif; keuntungan",
+    "ex": "3 tambah 5 sama dengan 8"
+  },
+  "0b627d0a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "umur 20 tahun",
+    "ex": "Adik perempuan saya tahun depan berumur 20 tahun."
+  },
+  "0bf7e2b4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terharu; terkesan",
+    "ex": "memberikan rasa haru kepada penonton"
+  },
+  "0bbcc774-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menjaga rumah",
+    "ex": "menjaga toko"
+  },
+  "49acf9da-b061-11ef-b775-e7560ea47657": {
+    "m": "berulang-ulang; pengulangan",
+    "ex": "menyanyikan bagian yang berulang sekali lagi"
+  },
+  "0b5c6a50-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sehat; kuat; kokoh",
+    "ex": "Nenek tubuhnya sehat dan kuat."
+  },
+  "0b6ac7d0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gas",
+    "ex": "gas karbon dioksida"
+  },
+  "0bcc61d4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melalui; lewat",
+    "ex": "pergi ke Osaka lewat Nagoya"
+  },
+  "0c28c302-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kerah baju",
+    "ex": "kemeja berkerah"
+  },
+  "0bd85700-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kelompok; organisasi",
+    "ex": "bertindak secara berkelompok"
+  },
+  "0bb965c0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bungkusan; paket",
+    "ex": "membuka bungkusan"
+  },
+  "0ba8aeec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ibu kota",
+    "ex": "Ibu kota Jepang adalah Tokyo."
+  },
+  "0b990424-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "masing-masing orang; satu per satu",
+    "ex": "memanggil nama satu per satu"
+  },
+  "0bb8cb7e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "rata-rata; seimbang",
+    "ex": "Penjualannya rata-rata stabil tanpa memandang musim."
+  },
+  "0b9d21ee-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "alat musik",
+    "ex": "memainkan alat musik"
+  },
+  "0b72c458-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kemarin lusa",
+    "ex": "kemarin lusa"
+  },
+  "0beeec18-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gemerisik; lancar; kering",
+    "ex": "suara gemerisik dedaunan"
+  },
+  "0bf6dda6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lukisan; seni lukis",
+    "ex": "mengapresiasi lukisan"
+  },
+  "0b7e8bd0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pendapatan; penghasilan",
+    "ex": "memperoleh penghasilan"
+  },
+  "0c17f572-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "periode; masa",
+    "ex": "masa sulit mencari kerja"
+  },
+  "0c4f602a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hidangan penutup; makanan penutup",
+    "ex": "Anda ingin memesan makanan penutup apa?"
+  },
+  "0b8f73f0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "penutup; sarung; menutupi",
+    "ex": "sarung kursi"
+  },
+  "0bf74354-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terbangun; sadar",
+    "ex": "Saat terbangun, sudah jam sepuluh."
+  },
+  "49ad1e06-b061-11ef-b775-e7560ea47657": {
+    "m": "politikus",
+    "ex": "Dia adalah politikus yang cukup ulung."
+  },
+  "0ce329ea-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membuang; mencampakkan",
+    "ex": "Membuang sampah di jalan itu tidak baik."
+  },
+  "0bb00124-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "meningkat; bertambah",
+    "ex": "Penjualan meningkat."
+  },
+  "0ba84150-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dalam kendaraan; dalam kereta",
+    "ex": "pengumuman di dalam kereta"
+  },
+  "0c4a2dbc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "nilai; arti; hasil sepadan",
+    "ex": "ada hasilnya; sepadan"
+  },
+  "0c10b9e2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mendidih; bersemangat",
+    "ex": "air mandi menjadi panas"
+  },
+  "0bee7594-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sudut; stan; rubrik",
+    "ex": "memanfaatkan sudut ruangan"
+  },
+  "0c97e084-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lokasi; situs web",
+    "ex": "lokasi perkemahan"
+  },
+  "0b8c75ba-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tarian",
+    "ex": "menari"
+  },
+  "0b68352e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "(sufiks) satuan rumah",
+    "ex": "lima rumah petani"
+  },
+  "0b83a4ee-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "keluar dari rumah sakit",
+    "ex": "Luka sembuh total dan keluar dari rumah sakit."
+  },
+  "0bd03c8c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membawa berjalan",
+    "ex": "membawa tas berjalan"
+  },
+  "0ba571aa-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ramping dan panjang",
+    "ex": "jari yang ramping dan panjang"
+  },
+  "0c46868a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "(prefiks) ... depan; berikutnya",
+    "ex": "tahun fiskal berikutnya"
+  },
+  "0ba46e5e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "total; jumlah keseluruhan",
+    "ex": "Totalnya berapa?"
+  },
+  "0b96c538-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menyilaukan",
+    "ex": "Matahari menyilaukan."
+  },
+  "0b759c82-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "wisata; tamasya",
+    "ex": "Jumlah orang asing yang berwisata ke Jepang bertambah dari tahun ke tahun."
+  },
+  "0ba28d64-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "uang tunai",
+    "ex": "menjual barang dan menukarnya dengan uang tunai"
+  },
+  "49ee7f9a-b061-11ef-b775-e7560ea47657": {
+    "m": "panggilan; seruan",
+    "ex": "Atas seruan satu orang, banyak orang berkumpul."
+  },
+  "0b8f6b3a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memotong; memangkas",
+    "ex": "memotong rambut"
+  },
+  "0bb76b8a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tabel; daftar",
+    "ex": "membuat tabel"
+  },
+  "0b774bf4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "persaingan; kompetisi",
+    "ex": "Persaingannya ketat."
+  },
+  "0b9a3470-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "penerapan; aplikasi",
+    "ex": "menerapkan teori ke dalam praktik"
+  },
+  "0ba97926-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ucapan selamat; perayaan",
+    "ex": "menyampaikan ucapan selamat"
+  },
+  "0b87fa8a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melihat; membaca (rendah hati)",
+    "ex": "Saya telah membaca surat Anda."
+  },
+  "0bb94d10-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "merekrut; menggalang",
+    "ex": "merekrut peserta"
+  },
+  "0b74f516-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "belajar; pembelajaran",
+    "ex": "belajar bahasa asing"
+  },
+  "0bd92842-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "waktu yang lama",
+    "ex": "berdiskusi dalam waktu yang lama"
+  },
+  "0bba8388-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gratis",
+    "ex": "gratis ongkos kirim"
+  }
+}

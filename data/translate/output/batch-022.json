@@ -1,0 +1,602 @@
+{
+  "0b9d11d6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "riwayat pendidikan",
+    "ex": "menulis riwayat pendidikan di daftar riwayat hidup"
+  },
+  "0ba6e10c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "nama lengkap",
+    "ex": "menulis alamat dan nama lengkap"
+  },
+  "0b926524-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "obral; diskon besar",
+    "ex": "obral besar-besaran"
+  },
+  "0be0ceb2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "apotek",
+    "ex": "membeli obat di apotek"
+  },
+  "0bc13cf0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berderak; sepi; serak",
+    "ex": "membuka daun jendela kayu dengan suara berderak"
+  },
+  "0bb50782-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "perjalanan pulang-pergi sehari",
+    "ex": "perjalanan sehari tanpa menginap"
+  },
+  "0bfc7b58-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bahasa asing; linguistik",
+    "ex": "guru bahasa asing"
+  },
+  "0b8875b4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "nomor alamat; nomor rumah",
+    "ex": "Distrik 1 Nomor 6"
+  },
+  "0b95572a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "vitamin",
+    "ex": "kekurangan vitamin A"
+  },
+  "abc5b6ee-4d26-11f1-8acd-1921b1dbb6e1": {
+    "m": "konseling",
+    "ex": "mengikuti konseling"
+  },
+  "0b903772-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "grafik; bagan",
+    "ex": "grafik garis"
+  },
+  "0c15f506-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "datang ke Jepang",
+    "ex": "pertunjukan di Jepang"
+  },
+  "0b9d3aee-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "diskon; potongan harga",
+    "ex": "menjual dengan diskon 20%"
+  },
+  "0b6f9b02-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "rumput laut kering (nori)",
+    "ex": "sushi gulung rumput laut"
+  },
+  "5619a6c6-4d29-11f1-8acd-1921b1dbb6e1": {
+    "m": "rute jalan",
+    "ex": "rute menuju stasiun"
+  },
+  "7a37b52e-679e-11ef-89c9-3b0955f1365d": {
+    "m": "susunan; perakitan",
+    "ex": "Susunan kalimatnya aneh."
+  },
+  "0bbc402e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "datang ke toko",
+    "ex": "Kami menantikan kedatangan Anda."
+  },
+  "0bd3b286-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "baru masuk; anggota baru",
+    "ex": "karyawan baru"
+  },
+  "0bb73908-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "penulis; pengarang",
+    "ex": "Penulis teks ini tidak diketahui."
+  },
+  "0ba1b452-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "akhir bulan",
+    "ex": "pindah rumah pada akhir bulan"
+  },
+  "0bf54946-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menyambut; melayani tamu",
+    "ex": "sibuk melayani tamu tanpa henti"
+  },
+  "0be1860e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "masakan Barat",
+    "ex": "Saya belum terbiasa dengan cara makan masakan Barat."
+  },
+  "0ba71280-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menyikat gigi; pasta gigi",
+    "ex": "Anak yang rajin sikat gigi adalah anak yang sehat."
+  },
+  "0c0a8d88-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gigi berlubang",
+    "ex": "mencegah gigi berlubang"
+  },
+  "0b85e524-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pameran",
+    "ex": "mengadakan pameran lukisan Jepang"
+  },
+  "0c18dd16-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "laporan; surat permohonan",
+    "ex": "surat izin tidak masuk"
+  },
+  "0b779f3c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dilarang merokok; berhenti merokok",
+    "ex": "Apakah di restoran ini ada area bebas rokok?"
+  },
+  "0b89b852-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tata bahasa",
+    "ex": "belajar tata bahasa Jepang"
+  },
+  "0c0e6fde-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terjual habis",
+    "ex": "Hari ini terjual habis."
+  },
+  "0c1d44be-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berdenyut-denyut (nyeri)",
+    "ex": "Gigi berlubangnya terasa sakit berdenyut-denyut."
+  },
+  "4691ed6a-a0bb-11ef-9eca-75d1f1bae144": {
+    "m": "terung",
+    "ex": "terung mapo"
+  },
+  "0cdce936-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "salju lebat",
+    "ex": "Lalu lintas lumpuh akibat salju lebat."
+  },
+  "0bdb5090-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "penyakit dalam",
+    "ex": "periksa ke poli penyakit dalam"
+  },
+  "0bd99d68-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "buku tabungan",
+    "ex": "buku tabungan bank"
+  },
+  "0bda6fea-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pendakian; memanjat",
+    "ex": "memanjat pohon"
+  },
+  "0c4ccd1a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "musik jazz",
+    "ex": "penyanyi jazz"
+  },
+  "0ca123b0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pemain; pemutar musik",
+    "ex": "masuk ke jajaran pemain kelas atas"
+  },
+  "0b50d596-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "alamat email",
+    "ex": "salah memasukkan alamat email"
+  },
+  "0baa6a66-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "beasiswa",
+    "ex": "mengajukan beasiswa"
+  },
+  "0bc33f50-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berkelip-kelip; menyilaukan",
+    "ex": "Bintang-bintang bersinar berkelip-kelip."
+  },
+  "0bfad3fc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pengumuman; papan pengumuman",
+    "ex": "mengumumkan jadwal"
+  },
+  "0bc0bec4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terserang (penyakit); tertimpa (musibah)",
+    "ex": "tertimpa musibah"
+  },
+  "0bed01f0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "merebus",
+    "ex": "merebus telur rebus"
+  },
+  "188aa374-4daa-11f1-b81c-a57127b838b2": {
+    "m": "ransel",
+    "ex": "menggendong ransel"
+  },
+  "0b4f690e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lem; perekat",
+    "ex": "menempelkan dengan lem"
+  },
+  "6d314140-b061-11ef-b775-e7560ea47657": {
+    "m": "desa pegunungan",
+    "ex": "desa pegunungan yang terisolasi karena tertutup salju"
+  },
+  "0b8bf87e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berbayar",
+    "ex": "Apakah tiket masuknya berbayar atau gratis?"
+  },
+  "0bc03aa8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berkumur",
+    "ex": "gelas kumur"
+  },
+  "0b867ad4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "cabai",
+    "ex": "Terlalu banyak memasukkan cabai sehingga terlalu pedas untuk dimakan."
+  },
+  "7a454090-679e-11ef-89c9-3b0955f1365d": {
+    "m": "konsumen",
+    "ex": "Produk pertanian dikirim dari daerah ke konsumen di kota."
+  },
+  "0bc0a3b2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "angpau Tahun Baru",
+    "ex": "menerima angpau Tahun Baru"
+  },
+  "0bcfd922-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pengeluaran",
+    "ex": "menekan pengeluaran"
+  },
+  "0bb327dc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kapasitas; kuota",
+    "ex": "melebihi kapasitas"
+  },
+  "0b89c09a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "alat tulis",
+    "ex": "satu set alat tulis"
+  },
+  "7d57b37c-ce68-11ef-9903-4d5df4b0073e": {
+    "m": "tersisa (tidak laku)",
+    "ex": "Banyak sawi putih yang tidak laku terjual."
+  },
+  "0b6fbd08-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gunting",
+    "ex": "Guntingnya kurang tajam."
+  },
+  "0bf129a6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "balet",
+    "ex": "penari balet"
+  },
+  "0c63bc96-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membangun ulang",
+    "ex": "membangun ulang rumah tua"
+  },
+  "41dd1244-070f-11f0-a18e-537ef4bd22b8": {
+    "m": "praktis; realistis",
+    "ex": "orang yang pragmatis"
+  },
+  "6cc81222-4dab-11f1-b81c-a57127b838b2": {
+    "m": "cahaya fajar",
+    "ex": "Cahaya fajar pertanda hujan, cahaya senja pertanda cerah."
+  },
+  "0b9567ba-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kamera video",
+    "ex": "merekam dengan kamera video"
+  },
+  "0b9bfd14-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gerbang tiket",
+    "ex": "Tolong tunggu di gerbang tiket stasiun."
+  },
+  "0cafff66-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "saham; perseroan",
+    "ex": "mendirikan perusahaan perseroan terbatas"
+  },
+  "49db2d14-b061-11ef-b775-e7560ea47657": {
+    "m": "kue gaya Barat",
+    "ex": "Kue, puding, kukis, biskuit, cokelat, dan sebagainya adalah kue gaya Barat."
+  },
+  "49db67b6-b061-11ef-b775-e7560ea47657": {
+    "m": "mendaki gunung",
+    "ex": "mendaki gunung demi kesehatan"
+  },
+  "3c6cfc84-4c0b-11f0-926f-a733e69ef65f": {
+    "m": "membawa; mengangkut",
+    "ex": "laptop yang praktis dibawa-bawa"
+  },
+  "0bc08990-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "popok",
+    "ex": "popok sekali pakai"
+  },
+  "37094774-4daf-11f1-b81c-a57127b838b2": {
+    "m": "permainan kata",
+    "ex": "menyediakan layanan menarik dengan memanfaatkan permainan kata"
+  },
+  "0bf2c93c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "raket",
+    "ex": "mengganti karet raket"
+  },
+  "0bedcd7e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "buku panduan",
+    "ex": "buku panduan wisata luar negeri"
+  },
+  "0bc609ec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "struk; tanda terima",
+    "ex": "Apakah Anda memerlukan struknya?"
+  },
+  "0bc3e52c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "saus salad",
+    "ex": "menuangkan saus salad ke atas salad"
+  },
+  "0bee4182-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "(prefiks) agung; megah",
+    "ex": "opera megah"
+  },
+  "1a8f0fc4-4db0-11f1-b81c-a57127b838b2": {
+    "m": "baju bekas",
+    "ex": "toko baju bekas"
+  },
+  "0b840f2e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kota besar; metropolis",
+    "ex": "hidup di sudut kota besar"
+  },
+  "0b803c64-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "transit; pindah kereta/bus",
+    "ex": "Pindah kereta di stasiun berikutnya."
+  },
+  "0b6e959a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "check-in",
+    "ex": "melakukan check-in di hotel"
+  },
+  "0b918410-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "cegukan",
+    "ex": "mengalami cegukan"
+  },
+  "0b9a0afe-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "asin",
+    "ex": "acar yang asin"
+  },
+  "0c0ab646-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "koran pagi",
+    "ex": "koran sore"
+  },
+  "0c2bed34-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sarana transportasi",
+    "ex": "Sarana transportasi berhenti beroperasi karena salju lebat."
+  },
+  "0bc675e4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "nomor PIN; kata sandi",
+    "ex": "nomor PIN kartu ATM"
+  },
+  "0b5627b2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pegawai bank",
+    "ex": "beralih profesi dari pegawai bank menjadi penyanyi"
+  },
+  "0c947e3a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "konselor",
+    "ex": "berdiskusi dengan konselor"
+  },
+  "6b13f048-4db2-11f1-b81c-a57127b838b2": {
+    "m": "minggu berikutnya",
+    "ex": "Rapat ditunda hingga minggu berikutnya."
+  },
+  "0c6b316a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "perbedaan waktu",
+    "ex": "mengalami jet lag saat berwisata ke luar negeri"
+  },
+  "0c42d97c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pemahaman lisan; wawancara",
+    "ex": "survei wawancara"
+  },
+  "0ba6642a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "keberangkatan pertama",
+    "ex": "stasiun keberangkatan awal"
+  },
+  "7a5d865a-679e-11ef-89c9-3b0955f1365d": {
+    "m": "pembukaan pintu masuk",
+    "ex": "Pembukaan pintu masuk tertunda akibat kecelakaan."
+  },
+  "0bae48a2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal lahir",
+    "ex": "Tolong beri tahu tanggal lahir Anda."
+  },
+  "0cf961ec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "biaya transportasi",
+    "ex": "memberikan tunjangan biaya transportasi"
+  },
+  "0bbcd912-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "penukaran uang",
+    "ex": "menukar yuan ke dolar"
+  },
+  "0b9ec1ca-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "akhir semester",
+    "ex": "ujian akhir semester"
+  },
+  "0c14d1a8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pengiriman pos",
+    "ex": "mengirimkan surat rekomendasi melalui pos"
+  },
+  "0bd24270-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "keberangkatan ke luar negeri",
+    "ex": "berangkat ke luar negeri dari Jepang"
+  },
+  "49e475fe-b061-11ef-b775-e7560ea47657": {
+    "m": "sawi putih",
+    "ex": "acar sawi putih"
+  },
+  "49e49f2a-b061-11ef-b775-e7560ea47657": {
+    "m": "klip kertas; penjepit",
+    "ex": "menjepit dokumen dengan klip kertas"
+  },
+  "49e4c55e-b061-11ef-b775-e7560ea47657": {
+    "m": "bangsa burung; unggas",
+    "ex": "mamalia dan burung"
+  },
+  "0bd118e6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "garasi",
+    "ex": "memasukkan mobil ke garasi"
+  },
+  "0cb42564-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "stadion bisbol",
+    "ex": "Pertandingan bisbol diadakan di stadion."
+  },
+  "0b6b471e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mentimun",
+    "ex": "acar mentimun"
+  },
+  "0b556d18-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "suvenir; cenderamata",
+    "ex": "memberikan cenderamata"
+  },
+  "0bf0db90-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hiking; jalan lintas alam",
+    "ex": "pergi hiking"
+  },
+  "0b8518f6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "parkir",
+    "ex": "Berapa biaya parkirnya?"
+  },
+  "49e6c20a-b061-11ef-b775-e7560ea47657": {
+    "m": "menetas",
+    "ex": "Telur katak telah menetas."
+  },
+  "0bdf398a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pejalan kaki",
+    "ex": "Mobil menabrak pejalan kaki."
+  },
+  "c798b6a0-50f1-11f0-954d-973398f89d6e": {
+    "m": "beruntung",
+    "ex": "Kamu beruntung sekali, ya."
+  },
+  "0bf6e5a8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pembukaan rapat",
+    "ex": "Rapat dibuka pukul sembilan."
+  },
+  "0cab0be6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tiram",
+    "ex": "tiram goreng tepung"
+  },
+  "0c68015c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kidal",
+    "ex": "Meskipun kidal, tangan kanannya juga terampil."
+  },
+  "0b60b614-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "masakan Tionghoa",
+    "ex": "menikmati masakan Tionghoa asli"
+  },
+  "0b979d1e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "daur ulang",
+    "ex": "mendaur ulang sumber daya"
+  },
+  "0c0bcac2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hari libur tetap",
+    "ex": "menetapkan hari Selasa sebagai hari libur tetap"
+  },
+  "0b8f7f30-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jamur; lumut",
+    "ex": "berjamur"
+  },
+  "0bcec4ce-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terbanyak",
+    "ex": "rekor penampilan terbanyak"
+  },
+  "0ca00bce-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pebisnis; pekerja kantoran",
+    "ex": "buku wajib bagi pebisnis"
+  },
+  "4791cc44-a0bb-11ef-9eca-75d1f1bae144": {
+    "m": "kipas angin pembuangan",
+    "ex": "Kipas angin pembuangan yang lengket dengan minyak hitam itu kotor dan sulit dibersihkan."
+  },
+  "0be57f0c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "belok kanan",
+    "ex": "dilarang belok kanan"
+  },
+  "0b6e4130-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sedemikian; sebegitu",
+    "ex": "Kalau memang sebegitu ingin melakukannya, lakukanlah."
+  },
+  "0c431ae0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tutup (gedung)",
+    "ex": "Perpustakaan tutup pukul 5 sore."
+  },
+  "b94659f0-692e-11ef-95f0-b30e867324a9": {
+    "m": "belok kiri",
+    "ex": "belok kiri di lampu merah kedua"
+  },
+  "0bd04d3a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "jadwal perjalanan",
+    "ex": "jadwal perjalanan kereta api"
+  },
+  "0bb3d11e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kalkulator",
+    "ex": "kalkulator saku"
+  },
+  "0b47a8ea-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kilogram",
+    "ex": "membeli 50 kilogram sekaligus"
+  },
+  "0cf959e0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "subjek email; judul perkara",
+    "ex": "subjek email"
+  },
+  "835c9d2a-4e76-11f1-beee-f9338ab5b368": {
+    "m": "buku bekas",
+    "ex": "toko buku bekas"
+  },
+  "0b69f4b8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "udang",
+    "ex": "udang goreng tepung"
+  },
+  "0b90b3c8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "iklan komersial",
+    "ex": "Iklan masuk di tengah-tengah acara."
+  },
+  "0cad5c20-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "iuran keanggotaan",
+    "ex": "Iuran keanggotaan klub ini adalah 2000 yen per bulan."
+  },
+  "0be798e6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "stempel; cap nama",
+    "ex": "membubuhkan stempel"
+  },
+  "0b9c206e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kartu pos bergambar",
+    "ex": "mengirim kartu pos bergambar"
+  },
+  "0c70db7e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "transfer bank",
+    "ex": "Saya lupa mentransfer uang sewa rumah."
+  },
+  "4c0574e0-4e77-11f1-beee-f9338ab5b368": {
+    "m": "spageti",
+    "ex": "spageti napolitan"
+  },
+  "7d34d830-4e77-11f1-beee-f9338ab5b368": {
+    "m": "sorbet; es serut buah",
+    "ex": "sorbet apel"
+  },
+  "0cd004fa-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melantai di bursa; pementasan",
+    "ex": "perusahaan terbuka"
+  },
+  "0c42e192-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pendengar yang baik",
+    "ex": "Orang yang pandai mendengar juga pandai berbicara."
+  },
+  "49f77640-b061-11ef-b775-e7560ea47657": {
+    "m": "tidak diperlukan; tidak terpakai",
+    "ex": "Itu sudah tidak diperlukan lagi."
+  },
+  "49f81fdc-b061-11ef-b775-e7560ea47657": {
+    "m": "kapten pesawat",
+    "ex": "Kapten pesawat pensiun setelah menyelesaikan penerbangan terakhirnya."
+  },
+  "0b6ad8f6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "SPBU; pom bensin",
+    "ex": "mengisi bahan bakar di pom bensin terdekat"
+  },
+  "0be173bc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "gaya Barat",
+    "ex": "toilet duduk gaya Barat"
+  },
+  "0cb87fe2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "fluoresensi",
+    "ex": "lampu neon"
+  },
+  "0c4a04b8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "orientasi",
+    "ex": "orientasi bagi mahasiswa baru"
+  },
+  "0bdb2700-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "keunggulan; keahlian",
+    "ex": "memanfaatkan keunggulan masing-masing"
+  },
+  "0bd02396-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bawa pulang (takeaway)",
+    "ex": "bento bawa pulang"
+  },
+  "49fb5ea4-b061-11ef-b775-e7560ea47657": {
+    "m": "buku",
+    "ex": "buku panduan"
+  },
+  "0ce403f6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dinamis",
+    "ex": "mengekspresikan secara dinamis"
+  },
+  "0ba67456-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pasar",
+    "ex": "pasar sayur"
+  },
+  "0b997062-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mahasiswa pascasarjana",
+    "ex": "mahasiswa sarjana"
+  },
+  "0baa9b8a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sedikit pun (tidak)",
+    "ex": "tidak sakit sedikit pun"
+  },
+  "0beed0d4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lama tidak berjumpa",
+    "ex": "Sudah lama tidak berjumpa."
+  }
+}

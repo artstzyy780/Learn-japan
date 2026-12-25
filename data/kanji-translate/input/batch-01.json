@@ -1,0 +1,802 @@
+[
+ {
+  "kanji": "日",
+  "level": "N5",
+  "en": "Day, Sun, Japan, Counter For Days",
+  "on": "にち・じつ",
+  "kun": "ひ・-び・-か",
+  "ex": "一日 = satu hari; seharian; suatu hari | 一日 = tanggal 1"
+ },
+ {
+  "kanji": "一",
+  "level": "N5",
+  "en": "One, One Radical (no.1)",
+  "on": "いち・いつ",
+  "kun": "ひと-・ひと.つ",
+  "ex": "一 = satu; pertama; semua | 一つ = satu buah; satu tahun (usia)"
+ },
+ {
+  "kanji": "人",
+  "level": "N5",
+  "en": "Person",
+  "on": "じん・にん",
+  "kun": "ひと・-り・-と",
+  "ex": "一人 = satu orang; sendirian | 二人 = dua orang; berdua"
+ },
+ {
+  "kanji": "年",
+  "level": "N5",
+  "en": "Year, Counter For Years",
+  "on": "ねん",
+  "kun": "とし",
+  "ex": "何年 = berapa tahun; tahun berapa | 今年 = tahun ini"
+ },
+ {
+  "kanji": "大",
+  "level": "N5",
+  "en": "Large, Big",
+  "on": "だい・たい",
+  "kun": "おお-・おお.きい・-おお.いに",
+  "ex": "大人 = orang dewasa | 大学 = universitas; perguruan tinggi"
+ },
+ {
+  "kanji": "十",
+  "level": "N5",
+  "en": "Ten",
+  "on": "じゅう・じっ・じゅっ",
+  "kun": "とお・と",
+  "ex": "十 = sepuluh | 二十 = dua puluh"
+ },
+ {
+  "kanji": "二",
+  "level": "N5",
+  "en": "Two, Two Radical (no. 7)",
+  "on": "に・じ",
+  "kun": "ふた・ふた.つ・ふたたび",
+  "ex": "二 = dua | 二十 = dua puluh"
+ },
+ {
+  "kanji": "本",
+  "level": "N5",
+  "en": "Book, Present, Main, Origin, True",
+  "on": "ほん",
+  "kun": "もと",
+  "ex": "日本 = Jepang | 日本語 = bahasa Jepang"
+ },
+ {
+  "kanji": "中",
+  "level": "N5",
+  "en": "In, Inside, Middle, Mean, Center",
+  "on": "ちゅう",
+  "kun": "なか・うち・あた.る",
+  "ex": "中学校 = sekolah menengah pertama (SMP) | 中学生 = murid SMP"
+ },
+ {
+  "kanji": "出",
+  "level": "N5",
+  "en": "Exit, Leave, Go Out, Come Out, Put Out",
+  "on": "しゅつ・すい",
+  "kun": "で.る・-で・だ.す",
+  "ex": "出る = keluar; berangkat; mengangkat (telepon) | 出す = mengeluarkan; mengumpulkan; mengirim"
+ },
+ {
+  "kanji": "三",
+  "level": "N5",
+  "en": "Three",
+  "on": "さん・ぞう",
+  "kun": "み・み.つ・みっ.つ",
+  "ex": "三 = tiga | 三つ = tiga buah; tiga tahun (usia)"
+ },
+ {
+  "kanji": "見",
+  "level": "N5",
+  "en": "See, Hopes, Chances, Idea, Opinion",
+  "on": "けん",
+  "kun": "み.る・み.える・み.せる",
+  "ex": "見る = melihat; menonton | 見せる = memperlihatkan; menunjukkan"
+ },
+ {
+  "kanji": "月",
+  "level": "N5",
+  "en": "Month, Moon",
+  "on": "げつ・がつ",
+  "kun": "つき",
+  "ex": "月曜日 = hari Senin | 一月 = Januari"
+ },
+ {
+  "kanji": "生",
+  "level": "N5",
+  "en": "Life, Genuine, Birth",
+  "on": "せい・しょう",
+  "kun": "い.きる・い.かす・い.ける",
+  "ex": "小学生 = murid SD | 中学生 = murid SMP"
+ },
+ {
+  "kanji": "五",
+  "level": "N5",
+  "en": "Five",
+  "on": "ご",
+  "kun": "いつ・いつ.つ",
+  "ex": "五 = lima | 五つ = lima buah; lima tahun (usia)"
+ },
+ {
+  "kanji": "上",
+  "level": "N5",
+  "en": "Above, Up",
+  "on": "じょう・しょう・しゃん",
+  "kun": "うえ・-うえ・うわ-",
+  "ex": "上 = atas; permukaan; lebih tinggi | 上がる = naik; meningkat; selesai"
+ },
+ {
+  "kanji": "四",
+  "level": "N5",
+  "en": "Four",
+  "on": "し",
+  "kun": "よ・よ.つ・よっ.つ",
+  "ex": "四 = empat | 四つ = empat buah; empat tahun (usia)"
+ },
+ {
+  "kanji": "金",
+  "level": "N5",
+  "en": "Gold",
+  "on": "きん・こん・ごん",
+  "kun": "かね・かな-・-がね",
+  "ex": "金曜日 = hari Jumat | 金 = uang"
+ },
+ {
+  "kanji": "九",
+  "level": "N5",
+  "en": "Nine",
+  "on": "きゅう・く",
+  "kun": "ここの・ここの.つ",
+  "ex": "九 = sembilan | 九つ = sembilan buah; sembilan tahun (usia)"
+ },
+ {
+  "kanji": "入",
+  "level": "N5",
+  "en": "Enter, Insert",
+  "on": "にゅう・じゅ",
+  "kun": "い.る・-い.る・-い.り",
+  "ex": "入る = masuk; termasuk | 入れる = memasukkan; menyeduh"
+ },
+ {
+  "kanji": "学",
+  "level": "N5",
+  "en": "Study, Learning, Science",
+  "on": "がく",
+  "kun": "まな.ぶ",
+  "ex": "小学校 = sekolah dasar (SD) | 中学校 = sekolah menengah pertama (SMP)"
+ },
+ {
+  "kanji": "円",
+  "level": "N5",
+  "en": "Circle, Yen, Round",
+  "on": "えん",
+  "kun": "まる.い・まる・まど",
+  "ex": "円 = lingkaran; yen | 円高 = penguatan nilai yen"
+ },
+ {
+  "kanji": "子",
+  "level": "N5",
+  "en": "Child, Sign Of The Rat, 11pm-1am, First Sign Of Chinese Zodiac",
+  "on": "し・す・つ",
+  "kun": "こ・-こ・ね",
+  "ex": "子供 = anak; anak-anak | お子さん = anak Anda (sopan)"
+ },
+ {
+  "kanji": "八",
+  "level": "N5",
+  "en": "Eight, Eight Radical (no. 12)",
+  "on": "はち",
+  "kun": "や・や.つ・やっ.つ",
+  "ex": "八 = delapan | 八つ = delapan buah; delapan tahun (usia)"
+ },
+ {
+  "kanji": "六",
+  "level": "N5",
+  "en": "Six",
+  "on": "ろく・りく",
+  "kun": "む・む.つ・むっ.つ",
+  "ex": "六 = enam | 六つ = enam buah; enam tahun (usia)"
+ },
+ {
+  "kanji": "下",
+  "level": "N5",
+  "en": "Below, Down, Descend, Give, Low",
+  "on": "か・げ",
+  "kun": "した・しも・もと",
+  "ex": "下 = bawah; lebih rendah | 下さい = tolong berikan; tolong ..."
+ },
+ {
+  "kanji": "気",
+  "level": "N5",
+  "en": "Spirit, Mind, Air, Atmosphere, Mood",
+  "on": "き・け",
+  "kun": "いき",
+  "ex": "元気 = sehat; bersemangat | 天気 = cuaca; hari cerah"
+ },
+ {
+  "kanji": "小",
+  "level": "N5",
+  "en": "Little, Small",
+  "on": "しょう",
+  "kun": "ちい.さい・こ-・お-",
+  "ex": "小学校 = sekolah dasar (SD) | 小学生 = murid SD"
+ },
+ {
+  "kanji": "七",
+  "level": "N5",
+  "en": "Seven",
+  "on": "しち",
+  "kun": "なな・なな.つ・なの",
+  "ex": "七 = tujuh | 七つ = tujuh buah; tujuh tahun (usia)"
+ },
+ {
+  "kanji": "山",
+  "level": "N5",
+  "en": "Mountain",
+  "on": "さん・せん",
+  "kun": "やま",
+  "ex": "山 = gunung | 山道 = jalan pegunungan"
+ },
+ {
+  "kanji": "女",
+  "level": "N5",
+  "en": "Woman, Female",
+  "on": "じょ・にょ・にょう",
+  "kun": "おんな・め",
+  "ex": "彼女 = dia (perempuan); pacar (perempuan) | 女 = perempuan; wanita"
+ },
+ {
+  "kanji": "百",
+  "level": "N5",
+  "en": "Hundred",
+  "on": "ひゃく・びゃく",
+  "kun": "もも",
+  "ex": "百 = seratus | 八百屋 = toko sayur dan buah"
+ },
+ {
+  "kanji": "先",
+  "level": "N5",
+  "en": "Before, Ahead, Previous, Future, Precedence",
+  "on": "せん",
+  "kun": "さき・ま.ず",
+  "ex": "先週 = minggu lalu | 先月 = bulan lalu"
+ },
+ {
+  "kanji": "名",
+  "level": "N5",
+  "en": "Name, Noted, Distinguished, Reputation",
+  "on": "めい・みょう",
+  "kun": "な・-な",
+  "ex": "有名 = terkenal | 名前 = nama"
+ },
+ {
+  "kanji": "川",
+  "level": "N5",
+  "en": "Stream, River, River Or Three-stroke River Radical (no. 47)",
+  "on": "せん",
+  "kun": "かわ",
+  "ex": "川 = sungai"
+ },
+ {
+  "kanji": "千",
+  "level": "N5",
+  "en": "Thousand",
+  "on": "せん",
+  "kun": "ち",
+  "ex": "千 = seribu"
+ },
+ {
+  "kanji": "水",
+  "level": "N5",
+  "en": "Water",
+  "on": "すい",
+  "kun": "みず・みず-",
+  "ex": "水曜日 = hari Rabu | 水 = air"
+ },
+ {
+  "kanji": "男",
+  "level": "N5",
+  "en": "Male",
+  "on": "だん・なん",
+  "kun": "おとこ・お",
+  "ex": "男 = laki-laki; pria | 男性 = pria; laki-laki"
+ },
+ {
+  "kanji": "校",
+  "level": "N5",
+  "en": "Exam, School, Printing, Proof, Correction",
+  "on": "こう・きょう",
+  "kun": "",
+  "ex": "小学校 = sekolah dasar (SD) | 中学校 = sekolah menengah pertama (SMP)"
+ },
+ {
+  "kanji": "土",
+  "level": "N5",
+  "en": "Soil, Earth, Ground, Turkey",
+  "on": "ど・と",
+  "kun": "つち",
+  "ex": "土曜日 = hari Sabtu | 土 = tanah"
+ },
+ {
+  "kanji": "木",
+  "level": "N5",
+  "en": "Tree, Wood",
+  "on": "ぼく・もく",
+  "kun": "き・こ-",
+  "ex": "木曜日 = hari Kamis | 木 = pohon; kayu"
+ },
+ {
+  "kanji": "車",
+  "level": "N5",
+  "en": "Car",
+  "on": "しゃ",
+  "kun": "くるま",
+  "ex": "車 = mobil; kendaraan | 電車 = kereta listrik"
+ },
+ {
+  "kanji": "白",
+  "level": "N5",
+  "en": "White",
+  "on": "はく・びゃく",
+  "kun": "しろ・しら-・しろ.い",
+  "ex": "白 = putih; warna putih | 白い = putih; kosong"
+ },
+ {
+  "kanji": "天",
+  "level": "N5",
+  "en": "Heavens, Sky, Imperial",
+  "on": "てん",
+  "kun": "あまつ・あめ・あま-",
+  "ex": "天気 = cuaca; hari cerah | 天ぷら = tempura"
+ },
+ {
+  "kanji": "火",
+  "level": "N5",
+  "en": "Fire",
+  "on": "か",
+  "kun": "ひ・-び・ほ-",
+  "ex": "火曜日 = hari Selasa | 火 = api"
+ },
+ {
+  "kanji": "右",
+  "level": "N5",
+  "en": "Right",
+  "on": "う・ゆう",
+  "kun": "みぎ",
+  "ex": "右 = kanan | 右手 = tangan kanan; sebelah kanan"
+ },
+ {
+  "kanji": "左",
+  "level": "N5",
+  "en": "Left",
+  "on": "さ・しゃ",
+  "kun": "ひだり",
+  "ex": "左 = kiri | 左手 = tangan kiri"
+ },
+ {
+  "kanji": "休",
+  "level": "N5",
+  "en": "Rest, Day Off, Retire, Sleep",
+  "on": "きゅう",
+  "kun": "やす.む・やす.まる・やす.める",
+  "ex": "昼休み = istirahat siang | 休み = istirahat; hari libur"
+ },
+ {
+  "kanji": "雨",
+  "level": "N5",
+  "en": "Rain",
+  "on": "う",
+  "kun": "あめ・あま-・-さめ",
+  "ex": "雨 = hujan | 大雨 = hujan deras"
+ },
+ {
+  "kanji": "国",
+  "level": "N5",
+  "en": "Country",
+  "on": "こく",
+  "kun": "くに",
+  "ex": "中国 = Tiongkok; China | 中国語 = bahasa Mandarin; bahasa Tionghoa"
+ },
+ {
+  "kanji": "長",
+  "level": "N5",
+  "en": "Long, Leader, Superior, Senior",
+  "on": "ちょう",
+  "kun": "なが.い・おさ",
+  "ex": "長い = panjang; lama | 長 = panjang; kepala; pemimpin"
+ },
+ {
+  "kanji": "時",
+  "level": "N5",
+  "en": "Time, Hour",
+  "on": "じ",
+  "kun": "とき・-どき",
+  "ex": "時計 = jam; arloji | 時々 = kadang-kadang"
+ },
+ {
+  "kanji": "行",
+  "level": "N5",
+  "en": "Going, Journey, Carry Out, Conduct, Act",
+  "on": "こう・ぎょう・あん",
+  "kun": "い.く・ゆ.く・-ゆ.き",
+  "ex": "行く = pergi | 銀行 = bank"
+ },
+ {
+  "kanji": "後",
+  "level": "N5",
+  "en": "Behind, Back, Later",
+  "on": "ご・こう",
+  "kun": "のち・うし.ろ・うしろ",
+  "ex": "後 = belakang; setelah | 後ろ = belakang"
+ },
+ {
+  "kanji": "前",
+  "level": "N5",
+  "en": "In Front, Before",
+  "on": "ぜん",
+  "kun": "まえ・-まえ",
+  "ex": "前 = depan; sebelum | 午前 = pagi; sebelum tengah hari (a.m.)"
+ },
+ {
+  "kanji": "間",
+  "level": "N5",
+  "en": "Interval, Space",
+  "on": "かん・けん",
+  "kun": "あいだ・ま・あい",
+  "ex": "間違える = salah (melakukan); keliru | 週間 = minggu; pekan"
+ },
+ {
+  "kanji": "東",
+  "level": "N5",
+  "en": "East",
+  "on": "とう",
+  "kun": "ひがし",
+  "ex": "東 = timur | 東側 = sisi timur"
+ },
+ {
+  "kanji": "今",
+  "level": "N5",
+  "en": "Now",
+  "on": "こん・きん",
+  "kun": "いま",
+  "ex": "今日 = hari ini | 今晩 = malam ini"
+ },
+ {
+  "kanji": "高",
+  "level": "N5",
+  "en": "Tall, High, Expensive",
+  "on": "こう",
+  "kun": "たか.い・たか・-だか",
+  "ex": "高校 = sekolah menengah atas (SMA) | 高校生 = murid SMA"
+ },
+ {
+  "kanji": "外",
+  "level": "N5",
+  "en": "Outside",
+  "on": "がい・げ",
+  "kun": "そと・ほか・はず.す",
+  "ex": "外国 = luar negeri | 外国語 = bahasa asing"
+ },
+ {
+  "kanji": "来",
+  "level": "N5",
+  "en": "Come, Due, Next, Cause, Become",
+  "on": "らい・たい",
+  "kun": "く.る・きた.る・きた.す",
+  "ex": "来週 = minggu depan | 再来週 = dua minggu lagi"
+ },
+ {
+  "kanji": "話",
+  "level": "N5",
+  "en": "Tale, Talk",
+  "on": "わ",
+  "kun": "はな.す・はなし",
+  "ex": "話す = berbicara; mengobrol | 話 = pembicaraan; cerita; hal"
+ },
+ {
+  "kanji": "北",
+  "level": "N5",
+  "en": "North",
+  "on": "ほく",
+  "kun": "きた",
+  "ex": "北 = utara | 北側 = sisi utara"
+ },
+ {
+  "kanji": "午",
+  "level": "N5",
+  "en": "Noon, Sign Of The Horse, 11am-1pm, Seventh Sign Of Chinese Zodiac",
+  "on": "ご",
+  "kun": "うま",
+  "ex": "午前 = pagi; sebelum tengah hari (a.m.) | 午後 = siang/sore (p.m.)"
+ },
+ {
+  "kanji": "書",
+  "level": "N5",
+  "en": "Write",
+  "on": "しょ",
+  "kun": "か.く・-が.き・-がき",
+  "ex": "書く = menulis; menggambar | 図書館 = perpustakaan"
+ },
+ {
+  "kanji": "半",
+  "level": "N5",
+  "en": "Half, Middle, Odd Number, Semi-, Part-",
+  "on": "はん",
+  "kun": "なか.ば",
+  "ex": "半 = setengah | 半分 = setengah"
+ },
+ {
+  "kanji": "西",
+  "level": "N5",
+  "en": "West, Spain",
+  "on": "せい・さい・す",
+  "kun": "にし",
+  "ex": "西 = barat | 西洋 = Barat; dunia Barat"
+ },
+ {
+  "kanji": "電",
+  "level": "N5",
+  "en": "Electricity",
+  "on": "でん",
+  "kun": "",
+  "ex": "電気 = listrik; lampu listrik | 電車 = kereta listrik"
+ },
+ {
+  "kanji": "語",
+  "level": "N5",
+  "en": "Word, Speech, Language",
+  "on": "ご",
+  "kun": "かた.る・かた.らう",
+  "ex": "日本語 = bahasa Jepang | 中国語 = bahasa Mandarin; bahasa Tionghoa"
+ },
+ {
+  "kanji": "聞",
+  "level": "N5",
+  "en": "Hear, Ask, Listen",
+  "on": "ぶん・もん",
+  "kun": "き.く・き.こえる",
+  "ex": "聞く = mendengar; bertanya | 新聞 = koran; surat kabar"
+ },
+ {
+  "kanji": "食",
+  "level": "N5",
+  "en": "Eat, Food",
+  "on": "しょく・じき",
+  "kun": "く.う・く.らう・た.べる",
+  "ex": "食べる = makan | 食べ物 = makanan"
+ },
+ {
+  "kanji": "何",
+  "level": "N5",
+  "en": "What",
+  "on": "か",
+  "kun": "なに・なん・なに-",
+  "ex": "何日 = berapa hari; tanggal berapa | 何人 = berapa orang"
+ },
+ {
+  "kanji": "南",
+  "level": "N5",
+  "en": "South",
+  "on": "なん・な",
+  "kun": "みなみ",
+  "ex": "南 = selatan | 南側 = sisi selatan"
+ },
+ {
+  "kanji": "万",
+  "level": "N5",
+  "en": "Ten Thousand, 10,000",
+  "on": "まん・ばん",
+  "kun": "よろず",
+  "ex": "万 = sepuluh ribu | 万人 = semua orang; khalayak ramai"
+ },
+ {
+  "kanji": "毎",
+  "level": "N5",
+  "en": "Every",
+  "on": "まい",
+  "kun": "ごと・-ごと.に",
+  "ex": "毎朝 = setiap pagi | 毎週 = setiap minggu"
+ },
+ {
+  "kanji": "母",
+  "level": "N5",
+  "en": "Mother",
+  "on": "ぼ",
+  "kun": "はは・も",
+  "ex": "母 = ibu (sendiri) | 祖母 = nenek"
+ },
+ {
+  "kanji": "読",
+  "level": "N5",
+  "en": "Read",
+  "on": "どく・とく・とう",
+  "kun": "よ.む・-よ.み",
+  "ex": "読む = membaca | 読み方 = cara membaca"
+ },
+ {
+  "kanji": "友",
+  "level": "N5",
+  "en": "Friend",
+  "on": "ゆう",
+  "kun": "とも",
+  "ex": "友達 = teman | 友人 = teman; sahabat"
+ },
+ {
+  "kanji": "父",
+  "level": "N5",
+  "en": "Father",
+  "on": "ふ",
+  "kun": "ちち",
+  "ex": "父 = ayah (sendiri) | 祖父 = kakek"
+ },
+ {
+  "kanji": "立",
+  "level": "N4",
+  "en": "Stand Up, Rise, Set Up, Erect",
+  "on": "りつ・りゅう・りっとる",
+  "kun": "た.つ・-た.つ・た.ち-",
+  "ex": "立てる = mendirikan; menyusun (rencana) | 役に立つ = berguna; bermanfaat"
+ },
+ {
+  "kanji": "手",
+  "level": "N4",
+  "en": "Hand",
+  "on": "しゅ・ず",
+  "kun": "て・て-・-て",
+  "ex": "手帳 = buku catatan; agenda | 相手 = lawan; pasangan; pihak lain"
+ },
+ {
+  "kanji": "力",
+  "level": "N4",
+  "en": "Power, Strength, Strong, Strain, Bear Up",
+  "on": "りょく・りき・りい",
+  "kun": "ちから",
+  "ex": "〜力 = (sufiks) daya ...; kemampuan ... | 力 = tenaga; kekuatan; kemampuan"
+ },
+ {
+  "kanji": "目",
+  "level": "N4",
+  "en": "Eye, Class, Look, Insight, Experience",
+  "on": "もく・ぼく",
+  "kun": "め・-め・ま-",
+  "ex": "〜番目 = (sufiks) urutan ke-... | 真面目 = serius; jujur"
+ },
+ {
+  "kanji": "田",
+  "level": "N4",
+  "en": "Rice Field, Rice Paddy",
+  "on": "でん",
+  "kun": "た",
+  "ex": "田 = sawah | 田舎 = pedesaan; kampung"
+ },
+ {
+  "kanji": "正",
+  "level": "N4",
+  "en": "Correct, Justice, Righteous, 10**40",
+  "on": "せい・しょう",
+  "kun": "ただ.しい・ただ.す・まさ",
+  "ex": "正直 = jujur; terus terang | 正確 = tepat; akurat; benar"
+ },
+ {
+  "kanji": "文",
+  "level": "N4",
+  "en": "Sentence, Literature, Style, Art, Decoration",
+  "on": "ぶん・もん",
+  "kun": "ふみ・あや",
+  "ex": "文 = teks; kalimat; tulisan | 文章 = karangan; teks; kalimat"
+ },
+ {
+  "kanji": "口",
+  "level": "N4",
+  "en": "Mouth",
+  "on": "こう・く",
+  "kun": "くち",
+  "ex": "入り口 = pintu masuk | 人口 = populasi; jumlah penduduk"
+ },
+ {
+  "kanji": "町",
+  "level": "N4",
+  "en": "Town, Village, Block, Street",
+  "on": "ちょう",
+  "kun": "まち",
+  "ex": "町 = kota kecil; distrik | 町 = kota; distrik"
+ },
+ {
+  "kanji": "空",
+  "level": "N4",
+  "en": "Empty, Sky, Void, Vacant, Vacuum",
+  "on": "くう",
+  "kun": "そら・あ.く・あ.き",
+  "ex": "空く = kosong; luang | 空気 = udara; suasana"
+ },
+ {
+  "kanji": "足",
+  "level": "N4",
+  "en": "Leg, Foot, Be Sufficient, Counter For Pairs Of Footwear",
+  "on": "そく",
+  "kun": "あし・た.りる・た.る",
+  "ex": "足りる = cukup | 〜足 = (sufiks) ... pasang (sepatu/kaus kaki)"
+ },
+ {
+  "kanji": "早",
+  "level": "N4",
+  "en": "Early, Fast",
+  "on": "そう・さっ",
+  "kun": "はや.い・はや・はや-",
+  "ex": "早起き = bangun pagi | 早い = pagi-pagi; awal"
+ },
+ {
+  "kanji": "字",
+  "level": "N4",
+  "en": "Character, Letter, Word, Section Of Village",
+  "on": "じ",
+  "kun": "あざ・あざな・-な",
+  "ex": "字 = huruf; tulisan | 漢字 = kanji"
+ },
+ {
+  "kanji": "音",
+  "level": "N4",
+  "en": "Sound, Noise",
+  "on": "おん・いん・-のん",
+  "kun": "おと・ね",
+  "ex": "音 = suara (benda mati); bunyi | 音楽 = musik"
+ },
+ {
+  "kanji": "花",
+  "level": "N4",
+  "en": "Flower",
+  "on": "か・け",
+  "kun": "はな",
+  "ex": "花見 = hanami; melihat bunga sakura | 花 = bunga"
+ },
+ {
+  "kanji": "赤",
+  "level": "N4",
+  "en": "Red",
+  "on": "せき・しゃく",
+  "kun": "あか・あか-・あか.い",
+  "ex": "赤 = merah; warna merah | 赤い = merah"
+ },
+ {
+  "kanji": "青",
+  "level": "N4",
+  "en": "Blue, Green",
+  "on": "せい・しょう",
+  "kun": "あお・あお-・あお.い",
+  "ex": "青 = biru; hijau; lampu hijau | 青い = biru; hijau; pucat"
+ },
+ {
+  "kanji": "夕",
+  "level": "N4",
+  "en": "Evening",
+  "on": "せき",
+  "kun": "ゆう",
+  "ex": "夕食 = makan malam | 夕方 = sore; senja"
+ },
+ {
+  "kanji": "犬",
+  "level": "N4",
+  "en": "Dog",
+  "on": "けん",
+  "kun": "いぬ・いぬ-",
+  "ex": "犬 = anjing"
+ },
+ {
+  "kanji": "会",
+  "level": "N4",
+  "en": "Meeting, Meet, Party, Association, Interview",
+  "on": "かい・え",
+  "kun": "あ.う・あ.わせる・あつ.まる",
+  "ex": "会 = perkumpulan; pertemuan; acara | 会議 = rapat; konferensi; sidang"
+ },
+ {
+  "kanji": "同",
+  "level": "N4",
+  "en": "Same, Agree, Equal",
+  "on": "どう",
+  "kun": "おな.じ",
+  "ex": "同じ = sama | 同様 = sama; serupa"
+ }
+]

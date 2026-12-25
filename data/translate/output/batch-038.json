@@ -1,0 +1,602 @@
+{
+  "0bda0a3c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pindah pekerjaan; alih profesi",
+    "ex": "Beralih profesi dari karyawan kantor menjadi wiraswasta"
+  },
+  "49bac9b6-b061-11ef-b775-e7560ea47657": {
+    "m": "membongkar; menyingkirkan",
+    "ex": "Bangunan tua hampir semuanya telah dibongkar"
+  },
+  "0bdb149a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "skor; nilai; perolehan poin",
+    "ex": "Khawatir tentang nilai ujian"
+  },
+  "79ef1080-679e-11ef-89c9-3b0955f1365d": {
+    "m": "memilih; menyortir",
+    "ex": "Menyortir buah berdasarkan ukurannya"
+  },
+  "0c3bbd4a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "judul; tema; soal",
+    "ex": "Memberi judul"
+  },
+  "0b901652-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bertele-tele; terlalu pekat (rasa/warna)",
+    "ex": "Penjelasan yang bertele-tele"
+  },
+  "be375380-51d4-11f0-9ba0-c7697582431b": {
+    "m": "abstrak",
+    "ex": "Penjelasannya terlalu abstrak"
+  },
+  "0bd110d0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "internal perusahaan",
+    "ex": "Pernikahan sesama rekan sekantor"
+  },
+  "0cc28a8c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "koordinat",
+    "ex": "Mencari koordinat di peta"
+  },
+  "0b65d9fa-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mi",
+    "ex": "Aneka mi"
+  },
+  "0ca6d616-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sembarangan; membabi buta",
+    "ex": "Menerjang maju secara membabi buta"
+  },
+  "0bf57a74-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lemah lembut; ramah",
+    "ex": "Kepribadian yang lemah lembut"
+  },
+  "0bbbc2a2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berharga; patut disyukuri",
+    "ex": "Kesempatan yang berharga"
+  },
+  "0c4837d2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pedal gas; akselerator",
+    "ex": "Menginjak pedal gas"
+  },
+  "79efd31c-679e-11ef-89c9-3b0955f1365d": {
+    "m": "tidak perlu",
+    "ex": "Barang yang tidak perlu"
+  },
+  "604f5560-4c6a-11f1-9103-c10b58500570": {
+    "m": "ikan mas koki",
+    "ex": "Permainan menyerok ikan mas koki"
+  },
+  "0c4a9db0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sejak dulu; sebelumnya",
+    "ex": "Saya sudah lama mendengar tentang Anda"
+  },
+  "0c9526be-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "saling bertaut; cocok",
+    "ex": "Roda gigi bertaut dengan baik"
+  },
+  "0b72345c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mangkuk (terutama mangkuk kayu)",
+    "ex": "Menyendok nasi ke dalam mangkuk"
+  },
+  "0c6e2a78-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bekerja di bidang; menekuni",
+    "ex": "Bekerja di bidang pertanian"
+  },
+  "191bf890-50cd-11f0-950b-ab23d4cdd29d": {
+    "m": "optimistis",
+    "ex": "Pandangan yang optimistis"
+  },
+  "0c0ecd62-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mangkuk besar; pot bunga",
+    "ex": "Menyajikan masakan ke dalam mangkuk besar"
+  },
+  "0c76dd6c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "melaju; berjalan (kendaraan)",
+    "ex": "Jarak tempuh"
+  },
+  "79f090a4-679e-11ef-89c9-3b0955f1365d": {
+    "m": "adil; pameran",
+    "ex": "Tindakan yang adil"
+  },
+  "0beef474-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "stiker; segel",
+    "ex": "Menempelkan stiker di amplop"
+  },
+  "0c2f9510-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pembuatan prototipe; uji coba produksi",
+    "ex": "Membuat prototipe mesin model baru"
+  },
+  "0bd209f4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengisi daya",
+    "ex": "Mengisi daya baterai"
+  },
+  "6cf1c7c2-b061-11ef-b775-e7560ea47657": {
+    "m": "teknisi; insinyur",
+    "ex": "Melatih teknisi"
+  },
+  "0c4675b4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "meringkas; merangkum",
+    "ex": "Meringkas isi rapat"
+  },
+  "0be820b8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "keunggulan; titik kuat",
+    "ex": "Menunjukkan keunggulan"
+  },
+  "0c8003ce-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tempat teduh",
+    "ex": "Menjemur di tempat teduh"
+  },
+  "0c81c420-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membagikan; mendistribusikan",
+    "ex": "Membagikan selebaran di jalan"
+  },
+  "0cdfb9e0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "usus",
+    "ex": "Menjaga kesehatan usus"
+  },
+  "0bada0f0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sungguh; tepat sekali",
+    "ex": "Dialah orang yang tepat saya cari"
+  },
+  "b97e20d8-692e-11ef-95f0-b30e867324a9": {
+    "m": "gorila",
+    "ex": "Manusia maupun gorila termasuk primata"
+  },
+  "0c69319e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "puncak gunung",
+    "ex": "Ketika berdiri di puncak gunung, pemandangannya indah sekali"
+  },
+  "0bfb1e66-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "digit; angka",
+    "ex": "Salah hitung satu digit"
+  },
+  "0bdde9d6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tidak cukup; kurang memadai",
+    "ex": "Alasannya kurang memadai"
+  },
+  "0cba921e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menelantarkan; meninggalkan",
+    "ex": "Ditelantarkan oleh keluarga"
+  },
+  "0b91ae2c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "toko; kedai",
+    "ex": "Kedai kopi"
+  },
+  "0ceef9be-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tertangkap; terbelenggu",
+    "ex": "Tertangkap oleh musuh"
+  },
+  "0bdce6e4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengkritik; mengulas",
+    "ex": "Mengulas karya"
+  },
+  "0c09d514-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanpa disadari",
+    "ex": "Tanpa disadari air mata mengalir"
+  },
+  "0bbaae08-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ahli; maestro",
+    "ex": "Ahli membuat kue"
+  },
+  "0bc44c74-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "barbeku; memanggang di luar ruangan",
+    "ex": "Mengadakan barbeku di tepi sungai"
+  },
+  "0b69256a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "Afrika",
+    "ex": "Afrika Tengah"
+  },
+  "49bc31a2-b061-11ef-b775-e7560ea47657": {
+    "m": "anting tindik",
+    "ex": "Anting model kait di telinga"
+  },
+  "73b7cb9c-4ce1-11f1-90a9-0fc8163987fc": {
+    "m": "mengerahkan tenaga; berlagak kuat",
+    "ex": "Mendorong dengan sekuat tenaga"
+  },
+  "0bf086cc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "landai; lancar",
+    "ex": "Maju dengan lancar"
+  },
+  "0bef886c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lancar; fasih",
+    "ex": "Menjawab dengan lancar"
+  },
+  "0c5247c2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "privasi",
+    "ex": "Melindungi privasi"
+  },
+  "0c15923c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "istilah; kosakata",
+    "ex": "Istilah khusus; terminologi"
+  },
+  "79f4414a-679e-11ef-89c9-3b0955f1365d": {
+    "m": "batas; garis perbatasan",
+    "ex": "Sungai yang berada di perbatasan antar-prefektur"
+  },
+  "0bd7a792-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "duta besar",
+    "ex": "Duta Besar Tiongkok untuk Jepang"
+  },
+  "9b16eb46-4ce1-11f1-90a9-0fc8163987fc": {
+    "m": "dengan suara keras",
+    "ex": "Berkata dengan suara keras"
+  },
+  "79f47174-679e-11ef-89c9-3b0955f1365d": {
+    "m": "perjalanan",
+    "ex": "Memulai perjalanan"
+  },
+  "0bdbf54a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "akhir tahun",
+    "ex": "Obral besar akhir tahun"
+  },
+  "0baf0cce-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "runcing; tegang; marah",
+    "ex": "Topi berujung runcing"
+  },
+  "0c0df4d2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memanaskan; bersemangat",
+    "ex": "Memanaskan air hingga menjadi air panas"
+  },
+  "79f4d31c-679e-11ef-89c9-3b0955f1365d": {
+    "m": "sekali dayung dua tiga pulau terlampaui",
+    "ex": "Pekerjaan paruh waktu yang sekaligus menyalurkan hobi dan menghasilkan uang"
+  },
+  "0bfd3e1c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menggarap; membajak",
+    "ex": "Menggarap ladang"
+  },
+  "0c0dc0e8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lemah; lembek",
+    "ex": "Tanah yang lembek"
+  },
+  "0be91c0c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "timur dan barat",
+    "ex": "Jalan tol yang membentang dari timur ke barat"
+  },
+  "0c3fb27e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "penghapusan; pembatalan",
+    "ex": "Menghapus sistem feodal"
+  },
+  "0bfc2978-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "klasik",
+    "ex": "Musik klasik"
+  },
+  "0c2529e0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mekar; berkembang",
+    "ex": "Bunga prem telah mekar"
+  },
+  "0ce17b0e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengikat erat; mengakhiri",
+    "ex": "Mengikat kayu bakar"
+  },
+  "0c31175a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "contoh tulisan; teladan",
+    "ex": "Menulis sambil melihat contoh tulisan"
+  },
+  "0c328388-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "(prefiks) semi-; hampir; wakil",
+    "ex": "Karyawan tidak tetap"
+  },
+  "0c905f6c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "(sufiks) menganggap sebagai",
+    "ex": "Mempertanyakan; menganggap meragukan"
+  },
+  "0cc17f8e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kini; sekarang ini",
+    "ex": "Sekaranglah saatnya untuk bangkit"
+  },
+  "0c4620e6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kapasitas; volume",
+    "ex": "Kapasitas tangki"
+  },
+  "0c8b62be-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "luar ruangan; alam terbuka",
+    "ex": "Menikmati barbeku di alam terbuka"
+  },
+  "0c7416a4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ekologi; cara hidup",
+    "ex": "Mengamati ekologi burung liar"
+  },
+  "0c173aec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mangkuk besar; nasi dengan lauk di atasnya",
+    "ex": "Nasi mangkuk (donburi)"
+  },
+  "0bdc4716-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kios; kedai kecil",
+    "ex": "Kios stasiun"
+  },
+  "0c1b85ac-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "undian; lotre",
+    "ex": "Mengambil undian"
+  },
+  "0bdbcc14-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dari tahun ke tahun; setiap tahun",
+    "ex": "Membaik dari tahun ke tahun"
+  },
+  "49bd693c-b061-11ef-b775-e7560ea47657": {
+    "m": "kaki lilin; tempat lilin",
+    "ex": "Tempat lilin perak"
+  },
+  "79f6d338-679e-11ef-89c9-3b0955f1365d": {
+    "m": "tanah liat",
+    "ex": "Menguleni tanah liat dengan tangan"
+  },
+  "0cedfd16-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ketenangan hati; pikiran tenang",
+    "ex": "Menjaga ketenangan hati"
+  },
+  "0bed70a4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "antena",
+    "ex": "Memasang antena TV"
+  },
+  "0b4f60f8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "laptop",
+    "ex": "Laptop yang ringan dan ringkas"
+  },
+  "0bc479ec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "Hawaii",
+    "ex": "Berimigrasi ke Hawaii"
+  },
+  "06d5fc14-4ce2-11f1-90a9-0fc8163987fc": {
+    "m": "mengembara; berkelana",
+    "ex": "Mengembara ke seluruh penjuru Jepang"
+  },
+  "79f74b24-679e-11ef-89c9-3b0955f1365d": {
+    "m": "memperlambat; mengurangi kecepatan",
+    "ex": "Mengurangi kecepatan sebelum tikungan"
+  },
+  "0bd69776-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mempercepat",
+    "ex": "Mempercepat langkah"
+  },
+  "0cbfda26-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menemukan (ide); memikirkan",
+    "ex": "Menemukan solusi"
+  },
+  "49bdbdd8-b061-11ef-b775-e7560ea47657": {
+    "m": "kotak; boks",
+    "ex": "Kotak pendingin (icebox)"
+  },
+  "0c51ab82-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bocor ban; kempes",
+    "ex": "Menambal ban yang bocor"
+  },
+  "79f7a312-679e-11ef-89c9-3b0955f1365d": {
+    "m": "urutan; peringkat; hierarki",
+    "ex": "Menentukan urutan"
+  },
+  "0cb5a808-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "angin kencang",
+    "ex": "Angin kencang menghambat laju kapal"
+  },
+  "0c26d844-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mudik; pulang kampung",
+    "ex": "Arus mudik"
+  },
+  "0bb26dec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "persegi panjang",
+    "ex": "Persegi"
+  },
+  "49be0158-b061-11ef-b775-e7560ea47657": {
+    "m": "gentar; ciut nyali",
+    "ex": "Demam panggung"
+  },
+  "0be75e76-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "poin penting; inti",
+    "ex": "Merangkum poin-poin penting"
+  },
+  "1901e66e-4ce2-11f1-90a9-0fc8163987fc": {
+    "m": "bercampur baur; berpadu",
+    "ex": "Kecemasan dan harapan bercampur baur"
+  },
+  "b98ebec0-692e-11ef-95f0-b30e867324a9": {
+    "m": "motivasi; dorongan",
+    "ex": "Meningkatkan motivasi"
+  },
+  "0b703166-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hamburger",
+    "ex": "Restoran hamburger"
+  },
+  "0c97a786-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kompetisi; lomba",
+    "ex": "Kompetisi piano"
+  },
+  "0c429822-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pembagian; distribusi",
+    "ex": "Membagikan keuntungan"
+  },
+  "0b8e5c2c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kesal; gelisah; tidak sabar",
+    "ex": "Menunggu bus dengan tidak sabar"
+  },
+  "0bf91990-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "istirahat; pemulihan",
+    "ex": "Beristirahat untuk pemulihan"
+  },
+  "0c1103fc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "takaran; jumlah; porsi",
+    "ex": "Salah menakar dosis obat"
+  },
+  "79f8e204-679e-11ef-89c9-3b0955f1365d": {
+    "m": "memanfaatkan; membuat berguna",
+    "ex": "Ingin memanfaatkan data ini untuk penelitian"
+  },
+  "0bc9bc4a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kemampuan akademik",
+    "ex": "Tes kemampuan akademik"
+  },
+  "0bf2d166-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "label",
+    "ex": "Menempelkan label"
+  },
+  "0c53b616-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "medali",
+    "ex": "Medali emas"
+  },
+  "0b96ef90-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "rapat; pertemuan",
+    "ex": "Mengadakan rapat"
+  },
+  "0ca0b524-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "fiksi",
+    "ex": "Ini adalah kejadian nyata dan bukan fiksi"
+  },
+  "0c40157a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mulai menjual; meluncurkan; menjadi terkenal",
+    "ex": "Meluncurkan produk baru"
+  },
+  "0bfcb820-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "masyarakat umum; publik",
+    "ex": "Telepon umum"
+  },
+  "0c105362-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "terlampir; terafiliasi",
+    "ex": "Sekolah afiliasi"
+  },
+  "0c8d6d3e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "riwayat; catatan",
+    "ex": "Riwayat pekerjaannya sangat beragam"
+  },
+  "0c1cb030-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "karat",
+    "ex": "Berkarat"
+  },
+  "0be7d2a2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memotong; mengurangi; mengimbangi",
+    "ex": "Memotong biaya administrasi"
+  },
+  "0c6c6792-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "arus utama",
+    "ex": "Sekarang buku elektronik menjadi arus utama"
+  },
+  "0c000d0e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ujung benang; petunjuk",
+    "ex": "Menemukan petunjuk penyelesaian"
+  },
+  "0be84322-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memasukkan dan mengeluarkan; setor dan tarik",
+    "ex": "Pemasukan dan pengeluaran uang"
+  },
+  "79fa5274-679e-11ef-89c9-3b0955f1365d": {
+    "m": "menghubungkan; menyambungkan",
+    "ex": "Menyambungkan lokomotif ke kereta"
+  },
+  "0cae9158-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "membuka segel; membuka (surat/paket)",
+    "ex": "Membuka surat"
+  },
+  "0cc52ea4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pengadaan barang; kulakan",
+    "ex": "Pemasok barang"
+  },
+  "0b93aef2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "desainer; perancang",
+    "ex": "Impiannya adalah menjadi perancang busana"
+  },
+  "0c644a8a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "memperkirakan; menaksir",
+    "ex": "Memperkirakan panjang galah bambu"
+  },
+  "0cd80128-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "prasangka; pandangan awal",
+    "ex": "Seharusnya mendengarkan pembicaraan tanpa prasangka"
+  },
+  "0b7172b0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lamban; berlama-lama",
+    "ex": "Terlambat rapat karena berlama-lama"
+  },
+  "0c1d4ce8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "menyerok; menciduk",
+    "ex": "Menciduk air"
+  },
+  "0c296a00-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengukur (dengan alat)",
+    "ex": "Mengukur berat badan"
+  },
+  "49beb62a-b061-11ef-b775-e7560ea47657": {
+    "m": "cekatan; sigap",
+    "ex": "Gerakannya cekatan"
+  },
+  "dd907e5a-4ce2-11f1-90a9-0fc8163987fc": {
+    "m": "mengajarkan dengan tekun; menanamkan",
+    "ex": "Melatih monyet melakukan akrobat"
+  },
+  "0cda6076-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kaki dan pinggang",
+    "ex": "Berkat olahraga setiap hari, kaki dan pinggang menjadi lebih kuat"
+  },
+  "0bd75ab2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pensiun; mengundurkan diri",
+    "ex": "Pensiun karena batas usia"
+  },
+  "0ca650d8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pengaruh buruk; dampak negatif",
+    "ex": "Penggunaan ponsel yang berlebihan berdampak buruk bagi anak"
+  },
+  "479894cc-4ce3-11f1-90a9-0fc8163987fc": {
+    "m": "komputer tablet",
+    "ex": "Materi dapat diperiksa melalui tablet"
+  },
+  "4a63bd64-b061-11ef-b775-e7560ea47657": {
+    "m": "tulisan tangan",
+    "ex": "Naskah tulisan tangan"
+  },
+  "0c128a42-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pencegahan kejahatan; keamanan",
+    "ex": "Kamera pengawas (CCTV)"
+  },
+  "0b71acbc-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kepuasan dalam melakukan sesuatu; nilai guna",
+    "ex": "Ingin melakukan pekerjaan yang bermakna"
+  },
+  "79fc158c-679e-11ef-89c9-3b0955f1365d": {
+    "m": "keturunan; pewarisan sifat",
+    "ex": "Konstitusi tubuh orang tua menurun kepada anak"
+  },
+  "0bcd521a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "rekening",
+    "ex": "Membuka rekening"
+  },
+  "79fc1f3c-679e-11ef-89c9-3b0955f1365d": {
+    "m": "memilih; menyeleksi",
+    "ex": "Terpilih sebagai ketua"
+  },
+  "0bf8ddc2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ketua sidang; pimpinan rapat",
+    "ex": "Menjadi pimpinan rapat"
+  },
+  "0c28aa5c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "prestasi; kinerja",
+    "ex": "Prestasi dalam bidang fisika"
+  },
+  "49bf3b68-b061-11ef-b775-e7560ea47657": {
+    "m": "membaca dan menulis",
+    "ex": "Belajar membaca dan menulis"
+  },
+  "0c9feae0-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "puncak; titik tertinggi",
+    "ex": "Kelelahan mencapai puncaknya"
+  },
+  "0c30dcf4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "pas; cocok; terjangkau",
+    "ex": "Papan kayu dengan ketebalan yang pas"
+  },
+  "0cf230de-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "model; miniatur",
+    "ex": "Pesawat model"
+  },
+  "79ae9628-4ce3-11f1-90a9-0fc8163987fc": {
+    "m": "bercampur aduk",
+    "ex": "Perasaan yang bercampur antara harapan dan kecemasan"
+  },
+  "0bd0029e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mencoba pakaian",
+    "ex": "Bolehkah saya mencoba rok ini?"
+  },
+  "0cb622d8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "koreksi; perbaikan",
+    "ex": "Merapikan susunan gigi"
+  },
+  "49bf6746-b061-11ef-b775-e7560ea47657": {
+    "m": "lebar langkah",
+    "ex": "Memperlebar langkah kaki"
+  }
+}

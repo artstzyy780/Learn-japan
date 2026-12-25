@@ -1,0 +1,802 @@
+[
+ {
+  "kanji": "予",
+  "level": "N3",
+  "en": "Beforehand, Previous, Myself, I",
+  "on": "よ・しゃ",
+  "kun": "あらかじ.め",
+  "ex": "予想 = perkiraan; prediksi | 予想外 = di luar dugaan"
+ },
+ {
+  "kanji": "向",
+  "level": "N3",
+  "en": "Yonder, Facing, Beyond, Confront, Defy",
+  "on": "こう",
+  "kun": "む.く・む.い・-む.き",
+  "ex": "向かう = menghadap; menuju | 向ける = mengarahkan; menuju"
+ },
+ {
+  "kanji": "勝",
+  "level": "N3",
+  "en": "Victory, Win, Prevail, Excel",
+  "on": "しょう",
+  "kun": "か.つ・-が.ち・まさ.る",
+  "ex": "勝ち = kemenangan | 優勝 = juara; kemenangan"
+ },
+ {
+  "kanji": "面",
+  "level": "N3",
+  "en": "Mask, Face, Features, Surface",
+  "on": "めん・べん",
+  "kun": "おも・おもて・つら",
+  "ex": "面倒 = merepotkan; rumit; perawatan | 地面 = permukaan tanah; tanah"
+ },
+ {
+  "kanji": "反",
+  "level": "N3",
+  "en": "Anti-",
+  "on": "はん・ほん・たん",
+  "kun": "そ.る・そ.らす・かえ.す",
+  "ex": "反〜 = (prefiks) anti-; kontra- | 反対 = berlawanan; menentang"
+ },
+ {
+  "kanji": "所",
+  "level": "N3",
+  "en": "Place, Extent",
+  "on": "しょ",
+  "kun": "ところ・-ところ・どころ",
+  "ex": "箇所 = tempat; bagian | 〜所 = (sufiks) kantor; tempat"
+ },
+ {
+  "kanji": "次",
+  "level": "N3",
+  "en": "Next, Order, Sequence",
+  "on": "じ・し",
+  "kun": "つ.ぐ・つぎ",
+  "ex": "次第 = urutan; keadaan | 次々 = berturut-turut"
+ },
+ {
+  "kanji": "係",
+  "level": "N3",
+  "en": "Person In Charge, Connection, Duty, Concern Oneself",
+  "on": "けい",
+  "kun": "かか.る・かかり・-がかり",
+  "ex": "人間関係 = hubungan antarmanusia | 係 = penanggung jawab; petugas"
+ },
+ {
+  "kanji": "感",
+  "level": "N3",
+  "en": "Emotion, Feeling, Sensation",
+  "on": "かん",
+  "kun": "",
+  "ex": "感情 = perasaan; emosi | 感覚 = indera; perasaan; sensasi"
+ },
+ {
+  "kanji": "投",
+  "level": "N3",
+  "en": "Throw, Discard, Abandon, Launch Into, Join",
+  "on": "とう",
+  "kun": "な.げる・-な.げ",
+  "ex": "投げ捨てる = membuang; mencampakkan | 投げる = melempar; menyerah"
+ },
+ {
+  "kanji": "打",
+  "level": "N3",
+  "en": "Strike, Hit, Knock, Pound, Dozen",
+  "on": "だ・だあす",
+  "kun": "う.つ・う.ち-・ぶ.つ",
+  "ex": "打つ = memukul; mengetik; terbentur | 打ち合わせ = rapat persiapan; diskusi awal"
+ },
+ {
+  "kanji": "両",
+  "level": "N3",
+  "en": "Both, Old Japanese Coin, Counter For Carriages (e.g., In A Train), Two",
+  "on": "りょう",
+  "kun": "てる・ふたつ",
+  "ex": "両替 = penukaran uang | 両 = (prefiks) kedua; (sufiks) gerbong"
+ },
+ {
+  "kanji": "式",
+  "level": "N3",
+  "en": "Style, Ceremony, Rite, Function, Method",
+  "on": "しき",
+  "kun": "",
+  "ex": "葬式 = pemakaman; upacara pemakaman | 株式 = saham; perseroan"
+ },
+ {
+  "kanji": "談",
+  "level": "N3",
+  "en": "Discuss, Talk",
+  "on": "だん",
+  "kun": "",
+  "ex": "相談 = berdiskusi; berkonsultasi | 冗談 = lelucon; candaan"
+ },
+ {
+  "kanji": "流",
+  "level": "N3",
+  "en": "Current, A Sink, Flow, Forfeit",
+  "on": "りゅう・る",
+  "kun": "なが.れる・なが.れ・なが.す",
+  "ex": "流れ = aliran; arus | 〜流 = (sufiks) aliran; gaya; kelas"
+ },
+ {
+  "kanji": "局",
+  "level": "N3",
+  "en": "Bureau, Board, Office, Affair, Conclusion",
+  "on": "きょく",
+  "kun": "つぼね",
+  "ex": "結局 = pada akhirnya | 薬局 = apotek"
+ },
+ {
+  "kanji": "放",
+  "level": "N3",
+  "en": "Set Free, Release, Fire, Shoot, Emit",
+  "on": "ほう",
+  "kun": "はな.す・-っぱな.し・はな.つ",
+  "ex": "放る = melempar; membiarkan | 放送 = siaran; menyiarkan"
+ },
+ {
+  "kanji": "球",
+  "level": "N3",
+  "en": "Ball, Sphere",
+  "on": "きゅう",
+  "kun": "たま",
+  "ex": "地球 = bumi | 電球 = bohlam lampu"
+ },
+ {
+  "kanji": "役",
+  "level": "N3",
+  "en": "Duty, War, Campaign, Drafted Labor, Office",
+  "on": "やく・えき",
+  "kun": "",
+  "ex": "役所 = kantor pemerintah | 市役所 = balai kota"
+ },
+ {
+  "kanji": "由",
+  "level": "N3",
+  "en": "Wherefore, A Reason",
+  "on": "ゆ・ゆう・ゆい",
+  "kun": "よし・よ.る",
+  "ex": "経由 = melalui; lewat | 自由 = bebas; kebebasan"
+ },
+ {
+  "kanji": "消",
+  "level": "N3",
+  "en": "Extinguish, Blow Out, Turn Off, Neutralize, Cancel",
+  "on": "しょう",
+  "kun": "き.える・け.す",
+  "ex": "消費 = konsumsi; pengeluaran | 取り消す = membatalkan; mencabut"
+ },
+ {
+  "kanji": "神",
+  "level": "N3",
+  "en": "Gods, Mind, Soul",
+  "on": "しん・じん",
+  "kun": "かみ・かん-・こう-",
+  "ex": "神社 = kuil Shinto | 神 = dewa; Tuhan"
+ },
+ {
+  "kanji": "配",
+  "level": "N3",
+  "en": "Distribute, Spouse, Exile, Rationing",
+  "on": "はい",
+  "kun": "くば.る",
+  "ex": "配る = membagikan | 配達 = pengantaran; pengiriman"
+ },
+ {
+  "kanji": "育",
+  "level": "N3",
+  "en": "Bring Up, Grow Up, Raise, Rear",
+  "on": "いく",
+  "kun": "そだ.つ・そだ.ち・そだ.てる",
+  "ex": "育つ = tumbuh; dibesarkan | 育ち = pertumbuhan; didikan"
+ },
+ {
+  "kanji": "乗",
+  "level": "N3",
+  "en": "Ride, Power, Multiplication, Record, Counter For Vehicles",
+  "on": "じょう・しょう",
+  "kun": "の.る・-の.り・の.せる",
+  "ex": "乗せる = menaikkan; memuat | 乗り物 = kendaraan; alat transportasi"
+ },
+ {
+  "kanji": "想",
+  "level": "N3",
+  "en": "Concept, Think, Idea, Thought",
+  "on": "そう・そ",
+  "kun": "おも.う",
+  "ex": "想像 = membayangkan; imajinasi | 予想 = perkiraan; prediksi"
+ },
+ {
+  "kanji": "助",
+  "level": "N3",
+  "en": "Help, Rescue, Assist",
+  "on": "じょ",
+  "kun": "たす.ける・たす.かる・す.ける",
+  "ex": "助け = bantuan; pertolongan | 助ける = membantu; menolong; menyelamatkan"
+ },
+ {
+  "kanji": "追",
+  "level": "N3",
+  "en": "Chase, Drive Away, Follow, Pursue, Meanwhile",
+  "on": "つい",
+  "kun": "お.う",
+  "ex": "追う = mengejar; mengusir | 追い抜く = menyalip; melampaui"
+ },
+ {
+  "kanji": "商",
+  "level": "N3",
+  "en": "Make A Deal, Selling, Dealing In, Merchant",
+  "on": "しょう",
+  "kun": "あきな.う",
+  "ex": "商品 = barang dagangan; produk | 商業 = perdagangan; bisnis"
+ },
+ {
+  "kanji": "葉",
+  "level": "N3",
+  "en": "Leaf, Plane, Lobe, Needle, Blade",
+  "on": "よう",
+  "kun": "は",
+  "ex": "葉 = daun | 木の葉 = daun pohon"
+ },
+ {
+  "kanji": "落",
+  "level": "N3",
+  "en": "Fall, Drop, Come Down, Village, Hamlet",
+  "on": "らく",
+  "kun": "お.ちる・お.ち・お.とす",
+  "ex": "落ち着く = tenang; menetap | 引き落とす = mendebit (rekening); menarik ke bawah"
+ },
+ {
+  "kanji": "負",
+  "level": "N3",
+  "en": "Defeat, Negative, -, Minus, Bear",
+  "on": "ふ",
+  "kun": "ま.ける・ま.かす・お.う",
+  "ex": "負け = kekalahan | 負ける = kalah; menyerah"
+ },
+ {
+  "kanji": "守",
+  "level": "N3",
+  "en": "Guard, Protect, Defend, Obey",
+  "on": "しゅ・す",
+  "kun": "まも.る・まも.り・もり",
+  "ex": "留守番 = menjaga rumah | 守る = mematuhi; melindungi"
+ },
+ {
+  "kanji": "美",
+  "level": "N3",
+  "en": "Beauty, Beautiful",
+  "on": "び・み",
+  "kun": "うつく.しい",
+  "ex": "美術 = seni rupa | 美容 = kecantikan"
+ },
+ {
+  "kanji": "命",
+  "level": "N3",
+  "en": "Fate, Command, Decree, Destiny, Life",
+  "on": "めい・みょう",
+  "kun": "いのち",
+  "ex": "一生懸命 = mati-matian; sungguh-sungguh | 懸命 = sekuat tenaga; sungguh-sungguh"
+ },
+ {
+  "kanji": "福",
+  "level": "N3",
+  "en": "Blessing, Fortune, Luck, Wealth",
+  "on": "ふく",
+  "kun": "",
+  "ex": "幸福 = kebahagiaan; bahagia | 福祉 = kesejahteraan"
+ },
+ {
+  "kanji": "横",
+  "level": "N3",
+  "en": "Sideways, Side, Horizontal, Width, Woof",
+  "on": "おう",
+  "kun": "よこ",
+  "ex": "横断 = menyeberang; melintang | 横断歩道 = zebra cross"
+ },
+ {
+  "kanji": "深",
+  "level": "N3",
+  "en": "Deep, Heighten, Intensify, Strengthen",
+  "on": "しん",
+  "kun": "ふか.い・-ぶか.い・ふか.まる",
+  "ex": "深い = dalam; lebat; erat | 深刻 = serius; parah"
+ },
+ {
+  "kanji": "申",
+  "level": "N3",
+  "en": "Have The Honor To, Sign Of The Monkey, 3-5pm, Ninth Sign Of Chinese Zodiac",
+  "on": "しん",
+  "kun": "もう.す・もう.し-・さる",
+  "ex": "申し訳ない = sangat menyesal; mohon maaf | 申し上げる = mengatakan (rendah hati)"
+ },
+ {
+  "kanji": "様",
+  "level": "N3",
+  "en": "Esq., Way, Manner, Situation, Polite Suffix",
+  "on": "よう・しょう",
+  "kun": "さま・さん",
+  "ex": "様子 = keadaan; penampilan; tanda | 同様 = sama; serupa"
+ },
+ {
+  "kanji": "港",
+  "level": "N3",
+  "en": "Harbor",
+  "on": "こう",
+  "kun": "みなと",
+  "ex": "港 = pelabuhan | 空港 = bandara"
+ },
+ {
+  "kanji": "路",
+  "level": "N3",
+  "en": "Path, Route, Road, Distance",
+  "on": "ろ・る",
+  "kun": "-じ・みち",
+  "ex": "道路 = jalan raya | 線路 = rel kereta api; jalur rel"
+ },
+ {
+  "kanji": "他",
+  "level": "N3",
+  "en": "Other, Another, The Others",
+  "on": "た",
+  "kun": "ほか",
+  "ex": "他人 = orang lain | 他者 = orang lain"
+ },
+ {
+  "kanji": "客",
+  "level": "N3",
+  "en": "Guest, Visitor, Customer, Client",
+  "on": "きゃく・かく",
+  "kun": "",
+  "ex": "観客 = penonton | 客 = tamu; pelanggan"
+ },
+ {
+  "kanji": "登",
+  "level": "N3",
+  "en": "Ascend, Climb Up",
+  "on": "とう・と・どう",
+  "kun": "のぼ.る・あ.がる",
+  "ex": "登場 = muncul; tampil | 登山 = mendaki gunung"
+ },
+ {
+  "kanji": "速",
+  "level": "N3",
+  "en": "Quick, Fast",
+  "on": "そく",
+  "kun": "はや.い・はや-・はや.める",
+  "ex": "速度 = kecepatan | 早速 = segera; langsung"
+ },
+ {
+  "kanji": "号",
+  "level": "N3",
+  "en": "Nickname, Number, Item, Title, Pseudonym",
+  "on": "ごう",
+  "kun": "さけ.ぶ・よびな",
+  "ex": "暗証番号 = nomor PIN; kata sandi | 信号機 = lampu lalu lintas"
+ },
+ {
+  "kanji": "苦",
+  "level": "N3",
+  "en": "Suffering, Trial, Worry, Hardship, Feel Bitter",
+  "on": "く",
+  "kun": "くる.しい・-ぐる.しい・くる.しむ",
+  "ex": "苦労 = kesulitan; kerja keras; penderitaan | 苦手 = tidak pandai; lemah dalam"
+ },
+ {
+  "kanji": "具",
+  "level": "N3",
+  "en": "Tool, Utensil, Means, Possess, Ingredients",
+  "on": "ぐ",
+  "kun": "そな.える・つぶさ.に",
+  "ex": "具体的 = konkret; spesifik | 絵の具 = cat lukis"
+ },
+ {
+  "kanji": "返",
+  "level": "N3",
+  "en": "Return, Answer, Fade, Repay",
+  "on": "へん",
+  "kun": "かえ.す・-かえ.す・かえ.る",
+  "ex": "返る = kembali; pulih | お返し = hadiah balasan; kembalian"
+ },
+ {
+  "kanji": "宿",
+  "level": "N3",
+  "en": "Inn, Lodging, Relay Station, Dwell, Lodge",
+  "on": "しゅく",
+  "kun": "やど・やど.る・やど.す",
+  "ex": "合宿 = pelatihan bersama; kamp pelatihan | 宿泊 = menginap; penginapan"
+ },
+ {
+  "kanji": "薬",
+  "level": "N3",
+  "en": "Medicine, Chemical, Enamel, Gunpowder, Benefit",
+  "on": "やく",
+  "kun": "くすり",
+  "ex": "薬指 = jari manis | 薬局 = apotek"
+ },
+ {
+  "kanji": "幸",
+  "level": "N3",
+  "en": "Happiness, Blessing, Fortune",
+  "on": "こう",
+  "kun": "さいわ.い・さち・しあわ.せ",
+  "ex": "幸せ = bahagia; kebahagiaan | 幸い = keberuntungan; untungnya"
+ },
+ {
+  "kanji": "等",
+  "level": "N3",
+  "en": "Etc., And So Forth, Class (first), Quality, Equal",
+  "on": "とう",
+  "kun": "ひと.しい・など・-ら",
+  "ex": "平等 = setara; adil | 等しい = sama; setara"
+ },
+ {
+  "kanji": "曲",
+  "level": "N3",
+  "en": "Bend, Music, Melody, Composition, Pleasure",
+  "on": "きょく",
+  "kun": "ま.がる・ま.げる・くま",
+  "ex": "曲げる = membengkokkan; memutarbalikkan | 曲線 = kurva; garis lengkung"
+ },
+ {
+  "kanji": "庭",
+  "level": "N3",
+  "en": "Courtyard, Garden, Yard",
+  "on": "てい",
+  "kun": "にわ",
+  "ex": "家庭 = keluarga; rumah tangga | 校庭 = halaman sekolah; lapangan sekolah"
+ },
+ {
+  "kanji": "息",
+  "level": "N3",
+  "en": "Breath, Respiration, Son, Interest (on Money)",
+  "on": "そく",
+  "kun": "いき",
+  "ex": "息 = napas | 息子 = anak laki-laki"
+ },
+ {
+  "kanji": "列",
+  "level": "N3",
+  "en": "File, Row, Rank, Tier, Column",
+  "on": "れつ・れ",
+  "kun": "",
+  "ex": "列 = barisan; antrean | 列車 = kereta api"
+ },
+ {
+  "kanji": "遊",
+  "level": "N3",
+  "en": "Play",
+  "on": "ゆう・ゆ",
+  "kun": "あそ.ぶ・あそ.ばす",
+  "ex": "遊園地 = taman hiburan | 言葉遊び = permainan kata"
+ },
+ {
+  "kanji": "君",
+  "level": "N3",
+  "en": "Mister, You, Ruler, Male Name Suffix",
+  "on": "くん",
+  "kun": "きみ・-ぎみ",
+  "ex": "君 = kamu (ke sebaya/bawahan) | 〜君 = (sufiks panggilan laki-laki) ..."
+ },
+ {
+  "kanji": "酒",
+  "level": "N3",
+  "en": "Sake, Alcohol",
+  "on": "しゅ",
+  "kun": "さけ・さか-",
+  "ex": "酒 = minuman keras; sake | 居酒屋 = izakaya; kedai minum Jepang"
+ },
+ {
+  "kanji": "悲",
+  "level": "N3",
+  "en": "Grieve, Sad, Deplore, Regret",
+  "on": "ひ",
+  "kun": "かな.しい・かな.しむ",
+  "ex": "悲しい = sedih | 悲しみ = kesedihan; duka"
+ },
+ {
+  "kanji": "暗",
+  "level": "N3",
+  "en": "Darkness, Disappear, Shade, Informal, Grow Dark",
+  "on": "あん",
+  "kun": "くら.い・くら.む・くれ.る",
+  "ex": "暗記 = menghafal | 暗証番号 = nomor PIN; kata sandi"
+ },
+ {
+  "kanji": "陽",
+  "level": "N3",
+  "en": "Sunshine, Yang Principle, Positive, Male, Heaven",
+  "on": "よう",
+  "kun": "ひ",
+  "ex": "太陽 = matahari | 陽気 = musim yang nyaman; ceria"
+ },
+ {
+  "kanji": "歯",
+  "level": "N3",
+  "en": "Tooth, Cog",
+  "on": "し",
+  "kun": "よわい・は・よわ.い",
+  "ex": "歯磨き = menyikat gigi; pasta gigi | 虫歯 = gigi berlubang"
+ },
+ {
+  "kanji": "礼",
+  "level": "N3",
+  "en": "Salute, Bow, Ceremony, Thanks, Remuneration",
+  "on": "れい・らい",
+  "kun": "",
+  "ex": "失礼 = tidak sopan; permisi | 礼 = sopan santun; hormat; terima kasih"
+ },
+ {
+  "kanji": "昔",
+  "level": "N3",
+  "en": "Once Upon A Time, Antiquity, Old Times",
+  "on": "せき・しゃく",
+  "kun": "むかし",
+  "ex": "昔 = masa lalu; dahulu | 昔話 = cerita rakyat; legenda; kisah lama"
+ },
+ {
+  "kanji": "泳",
+  "level": "N3",
+  "en": "Swim",
+  "on": "えい",
+  "kun": "およ.ぐ",
+  "ex": "水泳 = renang; berenang | 泳ぐ = berenang"
+ },
+ {
+  "kanji": "箱",
+  "level": "N3",
+  "en": "Box, Chest, Case, Bin, Railway Car",
+  "on": "そう",
+  "kun": "はこ",
+  "ex": "ごみ箱 = tempat sampah | 巣箱 = kotak sarang burung; kotak lebah"
+ },
+ {
+  "kanji": "寒",
+  "level": "N3",
+  "en": "Cold",
+  "on": "かん",
+  "kun": "さむ.い",
+  "ex": "寒い = dingin (cuaca)"
+ },
+ {
+  "kanji": "議",
+  "level": "N3",
+  "en": "Deliberation, Consultation, Debate, Consideration",
+  "on": "ぎ",
+  "kun": "",
+  "ex": "会議 = rapat; konferensi; sidang | 不思議 = aneh; ajaib; luar biasa"
+ },
+ {
+  "kanji": "民",
+  "level": "N3",
+  "en": "People, Nation, Subjects",
+  "on": "みん",
+  "kun": "たみ",
+  "ex": "市民 = warga kota; penduduk | 国民 = warga negara; rakyat"
+ },
+ {
+  "kanji": "連",
+  "level": "N3",
+  "en": "Take Along, Lead, Join, Connect, Party",
+  "on": "れん",
+  "kun": "つら.なる・つら.ねる・つ.れる",
+  "ex": "連れる = mengajak; membawa serta | 連れ = teman seperjalanan; pendamping"
+ },
+ {
+  "kanji": "選",
+  "level": "N3",
+  "en": "Elect, Select, Choose, Prefer",
+  "on": "せん",
+  "kun": "えら.ぶ",
+  "ex": "選択 = pilihan; memilih | 選択肢 = pilihan; opsi"
+ },
+ {
+  "kanji": "関",
+  "level": "N3",
+  "en": "Connection, Barrier, Gateway, Involve, Concerning",
+  "on": "かん",
+  "kun": "せき・-ぜき・かか.わる",
+  "ex": "関わる = berkaitan; terlibat | 関する = berkaitan dengan; mengenai"
+ },
+ {
+  "kanji": "戦",
+  "level": "N3",
+  "en": "War, Battle, Match",
+  "on": "せん",
+  "kun": "いくさ・たたか.う・おのの.く",
+  "ex": "戦う = bertarung; bertanding; berjuang | 戦い = pertempuran; perang; pertandingan"
+ },
+ {
+  "kanji": "最",
+  "level": "N3",
+  "en": "Utmost, Most, Extreme",
+  "on": "さい・しゅ",
+  "kun": "もっと.も・つま",
+  "ex": "最中 = sedang berlangsung; puncak | 最低 = terendah; terburuk"
+ },
+ {
+  "kanji": "約",
+  "level": "N3",
+  "en": "Promise, Approximately, Shrink",
+  "on": "やく",
+  "kun": "つづ.まる・つづ.める・つづま.やか",
+  "ex": "約 = janji; kira-kira | 予約 = reservasi; pemesanan"
+ },
+ {
+  "kanji": "法",
+  "level": "N3",
+  "en": "Method, Law, Rule, Principle, Model",
+  "on": "ほう・はっ・ほっ",
+  "kun": "のり",
+  "ex": "法律 = hukum; undang-undang | 文法 = tata bahasa"
+ },
+ {
+  "kanji": "要",
+  "level": "N3",
+  "en": "Need, Main Point, Essence, Pivot, Key To",
+  "on": "よう",
+  "kun": "い.る・かなめ",
+  "ex": "重要 = penting | 不要 = tidak perlu; tidak berguna"
+ },
+ {
+  "kanji": "治",
+  "level": "N3",
+  "en": "Reign, Be At Peace, Calm Down, Subdue, Quell",
+  "on": "じ・ち",
+  "kun": "おさ.める・おさ.まる・なお.る",
+  "ex": "治す = menyembuhkan | 政治 = politik"
+ },
+ {
+  "kanji": "成",
+  "level": "N3",
+  "en": "Turn Into, Become, Get, Grow, Elapse",
+  "on": "せい・じょう",
+  "kun": "な.る・な.す・-な.す",
+  "ex": "完成 = selesai; rampung | 成績 = nilai; prestasi"
+ },
+ {
+  "kanji": "機",
+  "level": "N3",
+  "en": "Loom, Mechanism, Machine, Airplane, Opportunity",
+  "on": "き",
+  "kun": "はた",
+  "ex": "機会 = kesempatan; peluang | 機関 = lembaga; mesin"
+ },
+ {
+  "kanji": "加",
+  "level": "N3",
+  "en": "Add, Addition, Increase, Join, Include",
+  "on": "か",
+  "kun": "くわ.える・くわ.わる",
+  "ex": "加える = menambahkan; menyertakan | 増加 = meningkat; bertambah"
+ },
+ {
+  "kanji": "続",
+  "level": "N3",
+  "en": "Continue, Series, Sequel",
+  "on": "ぞく・しょく・こう",
+  "kun": "つづ.く・つづ.ける・つぐ.ない",
+  "ex": "続き = kelanjutan; sambungan | 降り続く = terus turun (hujan/salju)"
+ },
+ {
+  "kanji": "初",
+  "level": "N3",
+  "en": "First Time, Beginning",
+  "on": "しょ",
+  "kun": "はじ.め・はじ.めて・はつ",
+  "ex": "初級 = tingkat dasar | 最初 = pertama; awal; mula-mula"
+ },
+ {
+  "kanji": "産",
+  "level": "N3",
+  "en": "Products, Bear, Give Birth, Yield, Childbirth",
+  "on": "さん",
+  "kun": "う.む・う.まれる・うぶ-",
+  "ex": "産 = produksi ...; buatan ... | 産業 = industri"
+ },
+ {
+  "kanji": "共",
+  "level": "N3",
+  "en": "Together, Both, Neither, All, And",
+  "on": "きょう",
+  "kun": "とも・とも.に・-ども",
+  "ex": "共通 = bersama; sama | 共 = bersama; keduanya"
+ },
+ {
+  "kanji": "得",
+  "level": "N3",
+  "en": "Gain, Get, Find, Earn, Acquire",
+  "on": "とく",
+  "kun": "え.る・う.る",
+  "ex": "得る = mendapatkan; memperoleh | 納得 = memahami; setuju"
+ },
+ {
+  "kanji": "告",
+  "level": "N3",
+  "en": "Revelation, Tell, Inform, Announce",
+  "on": "こく",
+  "kun": "つ.げる",
+  "ex": "報告 = melaporkan; laporan | 広告 = iklan; promosi"
+ },
+ {
+  "kanji": "参",
+  "level": "N3",
+  "en": "Nonplussed, Three (in Documents), Going, Coming, Visiting",
+  "on": "さん・しん",
+  "kun": "まい.る・まい-・まじわる",
+  "ex": "参る = pergi; datang; berziarah (rendah hati) | 参考 = referensi; rujukan"
+ },
+ {
+  "kanji": "利",
+  "level": "N3",
+  "en": "Profit, Advantage, Benefit",
+  "on": "り",
+  "kun": "き.く",
+  "ex": "左利き = kidal | 利用 = memanfaatkan; menggunakan"
+ },
+ {
+  "kanji": "信",
+  "level": "N3",
+  "en": "Faith, Truth, Fidelity, Trust",
+  "on": "しん",
+  "kun": "",
+  "ex": "返信 = balasan (surat/pesan) | 送信 = mengirim"
+ },
+ {
+  "kanji": "側",
+  "level": "N3",
+  "en": "Side, Lean, Oppose, Regret",
+  "on": "そく",
+  "kun": "かわ・がわ・そば",
+  "ex": "内側 = sisi dalam | 裏側 = sisi belakang; bagian balik"
+ },
+ {
+  "kanji": "求",
+  "level": "N3",
+  "en": "Request, Want, Wish For, Require, Demand",
+  "on": "きゅう・ぐ",
+  "kun": "もと.める",
+  "ex": "求める = mencari; menginginkan; menuntut | 要求 = tuntutan; permintaan"
+ },
+ {
+  "kanji": "昨",
+  "level": "N3",
+  "en": "Yesterday, Previous",
+  "on": "さく",
+  "kun": "",
+  "ex": "一昨日 = kemarin lusa | 昨日 = kemarin (formal)"
+ },
+ {
+  "kanji": "官",
+  "level": "N3",
+  "en": "Bureaucrat, The Government, Organ",
+  "on": "かん",
+  "kun": "",
+  "ex": "警察官 = polisi; petugas polisi | 警官 = polisi; petugas polisi"
+ },
+ {
+  "kanji": "変",
+  "level": "N3",
+  "en": "Unusual, Change, Strange",
+  "on": "へん",
+  "kun": "か.わる・か.わり・か.える",
+  "ex": "変化 = perubahan; berubah | 相変わらず = seperti biasa; masih sama"
+ },
+ {
+  "kanji": "果",
+  "level": "N3",
+  "en": "Fruit, Reward, Carry Out, Achieve, Complete",
+  "on": "か",
+  "kun": "は.たす・はた.す・-は.たす",
+  "ex": "結果 = hasil; akibat | 効果 = efek; khasiat"
+ },
+ {
+  "kanji": "必",
+  "level": "N3",
+  "en": "Invariably, Certain, Inevitable",
+  "on": "ひつ",
+  "kun": "かなら.ず",
+  "ex": "必ずしも = belum tentu (dengan negatif) | 必ず = pasti; selalu"
+ }
+]

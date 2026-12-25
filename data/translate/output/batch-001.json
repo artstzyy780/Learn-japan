@@ -1,0 +1,602 @@
+{
+  "0cf8b148-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "satu; pertama; semua",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf8f306-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dua",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf8ca5c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tiga",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf8d25e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "empat",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf8c19c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lima",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf916a6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "enam",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf8da74-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tujuh",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf9047c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "delapan",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf8b9a4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sembilan",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0cf8e2c6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sepuluh",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh"
+  },
+  "0b6274f4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dua puluh",
+    "ex": "dua puluh orang"
+  },
+  "0b63f86a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "seratus",
+    "ex": "Nenek saya berusia seratus tahun."
+  },
+  "0b5e531a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "seribu",
+    "ex": "Tolong pinjami saya seribu yen."
+  },
+  "0b658630-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sepuluh ribu",
+    "ex": "Sepatu ini harganya sepuluh ribu yen."
+  },
+  "0b51b59c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "satu buah; satu tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b626c84-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dua buah; dua tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b591fee-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tiga buah; tiga tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b59647c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "empat buah; empat tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b573814-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "lima buah; lima tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b67a78a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "enam buah; enam tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b5a56e8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tujuh buah; tujuh tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b636c56-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "delapan buah; delapan tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b563216-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sembilan buah; sembilan tahun (usia)",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "9eeed41a-1437-11f0-82f9-432c3c480d85": {
+    "m": "sepuluh; sepuluh buah; sepuluh tahun",
+    "ex": "satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh (hitungan benda)"
+  },
+  "0b51d662-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "satu hari; seharian; suatu hari",
+    "ex": "Cuaca semakin dingin dari hari ke hari."
+  },
+  "0b51de96-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 1",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b6297c2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 2; dua hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b5928a4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 3; tiga hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b596c9c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 4; empat hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b574886-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 5; lima hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b67bc84-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 6; enam hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b5a6782-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 7; tujuh hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b637494-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 8; delapan hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b563a40-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 9; sembilan hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b5b4580-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 10; sepuluh hari",
+    "ex": "tanggal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  "0b628534-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "tanggal 20; dua puluh hari",
+    "ex": "Tanggal 20 bulan depan adalah ulang tahun adik laki-laki saya."
+  },
+  "0b51ce38-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "satu orang; sendirian",
+    "ex": "Di sana hanya ada saya seorang diri."
+  },
+  "0b628f48-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dua orang; berdua",
+    "ex": "Hari ini saya makan berdua dengan istri saya."
+  },
+  "0b56ab1a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hari Senin",
+    "ex": "Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu"
+  },
+  "0b53c846-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hari Selasa",
+    "ex": "Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu"
+  },
+  "0b5d5064-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hari Rabu",
+    "ex": "Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu"
+  },
+  "0b65ea08-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hari Kamis",
+    "ex": "Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu"
+  },
+  "0b560f20-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hari Jumat",
+    "ex": "Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu"
+  },
+  "0b61c900-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hari Sabtu",
+    "ex": "Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu"
+  },
+  "0b62c0ee-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hari Minggu",
+    "ex": "Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu"
+  },
+  "6760a674-6693-11ef-a5bb-d570c87de451": {
+    "m": "Januari",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "65623c00-679e-11ef-89c9-3b0955f1365d": {
+    "m": "Februari",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "656f04a8-679e-11ef-89c9-3b0955f1365d": {
+    "m": "Maret",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "657bb644-679e-11ef-89c9-3b0955f1365d": {
+    "m": "April",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "658873ca-679e-11ef-89c9-3b0955f1365d": {
+    "m": "Mei",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "65952d22-679e-11ef-89c9-3b0955f1365d": {
+    "m": "Juni",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "65a1e076-679e-11ef-89c9-3b0955f1365d": {
+    "m": "Juli",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "65ae992e-679e-11ef-89c9-3b0955f1365d": {
+    "m": "Agustus",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "65bb426e-679e-11ef-89c9-3b0955f1365d": {
+    "m": "September",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "65c809fe-679e-11ef-89c9-3b0955f1365d": {
+    "m": "Oktober",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "65d4c7f2-679e-11ef-89c9-3b0955f1365d": {
+    "m": "November",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "65e18802-679e-11ef-89c9-3b0955f1365d": {
+    "m": "Desember",
+    "ex": "Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember"
+  },
+  "0b4f7a02-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ya; baik",
+    "ex": "Sudah mengerti? — Ya, mengerti."
+  },
+  "0b49e0d8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ya; heeh (kasual)",
+    "ex": "Ya, mengerti."
+  },
+  "0b49f136-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ya; eh?; um",
+    "ex": "Ya, boleh saja."
+  },
+  "0b50e66c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "halo (telepon); permisi",
+    "ex": "Halo, apakah ini rumah Pak Tanaka?"
+  },
+  "66ec9e26-679e-11ef-89c9-3b0955f1365d": {
+    "m": "terima kasih",
+    "ex": "Terima kasih banyak."
+  },
+  "0b4e9312-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sangat; entah kenapa; terima kasih",
+    "ex": "Terima kasih banyak."
+  },
+  "6cd73fc4-b061-11ef-b775-e7560ea47657": {
+    "m": "sama-sama",
+    "ex": "\"Terima kasih atas hadiahnya.\" \"Sama-sama.\""
+  },
+  "685e0a2e-679e-11ef-89c9-3b0955f1365d": {
+    "m": "maaf; permisi",
+    "ex": "Maaf saya terlambat."
+  },
+  "6660b5a0-679e-11ef-89c9-3b0955f1365d": {
+    "m": "maaf; mohon maaf",
+    "ex": "Maaf saya datang terlambat."
+  },
+  "79b6923c-679e-11ef-89c9-3b0955f1365d": {
+    "m": "selamat pagi",
+    "ex": "Selamat pagi."
+  },
+  "79afe1d0-679e-11ef-89c9-3b0955f1365d": {
+    "m": "selamat siang; halo",
+    "ex": "Selamat siang, Guru."
+  },
+  "79c97ece-679e-11ef-89c9-3b0955f1365d": {
+    "m": "selamat malam",
+    "ex": "Selamat malam. Permisi masuk."
+  },
+  "79c5b852-679e-11ef-89c9-3b0955f1365d": {
+    "m": "selamat tinggal; sampai jumpa",
+    "ex": "Selamat tinggal semuanya."
+  },
+  "79cfff42-679e-11ef-89c9-3b0955f1365d": {
+    "m": "salam kenal; senang bertemu Anda",
+    "ex": "Salam kenal, nama saya Tanaka."
+  },
+  "7ae438ee-679e-11ef-89c9-3b0955f1365d": {
+    "m": "selamat datang",
+    "ex": "Selamat datang. Silakan masuk."
+  },
+  "6cd22142-b061-11ef-b775-e7560ea47657": {
+    "m": "selamat",
+    "ex": "Selamat tahun baru."
+  },
+  "0b48efca-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kamu; Anda",
+    "ex": "Apakah ini tas milik Anda?"
+  },
+  "0b63ade2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dia (laki-laki); pacar (laki-laki)",
+    "ex": "Dia pandai menggambar."
+  },
+  "0b63b5ee-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "dia (perempuan); pacar (perempuan)",
+    "ex": "Dia adalah teman sekelas saya."
+  },
+  "0b4b96da-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ini",
+    "ex": "Tolong berikan saya yang ini."
+  },
+  "0b4d2252-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "itu (dekat lawan bicara)",
+    "ex": "Itu beli di mana?"
+  },
+  "0b493e76-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "itu (jauh dari keduanya)",
+    "ex": "Apa itu?"
+  },
+  "0b4edc64-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "yang mana",
+    "ex": "Di antara ini, mana yang kamu suka?"
+  },
+  "0b4b664c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ini (diikuti nomina)",
+    "ex": "kemeja ini"
+  },
+  "0b4d018c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "itu (dekat lawan bicara, + nomina)",
+    "ex": "Tolong ambilkan pensil itu."
+  },
+  "0b48fc04-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "itu (jauh, + nomina)",
+    "ex": "Tas hitam itu milik siapa?"
+  },
+  "0b4ecc4c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "yang mana (+ nomina)",
+    "ex": "Bunga mana yang kamu suka?"
+  },
+  "0b4b4554-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "di sini; sini",
+    "ex": "Di sini ada buku."
+  },
+  "0b4cdc34-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "di situ; situ",
+    "ex": "Silakan duduk di situ."
+  },
+  "0b48cf04-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "di sana; sana",
+    "ex": "Di sana ada halte bus."
+  },
+  "0b4ea398-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "di mana; mana",
+    "ex": "Buku itu diletakkan di mana?"
+  },
+  "0b4b55a8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebelah sini; ini (lisan)",
+    "ex": "Tolong datang ke sebelah sini."
+  },
+  "0b4cf782-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebelah situ; itu (lisan)",
+    "ex": "Yang di sebelah situ kamar saya."
+  },
+  "0b48e796-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebelah sana; orang itu (lisan)",
+    "ex": "Kantor pos ada di sebelah sana."
+  },
+  "0b4eb400-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebelah mana; yang mana (lisan)",
+    "ex": "Arah barat sebelah mana?"
+  },
+  "0b4b4d60-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebelah sini; ini (sopan)",
+    "ex": "Meja resepsionis ada di sebelah sini."
+  },
+  "0b4cef26-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebelah situ; Anda (sopan)",
+    "ex": "Saya akan tiba di sana sore hari."
+  },
+  "0b48df3a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebelah sana; beliau (sopan)",
+    "ex": "Mari kita coba pergi ke sebelah sana."
+  },
+  "0b4eabea-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "sebelah mana; yang mana (sopan)",
+    "ex": "Pergi ke arah mana?"
+  },
+  "0b4b9ec8-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "seperti ini; begini",
+    "ex": "Baru pertama kali saya membaca buku semenarik ini."
+  },
+  "0b6e513e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "seperti itu; begitu",
+    "ex": "Dengan cara seperti itu tidak akan berhasil."
+  },
+  "0b695d78-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "seperti itu (jauh); semacam itu",
+    "ex": "Saya tidak menyangka dia orang yang seperti itu."
+  },
+  "0b4eec90-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "seperti apa; yang bagaimana",
+    "ex": "Ada keperluan apa?"
+  },
+  "0b48b5e6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ah; oh; ya",
+    "ex": "Oh, begitu ya!"
+  },
+  "0b6bc07c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "begini; seperti ini",
+    "ex": "Huruf sekecil ini tidak bisa saya baca."
+  },
+  "0b4ccb7c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "begitu; ya; benar",
+    "ex": "Saya juga berpikir begitu."
+  },
+  "0bc18d04-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "yang seperti ini; semacam ini",
+    "ex": "hal seperti ini"
+  },
+  "6607a65e-679e-11ef-89c9-3b0955f1365d": {
+    "m": "yang seperti apa; bagaimana",
+    "ex": "Orang itu orang yang seperti apa?"
+  },
+  "0b4ee43e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berapa banyak; seberapa",
+    "ex": "Berapa berat gajah ini?"
+  },
+  "0b4f0d6a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "mengapa; kenapa",
+    "ex": "Kenapa tidak datang?"
+  },
+  "0b4e727e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "bagaimana",
+    "ex": "Bagaimana pendapatmu?"
+  },
+  "0b4e8336-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kenapa; mengapa; bagaimana",
+    "ex": "Kenapa kamu menangis?"
+  },
+  "0b498214-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kapan",
+    "ex": "Kapan dia akan datang?"
+  },
+  "0b497896-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berapa (harga/jumlah); seberapa pun",
+    "ex": "Berapa harga sepatu ini?"
+  },
+  "0b497026-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "berapa banyak; berapa umur",
+    "ex": "Ada berapa?"
+  },
+  "0b4ec422-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "siapa (sopan)",
+    "ex": "Permisi, maaf dengan siapa?"
+  },
+  "79cfb35c-679e-11ef-89c9-3b0955f1365d": {
+    "m": "berapa hari; tanggal berapa",
+    "ex": "Butuh berapa hari?"
+  },
+  "79b186b6-679e-11ef-89c9-3b0955f1365d": {
+    "m": "berapa orang",
+    "ex": "Ada berapa orang di dalam kelas?"
+  },
+  "79b1e782-679e-11ef-89c9-3b0955f1365d": {
+    "m": "berapa tahun; tahun berapa",
+    "ex": "Butuh berapa tahun untuk menyelesaikannya?"
+  },
+  "69b5623c-679e-11ef-89c9-3b0955f1365d": {
+    "m": "berapa kali",
+    "ex": "Sudah dicoba berapa kali pun tetap tidak bisa."
+  },
+  "667a24e0-679e-11ef-89c9-3b0955f1365d": {
+    "m": "berapa kali; berapa derajat",
+    "ex": "Sudah dicoba berkali-kali tetap tidak berhasil."
+  },
+  "0b5ddd72-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "merah; warna merah",
+    "ex": "Lampu lalu lintas berubah menjadi merah."
+  },
+  "0b5dbcca-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "biru; hijau; lampu hijau",
+    "ex": "langit biru"
+  },
+  "0b634b72-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "putih; warna putih",
+    "ex": "blus putih"
+  },
+  "0b580df2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hitam; warna hitam",
+    "ex": "Apakah ada pulpen warna hitam?"
+  },
+  "0b673be2-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hijau; warna hijau",
+    "ex": "pepohonan hijau"
+  },
+  "0b60840a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "cokelat; warna cokelat",
+    "ex": "pakaian berwarna cokelat"
+  },
+  "0b5de5ce-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "merah",
+    "ex": "Langit senja berwarna merah."
+  },
+  "0b5dc4f4-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "biru; hijau; pucat",
+    "ex": "langit biru"
+  },
+  "0b635374-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "putih; kosong",
+    "ex": "Kulitnya putih."
+  },
+  "0b581860-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "hitam; kotor; jahat",
+    "ex": "Dia mengenakan gaun hitam."
+  },
+  "0b52fa06-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kuning",
+    "ex": "Saya membelikan mawar kuning untuknya."
+  },
+  "0b84adee-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "cokelat",
+    "ex": "Tangan menjadi cokelat karena lumpur."
+  },
+  "0b6420f6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ayah (sendiri)",
+    "ex": "teman ayah"
+  },
+  "67461604-679e-11ef-89c9-3b0955f1365d": {
+    "m": "ibu (sendiri)",
+    "ex": "Kemarin saya mengobrol dengan ibu."
+  },
+  "0b566268-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kakak laki-laki (sendiri)",
+    "ex": "Kakak laki-laki saya pandai berenang."
+  },
+  "0b7cbc56-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kakak perempuan (sendiri)",
+    "ex": "Kakak perempuan saya adalah mahasiswa."
+  },
+  "0b61542a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "adik laki-laki (sendiri)",
+    "ex": "Adik laki-laki saya suka bisbol."
+  },
+  "0b6544ae-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "adik perempuan (sendiri)",
+    "ex": "Adik perempuan saya adalah murid SD."
+  },
+  "0b671068-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kedua orang tua",
+    "ex": "Orang tua saya tinggal di Osaka."
+  },
+  "0b5cfede-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "orang tua",
+    "ex": "kehilangan orang tua"
+  },
+  "0b539538-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "keluarga",
+    "ex": "Keluarga Anda terdiri dari berapa orang?"
+  },
+  "0b64189a-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "suami",
+    "ex": "Suami saya adalah karyawan kantor."
+  },
+  "0b7bd46c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "istri",
+    "ex": "Hari ini adalah ulang tahun istri saya."
+  },
+  "0b52d63e-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "istri (orang lain); nyonya",
+    "ex": "Kemarin saya bertemu istrimu."
+  },
+  "0b82cd26-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kakek",
+    "ex": "Kakek sehat."
+  },
+  "0b82d550-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "nenek",
+    "ex": "Nenek lahir di Kyoto."
+  },
+  "0b4a9776-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ayah; bapak",
+    "ex": "Ayah adalah karyawan perusahaan."
+  },
+  "0b4a9fbe-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "ibu; mama",
+    "ex": "Dia sudah menjadi seorang ibu."
+  },
+  "0b4a6eae-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kakak laki-laki; mas",
+    "ex": "Kakak laki-lakimu umur berapa?"
+  },
+  "0b4a7f5c-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "kakak perempuan; mbak",
+    "ex": "Kemarin saya bertemu kakak perempuanmu."
+  },
+  "0b4a09e6-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "paman",
+    "ex": "Paman bekerja di bank."
+  },
+  "0b4a1cec-2ed7-11ef-a183-99ad05e145f0": {
+    "m": "paman; om",
+    "ex": "Kemarin saya bertemu paman."
+  }
+}

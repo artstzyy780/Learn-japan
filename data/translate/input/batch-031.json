@@ -1,0 +1,1509 @@
+[
+ {
+  "id": "0c41ff7a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "不良",
+  "reading": "ふりょう",
+  "pos": "名・ナ形",
+  "zh": "不好；品行不佳",
+  "en": "bad, poor, inferior; delinquent, hoodlum, hooligan",
+  "ex": "消化不良",
+  "ex_zh": "消化不良"
+ },
+ {
+  "id": "0bfc62a8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "後者",
+  "reading": "こうしゃ",
+  "pos": "名",
+  "zh": "后者；后世的人",
+  "en": "the latter, the second; successor, descendant",
+  "ex": "前者",
+  "ex_zh": "前者"
+ },
+ {
+  "id": "79b7a5aa-679e-11ef-89c9-3b0955f1365d",
+  "term": "保護者",
+  "reading": "ほごしゃ",
+  "pos": "名",
+  "zh": "监护人，家长",
+  "en": "guardian, protector, patron",
+  "ex": "保護者と面談する",
+  "ex_zh": "与监护人面谈"
+ },
+ {
+  "id": "0bb6d396-2ed7-11ef-a183-99ad05e145f0",
+  "term": "批判",
+  "reading": "ひはん",
+  "pos": "名・他動3",
+  "zh": "批评，批判",
+  "en": "criticism, judgement, judgment",
+  "ex": "批判に耳を傾ける",
+  "ex_zh": "倾听批评"
+ },
+ {
+  "id": "0c174334-2ed7-11ef-a183-99ad05e145f0",
+  "term": "籠",
+  "reading": "かご",
+  "pos": "名",
+  "zh": "笼子，筐",
+  "en": "basket (shopping, etc.), hamper, cage",
+  "ex": "鳥籠",
+  "ex_zh": "鸟笼"
+ },
+ {
+  "id": "0c7c470c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "訂正",
+  "reading": "ていせい",
+  "pos": "名・他動3",
+  "zh": "订正，改正，更正（言语、文字或文章中的错误）",
+  "en": "correction, revision, amendment",
+  "ex": "誤りを訂正する",
+  "ex_zh": "订正错误"
+ },
+ {
+  "id": "0cd0e190-2ed7-11ef-a183-99ad05e145f0",
+  "term": "触れ合う",
+  "reading": "ふれあう",
+  "pos": "自動1",
+  "zh": "接触；（心灵的）碰撞",
+  "en": "to come into contact with, to touch (each other), to have a brush with",
+  "ex": "手と手が触れ合った",
+  "ex_zh": "手碰了手"
+ },
+ {
+  "id": "0c0e2e70-2ed7-11ef-a183-99ad05e145f0",
+  "term": "納める",
+  "reading": "おさめる",
+  "pos": "他動2",
+  "zh": "收下；缴纳；收纳",
+  "en": "to put (into), to put away (in), to put back (in); to pay (fees, taxes, etc.), to deliver, to supply; to accept (a gift or money)",
+  "ex": "どうぞお納めください",
+  "ex_zh": "请您收下"
+ },
+ {
+  "id": "0c613ec6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "極める",
+  "reading": "きわめる",
+  "pos": "他動2",
+  "zh": "达到极点；彻底查明",
+  "en": "to carry to extremes, to go to the end of something, to reach the limits of something; to reach the peak of something (e.g. luxury, hardships, etc), to be extremely (e.g. busy); to exhaust completely, to have nothing left (e.g. to say)",
+  "ex": "贅沢を極める",
+  "ex_zh": "极尽奢华"
+ },
+ {
+  "id": "7a04048a-4b5a-11f1-a630-0ddc817ad47e",
+  "term": "引っ込む",
+  "reading": "ひっこむ",
+  "pos": "自動1",
+  "zh": "缩进；凹入；隐退",
+  "en": "to draw back, to sink, to cave in; to be set back (e.g. from a road); to withdraw (e.g. from the public eye), to retire to (somewhere), to stay indoors",
+  "ex": "モグラが穴から頭を出したがすぐ引っ込んだ",
+  "ex_zh": "鼹鼠从洞中探出头来又立刻缩了回去"
+ },
+ {
+  "id": "0b7d432e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "詩",
+  "reading": "し",
+  "pos": "名",
+  "zh": "诗",
+  "en": "poem, poetry, verse; Chinese poem",
+  "ex": "詩を作る",
+  "ex_zh": "作诗"
+ },
+ {
+  "id": "0c6768aa-2ed7-11ef-a183-99ad05e145f0",
+  "term": "合間",
+  "reading": "あいま",
+  "pos": "名",
+  "zh": "空闲时间，余暇",
+  "en": "interval, break, pause; gap (between objects), interval, opening",
+  "ex": "仕事の合間を縫ってコンサートに出かける",
+  "ex_zh": "利用工作的余暇去听音乐会"
+ },
+ {
+  "id": "0bf7987c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "活用",
+  "reading": "かつよう",
+  "pos": "名・自他動3",
+  "zh": "有效利用；词尾变化，活用",
+  "en": "practical use, application, making good use of; conjugation, inflection",
+  "ex": "人材を活用する",
+  "ex_zh": "充分地利用人才"
+ },
+ {
+  "id": "0bf7f34e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "甘やかす",
+  "reading": "あまやかす",
+  "pos": "他動1",
+  "zh": "宠，惯",
+  "en": "to pamper, to spoil",
+  "ex": "子どもを甘やかす",
+  "ex_zh": "娇惯孩子"
+ },
+ {
+  "id": "0bfb0e58-2ed7-11ef-a183-99ad05e145f0",
+  "term": "劇",
+  "reading": "げき",
+  "pos": "名",
+  "zh": "戏剧；剧烈",
+  "en": "drama, play; powerful drug",
+  "ex": "時代劇",
+  "ex_zh": "古装剧"
+ },
+ {
+  "id": "0be8812a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "継続",
+  "reading": "けいぞく",
+  "pos": "名・自他動3",
+  "zh": "继续，接续",
+  "en": "continuation, continuance, maintenance",
+  "ex": "研究を継続する",
+  "ex_zh": "继续研究"
+ },
+ {
+  "id": "0c28b290-2ed7-11ef-a183-99ad05e145f0",
+  "term": "業務",
+  "reading": "ぎょうむ",
+  "pos": "名",
+  "zh": "业务",
+  "en": "business, work, operations",
+  "ex": "業務に精通する",
+  "ex_zh": "精通业务"
+ },
+ {
+  "id": "0b8da8b8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "あいにく",
+  "reading": "あいにく",
+  "pos": "副・ナ形",
+  "zh": "不凑巧，偏巧",
+  "en": "unfortunately, sorry, but ...",
+  "ex": "あいにく佐藤は外出中です",
+  "ex_zh": "不凑巧佐藤外出了"
+ },
+ {
+  "id": "0c095e36-2ed7-11ef-a183-99ad05e145f0",
+  "term": "滝",
+  "reading": "たき",
+  "pos": "名",
+  "zh": "瀑布",
+  "en": "waterfall; rapids",
+  "ex": "汗が滝のように流れ落ちる",
+  "ex_zh": "汗如雨下"
+ },
+ {
+  "id": "0c605164-2ed7-11ef-a183-99ad05e145f0",
+  "term": "境遇",
+  "reading": "きょうぐう",
+  "pos": "名",
+  "zh": "境遇，处境",
+  "en": "one's circumstances, environment, situation (in life)",
+  "ex": "恵まれた境遇にある",
+  "ex_zh": "得天独厚的环境"
+ },
+ {
+  "id": "79b7f85c-679e-11ef-89c9-3b0955f1365d",
+  "term": "根元",
+  "reading": "ねもと",
+  "pos": "名",
+  "zh": "根；根源，根本",
+  "en": "base (of a plant, tree, pillar, etc.), (part near the) root, roots (of one's hair); root (e.g. of a problem), source",
+  "ex": "その木は根元から折れた",
+  "ex_zh": "那棵树从根上折断了"
+ },
+ {
+  "id": "0bdd3392-2ed7-11ef-a183-99ad05e145f0",
+  "term": "飛び上がる",
+  "reading": "とびあがる",
+  "pos": "自動1",
+  "zh": "跳起；飞向天空；跳级",
+  "en": "to jump up, to leap up, to spring up; to fly up (into the sky), to soar up, to take off; to jump ahead, to skip ahead",
+  "ex": "びっくりして飛び上がる",
+  "ex_zh": "吓得跳起来"
+ },
+ {
+  "id": "0b9e984e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "旗",
+  "reading": "はた",
+  "pos": "名",
+  "zh": "旗帜",
+  "en": "flag; banner (administrative division of Inner Mongolia)",
+  "ex": "旗を上げる",
+  "ex_zh": "升旗"
+ },
+ {
+  "id": "0c142b40-2ed7-11ef-a183-99ad05e145f0",
+  "term": "目前",
+  "reading": "もくぜん",
+  "pos": "名",
+  "zh": "眼前",
+  "en": "before one's very eyes, under one's nose, imminence",
+  "ex": "頂上を目前にして引き返す",
+  "ex_zh": "在即将到达山顶时折返"
+ },
+ {
+  "id": "79b81eea-679e-11ef-89c9-3b0955f1365d",
+  "term": "画像",
+  "reading": "がぞう",
+  "pos": "名",
+  "zh": "肖像画；影像，图像",
+  "en": "image, picture, portrait",
+  "ex": "画像を描く",
+  "ex_zh": "画肖像画"
+ },
+ {
+  "id": "79b83826-679e-11ef-89c9-3b0955f1365d",
+  "term": "ターゲット",
+  "reading": "ターゲット",
+  "pos": "名",
+  "zh": "目标，对象",
+  "en": "target",
+  "origin": "target",
+  "ex": "この新製品は10代の女性をターゲットに開発したものです",
+  "ex_zh": "这款新产品是针对十几岁的女性开发的"
+ },
+ {
+  "id": "0bf2fb1e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "リズム",
+  "reading": "リズム",
+  "pos": "名",
+  "zh": "节奏，拍子；韵律",
+  "en": "rhythm",
+  "origin": "rhythm",
+  "ex": "生活のリズムが狂う",
+  "ex_zh": "生活节奏出现紊乱"
+ },
+ {
+  "id": "0b605aa2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "地震",
+  "reading": "じしん",
+  "pos": "名",
+  "zh": "地震",
+  "en": "earthquake",
+  "ex": "マグニチュード7.5の強い地震が発生した",
+  "ex_zh": "发生了震级为七点五级的强烈地震"
+ },
+ {
+  "id": "0c252116-2ed7-11ef-a183-99ad05e145f0",
+  "term": "皆無",
+  "reading": "かいむ",
+  "pos": "名・ナ形",
+  "zh": "全无，毫无",
+  "en": "nonexistent, nil, none",
+  "ex": "昇給の見込みが皆無だ",
+  "ex_zh": "完全没有加薪的希望"
+ },
+ {
+  "id": "0bc16072-2ed7-11ef-a183-99ad05e145f0",
+  "term": "きらきら",
+  "reading": "きらきら",
+  "pos": "副・自動3",
+  "zh": "闪烁，闪耀，耀眼",
+  "en": "glittering, sparkling, glistening",
+  "ex": "星がきらきらと光る",
+  "ex_zh": "星光闪耀"
+ },
+ {
+  "id": "79b849ce-679e-11ef-89c9-3b0955f1365d",
+  "term": "価値観",
+  "reading": "かちかん",
+  "pos": "名",
+  "zh": "价值观",
+  "en": "sense of values, values, value system",
+  "ex": "彼とは価値観が違う",
+  "ex_zh": "和他价值观不同"
+ },
+ {
+  "id": "0ba34812-2ed7-11ef-a183-99ad05e145f0",
+  "term": "公開",
+  "reading": "こうかい",
+  "pos": "名・他動3",
+  "zh": "公开",
+  "en": "opening to the public, making available to the public, exhibiting",
+  "ex": "秘密を公開する",
+  "ex_zh": "把秘密公开出来"
+ },
+ {
+  "id": "0bb6f4ac-2ed7-11ef-a183-99ad05e145f0",
+  "term": "費用",
+  "reading": "ひよう",
+  "pos": "名",
+  "zh": "费用",
+  "en": "cost, expense",
+  "ex": "旅行の費用をためる",
+  "ex_zh": "攒旅行费用"
+ },
+ {
+  "id": "0c38cab8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "戦略",
+  "reading": "せんりゃく",
+  "pos": "名",
+  "zh": "战略，战术",
+  "en": "strategy, tactics",
+  "ex": "営業戦略を立てる",
+  "ex_zh": "制定营销战略"
+ },
+ {
+  "id": "0c2b1a30-2ed7-11ef-a183-99ad05e145f0",
+  "term": "現地",
+  "reading": "げんち",
+  "pos": "名",
+  "zh": "现场，当地；现居住地",
+  "en": "actual place, actual location, the spot; place where one is currently living",
+  "ex": "現地に赴く",
+  "ex_zh": "奔赴现场"
+ },
+ {
+  "id": "0bdcb318-2ed7-11ef-a183-99ad05e145f0",
+  "term": "半日",
+  "reading": "はんにち",
+  "pos": "名",
+  "zh": "半天",
+  "en": "half day",
+  "ex": "あしたは半日休みです",
+  "ex_zh": "明天休息半天"
+ },
+ {
+  "id": "0bdb92bc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "日差し",
+  "reading": "ひざし",
+  "pos": "名",
+  "zh": "阳光",
+  "en": "sunlight, rays of the Sun",
+  "ex": "日差しが眩しい",
+  "ex_zh": "阳光晃眼"
+ },
+ {
+  "id": "0c284bfc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "恐れ",
+  "reading": "おそれ",
+  "pos": "名",
+  "zh": "恐惧；忧虑，担心",
+  "en": "fear, horror, anxiety; risk, danger, likelihood; awe, reverence",
+  "ex": "恐れをいだく",
+  "ex_zh": "心怀恐惧"
+ },
+ {
+  "id": "0c02424a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "出世",
+  "reading": "しゅっせ",
+  "pos": "名・自動3",
+  "zh": "出人头地，升职",
+  "en": "success in life, getting ahead, successful career",
+  "ex": "立身出世",
+  "ex_zh": "出人头地"
+ },
+ {
+  "id": "0c596fca-2ed7-11ef-a183-99ad05e145f0",
+  "term": "臆病",
+  "reading": "おくびょう",
+  "pos": "名・ナ形",
+  "zh": "胆小，胆怯",
+  "en": "cowardly, timid, easily frightened",
+  "ex": "臆病者",
+  "ex_zh": "胆小的人"
+ },
+ {
+  "id": "0c686e94-2ed7-11ef-a183-99ad05e145f0",
+  "term": "最善",
+  "reading": "さいぜん",
+  "pos": "名",
+  "zh": "最好；全力",
+  "en": "the very best, utmost",
+  "ex": "最善の方法",
+  "ex_zh": "最好的办法"
+ },
+ {
+  "id": "0c062c98-2ed7-11ef-a183-99ad05e145f0",
+  "term": "制度",
+  "reading": "せいど",
+  "pos": "名",
+  "zh": "制度，规定",
+  "en": "system, institution, organization",
+  "ex": "選挙制度を改める",
+  "ex_zh": "改革选举制度"
+ },
+ {
+  "id": "0ba9999c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "縮める",
+  "reading": "ちぢめる",
+  "pos": "他動2",
+  "zh": "缩短，缩小；蜷曲",
+  "en": "to shorten, to reduce, to condense; to crumple (fabric), to wrinkle; to make (one's body) smaller, to draw in (one's legs), to duck (one's head)",
+  "ex": "期限を縮める",
+  "ex_zh": "缩短期限"
+ },
+ {
+  "id": "0c08a77a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "尊重",
+  "reading": "そんちょう",
+  "pos": "名・他動3",
+  "zh": "尊重",
+  "en": "respect, esteem, regard",
+  "ex": "相手の意見を尊重する",
+  "ex_zh": "尊重对方的意见"
+ },
+ {
+  "id": "0bf3927c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "委員",
+  "reading": "いいん",
+  "pos": "名",
+  "zh": "委员，负责人",
+  "en": "committee member",
+  "ex": "委員に任命される",
+  "ex_zh": "被任命为委员"
+ },
+ {
+  "id": "0c4f0346-2ed7-11ef-a183-99ad05e145f0",
+  "term": "つくづく",
+  "reading": "つくづく",
+  "pos": "副",
+  "zh": "仔细，用心；痛切，深切",
+  "en": "deeply, keenly, severely; intently, carefully, closely",
+  "ex": "この国の将来をつくづくと考えた",
+  "ex_zh": "仔细思考这个国家的未来"
+ },
+ {
+  "id": "0c278960-2ed7-11ef-a183-99ad05e145f0",
+  "term": "および",
+  "reading": "および",
+  "pos": "接",
+  "zh": "以及",
+  "en": "and, as well as",
+  "ex": "住所、氏名及び年齢をここに記入してください",
+  "ex_zh": "请在这里填上地址，姓名及年龄"
+ },
+ {
+  "id": "0c190d86-2ed7-11ef-a183-99ad05e145f0",
+  "term": "並み",
+  "reading": "なみ",
+  "pos": "名・接尾",
+  "zh": "（並み）与……同样的程度；（並）普通，中等",
+  "en": "average, medium, common; mid-grade (item), regular grade; same level as, equal to, equivalent to",
+  "ex": "プロ並み",
+  "ex_zh": "与专家一样的水平"
+ },
+ {
+  "id": "0c3bacc4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "大幅",
+  "reading": "おおはば",
+  "pos": "名・ナ形",
+  "zh": "大幅度",
+  "en": "big, large, drastic; full-width cloth (approx. 72 cm wide for traditional Japanese clothing; approx. 140 cm wide for Western clothing)",
+  "ex": "大幅に減る",
+  "ex_zh": "大幅度地减少"
+ },
+ {
+  "id": "0bfd77a6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "貢献",
+  "reading": "こうけん",
+  "pos": "名・自動3",
+  "zh": "贡献",
+  "en": "contribution (furthering a goal or cause), services (to a cause); paying tribute, tribute",
+  "ex": "世界平和に貢献する",
+  "ex_zh": "为世界和平做出贡献"
+ },
+ {
+  "id": "0b9f163e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "記者",
+  "reading": "きしゃ",
+  "pos": "名",
+  "zh": "记者",
+  "en": "reporter, journalist",
+  "ex": "新聞記者",
+  "ex_zh": "新闻记者，报社记者"
+ },
+ {
+  "id": "0c24a59c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "快い",
+  "reading": "こころよい",
+  "pos": "イ形",
+  "zh": "心情舒畅的；爽快的",
+  "en": "pleasant, agreeable, comfortable",
+  "ex": "春風が快くほおをなでる",
+  "ex_zh": "春风惬意地掠过面庞"
+ },
+ {
+  "id": "0c219a78-2ed7-11ef-a183-99ad05e145f0",
+  "term": "もとより",
+  "reading": "もとより",
+  "pos": "副",
+  "zh": "本来；（多く「AはもとよりBも」の形で）A自不必说，B也……",
+  "en": "from the beginning, from the first, all along; of course; not to mention ..., not only ... but also ..., to say nothing of ...",
+  "ex": "それはもとより明らかだった",
+  "ex_zh": "那本来就很明显"
+ },
+ {
+  "id": "0bc262a6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "しわ",
+  "reading": "しわ",
+  "pos": "名",
+  "zh": "皱纹；褶皱",
+  "en": "wrinkle, crease; ripple",
+  "ex": "めっきりしわが増えた",
+  "ex_zh": "皱纹明显增多"
+ },
+ {
+  "id": "0c14c104-2ed7-11ef-a183-99ad05e145f0",
+  "term": "有無",
+  "reading": "うむ",
+  "pos": "名",
+  "zh": "有无",
+  "en": "existence or nonexistence, presence or absence; consent or refusal, yes or no",
+  "ex": "経験の有無を問わず",
+  "ex_zh": "无论有没有经验"
+ },
+ {
+  "id": "0b80a67c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "食卓",
+  "reading": "しょくたく",
+  "pos": "名",
+  "zh": "餐桌",
+  "en": "dining table",
+  "ex": "食卓用ナプキン",
+  "ex_zh": "餐巾纸"
+ },
+ {
+  "id": "0bf82cce-2ed7-11ef-a183-99ad05e145f0",
+  "term": "願望",
+  "reading": "がんぼう",
+  "pos": "他動3・名",
+  "zh": "愿望",
+  "en": "desire, wish, aspiration",
+  "ex": "願望を遂げる",
+  "ex_zh": "实现愿望"
+ },
+ {
+  "id": "0c245164-2ed7-11ef-a183-99ad05e145f0",
+  "term": "仮",
+  "reading": "かり",
+  "pos": "名",
+  "zh": "临时的；假的",
+  "en": "temporary, provisional, interim; fictitious, assumed (name), alias; hypothetical, theoretical",
+  "ex": "仮採用",
+  "ex_zh": "临时录用"
+ },
+ {
+  "id": "79b8b058-679e-11ef-89c9-3b0955f1365d",
+  "term": "手早い",
+  "reading": "てばやい",
+  "pos": "イ形",
+  "zh": "麻利，敏捷",
+  "en": "nimble, quick, agile",
+  "ex": "用件を手早くかたづける",
+  "ex_zh": "迅速处理事务"
+ },
+ {
+  "id": "0ca6eed0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "威嚇",
+  "reading": "いかく",
+  "pos": "名・他動3",
+  "zh": "威吓",
+  "en": "threat, intimidation, menace",
+  "ex": "犬が牙をむいて人を威嚇する",
+  "ex_zh": "狗龇牙咧嘴地吓唬人"
+ },
+ {
+  "id": "0c77e680-2ed7-11ef-a183-99ad05e145f0",
+  "term": "対決",
+  "reading": "たいけつ",
+  "pos": "名・自動3",
+  "zh": "对决；面对（困难等）",
+  "en": "confrontation, showdown",
+  "ex": "両雄の対決",
+  "ex_zh": "双雄对决"
+ },
+ {
+  "id": "0c4735da-2ed7-11ef-a183-99ad05e145f0",
+  "term": "旅立つ",
+  "reading": "たびだつ",
+  "pos": "自動1",
+  "zh": "启程",
+  "en": "to begin a trip, to depart, to embark; to die, to pass away, to depart this life",
+  "ex": "東京に旅立つ",
+  "ex_zh": "启程去东京"
+ },
+ {
+  "id": "b951aad0-692e-11ef-95f0-b30e867324a9",
+  "term": "関わり",
+  "reading": "かかわり",
+  "pos": "名",
+  "zh": "关系，相干",
+  "en": "relation, connection",
+  "ex": "私はその事件とは何の関わりもない",
+  "ex_zh": "我与那起事件毫无关联"
+ },
+ {
+  "id": "0c09687c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "濁る",
+  "reading": "にごる",
+  "pos": "自動1",
+  "zh": "浑浊；声音变嘶哑；变浊音",
+  "en": "to become muddy, to become cloudy, to become turbid; to become dull (of a sound, color, etc.), to become indistinct, to become fuzzy; to become impure (of one's heart, a society, etc.), to be corrupted, to be polluted",
+  "ex": "空気が濁っている",
+  "ex_zh": "空气污浊"
+ },
+ {
+  "id": "79b8c0b6-679e-11ef-89c9-3b0955f1365d",
+  "term": "存在感",
+  "reading": "そんざいかん",
+  "pos": "名",
+  "zh": "存在感",
+  "en": "(sense of) presence",
+  "ex": "存在感の薄い人",
+  "ex_zh": "存在感薄弱的人"
+ },
+ {
+  "id": "0bff3370-2ed7-11ef-a183-99ad05e145f0",
+  "term": "雑談",
+  "reading": "ざつだん",
+  "pos": "名・自動3",
+  "zh": "闲谈，闲聊",
+  "en": "chatting, idle talk",
+  "ex": "友人と雑談する",
+  "ex_zh": "和朋友闲聊"
+ },
+ {
+  "id": "0c9afb5c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ぞっと",
+  "reading": "ぞっと",
+  "pos": "副・自動3",
+  "zh": "因寒冷、恐惧或强烈感动而颤抖的样子",
+  "en": "shuddering, shivering, trembling",
+  "ex": "殺人事件の現場を見て、ぞっとした",
+  "ex_zh": "看到了杀人事件的现场，感到毛骨悚然"
+ },
+ {
+  "id": "0c1c5b4e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "コツ",
+  "reading": "こつ",
+  "pos": "名",
+  "zh": "要领，要害",
+  "en": "knack, skill, trick; bone, skeleton; cremated remains (esp. the bones), ashes",
+  "ex": "コツをつかむ",
+  "ex_zh": "抓住要害"
+ },
+ {
+  "id": "0bb4a256-2ed7-11ef-a183-99ad05e145f0",
+  "term": "得",
+  "reading": "とく",
+  "pos": "名・ナ形",
+  "zh": "收益；有利",
+  "en": "profit, advantage, benefit; rebirth in paradise, entering nirvana",
+  "ex": "そのほうがお得だろう",
+  "ex_zh": "那样比较划算吧"
+ },
+ {
+  "id": "0c08e00a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "体制",
+  "reading": "たいせい",
+  "pos": "名",
+  "zh": "体制",
+  "en": "order, system, structure; the establishment, (ruling) regime, those in power; structural plan, body plan, anatomy",
+  "ex": "経営の体制を立て直す",
+  "ex_zh": "重整经营体制"
+ },
+ {
+  "id": "0c6a6456-2ed7-11ef-a183-99ad05e145f0",
+  "term": "支持",
+  "reading": "しじ",
+  "pos": "名・他動3",
+  "zh": "支持，赞成，拥护",
+  "en": "support, backing, endorsement; propping up, holding up, support",
+  "ex": "民衆の支持を失う",
+  "ex_zh": "失去民众的支持"
+ },
+ {
+  "id": "0c3099d8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "取り組む",
+  "reading": "とりくむ",
+  "pos": "自動1",
+  "zh": "致力于，专心致志",
+  "en": "to grapple with, to wrestle with, to engage in a bout; to tackle (e.g. a problem), to come to grips with, to work hard on",
+  "ex": "ごみの再利用に取り組む",
+  "ex_zh": "致力于垃圾的回收再利用"
+ },
+ {
+  "id": "0cf4814a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "欲求",
+  "reading": "よっきゅう",
+  "pos": "他動3・名",
+  "zh": "欲求，欲望",
+  "en": "desire, want, will",
+  "ex": "人間の基本的な欲求",
+  "ex_zh": "人类基本的欲望"
+ },
+ {
+  "id": "0ba2588a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "原稿",
+  "reading": "げんこう",
+  "pos": "名",
+  "zh": "原稿，底稿",
+  "en": "manuscript, copy, draft",
+  "ex": "原稿用紙",
+  "ex_zh": "稿纸"
+ },
+ {
+  "id": "0b98c298-2ed7-11ef-a183-99ad05e145f0",
+  "term": "違反",
+  "reading": "いはん",
+  "pos": "名・自動3",
+  "zh": "违反",
+  "en": "violation, offense, offence",
+  "ex": "契約に違反する",
+  "ex_zh": "违反合同"
+ },
+ {
+  "id": "0bbcb324-2ed7-11ef-a183-99ad05e145f0",
+  "term": "留まる",
+  "reading": "とまる",
+  "pos": "自動1",
+  "zh": "落在；固定；注意，铭记",
+  "en": "to stop (moving), to come to a stop; to stop (doing, working, being supplied), to come to a halt, to cease; to alight, to perch on",
+  "ex": "チョウが花に留まっている",
+  "ex_zh": "蝴蝶落在花上"
+ },
+ {
+  "id": "0bbd1f62-2ed7-11ef-a183-99ad05e145f0",
+  "term": "礼儀",
+  "reading": "れいぎ",
+  "pos": "名",
+  "zh": "礼貌，礼节",
+  "en": "manners, courtesy, etiquette",
+  "ex": "礼儀正しい人",
+  "ex_zh": "彬彬有礼的人"
+ },
+ {
+  "id": "0c6716fc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "行き来",
+  "reading": "いきき",
+  "pos": "名・自動3",
+  "zh": "往来，往返；（人与人的）交往",
+  "en": "coming and going, keeping in touch, visiting each other; street traffic, highway",
+  "ex": "日本とアメリカを頻繁に行き来する",
+  "ex_zh": "频繁往返于日本和美国"
+ },
+ {
+  "id": "0bad56a4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "睡眠",
+  "reading": "すいみん",
+  "pos": "名・自動3",
+  "zh": "睡眠",
+  "en": "sleep",
+  "ex": "睡眠不足",
+  "ex_zh": "睡眠不足"
+ },
+ {
+  "id": "0bb30ed2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "低下",
+  "reading": "ていか",
+  "pos": "名・自動3",
+  "zh": "降低；变差",
+  "en": "fall, decline, lowering",
+  "ex": "日本の出生率は低下している",
+  "ex_zh": "日本的出生率在下降"
+ },
+ {
+  "id": "0bd2295c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "重視",
+  "reading": "じゅうし",
+  "pos": "名・他動3",
+  "zh": "重视",
+  "en": "regarding as important, attaching importance to, taking a serious view of",
+  "ex": "語学教育を重視する",
+  "ex_zh": "重视外语教育"
+ },
+ {
+  "id": "0c09112e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "代理",
+  "reading": "だいり",
+  "pos": "名・他動3",
+  "zh": "代理（人）",
+  "en": "representation, agency, proxy; proxy, agent, representative",
+  "ex": "課長の代理で出張に行く",
+  "ex_zh": "代替课长去出差"
+ },
+ {
+  "id": "0cdfda56-2ed7-11ef-a183-99ad05e145f0",
+  "term": "調理",
+  "reading": "ちょうり",
+  "pos": "名・他動3",
+  "zh": "烹饪，做菜",
+  "en": "cooking, food preparation",
+  "ex": "調理器具",
+  "ex_zh": "烹饪器具"
+ },
+ {
+  "id": "ea9bcc72-4b5b-11f1-a630-0ddc817ad47e",
+  "term": "眠気",
+  "reading": "ねむけ",
+  "pos": "名",
+  "zh": "睡意，困倦",
+  "en": "sleepiness, drowsiness",
+  "ex": "眠気を催す",
+  "ex_zh": "犯困"
+ },
+ {
+  "id": "0bdbb36e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "入れ替わる",
+  "reading": "いれかわる",
+  "pos": "自動1",
+  "zh": "替换，更换",
+  "en": "to change places (with), to be replaced (with, by), to be changed; to change (seats, shifts, etc.; with someone), to switch, to exchange",
+  "ex": "店頭の商品が冬物から春物に入れ替わる",
+  "ex_zh": "店内的商品从冬季商品更换为春季商品"
+ },
+ {
+  "id": "0bdc792a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "髪型",
+  "reading": "かみがた",
+  "pos": "名",
+  "zh": "发型",
+  "en": "hair style, coiffure, hairdo",
+  "ex": "ヘアスタイル",
+  "ex_zh": "发型"
+ },
+ {
+  "id": "0b94979a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "にらむ",
+  "reading": "にらむ",
+  "pos": "他動1",
+  "zh": "瞪；凝视；估计，推测",
+  "en": "to glare at, to scowl at, to glower at; to stare intensely at, to examine carefully; to estimate, to guess, to suspect",
+  "ex": "彼は怒った目で私をにらんだ",
+  "ex_zh": "他愤愤地瞪了我一眼"
+ },
+ {
+  "id": "0c2160f8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "メリット",
+  "reading": "メリット",
+  "pos": "名",
+  "zh": "好处，优点",
+  "en": "advantage, benefit, merit",
+  "origin": "merit",
+  "ex": "会社合併のメリット",
+  "ex_zh": "公司合并的好处"
+ },
+ {
+  "id": "0cdc30cc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "代々",
+  "reading": "だいだい",
+  "pos": "名",
+  "zh": "（世世）代代",
+  "en": "for generations, from generation to generation, generation after generation",
+  "ex": "この店は代々受け継がれてきた",
+  "ex_zh": "这家店代代相传"
+ },
+ {
+  "id": "6cd621c0-b061-11ef-b775-e7560ea47657",
+  "term": "気恥ずかしい",
+  "reading": "きはずかしい",
+  "pos": "イ形",
+  "zh": "感觉羞耻，害羞",
+  "en": "embarrassed, feeling ashamed, feeling awkward",
+  "ex": "人前で話すのは気恥ずかしい",
+  "ex_zh": "在人前说话会感到不好意思"
+ },
+ {
+  "id": "79b93500-679e-11ef-89c9-3b0955f1365d",
+  "term": "山ほど",
+  "reading": "やまほど",
+  "pos": "副",
+  "zh": "很多，堆积如山",
+  "en": "lots of, a ton of, a mountain of",
+  "ex": "仕事が山ほどある",
+  "ex_zh": "工作堆积如山"
+ },
+ {
+  "id": "0c6017b2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "共感",
+  "reading": "きょうかん",
+  "pos": "名・自動3",
+  "zh": "同感",
+  "en": "sympathy, empathy, response",
+  "ex": "共感を呼ぶ",
+  "ex_zh": "引起同感"
+ },
+ {
+  "id": "0c049c5c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "心境",
+  "reading": "しんきょう",
+  "pos": "名",
+  "zh": "心境，心态",
+  "en": "state of mind, mental state, mental attitude",
+  "ex": "複雑な心境",
+  "ex_zh": "复杂的心情"
+ },
+ {
+  "id": "0c5c076c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "滑らか",
+  "reading": "なめらか",
+  "pos": "ナ形",
+  "zh": "光滑；顺利",
+  "en": "smooth (of a surface), glassy, velvety; smooth (of an action, proceedings, etc.), fluent (speech), fluid; continuously differentiable",
+  "ex": "滑らかな肌",
+  "ex_zh": "滑腻的皮肤"
+ },
+ {
+  "id": "0bcc7282-2ed7-11ef-a183-99ad05e145f0",
+  "term": "欠かす",
+  "reading": "かかす",
+  "pos": "他動1",
+  "zh": "（多伴随否定）（不能）不做，（不能）缺少",
+  "en": "to miss (doing), to fail (to do); to do without",
+  "ex": "毎日読書を欠かさない",
+  "ex_zh": "每天读书不辍"
+ },
+ {
+  "id": "0c29c482-2ed7-11ef-a183-99ad05e145f0",
+  "term": "決めつける",
+  "reading": "きめつける",
+  "pos": "他動2",
+  "zh": "（凭主观）断定，片面断定",
+  "en": "to fix upon (one-sidedly), to (ignore someone's position and) arbitrarily decide something is the case; to scold, to take (a person) to task",
+  "ex": "彼は早急に結論を決めつける",
+  "ex_zh": "他草率地下了结论"
+ },
+ {
+  "id": "0be21a88-2ed7-11ef-a183-99ad05e145f0",
+  "term": "立ち寄る",
+  "reading": "たちよる",
+  "pos": "自動1",
+  "zh": "靠近；顺路到",
+  "en": "to drop by, to stop by, to drop in; to approach, to draw near, to come close (to)",
+  "ex": "木陰に立ち寄る",
+  "ex_zh": "靠近树阴"
+ },
+ {
+  "id": "0b9cf12e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "学者",
+  "reading": "がくしゃ",
+  "pos": "名",
+  "zh": "学者",
+  "en": "scholar, academic, scientist; learned person, person of learning",
+  "ex": "一流の学者",
+  "ex_zh": "一流的学者"
+ },
+ {
+  "id": "0c5c5a1e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "幹",
+  "reading": "みき",
+  "pos": "名",
+  "zh": "树干；主干",
+  "en": "tree trunk, bole; backbone, base, foundation",
+  "ex": "幹の直径が1メートルある",
+  "ex_zh": "树干直径达一米"
+ },
+ {
+  "id": "0bb52b04-2ed7-11ef-a183-99ad05e145f0",
+  "term": "日付",
+  "reading": "ひづけ",
+  "pos": "名",
+  "zh": "年月日，日期",
+  "en": "date, dating",
+  "ex": "手紙に日付を書く",
+  "ex_zh": "在信里写上日期"
+ },
+ {
+  "id": "0c3b0e5e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "対等",
+  "reading": "たいとう",
+  "pos": "名・ナ形",
+  "zh": "对等，同等，平等",
+  "en": "equality (esp. of status), equal footing, equal terms",
+  "ex": "対等の立場で話し合う",
+  "ex_zh": "以对等的立场进行对话"
+ },
+ {
+  "id": "0bec9daa-2ed7-11ef-a183-99ad05e145f0",
+  "term": "流行[はや]る",
+  "reading": "はやる",
+  "pos": "自動1",
+  "zh": "流行；（疾病等）蔓延；繁荣，兴旺",
+  "en": "to be popular, to come into fashion; to be prevalent, to spread widely (e.g. disease), to be endemic; to flourish, to thrive",
+  "ex": "茶髪が流行る",
+  "ex_zh": "流行染黄发"
+ },
+ {
+  "id": "0c165334-2ed7-11ef-a183-99ad05e145f0",
+  "term": "率直",
+  "reading": "そっちょく",
+  "pos": "ナ形・名",
+  "zh": "坦率，率直，爽快",
+  "en": "frank, candid, straightforward",
+  "ex": "率直な意見",
+  "ex_zh": "坦率的意见"
+ },
+ {
+  "id": "0c3e4218-2ed7-11ef-a183-99ad05e145f0",
+  "term": "逃亡",
+  "reading": "とうぼう",
+  "pos": "名・自動3",
+  "zh": "逃亡，逃匿",
+  "en": "escape, flight, running away",
+  "ex": "海外へ逃亡する",
+  "ex_zh": "逃到国外"
+ },
+ {
+  "id": "0c6653de-2ed7-11ef-a183-99ad05e145f0",
+  "term": "向上",
+  "reading": "こうじょう",
+  "pos": "名・自動3",
+  "zh": "向上，提高，进步",
+  "en": "elevation, rise, improvement",
+  "ex": "学力が向上する",
+  "ex_zh": "学力提升"
+ },
+ {
+  "id": "0c0f1ede-2ed7-11ef-a183-99ad05e145f0",
+  "term": "反する",
+  "reading": "はんする",
+  "pos": "自動3",
+  "zh": "与……相反；违反；违背",
+  "en": "to be contrary (to), to go against, to run counter (to); to infringe, to violate, to transgress; to disobey (an order, teachings, etc.), to defy, to rebel",
+  "ex": "予想に反する",
+  "ex_zh": "与预期相反"
+ },
+ {
+  "id": "0ca13472-2ed7-11ef-a183-99ad05e145f0",
+  "term": "プレッシャー",
+  "reading": "プレッシャー",
+  "pos": "名",
+  "zh": "（精神方面的）压力",
+  "en": "pressure",
+  "origin": "pressure",
+  "ex": "プレッシャーがかかる",
+  "ex_zh": "感到有压力；承受压力"
+ },
+ {
+  "id": "0b977c62-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ライト",
+  "reading": "ライト",
+  "pos": "名",
+  "zh": "光，灯；轻的；（颜色）明亮的，淡的",
+  "en": "light; light (colour, food, comedy, etc.)",
+  "origin": "light",
+  "ex": "ライトをつける",
+  "ex_zh": "开灯"
+ },
+ {
+  "id": "0bb3b846-2ed7-11ef-a183-99ad05e145f0",
+  "term": "伝統",
+  "reading": "でんとう",
+  "pos": "名",
+  "zh": "传统",
+  "en": "tradition, convention",
+  "ex": "伝統に縛られる",
+  "ex_zh": "为传统所束缚"
+ },
+ {
+  "id": "79b99f22-679e-11ef-89c9-3b0955f1365d",
+  "term": "鮮明",
+  "reading": "せんめい",
+  "pos": "ナ形・名",
+  "zh": "鲜明；清晰",
+  "en": "vivid, clear, distinct",
+  "ex": "状況は依然として不鮮明である",
+  "ex_zh": "情况依然不明朗"
+ },
+ {
+  "id": "79b9a76a-679e-11ef-89c9-3b0955f1365d",
+  "term": "最適",
+  "reading": "さいてき",
+  "pos": "ナ形・名",
+  "zh": "最适合，最合适",
+  "en": "most suitable, optimum, optimal",
+  "ex": "旅行に最適の季節",
+  "ex_zh": "最适合旅行的季节"
+ },
+ {
+  "id": "4a63f752-b061-11ef-b775-e7560ea47657",
+  "term": "自嘲",
+  "reading": "じちょう",
+  "pos": "名・自動3",
+  "zh": "自嘲，自我嘲笑",
+  "en": "self-deprecation, self-derision, self-mockery",
+  "ex": "自嘲気味につぶやく",
+  "ex_zh": "有些自嘲地喃喃自语"
+ },
+ {
+  "id": "0c269cd0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "頑固",
+  "reading": "がんこ",
+  "pos": "ナ形",
+  "zh": "倔强，顽固",
+  "en": "stubborn, obstinate, pigheaded",
+  "ex": "頑固親父",
+  "ex_zh": "顽固的老头；顽固的父亲"
+ },
+ {
+  "id": "0cf44068-2ed7-11ef-a183-99ad05e145f0",
+  "term": "要する",
+  "reading": "ようする",
+  "pos": "他動3",
+  "zh": "需要",
+  "en": "to need, to demand, to take",
+  "ex": "注意を要する",
+  "ex_zh": "需要注意"
+ },
+ {
+  "id": "0b98d2c4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "医療",
+  "reading": "いりょう",
+  "pos": "名",
+  "zh": "医疗，治疗",
+  "en": "medical treatment, medical care",
+  "ex": "医療保険",
+  "ex_zh": "医疗保险"
+ },
+ {
+  "id": "0c0ff12e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "表紙",
+  "reading": "ひょうし",
+  "pos": "名",
+  "zh": "封面，书皮",
+  "en": "cover (of a book, magazine, etc.), binding; to appear on the cover of a magazine",
+  "ex": "表紙の取れた本",
+  "ex_zh": "封皮脱落了的书"
+ },
+ {
+  "id": "0b91733a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "しばしば",
+  "reading": "しばしば",
+  "pos": "副",
+  "zh": "屡次，经常",
+  "en": "often, again and again, frequently",
+  "ex": "しばしば訪れる",
+  "ex_zh": "多次访问"
+ },
+ {
+  "id": "0c0b0a2e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "長引く",
+  "reading": "ながびく",
+  "pos": "自動1",
+  "zh": "（比预定或预想花费更长的时间）拖长，延长",
+  "en": "to be prolonged, to drag on, to take a long time",
+  "ex": "会議が長引く",
+  "ex_zh": "会议延长"
+ },
+ {
+  "id": "0c67e8a2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "根本",
+  "reading": "こんぽん",
+  "pos": "名",
+  "zh": "根本，根源",
+  "en": "root, source, origin; foundation, basis, essence",
+  "ex": "根本から間違っている",
+  "ex_zh": "从根本上就是错的"
+ },
+ {
+  "id": "0cc54f7e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "使いこなす",
+  "reading": "つかいこなす",
+  "pos": "他動1",
+  "zh": "熟练掌握，运用自如",
+  "en": "to handle (men), to master (a tool), to manage",
+  "ex": "パソコンを使いこなす",
+  "ex_zh": "熟练使用电脑"
+ },
+ {
+  "id": "0bd25b20-2ed7-11ef-a183-99ad05e145f0",
+  "term": "順に",
+  "reading": "じゅんに",
+  "pos": "副",
+  "zh": "按顺次，依次",
+  "en": "in order, in turn, one by one",
+  "ex": "順に送る",
+  "ex_zh": "依次传送"
+ },
+ {
+  "id": "0c6caaea-2ed7-11ef-a183-99ad05e145f0",
+  "term": "取り除く",
+  "reading": "とりのぞく",
+  "pos": "他動1",
+  "zh": "除掉，拆除，消除",
+  "en": "to remove, to deinstall, to take away",
+  "ex": "雑草を取り除く",
+  "ex_zh": "清除杂草"
+ },
+ {
+  "id": "0cdb5526-2ed7-11ef-a183-99ad05e145f0",
+  "term": "体質",
+  "reading": "たいしつ",
+  "pos": "名",
+  "zh": "（个人的）体质；（团体的）性质",
+  "en": "constitution (physical), physical make-up, predisposition (to disease); character (of a group, organization, etc.), innate characteristics, make-up",
+  "ex": "虚弱体質",
+  "ex_zh": "体质虚弱"
+ },
+ {
+  "id": "0c885b32-2ed7-11ef-a183-99ad05e145f0",
+  "term": "乏しい",
+  "reading": "とぼしい",
+  "pos": "イ形",
+  "zh": "缺乏；贫困",
+  "en": "meagre, meager, scarce",
+  "ex": "想像力に乏しい",
+  "ex_zh": "缺乏想象力"
+ },
+ {
+  "id": "79ba6c7c-679e-11ef-89c9-3b0955f1365d",
+  "term": "駆け込む",
+  "reading": "かけこむ",
+  "pos": "自動1",
+  "zh": "跑进",
+  "en": "to run into, to rush into; to (run and) seek refuge in, to take shelter in",
+  "ex": "トイレに駆け込む",
+  "ex_zh": "冲进厕所"
+ },
+ {
+  "id": "0c0719f0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "専念",
+  "reading": "せんねん",
+  "pos": "名・自動3",
+  "zh": "专心致志，全身心",
+  "en": "absorption, giving undivided attention, devoting oneself (to)",
+  "ex": "日本語の勉強に専念する",
+  "ex_zh": "专心致志学日语"
+ },
+ {
+  "id": "0be630a0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "公式",
+  "reading": "こうしき",
+  "pos": "ナ形・名",
+  "zh": "正式，官方；公式",
+  "en": "official, formal; formula (e.g. mathematical); official (social media) account (of a company, organization, etc.)",
+  "ex": "公式発表",
+  "ex_zh": "正式发表"
+ },
+ {
+  "id": "0c573886-2ed7-11ef-a183-99ad05e145f0",
+  "term": "一変",
+  "reading": "いっぺん",
+  "pos": "名・自他動3",
+  "zh": "突然改变，完全改变",
+  "en": "complete change, about-face",
+  "ex": "態度が一変する",
+  "ex_zh": "态度完全改变"
+ },
+ {
+  "id": "0b7bdc8c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "済ます",
+  "reading": "すます",
+  "pos": "他動1",
+  "zh": "使结束；（多く「…で済ます」の形で）将就，凑合",
+  "en": "to finish, to get it over with, to conclude; to settle, to pay back; to get along (without something), to make do with (without)",
+  "ex": "閉店前に買い物を済ますようにする",
+  "ex_zh": "尽量在关门前买完东西"
+ },
+ {
+  "id": "402c2bdc-4eaf-11f0-a6c1-c5f6ba1ea8ef",
+  "term": "客観的",
+  "reading": "きゃっかんてき",
+  "pos": "ナ形",
+  "zh": "客观的",
+  "en": "objective",
+  "ex": "客観的に論じる",
+  "ex_zh": "客观地论述"
+ },
+ {
+  "id": "0c835916-2ed7-11ef-a183-99ad05e145f0",
+  "term": "費やす",
+  "reading": "ついやす",
+  "pos": "他動1",
+  "zh": "花费，耗费；浪费",
+  "en": "to spend, to expend, to consume; to waste, to squander, to throw away; to devote",
+  "ex": "労力を費やす",
+  "ex_zh": "耗费劳力"
+ },
+ {
+  "id": "0b9c38c4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "開放",
+  "reading": "かいほう",
+  "pos": "名・他動3",
+  "zh": "打开；对外开放",
+  "en": "opening (a door, window, etc.), leaving open; opening up (e.g. to the public), allowing (public) access",
+  "ex": "窓を開放する",
+  "ex_zh": "打开窗户"
+ },
+ {
+  "id": "0bccf7de-2ed7-11ef-a183-99ad05e145f0",
+  "term": "個性",
+  "reading": "こせい",
+  "pos": "名",
+  "zh": "个性",
+  "en": "individuality, personality, quirk",
+  "ex": "個性の強い人",
+  "ex_zh": "个性强的人"
+ },
+ {
+  "id": "0ba90a04-2ed7-11ef-a183-99ad05e145f0",
+  "term": "集まり",
+  "reading": "あつまり",
+  "pos": "名",
+  "zh": "集会；集合",
+  "en": "gathering, meeting, assembly",
+  "ex": "きょうの集まりは8時からです",
+  "ex_zh": "今天的会从八点开始"
+ },
+ {
+  "id": "0baeb3d2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "設計",
+  "reading": "せっけい",
+  "pos": "名・他動3",
+  "zh": "设计；规划",
+  "en": "plan, design, layout",
+  "ex": "建物の設計をする",
+  "ex_zh": "设计楼房"
+ },
+ {
+  "id": "0c159aac-2ed7-11ef-a183-99ad05e145f0",
+  "term": "用心",
+  "reading": "ようじん",
+  "pos": "名・自他動3",
+  "zh": "注意，小心",
+  "en": "care, precaution, guarding",
+  "ex": "用心して事に当たる",
+  "ex_zh": "谨慎行事"
+ },
+ {
+  "id": "0b722318-2ed7-11ef-a183-99ad05e145f0",
+  "term": "わくわく",
+  "reading": "わくわく",
+  "pos": "副・自動3",
+  "zh": "（因期待或喜悦等）兴奋",
+  "en": "to be excited, to be nervous, to be thrilled",
+  "ex": "心がわくわくする",
+  "ex_zh": "心扑通扑通地跳"
+ },
+ {
+  "id": "0b96704c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "マイナス",
+  "reading": "マイナス",
+  "pos": "他動3・名",
+  "zh": "减；减号；负数；阴极；不利；亏损",
+  "en": "minus, subtraction, taking away; negative (number); deficit, loss",
+  "origin": "minus",
+  "ex": "七マイナス四は三です",
+  "ex_zh": "七减四等于三"
+ },
+ {
+  "id": "0c4bbf74-2ed7-11ef-a183-99ad05e145f0",
+  "term": "コメント",
+  "reading": "コメント",
+  "pos": "名・自他動3",
+  "zh": "评论，说明",
+  "en": "comment",
+  "origin": "comment",
+  "ex": "その事件についてコメントする",
+  "ex_zh": "就那个事件发表意见"
+ },
+ {
+  "id": "0c9c5600-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ちらちら",
+  "reading": "ちらちら",
+  "pos": "副・自動3",
+  "zh": "纷纷；一闪一闪；（无意间）听到，看到",
+  "en": "falling lightly (e.g. snow, petals, confetti), fluttering; flickering, twinkling, glimmering; appearing and disappearing, catching glimpses",
+  "ex": "サクラの花がちらちら散っている",
+  "ex_zh": "樱花纷纷飘落"
+ },
+ {
+  "id": "0c32ad4a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "初期",
+  "reading": "しょき",
+  "pos": "名",
+  "zh": "初期",
+  "en": "early days, early years, early stages",
+  "ex": "明治の初期",
+  "ex_zh": "明治初期"
+ },
+ {
+  "id": "0cf122de-2ed7-11ef-a183-99ad05e145f0",
+  "term": "無縁",
+  "reading": "むえん",
+  "pos": "名・ナ形",
+  "zh": "无缘，没有关系；死后无亲人祭祀",
+  "en": "unrelated, unconnected, irrelevant; without relations (esp. of a deceased person), having no surviving relatives; unrelated to the teachings of Buddha, unable to be saved by Buddha",
+  "ex": "政治には無縁だ",
+  "ex_zh": "与政治没有缘分"
+ },
+ {
+  "id": "0c0c1ce8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "徹夜",
+  "reading": "てつや",
+  "pos": "名・自動3",
+  "zh": "整夜（不眠），通宵",
+  "en": "staying up all night",
+  "ex": "徹夜して受験勉強をする",
+  "ex_zh": "通宵进行考前复习"
+ },
+ {
+  "id": "0ce6c762-2ed7-11ef-a183-99ad05e145f0",
+  "term": "濃厚",
+  "reading": "のうこう",
+  "pos": "ナ形",
+  "zh": "（颜色、味道、香气、成分等）浓厚，浓重；很可能；（爱意表达）强烈",
+  "en": "rich (flavor, color, etc.), strong (e.g. odor), heavy; probable, (very) likely, strong (suspicion, sense, etc.); passionate, sensuous, hot",
+  "ex": "このチーズケーキの味は濃厚だ",
+  "ex_zh": "这个芝士蛋糕的味道很浓郁"
+ },
+ {
+  "id": "0c181eee-2ed7-11ef-a183-99ad05e145f0",
+  "term": "権",
+  "reading": "けん",
+  "pos": "名・造",
+  "zh": "……权",
+  "en": "right (to do something); authority, power",
+  "ex": "選挙権",
+  "ex_zh": "选举权"
+ },
+ {
+  "id": "0c36ef2c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "成し遂げる",
+  "reading": "なしとげる",
+  "pos": "他動2",
+  "zh": "完成，实现",
+  "en": "to accomplish, to achieve, to complete",
+  "ex": "偉大な事業を成し遂げる",
+  "ex_zh": "完成伟大的事业"
+ },
+ {
+  "id": "0c7f6856-2ed7-11ef-a183-99ad05e145f0",
+  "term": "読者",
+  "reading": "どくしゃ",
+  "pos": "名",
+  "zh": "读者",
+  "en": "reader",
+  "ex": "読者の意見",
+  "ex_zh": "读者的意见"
+ },
+ {
+  "id": "0c4545c2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "名付ける",
+  "reading": "なづける",
+  "pos": "他動2",
+  "zh": "称呼，命名",
+  "en": "to name, to call, to christen",
+  "ex": "長女を花子と名付ける",
+  "ex_zh": "给长女取名为花子"
+ },
+ {
+  "id": "0c6d17e6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "手順",
+  "reading": "てじゅん",
+  "pos": "名",
+  "zh": "（工作的）顺序，次序",
+  "en": "process, procedure, sequence",
+  "ex": "手順を踏む",
+  "ex_zh": "按流程办事"
+ },
+ {
+  "id": "0c7f4fec-2ed7-11ef-a183-99ad05e145f0",
+  "term": "独占",
+  "reading": "どくせん",
+  "pos": "名・他動3",
+  "zh": "独占；垄断",
+  "en": "monopoly, monopolization, exclusivity; hogging, keeping to oneself",
+  "ex": "独占インタビュー",
+  "ex_zh": "独家专访"
+ }
+]

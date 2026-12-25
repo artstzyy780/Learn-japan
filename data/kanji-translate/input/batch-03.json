@@ -1,0 +1,802 @@
+[
+ {
+  "kanji": "有",
+  "level": "N4",
+  "en": "Possess, Have, Exist, Happen, Occur",
+  "on": "ゆう・う",
+  "kun": "あ.る",
+  "ex": "有名 = terkenal | 有料 = berbayar"
+ },
+ {
+  "kanji": "急",
+  "level": "N4",
+  "en": "Hurry, Emergency, Sudden, Steep",
+  "on": "きゅう",
+  "kun": "いそ.ぐ・いそ.ぎ・せ.く",
+  "ex": "急 = mendadak; darurat; curam | 特急 = kereta ekspres terbatas; kilat"
+ },
+ {
+  "kanji": "送",
+  "level": "N4",
+  "en": "Escort, Send",
+  "on": "そう",
+  "kun": "おく.る",
+  "ex": "送る = mengirim; mengantar; menjalani | 見送る = mengantar; melepas kepergian"
+ },
+ {
+  "kanji": "転",
+  "level": "N4",
+  "en": "Revolve, Turn Around, Change",
+  "on": "てん",
+  "kun": "ころ.がる・ころ.げる・ころ.がす",
+  "ex": "運転 = mengemudi; mengoperasikan | 運転手 = sopir; pengemudi"
+ },
+ {
+  "kanji": "研",
+  "level": "N4",
+  "en": "Polish, Study Of, Sharpen",
+  "on": "けん",
+  "kun": "と.ぐ",
+  "ex": "研究 = penelitian; riset | 研究所 = lembaga penelitian"
+ },
+ {
+  "kanji": "究",
+  "level": "N4",
+  "en": "Research, Study",
+  "on": "きゅう・く",
+  "kun": "きわ.める",
+  "ex": "研究 = penelitian; riset | 研究所 = lembaga penelitian"
+ },
+ {
+  "kanji": "起",
+  "level": "N4",
+  "en": "Rouse, Wake Up, Get Up",
+  "on": "き",
+  "kun": "お.きる・お.こる・お.こす",
+  "ex": "起こる = terjadi; timbul | 起こす = membangunkan; menimbulkan"
+ },
+ {
+  "kanji": "着",
+  "level": "N4",
+  "en": "Don, Arrive, Wear, Counter For Suits Of Clothing",
+  "on": "ちゃく・じゃく",
+  "kun": "き.る・-ぎ・き.せる",
+  "ex": "到着 = kedatangan; tiba | 着付け = cara mengenakan (kimono)"
+ },
+ {
+  "kanji": "病",
+  "level": "N4",
+  "en": "Ill, Sick",
+  "on": "びょう・へい",
+  "kun": "や.む・-や.み・やまい",
+  "ex": "病気 = penyakit | 病院 = rumah sakit"
+ },
+ {
+  "kanji": "待",
+  "level": "N4",
+  "en": "Wait, Depend On",
+  "on": "たい",
+  "kun": "ま.つ・-ま.ち",
+  "ex": "接待 = menjamu; melayani tamu | 期待 = harapan; ekspektasi"
+ },
+ {
+  "kanji": "族",
+  "level": "N4",
+  "en": "Tribe, Family",
+  "on": "ぞく",
+  "kun": "",
+  "ex": "家族 = keluarga | 水族館 = akuarium"
+ },
+ {
+  "kanji": "銀",
+  "level": "N4",
+  "en": "Silver",
+  "on": "ぎん",
+  "kun": "しろがね",
+  "ex": "銀行 = bank | 銀座 = Ginza; kawasan perbelanjaan ramai"
+ },
+ {
+  "kanji": "医",
+  "level": "N4",
+  "en": "Doctor, Medicine",
+  "on": "い",
+  "kun": "い.やす・い.する・くすし",
+  "ex": "歯医者 = dokter gigi | 医者 = dokter"
+ },
+ {
+  "kanji": "仕",
+  "level": "N4",
+  "en": "Attend, Doing, Official, Serve",
+  "on": "し・じ",
+  "kun": "つか.える",
+  "ex": "仕方 = cara melakukan; metode | 仕事 = pekerjaan"
+ },
+ {
+  "kanji": "去",
+  "level": "N4",
+  "en": "Gone, Past, Quit, Leave, Elapse",
+  "on": "きょ・こ",
+  "kun": "さ.る・-さ.る",
+  "ex": "過去 = masa lalu | 去年 = tahun lalu"
+ },
+ {
+  "kanji": "味",
+  "level": "N4",
+  "en": "Flavor, Taste",
+  "on": "み",
+  "kun": "あじ・あじ.わう",
+  "ex": "味 = rasa | 意味 = arti; makna; maksud"
+ },
+ {
+  "kanji": "写",
+  "level": "N4",
+  "en": "Copy, Be Photographed, Describe",
+  "on": "しゃ・じゃ",
+  "kun": "うつ.す・うつ.る・うつ-",
+  "ex": "写す = menyalin; memotret | 写真 = foto"
+ },
+ {
+  "kanji": "注",
+  "level": "N4",
+  "en": "Pour, Irrigate, Shed (tears), Flow Into, Concentrate On",
+  "on": "ちゅう",
+  "kun": "そそ.ぐ・さ.す・つ.ぐ",
+  "ex": "注意 = perhatian; berhati-hati; peringatan | 注ぐ = mengalir ke; menuangkan; mencurahkan"
+ },
+ {
+  "kanji": "悪",
+  "level": "N4",
+  "en": "Bad, Vice, Rascal, False, Evil",
+  "on": "あく・お",
+  "kun": "わる.い・わる-・あ.し",
+  "ex": "悪い = buruk; jelek; jahat | 最悪 = terburuk; paling parah"
+ },
+ {
+  "kanji": "館",
+  "level": "N4",
+  "en": "Building, Mansion, Large Building, Palace",
+  "on": "かん",
+  "kun": "やかた・たて",
+  "ex": "体育館 = gedung olahraga | 旅館 = penginapan tradisional Jepang (ryokan)"
+ },
+ {
+  "kanji": "屋",
+  "level": "N4",
+  "en": "Roof, House, Shop, Dealer, Seller",
+  "on": "おく",
+  "kun": "や",
+  "ex": "〜屋 = (sufiks) toko ...; tukang ... | 部屋 = kamar; ruangan"
+ },
+ {
+  "kanji": "習",
+  "level": "N4",
+  "en": "Learn",
+  "on": "しゅう・じゅ",
+  "kun": "なら.う・なら.い",
+  "ex": "習う = belajar (dari guru); berlatih | 練習 = latihan; berlatih"
+ },
+ {
+  "kanji": "駅",
+  "level": "N4",
+  "en": "Station",
+  "on": "えき",
+  "kun": "",
+  "ex": "駅員 = petugas stasiun | 駅前 = depan stasiun; sekitar stasiun"
+ },
+ {
+  "kanji": "洋",
+  "level": "N4",
+  "en": "Ocean, Sea, Foreign, Western Style",
+  "on": "よう",
+  "kun": "",
+  "ex": "洋服 = pakaian (gaya Barat) | 西洋 = Barat; dunia Barat"
+ },
+ {
+  "kanji": "旅",
+  "level": "N4",
+  "en": "Trip, Travel",
+  "on": "りょ",
+  "kun": "たび",
+  "ex": "旅館 = penginapan tradisional Jepang (ryokan) | 旅行 = perjalanan; berwisata"
+ },
+ {
+  "kanji": "服",
+  "level": "N4",
+  "en": "Clothing, Admit, Obey, Discharge",
+  "on": "ふく",
+  "kun": "",
+  "ex": "服 = pakaian; baju | 洋服 = pakaian (gaya Barat)"
+ },
+ {
+  "kanji": "飲",
+  "level": "N4",
+  "en": "Drink, Smoke, Take",
+  "on": "いん・おん",
+  "kun": "の.む・-の.み",
+  "ex": "飲む = minum | 飲み物 = minuman"
+ },
+ {
+  "kanji": "勉",
+  "level": "N4",
+  "en": "Exertion, Endeavour, Encourage, Strive, Make Effort",
+  "on": "べん",
+  "kun": "つと.める",
+  "ex": "勉強 = belajar"
+ },
+ {
+  "kanji": "漢",
+  "level": "N4",
+  "en": "Sino-, China",
+  "on": "かん",
+  "kun": "",
+  "ex": "漢字 = kanji"
+ },
+ {
+  "kanji": "不",
+  "level": "N4",
+  "en": "Negative, Non-, Bad, Ugly, Clumsy",
+  "on": "ふ・ぶ",
+  "kun": "",
+  "ex": "不便 = tidak praktis; tidak nyaman | 不満 = tidak puas; ketidakpuasan"
+ },
+ {
+  "kanji": "以",
+  "level": "N4",
+  "en": "By Means Of, Because, In View Of, Compared With",
+  "on": "い",
+  "kun": "もっ.て",
+  "ex": "以上 = lebih dari; ke atas | 以前 = sebelumnya; dahulu"
+ },
+ {
+  "kanji": "別",
+  "level": "N4",
+  "en": "Separate, Branch Off, Diverge, Fork, Another",
+  "on": "べつ",
+  "kun": "わか.れる・わ.ける",
+  "ex": "別 = berbeda; lain; perpisahan | 別れる = berpisah; putus; bercerai"
+ },
+ {
+  "kanji": "特",
+  "level": "N4",
+  "en": "Special",
+  "on": "とく",
+  "kun": "",
+  "ex": "特に = terutama; khususnya | 特別 = khusus; spesial; istimewa"
+ },
+ {
+  "kanji": "料",
+  "level": "N4",
+  "en": "Fee, Materials",
+  "on": "りょう",
+  "kun": "",
+  "ex": "食料 = bahan makanan; pangan | 資料 = bahan; data; materi"
+ },
+ {
+  "kanji": "建",
+  "level": "N4",
+  "en": "Build",
+  "on": "けん・こん",
+  "kun": "た.てる・た.て・-だ.て",
+  "ex": "建てる = membangun | 建物 = bangunan; gedung"
+ },
+ {
+  "kanji": "試",
+  "level": "N4",
+  "en": "Test, Try, Attempt, Experiment, Ordeal",
+  "on": "し",
+  "kun": "こころ.みる・ため.す",
+  "ex": "試合 = pertandingan | 試験 = ujian; tes"
+ },
+ {
+  "kanji": "験",
+  "level": "N4",
+  "en": "Verification, Effect, Testing",
+  "on": "けん・げん",
+  "kun": "あかし・しるし・ため.す",
+  "ex": "経験 = pengalaman | 試験 = ujian; tes"
+ },
+ {
+  "kanji": "英",
+  "level": "N4",
+  "en": "England, English, Hero, Outstanding, Calyx",
+  "on": "えい",
+  "kun": "はなぶさ",
+  "ex": "英語 = bahasa Inggris | 英国 = Inggris"
+ },
+ {
+  "kanji": "借",
+  "level": "N4",
+  "en": "Borrow, Rent",
+  "on": "しゃく",
+  "kun": "か.りる",
+  "ex": "借り = pinjaman; utang | 借りる = meminjam; menyewa"
+ },
+ {
+  "kanji": "堂",
+  "level": "N4",
+  "en": "Public Chamber, Hall",
+  "on": "どう",
+  "kun": "",
+  "ex": "食堂 = kantin; ruang makan"
+ },
+ {
+  "kanji": "飯",
+  "level": "N4",
+  "en": "Meal, Boiled Rice",
+  "on": "はん",
+  "kun": "めし",
+  "ex": "ご飯 = nasi; makan | 朝ご飯 = sarapan"
+ },
+ {
+  "kanji": "質",
+  "level": "N4",
+  "en": "Substance, Quality, Matter, Temperament",
+  "on": "しつ・しち・ち",
+  "kun": "たち・ただ.す・もと",
+  "ex": "質問 = pertanyaan; bertanya | 性質 = sifat; watak; karakteristik"
+ },
+ {
+  "kanji": "貸",
+  "level": "N4",
+  "en": "Lend",
+  "on": "たい",
+  "kun": "か.す・か.し-・かし-",
+  "ex": "貸す = meminjamkan | 貸し出す = meminjamkan"
+ },
+ {
+  "kanji": "私",
+  "level": "N4",
+  "en": "Private, I, Me",
+  "on": "し",
+  "kun": "わたくし・わたし",
+  "ex": "私 = saya | 私 = saya (formal); urusan pribadi"
+ },
+ {
+  "kanji": "映",
+  "level": "N4",
+  "en": "Reflect, Reflection, Projection",
+  "on": "えい",
+  "kun": "うつ.る・うつ.す・は.える",
+  "ex": "映る = terpantul; tercermin | 映画 = film"
+ },
+ {
+  "kanji": "石",
+  "level": "N3",
+  "en": "Stone",
+  "on": "せき・しゃく・こく",
+  "kun": "いし",
+  "ex": "石油 = minyak bumi | 石 = batu"
+ },
+ {
+  "kanji": "王",
+  "level": "N3",
+  "en": "King, Rule, Magnate",
+  "on": "おう・-のう",
+  "kun": "",
+  "ex": "王 = raja"
+ },
+ {
+  "kanji": "草",
+  "level": "N3",
+  "en": "Grass, Weeds, Herbs, Pasture, Write",
+  "on": "そう",
+  "kun": "くさ・くさ-・-ぐさ",
+  "ex": "草 = rumput; gulma | 仕草 = gerak-gerik; tingkah laku"
+ },
+ {
+  "kanji": "耳",
+  "level": "N3",
+  "en": "Ear",
+  "on": "じ",
+  "kun": "みみ",
+  "ex": "耳 = telinga; pendengaran"
+ },
+ {
+  "kanji": "合",
+  "level": "N3",
+  "en": "Fit, Suit, Join, 0.1",
+  "on": "ごう・がっ・かっ",
+  "kun": "あ.う・-あ.う・あ.い",
+  "ex": "〜合う = (sufiks) saling ... | 付き合う = bergaul; berpacaran; menemani"
+ },
+ {
+  "kanji": "市",
+  "level": "N3",
+  "en": "Market, City, Town",
+  "on": "し",
+  "kun": "いち",
+  "ex": "市場 = pasar; bursa | 市内 = dalam kota"
+ },
+ {
+  "kanji": "内",
+  "level": "N3",
+  "en": "Inside, Within, Between, Among, House",
+  "on": "ない・だい",
+  "kun": "うち",
+  "ex": "内側 = sisi dalam | 室内 = dalam ruangan"
+ },
+ {
+  "kanji": "回",
+  "level": "N3",
+  "en": "-times, Round, Game, Revolve, Counter For Occurrences",
+  "on": "かい・え",
+  "kun": "まわ.る・-まわ.る・-まわ.り",
+  "ex": "回す = memutar; mengoper | 前回 = kali lalu; sebelumnya"
+ },
+ {
+  "kanji": "米",
+  "level": "N3",
+  "en": "Rice, Usa, Metre",
+  "on": "べい・まい・めえとる",
+  "kun": "こめ・よね",
+  "ex": "米 = beras | 欧米 = Eropa dan Amerika; Barat"
+ },
+ {
+  "kanji": "当",
+  "level": "N3",
+  "en": "Hit, Right, Appropriate, Himself",
+  "on": "とう",
+  "kun": "あ.たる・あ.たり・あ.てる",
+  "ex": "適当 = sesuai; cocok; asal-asalan | 担当 = bertanggung jawab; menangani"
+ },
+ {
+  "kanji": "首",
+  "level": "N3",
+  "en": "Neck, Counter For Songs And Poems",
+  "on": "しゅ",
+  "kun": "くび",
+  "ex": "首都 = ibu kota | 首相 = perdana menteri"
+ },
+ {
+  "kanji": "数",
+  "level": "N3",
+  "en": "Number, Strength, Fate, Law, Figures",
+  "on": "すう・す・さく",
+  "kun": "かず・かぞ.える・しばしば",
+  "ex": "数〜 = (prefiks) beberapa ... | 数日 = beberapa hari"
+ },
+ {
+  "kanji": "記",
+  "level": "N3",
+  "en": "Scribe, Account, Narrative",
+  "on": "き",
+  "kun": "しる.す",
+  "ex": "記録 = catatan; rekor; mencatat | 記事 = artikel; berita"
+ },
+ {
+  "kanji": "点",
+  "level": "N3",
+  "en": "Spot, Point, Mark, Speck, Decimal Point",
+  "on": "てん",
+  "kun": "つ.ける・つ.く・た.てる",
+  "ex": "欠点 = kekurangan; kelemahan | 点数 = nilai; jumlah barang"
+ },
+ {
+  "kanji": "活",
+  "level": "N3",
+  "en": "Lively, Resuscitation, Being Helped, Living",
+  "on": "かつ",
+  "kun": "い.きる・い.かす・い.ける",
+  "ex": "生活費 = biaya hidup | 活動 = kegiatan; aktivitas"
+ },
+ {
+  "kanji": "原",
+  "level": "N3",
+  "en": "Meadow, Original, Primitive, Field, Plain",
+  "on": "げん",
+  "kun": "はら",
+  "ex": "原 = padang; dataran | 原料 = bahan baku"
+ },
+ {
+  "kanji": "交",
+  "level": "N3",
+  "en": "Mingle, Mixing, Association, Coming & Going",
+  "on": "こう",
+  "kun": "まじ.わる・まじ.える・ま.じる",
+  "ex": "交換 = pertukaran; menukar | 交流 = pertukaran; arus bolak-balik"
+ },
+ {
+  "kanji": "組",
+  "level": "N3",
+  "en": "Association, Braid, Plait, Construct, Assemble",
+  "on": "そ",
+  "kun": "く.む・くみ・-ぐみ",
+  "ex": "番組 = acara (TV/radio) | 組み立てる = merakit; menyusun"
+ },
+ {
+  "kanji": "引",
+  "level": "N3",
+  "en": "Pull, Tug, Jerk, Admit, Install",
+  "on": "いん",
+  "kun": "ひ.く・ひ.き・ひ.き-",
+  "ex": "引っ張る = menarik; menyeret | 引き受ける = menerima (tugas); menanggung"
+ },
+ {
+  "kanji": "直",
+  "level": "N3",
+  "en": "Straightaway, Honesty, Frankness, Fix, Repair",
+  "on": "ちょく・じき・じか",
+  "kun": "ただ.ちに・なお.す・-なお.す",
+  "ex": "直後 = segera setelah | 直前 = sesaat sebelum; tepat di depan"
+ },
+ {
+  "kanji": "番",
+  "level": "N3",
+  "en": "Turn, Number In A Series",
+  "on": "ばん",
+  "kun": "つが.い",
+  "ex": "順番 = urutan; giliran | 番組 = acara (TV/radio)"
+ },
+ {
+  "kanji": "声",
+  "level": "N3",
+  "en": "Voice",
+  "on": "せい・しょう",
+  "kun": "こえ・こわ-",
+  "ex": "大声 = suara keras | 小声 = suara pelan; bisikan"
+ },
+ {
+  "kanji": "形",
+  "level": "N3",
+  "en": "Shape, Form, Style",
+  "on": "けい・ぎょう",
+  "kun": "かた・-がた・かたち",
+  "ex": "人形 = boneka | 形 = bentuk; wujud; gaya"
+ },
+ {
+  "kanji": "頭",
+  "level": "N3",
+  "en": "Head, Counter For Large Animals",
+  "on": "とう・ず・と",
+  "kun": "あたま・かしら・-がしら",
+  "ex": "〜頭 = (sufiks) ekor (hewan besar/serangga) | 頭痛 = sakit kepala"
+ },
+ {
+  "kanji": "光",
+  "level": "N3",
+  "en": "Ray, Light",
+  "on": "こう",
+  "kun": "ひか.る・ひかり",
+  "ex": "光る = bersinar; berkilau | 観光 = wisata; tamasya"
+ },
+ {
+  "kanji": "科",
+  "level": "N3",
+  "en": "Department, Course, Section",
+  "on": "か",
+  "kun": "",
+  "ex": "科学 = ilmu pengetahuan; sains | 科目 = mata pelajaran"
+ },
+ {
+  "kanji": "太",
+  "level": "N3",
+  "en": "Plump, Thick, Big Around",
+  "on": "たい・た",
+  "kun": "ふと.い・ふと.る",
+  "ex": "太陽 = matahari | 太る = menjadi gemuk"
+ },
+ {
+  "kanji": "園",
+  "level": "N3",
+  "en": "Park, Garden, Yard, Farm",
+  "on": "えん",
+  "kun": "その",
+  "ex": "遊園地 = taman hiburan | 幼稚園 = taman kanak-kanak"
+ },
+ {
+  "kanji": "馬",
+  "level": "N3",
+  "en": "Horse",
+  "on": "ば",
+  "kun": "うま・うま-・ま",
+  "ex": "馬 = kuda"
+ },
+ {
+  "kanji": "顔",
+  "level": "N3",
+  "en": "Face, Expression",
+  "on": "がん",
+  "kun": "かお",
+  "ex": "笑顔 = wajah tersenyum; senyuman | 涼しい顔 = wajah tenang; sikap masa bodoh"
+ },
+ {
+  "kanji": "船",
+  "level": "N3",
+  "en": "Ship, Boat",
+  "on": "せん",
+  "kun": "ふね・ふな-",
+  "ex": "船 = kapal; perahu"
+ },
+ {
+  "kanji": "遠",
+  "level": "N3",
+  "en": "Distant, Far",
+  "on": "えん・おん",
+  "kun": "とお.い",
+  "ex": "遠足 = karyawisata; tamasya | 遠慮 = sungkan; segan; menahan diri"
+ },
+ {
+  "kanji": "絵",
+  "level": "N3",
+  "en": "Picture, Drawing, Painting, Sketch",
+  "on": "かい・え",
+  "kun": "",
+  "ex": "絵画 = lukisan; seni lukis | 絵の具 = cat lukis"
+ },
+ {
+  "kanji": "晴",
+  "level": "N3",
+  "en": "Clear Up",
+  "on": "せい",
+  "kun": "は.れる・は.れ・は.れ-",
+  "ex": "快晴 = cuaca cerah | 晴れ = cerah"
+ },
+ {
+  "kanji": "雪",
+  "level": "N3",
+  "en": "Snow",
+  "on": "せつ",
+  "kun": "ゆき",
+  "ex": "大雪 = salju lebat | 雪 = salju"
+ },
+ {
+  "kanji": "鳴",
+  "level": "N3",
+  "en": "Chirp, Cry, Bark, Sound, Ring",
+  "on": "めい",
+  "kun": "な.く・な.る・な.らす",
+  "ex": "鳴る = berbunyi; berdering | 鳴らす = membunyikan"
+ },
+ {
+  "kanji": "才",
+  "level": "N3",
+  "en": "Genius, Years Old, Cubic Shaku",
+  "on": "さい",
+  "kun": "",
+  "ex": "才能 = bakat"
+ },
+ {
+  "kanji": "対",
+  "level": "N3",
+  "en": "Vis-a-vis, Opposite, Even, Equal, Versus",
+  "on": "たい・つい",
+  "kun": "あいて・こた.える・そろ.い",
+  "ex": "対する = menghadap; terhadap | 対 = lawan; berbanding"
+ },
+ {
+  "kanji": "部",
+  "level": "N3",
+  "en": "Section, Bureau, Dept, Class, Copy",
+  "on": "ぶ",
+  "kun": "-べ",
+  "ex": "部分 = bagian | 大部分 = sebagian besar; mayoritas"
+ },
+ {
+  "kanji": "相",
+  "level": "N3",
+  "en": "Inter-, Mutual, Together, Each Other, Minister Of State",
+  "on": "そう・しょう",
+  "kun": "あい-",
+  "ex": "相変わらず = seperti biasa; masih sama | 首相 = perdana menteri"
+ },
+ {
+  "kanji": "定",
+  "level": "N3",
+  "en": "Determine, Fix, Establish, Decide",
+  "on": "てい・じょう",
+  "kun": "さだ.める・さだ.まる・さだ.か",
+  "ex": "否定 = menyangkali; membantah | 指定 = penunjukan; menentukan"
+ },
+ {
+  "kanji": "実",
+  "level": "N3",
+  "en": "Reality, Truth",
+  "on": "じつ・しつ",
+  "kun": "み・みの.る・まこと",
+  "ex": "実際 = kenyataan; sebenarnya; memang | 確実 = pasti; meyakinkan"
+ },
+ {
+  "kanji": "決",
+  "level": "N3",
+  "en": "Decide, Fix, Agree Upon, Appoint",
+  "on": "けつ",
+  "kun": "き.める・-ぎ.め・き.まる",
+  "ex": "解決 = menyelesaikan; solusi | 決まり = peraturan; kebiasaan"
+ },
+ {
+  "kanji": "全",
+  "level": "N3",
+  "en": "Whole, Entire, All, Complete, Fulfill",
+  "on": "ぜん",
+  "kun": "まった.く・すべ.て",
+  "ex": "完全 = sempurna; sepenuhnya | 全員 = semua anggota; seluruhnya"
+ },
+ {
+  "kanji": "表",
+  "level": "N3",
+  "en": "Surface, Table, Chart, Diagram",
+  "on": "ひょう",
+  "kun": "おもて・-おもて・あらわ.す",
+  "ex": "表現 = ekspresi; ungkapan | 発表 = mengumumkan; pengumuman"
+ },
+ {
+  "kanji": "調",
+  "level": "N3",
+  "en": "Tune, Tone, Meter, Key (music), Writing Style",
+  "on": "ちょう",
+  "kun": "しら.べる・しら.べ・ととの.う",
+  "ex": "調査 = penyelidikan; survei | 調味料 = bumbu; penyedap rasa"
+ },
+ {
+  "kanji": "化",
+  "level": "N3",
+  "en": "Change, Take The Form Of, Influence, Enchant, Delude",
+  "on": "か・け",
+  "kun": "ば.ける・ば.かす・ふ.ける",
+  "ex": "変化 = perubahan; berubah | 化粧 = rias wajah; dekorasi"
+ },
+ {
+  "kanji": "期",
+  "level": "N3",
+  "en": "Period, Time, Date, Term",
+  "on": "き・ご",
+  "kun": "",
+  "ex": "時期 = masa; periode; musim | 期間 = jangka waktu; periode"
+ },
+ {
+  "kanji": "取",
+  "level": "N3",
+  "en": "Take, Fetch, Take Up",
+  "on": "しゅ",
+  "kun": "と.る・と.り・と.り-",
+  "ex": "受け取る = menerima; memahami | 取り出す = mengeluarkan; mengambil keluar"
+ },
+ {
+  "kanji": "都",
+  "level": "N3",
+  "en": "Metropolis, Capital, All, Everything",
+  "on": "と・つ",
+  "kun": "みやこ",
+  "ex": "都会 = kota besar | 首都 = ibu kota"
+ },
+ {
+  "kanji": "和",
+  "level": "N3",
+  "en": "Harmony, Japanese Style, Peace, Soften, Japan",
+  "on": "わ・お・か",
+  "kun": "やわ.らぐ・やわ.らげる・なご.む",
+  "ex": "平和 = perdamaian; damai | 和室 = kamar bergaya Jepang"
+ },
+ {
+  "kanji": "平",
+  "level": "N3",
+  "en": "Even, Flat, Peace",
+  "on": "へい・びょう・ひょう",
+  "kun": "たい.ら・-だいら・ひら",
+  "ex": "平気 = tenang; tidak peduli; baik-baik saja | 平和 = perdamaian; damai"
+ },
+ {
+  "kanji": "受",
+  "level": "N3",
+  "en": "Accept, Undergo, Answer (phone), Take, Get",
+  "on": "じゅ",
+  "kun": "う.ける・-う.け・う.かる",
+  "ex": "受け取る = menerima; memahami | 受け入れる = menerima; menyetujui"
+ },
+ {
+  "kanji": "進",
+  "level": "N3",
+  "en": "Advance, Proceed, Progress, Promote",
+  "on": "しん",
+  "kun": "すす.む・すす.める",
+  "ex": "進行 = kemajuan; bergerak maju | 進歩 = kemajuan"
+ },
+ {
+  "kanji": "指",
+  "level": "N3",
+  "en": "Finger, Point To, Indicate, Put Into, Play (chess)",
+  "on": "し",
+  "kun": "ゆび・さ.す・-さ.し",
+  "ex": "指示 = instruksi; arahan | 指定 = penunjukan; menentukan"
+ }
+]

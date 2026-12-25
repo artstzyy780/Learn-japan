@@ -1,0 +1,1514 @@
+[
+ {
+  "id": "0c420fce-2ed7-11ef-a183-99ad05e145f0",
+  "term": "普遍的",
+  "reading": "ふへんてき",
+  "pos": "ナ形",
+  "zh": "普遍的",
+  "en": "universal, omnipresent, ubiquitous",
+  "ex": "普遍的な真理",
+  "ex_zh": "普遍真理"
+ },
+ {
+  "id": "fa87af86-4d25-11f1-8acd-1921b1dbb6e1",
+  "term": "罰金",
+  "reading": "ばっきん",
+  "pos": "名",
+  "zh": "罚款，赔偿；（法律）罚款，罚金",
+  "en": "fine, penalty",
+  "ex": "罰金を課する",
+  "ex_zh": "处以罚款"
+ },
+ {
+  "id": "49cddd9e-b061-11ef-b775-e7560ea47657",
+  "term": "要所",
+  "reading": "ようしょ",
+  "pos": "名",
+  "zh": "要点；重要地点",
+  "en": "important position, strategic point; important point, main point, essentials",
+  "ex": "要所をおさえる",
+  "ex_zh": "抓住要点"
+ },
+ {
+  "id": "0baf8db6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ねずみ",
+  "reading": "ねずみ",
+  "pos": "名",
+  "zh": "老鼠",
+  "en": "mouse, rat; dark gray, slate gray",
+  "ex": "ねずみがちゅうちゅう鳴く",
+  "ex_zh": "老鼠吱吱地叫"
+ },
+ {
+  "id": "0c149706-2ed7-11ef-a183-99ad05e145f0",
+  "term": "優良",
+  "reading": "ゆうりょう",
+  "pos": "名・ナ形",
+  "zh": "优良，出色",
+  "en": "superior, excellent, fine",
+  "ex": "優良な品種",
+  "ex_zh": "优良品种"
+ },
+ {
+  "id": "7a2d5066-679e-11ef-89c9-3b0955f1365d",
+  "term": "農作業",
+  "reading": "のうさぎょう",
+  "pos": "名",
+  "zh": "农活",
+  "en": "farmwork",
+  "ex": "日の高いうちに農作業を済ませよう",
+  "ex_zh": "趁着太阳还高，把农活做完吧"
+ },
+ {
+  "id": "1880a9d4-4d26-11f1-8acd-1921b1dbb6e1",
+  "term": "取り壊す",
+  "reading": "とりこわす",
+  "pos": "他動1",
+  "zh": "拆毁，拆除，拆掉（建筑物）",
+  "en": "to demolish, to tear down, to pull down",
+  "ex": "古い家屋を取り壊す",
+  "ex_zh": "拆毁旧房"
+ },
+ {
+  "id": "0bfb5f98-2ed7-11ef-a183-99ad05e145f0",
+  "term": "憲法",
+  "reading": "けんぽう",
+  "pos": "名",
+  "zh": "宪法",
+  "en": "constitution; rules, regulation",
+  "ex": "憲法を改正する",
+  "ex_zh": "修订宪法"
+ },
+ {
+  "id": "4a63b2ec-b061-11ef-b775-e7560ea47657",
+  "term": "乖[かい]離",
+  "reading": "かいり",
+  "pos": "名・自動3",
+  "zh": "乖离，背离",
+  "en": "divergence, alienation, deviation",
+  "ex": "理想と現実の乖離",
+  "ex_zh": "理想与现实的差距"
+ },
+ {
+  "id": "49ce1d4a-b061-11ef-b775-e7560ea47657",
+  "term": "有り得る",
+  "reading": "ありうる",
+  "pos": "自動2",
+  "zh": "可能",
+  "en": "possible, conceivable, likely",
+  "ex": "それは有り得ることだ",
+  "ex_zh": "那是有可能的事"
+ },
+ {
+  "id": "0bb16046-2ed7-11ef-a183-99ad05e145f0",
+  "term": "短所",
+  "reading": "たんしょ",
+  "pos": "名",
+  "zh": "短处，缺点",
+  "en": "defect, demerit, weak point",
+  "ex": "私の短所はあきっぽいことだ",
+  "ex_zh": "我的缺点是没常性"
+ },
+ {
+  "id": "0bd32e38-2ed7-11ef-a183-99ad05e145f0",
+  "term": "乗り継ぐ",
+  "reading": "のりつぐ",
+  "pos": "他動1",
+  "zh": "继续乘坐（其他交通工具），换乘",
+  "en": "to connect (with a different flight, train, etc.), to make a connection, to change (planes, trains, etc.)",
+  "ex": "飛行機に乗り継ぐ",
+  "ex_zh": "换乘飞机"
+ },
+ {
+  "id": "0c1f20b8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ニーズ",
+  "reading": "ニーズ",
+  "pos": "名",
+  "zh": "需求，需要",
+  "en": "needs, demands, requests",
+  "origin": "needs",
+  "ex": "消費者のニーズに応える",
+  "ex_zh": "满足消费者的需求"
+ },
+ {
+  "id": "2bc77734-4d26-11f1-8acd-1921b1dbb6e1",
+  "term": "差し迫る",
+  "reading": "さしせまる",
+  "pos": "自動1",
+  "zh": "临近，迫切",
+  "en": "to be imminent, to be impending, to be pressing",
+  "ex": "期限が差し迫る",
+  "ex_zh": "期限迫近"
+ },
+ {
+  "id": "0bc3d2d0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "どっぷり",
+  "reading": "どっぷり",
+  "pos": "副",
+  "zh": "蘸水多；泡澡；完全陷入（某个环境或世界中）",
+  "en": "totally (immersed in something, e.g. liquid, work), addicted",
+  "ex": "筆に墨をどっぷりとつけて書く",
+  "ex_zh": "用饱蘸墨汁的笔写字"
+ },
+ {
+  "id": "7a2f99ac-679e-11ef-89c9-3b0955f1365d",
+  "term": "ぐんと",
+  "reading": "ぐんと",
+  "pos": "副",
+  "zh": "使劲，一口气；更加，非常",
+  "en": "remarkably, noticeably",
+  "ex": "ぐんと押す",
+  "ex_zh": "用力一推"
+ },
+ {
+  "id": "340ed2f2-4d26-11f1-8acd-1921b1dbb6e1",
+  "term": "罰則",
+  "reading": "ばっそく",
+  "pos": "名",
+  "zh": "惩罚条例",
+  "en": "punishment, penalty; penal regulations, penal provisions, penal code",
+  "ex": "罰則に触れる",
+  "ex_zh": "触犯罚则"
+ },
+ {
+  "id": "0c765874-2ed7-11ef-a183-99ad05e145f0",
+  "term": "創立",
+  "reading": "そうりつ",
+  "pos": "名・他動3",
+  "zh": "（公司、学校等）创立",
+  "en": "establishment, founding, organization",
+  "ex": "会社を創立する",
+  "ex_zh": "创立公司"
+ },
+ {
+  "id": "0b9bbf20-2ed7-11ef-a183-99ad05e145f0",
+  "term": "回り道",
+  "reading": "まわりみち",
+  "pos": "名・自動3",
+  "zh": "绕远（路）",
+  "en": "detour, circuitous route, diversion",
+  "ex": "この道は回り道になる",
+  "ex_zh": "这条路绕远"
+ },
+ {
+  "id": "0ca0c550-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ふさふさ",
+  "reading": "ふさふさ",
+  "pos": "副・自動3",
+  "zh": "（花、头发等大量聚集后下垂状）一簇簇",
+  "en": "in tufts, tufty, bushy",
+  "ex": "猫の尻尾がふさふさしている",
+  "ex_zh": "猫的尾巴毛茸茸的"
+ },
+ {
+  "id": "0ccce0e0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "柔軟性",
+  "reading": "じゅうなんせい",
+  "pos": "名",
+  "zh": "柔软性；灵活性",
+  "en": "flexibility, pliability, softness",
+  "ex": "関節の柔軟性を高める体操",
+  "ex_zh": "增强关节柔韧性的体操"
+ },
+ {
+  "id": "0c4e5ac2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "タイマー",
+  "reading": "タイマー",
+  "pos": "名",
+  "zh": "秒表，定时器",
+  "en": "timer, time switch; stopwatch; time keeper",
+  "origin": "timer",
+  "ex": "炊飯器のタイマーをセットして出かける",
+  "ex_zh": "定好电饭锅的时间后出门"
+ },
+ {
+  "id": "4a642312-b061-11ef-b775-e7560ea47657",
+  "term": "周年",
+  "reading": "しゅうねん",
+  "pos": "名・接尾",
+  "zh": "周年",
+  "en": "whole year, entire year; n-th year anniversary",
+  "ex": "創立10周年",
+  "ex_zh": "创立十周年"
+ },
+ {
+  "id": "49cebcaa-b061-11ef-b775-e7560ea47657",
+  "term": "夜勤",
+  "reading": "やきん",
+  "pos": "名",
+  "zh": "夜班",
+  "en": "night duty, night shift, night work",
+  "ex": "夜勤明け",
+  "ex_zh": "上完大夜班"
+ },
+ {
+  "id": "0bd16a76-2ed7-11ef-a183-99ad05e145f0",
+  "term": "手数料",
+  "reading": "てすうりょう",
+  "pos": "名",
+  "zh": "手续费",
+  "en": "(handling) fee, charge (e.g. for a cancellation), commission",
+  "ex": "手数料を取らない",
+  "ex_zh": "不收手续费"
+ },
+ {
+  "id": "7a308c0e-679e-11ef-89c9-3b0955f1365d",
+  "term": "今年度",
+  "reading": "こんねんど",
+  "pos": "名",
+  "zh": "本年度",
+  "en": "this year, this fiscal year, this school year",
+  "ex": "今年度最後の授業",
+  "ex_zh": "本学年度最后一堂课"
+ },
+ {
+  "id": "7a30953c-679e-11ef-89c9-3b0955f1365d",
+  "term": "強弱",
+  "reading": "きょうじゃく",
+  "pos": "名",
+  "zh": "强弱",
+  "en": "strength and weakness, (degree of) strength; stress (of a sound), loudness",
+  "ex": "音に強弱の変化をつける",
+  "ex_zh": "为声音添加强弱变化"
+ },
+ {
+  "id": "7a30b544-679e-11ef-89c9-3b0955f1365d",
+  "term": "新設",
+  "reading": "しんせつ",
+  "pos": "名・他動3",
+  "zh": "新设",
+  "en": "establishing, founding, setting up",
+  "ex": "新設学部に人気が集まった",
+  "ex_zh": "新设的专业很受欢迎"
+ },
+ {
+  "id": "0c727c4a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "推し進める",
+  "reading": "おしすすめる",
+  "pos": "他動2",
+  "zh": "推进，推行",
+  "en": "to press forward, to forge ahead, to push on",
+  "ex": "計画を推し進める",
+  "ex_zh": "推行计划"
+ },
+ {
+  "id": "4d180598-518c-11f0-adab-2765e3d8b596",
+  "term": "刷り込む",
+  "reading": "すりこむ",
+  "pos": "他動1",
+  "zh": "加印上，印刷进去；（从小时候起）灌输",
+  "en": "to print (on), to insert (an illustration), to stencil (a pattern); to instill (a thought, impression, etc.), to imprint (e.g. on one's subconscious)",
+  "ex": "社名を刷り込んだ手帳",
+  "ex_zh": "印有公司名称的笔记本"
+ },
+ {
+  "id": "0c26f1d0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "気象",
+  "reading": "きしょう",
+  "pos": "名",
+  "zh": "气象",
+  "en": "weather (conditions); disposition, temperament",
+  "ex": "気象を観測する",
+  "ex_zh": "观测气象"
+ },
+ {
+  "id": "49cf74ba-b061-11ef-b775-e7560ea47657",
+  "term": "ホット",
+  "reading": "ホット",
+  "pos": "ナ形・名",
+  "zh": "热的；激烈的；新鲜，热门",
+  "en": "with a feeling of relief, with a sigh of relief; deeply (sigh)",
+  "origin": "hot",
+  "ex": "ホットミルク",
+  "ex_zh": "热牛奶"
+ },
+ {
+  "id": "49cf8568-b061-11ef-b775-e7560ea47657",
+  "term": "汽笛",
+  "reading": "きてき",
+  "pos": "名",
+  "zh": "汽笛",
+  "en": "steam whistle",
+  "ex": "汽笛を鳴らす",
+  "ex_zh": "鸣汽笛"
+ },
+ {
+  "id": "0c3fe35c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "買い求める",
+  "reading": "かいもとめる",
+  "pos": "他動2",
+  "zh": "购买，收购",
+  "en": "to buy",
+  "ex": "土地を買い求める",
+  "ex_zh": "收购土地"
+ },
+ {
+  "id": "0c706752-2ed7-11ef-a183-99ad05e145f0",
+  "term": "触れ合い",
+  "reading": "ふれあい",
+  "pos": "名",
+  "zh": "接触，交流",
+  "en": "contact, connectedness, rapport",
+  "ex": "心の触れ合い",
+  "ex_zh": "心灵的交流"
+ },
+ {
+  "id": "0baf0486-2ed7-11ef-a183-99ad05e145f0",
+  "term": "専攻",
+  "reading": "せんこう",
+  "pos": "名・他動3",
+  "zh": "专业，专业研究",
+  "en": "major subject, special study",
+  "ex": "日本語を専攻する",
+  "ex_zh": "主修日语"
+ },
+ {
+  "id": "0c7103ce-2ed7-11ef-a183-99ad05e145f0",
+  "term": "新築",
+  "reading": "しんちく",
+  "pos": "名・他動3",
+  "zh": "新建（的房屋）",
+  "en": "new building, new construction",
+  "ex": "新築マンション",
+  "ex_zh": "新建的公寓"
+ },
+ {
+  "id": "0bedb2a8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "オーケストラ",
+  "reading": "オーケストラ",
+  "pos": "名",
+  "zh": "管弦乐，管弦乐团",
+  "en": "orchestra",
+  "origin": "orchestra",
+  "ex": "オーケストラを結成する",
+  "ex_zh": "组建管弦乐团"
+ },
+ {
+  "id": "0ce3f316-2ed7-11ef-a183-99ad05e145f0",
+  "term": "頭ごなし",
+  "reading": "あたまごなし",
+  "pos": "名",
+  "zh": "劈头盖脸，毫不留情，不容分说",
+  "en": "unsparingly, without listening to the other party, without giving the other party a chance to explain",
+  "ex": "頭ごなしにしかりつける",
+  "ex_zh": "劈头盖脸地训斥"
+ },
+ {
+  "id": "0c390bae-2ed7-11ef-a183-99ad05e145f0",
+  "term": "選考",
+  "reading": "せんこう",
+  "pos": "名・他動3",
+  "zh": "选用，选拔人才",
+  "en": "selection, choice, screening",
+  "ex": "大学入学の選考が始まった",
+  "ex_zh": "大学入学选拔开始了"
+ },
+ {
+  "id": "b968380e-692e-11ef-95f0-b30e867324a9",
+  "term": "買い手",
+  "reading": "かいて",
+  "pos": "名",
+  "zh": "买主，买方",
+  "en": "buyer",
+  "ex": "すぐに買い手がつく",
+  "ex_zh": "很快就会有买家"
+ },
+ {
+  "id": "0c25e4c0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "勧め",
+  "reading": "すすめ",
+  "pos": "名",
+  "zh": "劝诱，推荐，鼓励",
+  "en": "recommendation, advice, suggestion",
+  "ex": "おすすめ料理",
+  "ex_zh": "招牌菜"
+ },
+ {
+  "id": "0ccd56a6-2ed7-11ef-a183-99ad05e145f0",
+  "term": "出社",
+  "reading": "しゅっしゃ",
+  "pos": "名・自動3",
+  "zh": "上班",
+  "en": "going to work (e.g. in the morning), coming to work",
+  "ex": "9時に出社する",
+  "ex_zh": "九点到公司上班"
+ },
+ {
+  "id": "49cff32c-b061-11ef-b775-e7560ea47657",
+  "term": "事物",
+  "reading": "じぶつ",
+  "pos": "名",
+  "zh": "（特指有形的）事物",
+  "en": "things, affairs",
+  "ex": "新しい事物",
+  "ex_zh": "新生事物"
+ },
+ {
+  "id": "0c2c8ce4-2ed7-11ef-a183-99ad05e145f0",
+  "term": "好調",
+  "reading": "こうちょう",
+  "pos": "名・ナ形",
+  "zh": "势头好，情况好",
+  "en": "favourable, favorable, promising",
+  "ex": "売れ行きが好調だ",
+  "ex_zh": "销售情况良好"
+ },
+ {
+  "id": "0be806c8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "じめじめ",
+  "reading": "じめじめ",
+  "pos": "副・自動3",
+  "zh": "潮湿；阴郁",
+  "en": "damp, humid, wet; gloomy, melancholy, depressing",
+  "ex": "梅雨の時期で、部屋がじめじめする",
+  "ex_zh": "梅雨季节，房间很潮湿"
+ },
+ {
+  "id": "b9eb133c-692e-11ef-95f0-b30e867324a9",
+  "term": "漫然",
+  "reading": "まんぜん",
+  "pos": "形動トタル",
+  "zh": "漫不经心，浑浑噩噩",
+  "en": "aimless, rambling, desultory",
+  "ex": "漫然と時を過ごす",
+  "ex_zh": "虚度光阴"
+ },
+ {
+  "id": "0ba6229e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "産地",
+  "reading": "さんち",
+  "pos": "名",
+  "zh": "产地",
+  "en": "producing area, place of origin, growing district; home (of a plant or animal), habitat, locality; birthplace (of a person)",
+  "ex": "産地で買い付ける",
+  "ex_zh": "在产地采购"
+ },
+ {
+  "id": "49d01f78-b061-11ef-b775-e7560ea47657",
+  "term": "書き残す",
+  "reading": "かきのこす",
+  "pos": "他動1",
+  "zh": "写下，留传；漏写，没写完",
+  "en": "to leave (a note, will, etc.) behind; to leave (a manuscript, etc.) unfinished, to leave half-written; to forget to write, to leave out",
+  "ex": "遺言を書き残す",
+  "ex_zh": "留下遗言"
+ },
+ {
+  "id": "6a6646b4-4d26-11f1-8acd-1921b1dbb6e1",
+  "term": "突き当たる",
+  "reading": "つきあたる",
+  "pos": "自動1",
+  "zh": "冲突，撞上；走到尽头；遇上，碰到（障碍、困难等）",
+  "en": "to run into, to collide with, to crash into; to come to the end of (a street); to run into (difficulties, problems, etc.), to run up against",
+  "ex": "壁に突き当たる",
+  "ex_zh": "碰壁"
+ },
+ {
+  "id": "0c91b592-2ed7-11ef-a183-99ad05e145f0",
+  "term": "アルファ",
+  "reading": "アルファ",
+  "pos": "名",
+  "zh": "（α）阿尔法；最初；未知数",
+  "en": "alpha",
+  "origin": "alpha",
+  "ex": "アルファとオメガ",
+  "ex_zh": "从头到尾"
+ },
+ {
+  "id": "0bd9f1c8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "添付",
+  "reading": "てんぷ",
+  "pos": "名・他動3",
+  "zh": "（在文件上）添上，附上",
+  "en": "attaching (documents, etc.), appending, affixing",
+  "ex": "添付ファイル",
+  "ex_zh": "附件"
+ },
+ {
+  "id": "0c2a003c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "結びつける",
+  "reading": "むすびつける",
+  "pos": "他動2",
+  "zh": "系上；结合，联结",
+  "en": "to tie (to), to fasten, to attach; to connect (one thing with another), to link, to bring together",
+  "ex": "イヌをしっかり鎖に結びつける",
+  "ex_zh": "把狗牢牢地拴在锁链上"
+ },
+ {
+  "id": "0bfa56a2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "区分",
+  "reading": "くぶん",
+  "pos": "名・他動3",
+  "zh": "分割，划分",
+  "en": "division, section, demarcation; classification, sorting, grouping; division",
+  "ex": "土地を区分する",
+  "ex_zh": "划分地块"
+ },
+ {
+  "id": "0c82334c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "鉢植え",
+  "reading": "はちうえ",
+  "pos": "名",
+  "zh": "盆栽",
+  "en": "potted plant; potting",
+  "ex": "鉢植えのゼラニウム",
+  "ex_zh": "天竺葵盆栽"
+ },
+ {
+  "id": "0b85a168-2ed7-11ef-a183-99ad05e145f0",
+  "term": "漬物",
+  "reading": "つけもの",
+  "pos": "名",
+  "zh": "腌菜",
+  "en": "tsukemono (pickled vegetables)",
+  "ex": "白菜の漬物",
+  "ex_zh": "腌白菜"
+ },
+ {
+  "id": "0b6302de-2ed7-11ef-a183-99ad05e145f0",
+  "term": "年金",
+  "reading": "ねんきん",
+  "pos": "名",
+  "zh": "养老金",
+  "en": "annuity, pension",
+  "ex": "年金で生活する",
+  "ex_zh": "靠养老金生活"
+ },
+ {
+  "id": "0ba96896-2ed7-11ef-a183-99ad05e145f0",
+  "term": "重点",
+  "reading": "じゅうてん",
+  "pos": "名",
+  "zh": "重点",
+  "en": "important point, emphasis, stress; iteration mark; colon (punctuation)",
+  "ex": "英語に重点を置いて勉強する",
+  "ex_zh": "把重点放在英语上来学习"
+ },
+ {
+  "id": "0c7e3332-2ed7-11ef-a183-99ad05e145f0",
+  "term": "討論",
+  "reading": "とうろん",
+  "pos": "名・自他動3",
+  "zh": "讨论",
+  "en": "debate, discussion",
+  "ex": "討論に加わる",
+  "ex_zh": "参加讨论"
+ },
+ {
+  "id": "28d6526a-4eae-11f0-a6c1-c5f6ba1ea8ef",
+  "term": "主観的",
+  "reading": "しゅかんてき",
+  "pos": "ナ形",
+  "zh": "主观的",
+  "en": "subjective",
+  "ex": "主観的な考え",
+  "ex_zh": "主观的想法"
+ },
+ {
+  "id": "49d13692-b061-11ef-b775-e7560ea47657",
+  "term": "フクロウ",
+  "reading": "ふくろう",
+  "pos": "名",
+  "zh": "猫头鹰",
+  "en": "owl (esp. the Ural owl, Strix uralensis)",
+  "ex": "木に備え付けてあるのは鳥の巣箱でフクロウが住んでいます",
+  "ex_zh": "装在树上的那个是鸟巢箱，里面住着猫头鹰"
+ },
+ {
+  "id": "0c508d06-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ナンセンス",
+  "reading": "ナンセンス",
+  "pos": "ナ形・名",
+  "zh": "无意义，荒谬",
+  "en": "nonsense; (having) terrible taste, unstylish",
+  "origin": "nonsense",
+  "ex": "そういう議論はナンセンスだ",
+  "ex_zh": "那种讨论是没有意义的"
+ },
+ {
+  "id": "0bfd04e2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "広々",
+  "reading": "ひろびろ",
+  "pos": "副・自動3",
+  "zh": "宽敞，辽阔",
+  "en": "extensive, spacious",
+  "ex": "広々としたホール",
+  "ex_zh": "宽敞的会堂"
+ },
+ {
+  "id": "0c1694fc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "涼む",
+  "reading": "すずむ",
+  "pos": "自動1",
+  "zh": "乘凉，纳凉",
+  "en": "to cool oneself, to cool off, to enjoy the cool air",
+  "ex": "夕方外に出て涼む",
+  "ex_zh": "傍晚时分出门纳凉"
+ },
+ {
+  "id": "4a648fc8-b061-11ef-b775-e7560ea47657",
+  "term": "今一つ",
+  "reading": "いまひとつ",
+  "pos": "副",
+  "zh": "还差一点，略有欠缺",
+  "en": "one more, another (one); (not) quite, (not) entirely, (not) enough",
+  "ex": "今一つ物足りない",
+  "ex_zh": "总觉得还差了点"
+ },
+ {
+  "id": "7a363cd0-679e-11ef-89c9-3b0955f1365d",
+  "term": "乗用車",
+  "reading": "じょうようしゃ",
+  "pos": "名",
+  "zh": "轿车，小汽车",
+  "en": "(passenger) car, automobile",
+  "ex": "五人乗りの乗用車",
+  "ex_zh": "五人座乘用车"
+ },
+ {
+  "id": "49d1b676-b061-11ef-b775-e7560ea47657",
+  "term": "錠剤",
+  "reading": "じょうざい",
+  "pos": "名",
+  "zh": "药丸，药片",
+  "en": "pill, lozenge, tablet",
+  "ex": "アスピリンの錠剤を2粒飲む",
+  "ex_zh": "吃两片阿司匹林"
+ },
+ {
+  "id": "0cacb824-2ed7-11ef-a183-99ad05e145f0",
+  "term": "花粉",
+  "reading": "かふん",
+  "pos": "名",
+  "zh": "花粉",
+  "en": "pollen",
+  "ex": "花粉アレルギーがある",
+  "ex_zh": "对花粉过敏"
+ },
+ {
+  "id": "b92bbd02-692e-11ef-95f0-b30e867324a9",
+  "term": "在宅",
+  "reading": "ざいたく",
+  "pos": "名・自動3",
+  "zh": "在家",
+  "en": "being at home, being in",
+  "ex": "ご主人はご在宅ですか",
+  "ex_zh": "您丈夫在家吗？"
+ },
+ {
+  "id": "0bc93eaa-2ed7-11ef-a183-99ad05e145f0",
+  "term": "改正",
+  "reading": "かいせい",
+  "pos": "名・他動3",
+  "zh": "修改（法律、规则、规约等不当或不完备之处）",
+  "en": "revision, amendment, alteration",
+  "ex": "憲法改正",
+  "ex_zh": "修宪"
+ },
+ {
+  "id": "0c1fc2e8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ばりばり",
+  "reading": "ばりばり",
+  "pos": "副①・名⓪",
+  "zh": "积极地处理事物的样子；坚硬的东西被撕裂，剥落或是咬碎时的声音和样子；东西变得僵硬的样子；气势十足且充满活力的样子",
+  "en": "vigorously (ripping, tearing, scratching, etc.), roughly, with a rip; (eating) with a crunch; stiff, starchy, crisp",
+  "ex": "ばりばりと仕事をする",
+  "ex_zh": "努力工作"
+ },
+ {
+  "id": "7a37cdd4-679e-11ef-89c9-3b0955f1365d",
+  "term": "直下",
+  "reading": "ちょっか",
+  "pos": "名・自動3",
+  "zh": "正下面；直下，垂直降下",
+  "en": "directly under; falling perpendicularly",
+  "ex": "赤道直下の島",
+  "ex_zh": "赤道正下方的岛屿"
+ },
+ {
+  "id": "0be207dc-2ed7-11ef-a183-99ad05e145f0",
+  "term": "履歴書",
+  "reading": "りれきしょ",
+  "pos": "名",
+  "zh": "简历",
+  "en": "personal history document, curriculum vitae, resume",
+  "ex": "履歴書を出す",
+  "ex_zh": "提出履历书，发简历"
+ },
+ {
+  "id": "0cb9c92e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "検察",
+  "reading": "けんさつ",
+  "pos": "名・他動3",
+  "zh": "检察",
+  "en": "criminal investigation, prosecution; examination, investigation",
+  "ex": "検察官",
+  "ex_zh": "检察官"
+ },
+ {
+  "id": "49d26922-b061-11ef-b775-e7560ea47657",
+  "term": "うろ覚え",
+  "reading": "うろおぼえ",
+  "pos": "名",
+  "zh": "模糊的记忆",
+  "en": "faint memory, vague memory, dim memory",
+  "ex": "うろ覚えに覚えているだけです",
+  "ex_zh": "只是模模糊糊地记得"
+ },
+ {
+  "id": "0c1b8e1c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "くじ引き",
+  "reading": "くじびき",
+  "pos": "名・自動3",
+  "zh": "抽签",
+  "en": "lottery, drawn lot",
+  "ex": "くじ引きで順番を決める",
+  "ex_zh": "抽签决定先后顺序"
+ },
+ {
+  "id": "0cb37cfe-2ed7-11ef-a183-99ad05e145f0",
+  "term": "休止",
+  "reading": "きゅうし",
+  "pos": "名・自他動3",
+  "zh": "休止，停止",
+  "en": "pause, suspension, rest",
+  "ex": "運航を休止する",
+  "ex_zh": "停运"
+ },
+ {
+  "id": "7a38b294-679e-11ef-89c9-3b0955f1365d",
+  "term": "感受性",
+  "reading": "かんじゅせい",
+  "pos": "名",
+  "zh": "感受性",
+  "en": "sensitivity, sensibility, susceptibility",
+  "ex": "感受性が鋭い",
+  "ex_zh": "感受性敏锐"
+ },
+ {
+  "id": "0c16f97e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "老化",
+  "reading": "ろうか",
+  "pos": "名・自動3",
+  "zh": "老化；衰老",
+  "en": "ageing, aging, senile deterioration",
+  "ex": "ゴム製品の老化防止剤",
+  "ex_zh": "橡胶制品的老化防止剂"
+ },
+ {
+  "id": "0c029f60-2ed7-11ef-a183-99ad05e145f0",
+  "term": "初歩",
+  "reading": "しょほ",
+  "pos": "名",
+  "zh": "（学问、技艺等）初学，入门",
+  "en": "basics, rudiments, elements",
+  "ex": "囲碁の初歩を教える",
+  "ex_zh": "教授围棋的入门知识"
+ },
+ {
+  "id": "0bd9ada8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "停留所",
+  "reading": "ていりゅうじょ",
+  "pos": "名",
+  "zh": "（路面电车、巴士等）车站",
+  "en": "stop (bus, tram, etc.), station, stopping place",
+  "ex": "バスの停留所",
+  "ex_zh": "公交车站"
+ },
+ {
+  "id": "0cdee312-2ed7-11ef-a183-99ad05e145f0",
+  "term": "蓄え",
+  "reading": "たくわえ",
+  "pos": "名",
+  "zh": "储蓄，积蓄",
+  "en": "store, reserve, stock",
+  "ex": "多少の蓄えはある",
+  "ex_zh": "有一些积蓄"
+ },
+ {
+  "id": "0c136548-2ed7-11ef-a183-99ad05e145f0",
+  "term": "無地",
+  "reading": "むじ",
+  "pos": "名",
+  "zh": "素色，没有花纹",
+  "en": "plain, unfigured, patternless",
+  "ex": "無地の着物",
+  "ex_zh": "素色的和服"
+ },
+ {
+  "id": "0bb5a322-2ed7-11ef-a183-99ad05e145f0",
+  "term": "農作物",
+  "reading": "のうさくぶつ",
+  "pos": "名",
+  "zh": "农作物",
+  "en": "crops, agricultural produce",
+  "ex": "今年は農作物の出来がたいへんよい",
+  "ex_zh": "今年庄稼长得很好"
+ },
+ {
+  "id": "0bd7f1c0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "宅配",
+  "reading": "たくはい",
+  "pos": "名・他動3",
+  "zh": "配送到家",
+  "en": "home delivery",
+  "ex": "宅配サービス",
+  "ex_zh": "送货上门服务"
+ },
+ {
+  "id": "0c3f483e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "入会",
+  "reading": "にゅうかい",
+  "pos": "名",
+  "zh": "入会",
+  "en": "admission (to a society, club, etc.), joining, entrance",
+  "ex": "クラブに入会することにした",
+  "ex_zh": "我决定加入这个俱乐部"
+ },
+ {
+  "id": "49d333a2-b061-11ef-b775-e7560ea47657",
+  "term": "織り込む",
+  "reading": "おりこむ",
+  "pos": "他動1",
+  "zh": "织入；穿插，编入",
+  "en": "to weave into, to interweave; to incorporate, to include, to put in",
+  "ex": "金線を織り込んだ絹布",
+  "ex_zh": "织入金丝的绸缎"
+ },
+ {
+  "id": "0bf90946-2ed7-11ef-a183-99ad05e145f0",
+  "term": "休業",
+  "reading": "きゅうぎょう",
+  "pos": "名・自動3",
+  "zh": "停业，歇业",
+  "en": "suspension of business, temporary closure (of a store, school, etc.), shutdown",
+  "ex": "臨時休業",
+  "ex_zh": "临时歇业"
+ },
+ {
+  "id": "7a3a048c-679e-11ef-89c9-3b0955f1365d",
+  "term": "総量",
+  "reading": "そうりょう",
+  "pos": "名",
+  "zh": "总量；全部重量",
+  "en": "aggregate amount",
+  "ex": "貨物の総量",
+  "ex_zh": "货物总量"
+ },
+ {
+  "id": "0bede62e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "カリキュラム",
+  "reading": "カリキュラム",
+  "pos": "名",
+  "zh": "教育课程，教学计划",
+  "en": "curriculum",
+  "origin": "curriculum",
+  "ex": "カリキュラムを作成する",
+  "ex_zh": "制定教学计划"
+ },
+ {
+  "id": "4a64cd9a-4da8-11f1-b81c-a57127b838b2",
+  "term": "総額",
+  "reading": "そうがく",
+  "pos": "名",
+  "zh": "总额",
+  "en": "total amount (of money), total sum, sum total",
+  "ex": "建設費の総額は300億円に上る",
+  "ex_zh": "建设费用的总额达到三百亿日元"
+ },
+ {
+  "id": "49d39ad6-b061-11ef-b775-e7560ea47657",
+  "term": "論点",
+  "reading": "ろんてん",
+  "pos": "名",
+  "zh": "论点，讨论中心",
+  "en": "point in question (at issue)",
+  "ex": "きみの質問は論点をはずれている",
+  "ex_zh": "你的提问偏离了论点"
+ },
+ {
+  "id": "0c2a8e76-2ed7-11ef-a183-99ad05e145f0",
+  "term": "見積もり",
+  "reading": "みつもり",
+  "pos": "名・他動3",
+  "zh": "估算，估价",
+  "en": "estimate, estimation, valuation",
+  "ex": "工事の見積もりを出す",
+  "ex_zh": "提交工程估价"
+ },
+ {
+  "id": "49d3aa26-b061-11ef-b775-e7560ea47657",
+  "term": "目算",
+  "reading": "もくさん",
+  "pos": "他動3・名",
+  "zh": "估计，估量；计划，策划",
+  "en": "rough estimate, rough calculation; expectation, anticipation, plan",
+  "ex": "目算したほどもうからない",
+  "ex_zh": "比预估的赚得少"
+ },
+ {
+  "id": "0cebb43e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "不得手",
+  "reading": "ふえて",
+  "pos": "名・ナ形",
+  "zh": "不擅长；不习惯",
+  "en": "weak point, unskillfulness",
+  "ex": "不得手な分野",
+  "ex_zh": "不擅长的领域"
+ },
+ {
+  "id": "7a3aa32e-679e-11ef-89c9-3b0955f1365d",
+  "term": "農園",
+  "reading": "のうえん",
+  "pos": "名",
+  "zh": "农场",
+  "en": "farm, plantation",
+  "ex": "農園を経営する",
+  "ex_zh": "经营农场"
+ },
+ {
+  "id": "57471860-4da8-11f1-b81c-a57127b838b2",
+  "term": "染み付く",
+  "reading": "しみつく",
+  "pos": "自動1",
+  "zh": "沾上；沾染上",
+  "en": "to permeate (of a stain, smell, etc.), to become ingrained, to become embedded; to become a deeply ingrained habit, to become second nature",
+  "ex": "石油の匂いが染み付く",
+  "ex_zh": "沾上石油的味道"
+ },
+ {
+  "id": "0bed791e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "インストール",
+  "reading": "インストール",
+  "pos": "他動3・名",
+  "zh": "安装",
+  "en": "installation (esp. software)",
+  "origin": "install",
+  "ex": "ソフトをインストールする",
+  "ex_zh": "安装软件"
+ },
+ {
+  "id": "0cf0f1ce-2ed7-11ef-a183-99ad05e145f0",
+  "term": "未経験",
+  "reading": "みけいけん",
+  "pos": "ナ形・名",
+  "zh": "没有经历，没有经验",
+  "en": "inexperienced",
+  "ex": "ダイビングはまだ未経験だ",
+  "ex_zh": "还没潜过水"
+ },
+ {
+  "id": "0c45029c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "無断",
+  "reading": "むだん",
+  "pos": "名",
+  "zh": "擅自，私自",
+  "en": "absence of permission, lack of permission; absence of (advance) notice, lack of notice",
+  "ex": "無断欠勤",
+  "ex_zh": "无故旷工"
+ },
+ {
+  "id": "0cee5b62-2ed7-11ef-a183-99ad05e145f0",
+  "term": "偏り",
+  "reading": "かたより",
+  "pos": "名",
+  "zh": "偏，偏向；偏颇，偏倚",
+  "en": "deviation, inclination, offset; polarization, polarisation",
+  "ex": "栄養の偏りがひどい",
+  "ex_zh": "营养严重不均衡"
+ },
+ {
+  "id": "4a64984c-b061-11ef-b775-e7560ea47657",
+  "term": "詩的",
+  "reading": "してき",
+  "pos": "ナ形",
+  "zh": "富有诗意",
+  "en": "poetic",
+  "ex": "詩的な田園風景",
+  "ex_zh": "诗情画意的田园风光"
+ },
+ {
+  "id": "0bd5669e-2ed7-11ef-a183-99ad05e145f0",
+  "term": "先々",
+  "reading": "さきざき",
+  "pos": "名",
+  "zh": "前途，将来；很久以前；所到之处",
+  "en": "distant future, inevitable future; places one goes to",
+  "ex": "先々のことが心配だ",
+  "ex_zh": "对未来感到担忧"
+ },
+ {
+  "id": "0c0ef616-2ed7-11ef-a183-99ad05e145f0",
+  "term": "発電",
+  "reading": "はつでん",
+  "pos": "名・自他動3",
+  "zh": "发电",
+  "en": "generation of electricity, power generation; sending a telegram (now usu. for congratulations, condolences, etc.), telegraphing",
+  "ex": "風力発電",
+  "ex_zh": "风力发电"
+ },
+ {
+  "id": "bc7afe36-4da8-11f1-b81c-a57127b838b2",
+  "term": "グルメ",
+  "reading": "(フ) gourment",
+  "pos": "名",
+  "zh": "美食家；美食",
+  "en": "fine food, high-quality food; gourmet, epicure, gastronome",
+  "ex": "孤独のグルメ",
+  "ex_zh": "孤独的美食家"
+ },
+ {
+  "id": "7a3d171c-679e-11ef-89c9-3b0955f1365d",
+  "term": "特効薬",
+  "reading": "とっこうやく",
+  "pos": "名",
+  "zh": "特效药",
+  "en": "specific medicine, wonder drug, silver bullet",
+  "ex": "新型インフルの特効薬",
+  "ex_zh": "新型流感特效药"
+ },
+ {
+  "id": "0b8fe484-2ed7-11ef-a183-99ad05e145f0",
+  "term": "キャンパス",
+  "reading": "キャンパス",
+  "pos": "名",
+  "zh": "大学校园",
+  "en": "campus",
+  "origin": "campus",
+  "ex": "キャンパスライフ",
+  "ex_zh": "校园生活"
+ },
+ {
+  "id": "0b6b1c8a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "カレーライス",
+  "reading": "カレーライス",
+  "pos": "名",
+  "zh": "咖喱饭",
+  "en": "curry and rice, rice and curry, curry rice",
+  "origin": "curry rice",
+  "ex": "辛いカレーライス",
+  "ex_zh": "辣咖哩饭"
+ },
+ {
+  "id": "0bb44518-2ed7-11ef-a183-99ad05e145f0",
+  "term": "答案",
+  "reading": "とうあん",
+  "pos": "名",
+  "zh": "答案；试卷",
+  "en": "examination paper, examination script, answer sheet; answer (to an exam question)",
+  "ex": "模範答案",
+  "ex_zh": "标准答案"
+ },
+ {
+  "id": "7a3d8f94-679e-11ef-89c9-3b0955f1365d",
+  "term": "開設",
+  "reading": "かいせつ",
+  "pos": "名・他動3",
+  "zh": "开设，开办",
+  "en": "establishment, opening, setting up",
+  "ex": "事務所の開設",
+  "ex_zh": "开设事务所"
+ },
+ {
+  "id": "0c3ba468-2ed7-11ef-a183-99ad05e145f0",
+  "term": "大豆",
+  "reading": "だいず",
+  "pos": "名",
+  "zh": "大豆，黄豆",
+  "en": "soya bean (Glycine max), soybean, soy",
+  "ex": "大豆を使って豆腐を作る",
+  "ex_zh": "用大豆做豆腐"
+ },
+ {
+  "id": "0bd9b5be-2ed7-11ef-a183-99ad05e145f0",
+  "term": "定年",
+  "reading": "ていねん",
+  "pos": "名",
+  "zh": "退休年龄",
+  "en": "(compulsory) retirement age, age limit; (compulsory) retirement (on reaching retirement age), mandatory retirement",
+  "ex": "定年退職",
+  "ex_zh": "退休"
+ },
+ {
+  "id": "0cbb5898-2ed7-11ef-a183-99ad05e145f0",
+  "term": "厳守",
+  "reading": "げんしゅ",
+  "pos": "他動3・名",
+  "zh": "严格遵守",
+  "en": "strict observance, rigid adherence, scrupulous compliance",
+  "ex": "規則を厳守する",
+  "ex_zh": "严格遵守规则"
+ },
+ {
+  "id": "0bd52cb0-2ed7-11ef-a183-99ad05e145f0",
+  "term": "請求書",
+  "reading": "せいきゅうしょ",
+  "pos": "名",
+  "zh": "账单",
+  "en": "bill, account, invoice; information request form",
+  "ex": "請求書が送付されてきた",
+  "ex_zh": "寄来了账单"
+ },
+ {
+  "id": "0c12699a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "膨らます",
+  "reading": "ふくらます",
+  "pos": "他動1",
+  "zh": "使膨胀，使鼓起来",
+  "en": "to swell, to expand, to inflate",
+  "ex": "風船を膨らます",
+  "ex_zh": "让气球鼓起来"
+ },
+ {
+  "id": "25da5728-4da9-11f1-b81c-a57127b838b2",
+  "term": "配役",
+  "reading": "はいやく",
+  "pos": "名",
+  "zh": "（电影）分配角色",
+  "en": "casting (of a play, film, etc.), cast",
+  "ex": "配役表",
+  "ex_zh": "演员表"
+ },
+ {
+  "id": "0bf5308c-2ed7-11ef-a183-99ad05e145f0",
+  "term": "塩分",
+  "reading": "えんぶん",
+  "pos": "名",
+  "zh": "盐分",
+  "en": "salt, salt content, amount of salt",
+  "ex": "塩分を控える",
+  "ex_zh": "少吃盐"
+ },
+ {
+  "id": "0bdedd00-2ed7-11ef-a183-99ad05e145f0",
+  "term": "弊社",
+  "reading": "へいしゃ",
+  "pos": "名",
+  "zh": "（对自己公司的谦称）敝公司",
+  "en": "our company, our firm",
+  "ex": "貴社",
+  "ex_zh": "（对他人公司的敬称，常用于书面语）贵公司"
+ },
+ {
+  "id": "0be45a50-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ねじ",
+  "reading": "ねじ",
+  "pos": "名",
+  "zh": "螺丝（钉）；发条",
+  "en": "screw; key (of a clock, watch, etc.), spring",
+  "ex": "ねじが緩む",
+  "ex_zh": "螺丝松了；精神松懈"
+ },
+ {
+  "id": "e92a81b2-4da9-11f1-b81c-a57127b838b2",
+  "term": "ぬるま湯",
+  "reading": "ぬるまゆ",
+  "pos": "名",
+  "zh": "温水，微温的水",
+  "en": "tepid water, lukewarm water; comfortable, easy, relaxed",
+  "ex": "ぬるま湯につかる",
+  "ex_zh": "泡在温水里；呆在舒适圈，安于现状"
+ },
+ {
+  "id": "0c56d922-2ed7-11ef-a183-99ad05e145f0",
+  "term": "一括",
+  "reading": "いっかつ",
+  "pos": "名・他動3",
+  "zh": "统一，总括起来",
+  "en": "lumping together, summing up, bundle",
+  "ex": "問題を一括して処理する",
+  "ex_zh": "统一解决问题"
+ },
+ {
+  "id": "0b967b14-2ed7-11ef-a183-99ad05e145f0",
+  "term": "まく",
+  "reading": "まく",
+  "pos": "他動1",
+  "zh": "播种",
+  "en": "to sow, to plant, to seed; to sow (the seeds of; e.g. conflict); to sprinkle (gold or silver powder on lacquerware)",
+  "ex": "種をまく",
+  "ex_zh": "播种"
+ },
+ {
+  "id": "0c805892-2ed7-11ef-a183-99ad05e145f0",
+  "term": "入賞",
+  "reading": "にゅうしょう",
+  "pos": "名・自動3",
+  "zh": "获奖",
+  "en": "winning a prize, placing (high; in a contest)",
+  "ex": "入賞者",
+  "ex_zh": "获奖者"
+ },
+ {
+  "id": "0bc839d8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "家電",
+  "reading": "かでん",
+  "pos": "名",
+  "zh": "家电",
+  "en": "household (electrical) appliances, home appliances, consumer electronics",
+  "ex": "家電製品",
+  "ex_zh": "家电产品"
+ },
+ {
+  "id": "0cbd72ea-2ed7-11ef-a183-99ad05e145f0",
+  "term": "語りかける",
+  "reading": "かたりかける",
+  "pos": "自他動2",
+  "zh": "告诉，诉说",
+  "en": "to make a speech, to address",
+  "ex": "熱っぽく語りかける",
+  "ex_zh": "热情地倾诉"
+ },
+ {
+  "id": "7a3ffc66-679e-11ef-89c9-3b0955f1365d",
+  "term": "逆算",
+  "reading": "ぎゃくさん",
+  "pos": "他動3・名",
+  "zh": "倒过来算，倒算，倒数",
+  "en": "counting backwards, calculating backwards; inverse operation",
+  "ex": "逆算して確かめる",
+  "ex_zh": "为了确认再倒过来算一遍"
+ },
+ {
+  "id": "0cd0afea-2ed7-11ef-a183-99ad05e145f0",
+  "term": "職種",
+  "reading": "しょくしゅ",
+  "pos": "名",
+  "zh": "（职业或职务的）种类",
+  "en": "type of occupation, occupational category",
+  "ex": "公務員は不景気に強い職種と思われるらしく、不況時に志願者が増える",
+  "ex_zh": "公务员似乎是被认为在经济不景气时很稳定的职业，所以当经济不好的时候报考人数就会增加"
+ },
+ {
+  "id": "4a641a66-b061-11ef-b775-e7560ea47657",
+  "term": "文系",
+  "reading": "ぶんけい",
+  "pos": "名",
+  "zh": "文科",
+  "en": "humanities, social sciences, and fine arts, liberal arts",
+  "ex": "彼は大学は文系に進むことにしている",
+  "ex_zh": "他决定大学要念文科"
+ },
+ {
+  "id": "0c1972f8-2ed7-11ef-a183-99ad05e145f0",
+  "term": "アマチュア",
+  "reading": "アマチュア",
+  "pos": "名",
+  "zh": "业余爱好者",
+  "en": "amateur",
+  "origin": "amateur",
+  "ex": "アマチュアのカメラマン",
+  "ex_zh": "业余摄影师"
+ },
+ {
+  "id": "0c063d5a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "政党",
+  "reading": "せいとう",
+  "pos": "名",
+  "zh": "政党",
+  "en": "political party",
+  "ex": "政党の領袖",
+  "ex_zh": "政党的领袖"
+ },
+ {
+  "id": "7a41f21e-679e-11ef-89c9-3b0955f1365d",
+  "term": "うじゃうじゃ",
+  "reading": "うじゃうじゃ",
+  "pos": "副",
+  "zh": "乱爬乱钻，密密麻麻乱动，蠕动；唠唠叨叨，嘟嘟囔囔",
+  "en": "in swarms, in clusters; tediously, slowly",
+  "ex": "ミミズがうじゃうじゃいる",
+  "ex_zh": "蚯蚓密密麻麻地到处都是"
+ },
+ {
+  "id": "49d63e6c-b061-11ef-b775-e7560ea47657",
+  "term": "得難い",
+  "reading": "えがたい",
+  "pos": "イ形",
+  "zh": "难得，来之不易，贵重",
+  "en": "hard to get, hard to come by",
+  "ex": "得難い古書",
+  "ex_zh": "难得的古书"
+ },
+ {
+  "id": "0ce5eaae-2ed7-11ef-a183-99ad05e145f0",
+  "term": "入居",
+  "reading": "にゅうきょ",
+  "pos": "名・自動3",
+  "zh": "住进，搬进",
+  "en": "moving in (to a house, apartment, etc.), taking up residence",
+  "ex": "入居者募集",
+  "ex_zh": "招募房客"
+ },
+ {
+  "id": "7a425a60-679e-11ef-89c9-3b0955f1365d",
+  "term": "波風",
+  "reading": "なみかぜ",
+  "pos": "名",
+  "zh": "风浪；风波，纠纷",
+  "en": "wind and waves; discord, trouble, strife; hardships",
+  "ex": "波風を立てないでほしい",
+  "ex_zh": "希望不要引起风波"
+ },
+ {
+  "id": "0c80e776-2ed7-11ef-a183-99ad05e145f0",
+  "term": "念頭",
+  "reading": "ねんとう",
+  "pos": "名",
+  "zh": "心里，想法中",
+  "en": "(on one's) mind, heed",
+  "ex": "念頭に置く",
+  "ex_zh": "放在心上"
+ },
+ {
+  "id": "0b97746a-2ed7-11ef-a183-99ad05e145f0",
+  "term": "ライス",
+  "reading": "ライス",
+  "pos": "名",
+  "zh": "（特指食堂等提供的）米饭",
+  "en": "rice (esp. when served on a plate)",
+  "origin": "rice",
+  "ex": "ライスの大盛り",
+  "ex_zh": "大碗白饭"
+ },
+ {
+  "id": "0c18f512-2ed7-11ef-a183-99ad05e145f0",
+  "term": "〜避け",
+  "reading": "〜よけ",
+  "pos": "接尾",
+  "zh": "防……，遮……",
+  "en": "",
+  "ex": "虫避け",
+  "ex_zh": "除虫，驱虫剂"
+ },
+ {
+  "id": "0b7673d2-2ed7-11ef-a183-99ad05e145f0",
+  "term": "気体",
+  "reading": "きたい",
+  "pos": "名",
+  "zh": "气体",
+  "en": "gas, vapour, vapor",
+  "ex": "水素と酸素の混合気体",
+  "ex_zh": "氢和氧的混合气体"
+ },
+ {
+  "id": "49d66aae-b061-11ef-b775-e7560ea47657",
+  "term": "大敵",
+  "reading": "たいてき",
+  "pos": "名",
+  "zh": "大敌，强敌，劲敌",
+  "en": "great rival, powerful enemy, archenemy",
+  "ex": "シロアリは木造家屋の大敵だ",
+  "ex_zh": "白蚁是木造房屋的大敌"
+ },
+ {
+  "id": "7a43456a-679e-11ef-89c9-3b0955f1365d",
+  "term": "列挙",
+  "reading": "れっきょ",
+  "pos": "他動3・名",
+  "zh": "列举，枚举，一一列出",
+  "en": "enumeration, list",
+  "ex": "罪状を列挙する",
+  "ex_zh": "列举罪状"
+ },
+ {
+  "id": "0b73c5ba-2ed7-11ef-a183-99ad05e145f0",
+  "term": "応え",
+  "reading": "こたえ",
+  "pos": "名",
+  "zh": "回应，反应",
+  "en": "answer, reply, response; answer, solution, result",
+  "ex": "宣伝したが、いっこうに応えがない",
+  "ex_zh": "虽然宣传过，但一直没有反响"
+ },
+ {
+  "id": "7a438840-679e-11ef-89c9-3b0955f1365d",
+  "term": "養育",
+  "reading": "よういく",
+  "pos": "他動3・名",
+  "zh": "养育，抚养",
+  "en": "bringing up, rearing, upbringing",
+  "ex": "わが子のように養育する",
+  "ex_zh": "像对自己孩子一样地抚养"
+ },
+ {
+  "id": "472c5cc4-a0bb-11ef-9eca-75d1f1bae144",
+  "term": "理系",
+  "reading": "りけい",
+  "pos": "名",
+  "zh": "理科",
+  "en": "the sciences, STEM (science, technology, engineering and mathematics)",
+  "ex": "理系の学生",
+  "ex_zh": "理科学生"
+ },
+ {
+  "id": "5a15960a-4daa-11f1-b81c-a57127b838b2",
+  "term": "値札",
+  "reading": "ねふだ",
+  "pos": "名",
+  "zh": "价签，标价签",
+  "en": "price tag, price label",
+  "ex": "商品にきちんと値札をつけておく",
+  "ex_zh": "给商品贴好价签"
+ },
+ {
+  "id": "0c426276-2ed7-11ef-a183-99ad05e145f0",
+  "term": "福祉",
+  "reading": "ふくし",
+  "pos": "名",
+  "zh": "福祉，福利",
+  "en": "welfare, well-being, social welfare",
+  "ex": "社会福祉",
+  "ex_zh": "社会福利"
+ },
+ {
+  "id": "0bef25ca-2ed7-11ef-a183-99ad05e145f0",
+  "term": "すいすい",
+  "reading": "すいすい",
+  "pos": "副",
+  "zh": "轻快、迅速地行动的样子；事情进行得很顺利的样子",
+  "en": "lightly and smoothly (of movements), swiftly, glidingly; (progressing) smoothly, (solving) easily",
+  "ex": "トンボがすいすい飛んでいる",
+  "ex_zh": "蜻蜓轻快地飞翔着"
+ },
+ {
+  "id": "92cb3996-4daa-11f1-b81c-a57127b838b2",
+  "term": "洗い出す",
+  "reading": "あらいだす",
+  "pos": "他動1",
+  "zh": "开始洗；洗出；查明",
+  "en": "to reveal by washing the surface, to expose by washing away dirt, earth, etc.; to discover (by investigation), to bring to light, to find out; to start washing",
+  "ex": "原因を洗い出して対策を立てる",
+  "ex_zh": "先查明原因，再制定对策"
+ },
+ {
+  "id": "7a452484-679e-11ef-89c9-3b0955f1365d",
+  "term": "色紙",
+  "reading": "いろがみ",
+  "pos": "名",
+  "zh": "彩色纸，彩纸",
+  "en": "coloured paper, colored paper",
+  "ex": "無地の色紙",
+  "ex_zh": "纯色色纸"
+ },
+ {
+  "id": "0c73ed46-2ed7-11ef-a183-99ad05e145f0",
+  "term": "生後",
+  "reading": "せいご",
+  "pos": "名",
+  "zh": "出生以后",
+  "en": "post-natal, since birth",
+  "ex": "生後6ヶ月の赤ちゃん",
+  "ex_zh": "出生后6个月的婴儿"
+ },
+ {
+  "id": "49d79172-b061-11ef-b775-e7560ea47657",
+  "term": "不得意",
+  "reading": "ふとくい",
+  "pos": "ナ形・名",
+  "zh": "不擅长",
+  "en": "one's weak point",
+  "ex": "不得意な学科",
+  "ex_zh": "自己不擅长的学科"
+ }
+]

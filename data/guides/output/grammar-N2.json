@@ -1,0 +1,530 @@
+[
+  {
+    "lesson_id": "b9d04d09-2c5e-5f96-a005-5d91fa8d6723",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan topik pembahasan, sudut pandang, dasar acuan, penyesuaian kondisi, dan perubahan yang berjalan beriringan.",
+    "content_md": "## Gambaran Umum\nPelajaran ini membahas kelompok tata bahasa penghubung kata benda dan kata kerja yang sangat sering muncul dalam artikel berita, laporan kerja, maupun soal bacaan JLPT N2. Secara garis besar, pola-pola ini terbagi menjadi tiga fungsi utama: **menentukan topik/sudut pandang**, **menyatakan dasar atau pedoman**, dan **menggambarkan perubahan yang saling berkaitan**.\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜に関して | 〜にかんして | N + に関して（は／も）／に関する + N | Berkaitan dengan / mengenai (topik formal) |\n| 〜に対して | 〜にたいして | N + に対して（は／も）／に対する + N | Terhadap (sasaran sikap) atau berbanding terbalik dengan |\n| 〜にとって | 〜にとって | N + にとって（は／も）／にとっての + N | Bagi / menurut sudut pandang seseorang |\n| 〜によって | 〜によって | N + によって（は）／による + N | Tergantung pada, disebabkan oleh, atau melalui cara |\n| 〜をもとに | 〜をもとに | N + をもとに（して）／をもとにした + N | Berdasarkan bahan dasar atau sumber inspirasi |\n| 〜に基づいて | 〜にもとづいて | N + に基づいて／に基づく + N | Berlandaskan pada data, fakta, atau aturan resmi |\n| 〜に沿って | 〜にそって | N + に沿って／に沿う + N | Sesuai dengan pedoman, kebijakan, atau garis rencana |\n| 〜に応じて | 〜におうじて | N + に応じて／に応じた + N | Menyesuaikan dengan kondisi, level, atau kebutuhan |\n| 〜に従って | 〜にしたがって | N／V-辞書形 + に従って | Mengikuti instruksi atau seiring terjadinya perubahan |\n| 〜に伴って | 〜にともなって | N／V-辞書形 + に伴って | Seiring dengan perubahan besar yang memicu perubahan lain |\n\n## Penjelasan Penggunaan & Contoh\n- **Topik, Sasaran, dan Sudut Pandang (`〜に関して`, `〜に対して`, `〜にとって`, `〜によって`)**\n  - `〜に関して` lebih formal daripada `〜について` dan mencakup ruang lingkup luas.\n    - 例: この問題**に関して**、もう少し詳しく調査する必要があります。(Berkaitan dengan masalah ini, kita perlu menyelidikinya lebih rinci.)\n  - `〜に対して` dipakai untuk sikap terhadap objek/orang, atau perbandingan kontras dua hal.\n    - 例: お客様**に対して**は、いつも丁寧な言葉遣いを心がけています。(Terhadap pelanggan, saya selalu berusaha memakai bahasa sopan.)\n  - `〜にとって` selalu diikuti kalimat berisi penilaian atau perasaan (sulit, penting, berharga, dll.).\n    - 例: 留学生**にとって**、漢字の勉強は一番の課題かもしれません。(Bagi pelajar asing, belajar kanji mungkin tantangan terbesar.)\n  - `〜によって` serbaguna: menyatakan variasi (`国によって`), penyebab, sarana, maupun pencipta.\n    - 例: 国**によって**、食事のマナーや習慣が大きく異なります。(Tergantung negaranya, tata krama makan sangat berbeda.)\n- **Dasar, Pedoman, dan Penyesuaian (`〜をもとに`, `〜に基づいて`, `〜に沿って`, `〜に応じて`)**\n  - `〜をもとに` dipakai ketika membuat karya/produk dari bahan atau ide awal (`この映画は実話をもとに作られた`).\n  - `〜に基づいて` lebih objektif dan resmi, bertumpu pada data riset, hukum, atau fakta (`調査の結果に基づいて開発を進める`).\n  - `〜に沿って` berarti bertindak lurus mengikuti garis kebijakan/rencana tanpa menyimpang (`会社の方針に沿って計画を立てた`).\n  - `〜に応じて` menekankan fleksibilitas: hasilnya berubah-ubah menyesuaikan kondisi (`参加者のレベルに応じてクラスを分ける`).\n- **Perubahan Seiring (`〜に従って`, `〜に伴って`)**\n  - `〜に従って` bisa berarti mematuhi aturan (`指示に従う`) atau perubahan bertahap searah (`山に登るに従って気温が下がる`).\n  - `〜に伴って` bernuansa formal dan sering dipakai untuk fenomena sosial/ekonomi skala besar (`人口の減少に伴って学校が閉鎖されている`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜をもとに` vs `〜に基づいて`**: `〜をもとに` menyoroti bahan mentah atau inspirasi kreatif (film dari kisah nyata), sedangkan `〜に基づいて` menyoroti landasan objektif/resmi (keputusan berdasarkan hasil survei atau undang-undang).\n- **`〜に沿って` vs `〜に応じて`**: `〜に沿って` mengikuti satu pedoman tetap (kebijakan/jadwal), sedangkan `〜に応じて` menyesuaikan secara dinamis karena kondisinya beragam (level, usia, anggaran).\n- **`〜に従って` vs `〜に伴って`**: Keduanya menyatakan perubahan paralel, tetapi `〜に伴って` lebih formal dan lebih sering digunakan untuk perubahan sosial, ekonomi, atau perkembangan teknologi.",
+    "tips": "Kesalahan umum pemula adalah tertukar bentuk sambungan sebelum kata benda (bentuk modifikasi): ingat bahwa 〜に関して menjadi 〜に関する + N, 〜に対して menjadi 〜に対する + N, 〜にとって menjadi 〜にとっての + N, dan 〜によって menjadi 〜による + N. Selain itu, hindari memakai 〜にとって jika kalimat belakangnya hanya berupa fakta netral tanpa penilaian subjektif.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、新プロジェクトに関して、もう計画は決まりましたか。",
+        "reading": "さとうさん、しんプロジェクトにかんして、もうけいかくはきまりましたか。",
+        "id": "Sato-san, berkaitan dengan proyek baru, apakah rencananya sudah diputuskan?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "はい、アンケート調査の結果に基づいて、会社の方針に沿った案を作りました。",
+        "reading": "はい、アンケートちょうさのけっかにもとづいて、かいしゃのほうしんにそったあんをつくりました。",
+        "id": "Ya, berlandaskan hasil survei kuesioner, saya sudah membuat rancangan yang sesuai dengan kebijakan perusahaan."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "素晴らしいですね。顧客の要望に応じて内容を調整できると、現場にとっても助かります。",
+        "reading": "すばらしいですね。こきゃくのようぼうにおうじてないようをちょうせいできると、げんばにとってもたすかります。",
+        "id": "Luar biasa. Jika isinya bisa disesuaikan dengan permintaan pelanggan, bagi tim lapangan pun itu sangat membantu."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "そうですね。事業の拡大に伴って課題も増えるので、柔軟に対応していきましょう。",
+        "reading": "そうですね。じぎょうのかくだいにともなってかだいもふえるので、じゅうなんにたいおうしていきましょう。",
+        "id": "Betul sekali. Seiring dengan perluasan bisnis tantangannya juga bertambah, jadi mari kita tangani dengan fleksibel."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa に関して に対して にとって に基づいて に伴って bahasa indonesia"
+  },
+  {
+    "lesson_id": "4ff0f0c4-170a-50a5-8a1a-bf06b5d856a5",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan perubahan bertahap, rentang waktu/wilayah, fokus utama, contoh representatif, dan penegasan tambahan ('tidak hanya A, tetapi juga B').",
+    "content_md": "## Gambaran Umum\nPelajaran ini mengelompokkan pola N2 yang sering muncul dalam esai, presentasi, dan berita untuk menjelaskan **proses perubahan dan cakupan ruang/waktu**, **penyebutan contoh utama**, serta **penekanan bertingkat** dari hal yang biasa hingga hal yang lebih mengejutkan.\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜につれて | 〜につれて | V-辞書形／N + につれて | Semakin A berubah, semakin pula B berubah |\n| 〜を通じて／を通して | 〜をつうじて／をとおして | N + を通じて／を通して | Melalui perantara atau sepanjang periode waktu |\n| 〜にかけて | 〜にかけて | N1 + から + N2 + にかけて | Mulai dari titik N1 hingga N2 secara bersambung |\n| 〜にわたって | 〜にわたって | N + にわたって／にわたる + N | Meliputi seluruh rentang waktu, luas, atau jumlah |\n| 〜を中心に | 〜をちゅうしんに | N + を中心に（して）／を中心とした + N | Berpusat pada / terutama di kalangan |\n| 〜をはじめ | 〜をはじめ | N + をはじめ（として）／をはじめとする + N | Dimulai dari (sebagai contoh paling utama) |\n| 〜はもちろん | 〜はもちろん | N + はもちろん（のこと） | Tentu saja A, dan juga B |\n| 〜はもとより | 〜はもとより | N + はもとより | Sudah pasti A, apalagi juga B (lebih formal) |\n| 〜ばかりか | 〜ばかりか | Bentuk biasa (N/Na-だ→な/である) + ばかりか | Tidak hanya A, bahkan B juga |\n| 〜のみならず | 〜のみならず | Bentuk biasa (N/Na-だ→なし/である) + のみならず | Bukan hanya A, melainkan juga B (ragam tulis) |\n\n## Penjelasan Penggunaan & Contoh\n- **Perubahan, Perantara, dan Rentang (`〜につれて`, `〜を通じて／を通して`, `〜にかけて`, `〜にわたって`)**\n  - `〜につれて` menggambarkan dua perubahan alami yang searah dan bertahap.\n    - 例: 年をとる**につれて**、昔のことをよく思い出すようになった。(Semakin bertambah usia, saya makin sering teringat masa lalu.)\n  - `〜を通じて／を通して` memiliki dua arti: lewat media/perantara (`インターネットを通じて`) dan sepanjang rentang waktu (`一年を通して`).\n  - `〜にかけて` menandai bentangan waktu atau wilayah yang batas akhirnya agak lentur (`昨夜から今朝にかけて雨が降った`).\n  - `〜にわたって` menekankan betapa panjang atau luasnya skala waktu/area (`会議は五時間にわたって行われた`).\n- **Pusat & Contoh Utama (`〜を中心に`, `〜をはじめ`)**\n  - `〜を中心に` menunjukkan inti dari suatu aktivitas atau kelompok (`若い世代を中心に人気を集めている`).\n  - `〜をはじめ` menyebut satu contoh paling ikonik lalu diikuti hal serupa lainnya (`富士山をはじめ美しい観光地がたくさんある`).\n- **Penegasan Tambahan (`〜はもちろん`, `〜はもとより`, `〜ばかりか`, `〜のみならず`)**\n  - `〜はもちろん` dan `〜はもとより` menyatakan bahwa hal pertama sudah jelas berlaku, apalagi hal kedua.\n    - 例: このレストランは味**はもとより**、サービスの良さでも評判だ。(Restoran ini sudah pasti terkenal karena rasanya, apalagi kualitas pelayanannya.)\n  - `〜ばかりか` menonjolkan keterkejutan pada klausa kedua (sering disertai partikel `まで` atau `も`).\n    - 例: 彼は遅刻した**ばかりか**、大切な資料まで忘れてしまった。(Dia tidak hanya terlambat, bahkan melupakan dokumen penting.)\n  - `〜のみならず` adalah bentuk formal/tulisan dari `〜だけでなく` (`医療分野のみならず日常生活にも応用されている`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜にかけて` vs `〜にわたって`**: `〜にかけて` fokus pada rentang dari titik A ke titik B (`春から夏にかけて`), sedangkan `〜にわたって` fokus pada total durasi atau cakupan yang luas (`三日間にわたって`, `全国にわたって`).\n- **`〜はもちろん` vs `〜はもとより`**: Keduanya memiliki fungsi identik, tetapi `〜はもとより` jauh lebih formal dan sering muncul dalam pidato resmi atau teks ulasan.\n- **`〜ばかりか` vs `〜のみならず`**: `〜ばかりか` membawa nuansa kaget/ekstrem (sering dipakai untuk hal negatif maupun positif yang mencolok), sedangkan `〜のみならず` bersifat netral, objektif, dan sangat khas bahasa tulisan akademis/berita.",
+    "tips": "Perhatikan sambungan kata benda dan kata sifat-na pada 〜ばかりか dan 〜のみならず: jangan menempelkan だ secara langsung sebelum pola tersebut. Untuk 〜ばかりか, gunakan bentuk である atau hilangkan だ (atau な untuk kata sifat-na), sedangkan untuk 〜のみならず, kata benda langsung disambung tanpa だ (mis. 医療分野のみならず).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "この地域は一年を通して観光客が多いですね。",
+        "reading": "このちいきはいちねんをとおしてかんこうきゃくがおおいですね。",
+        "id": "Daerah ini banyak wisatawannya sepanjang tahun, ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ええ、特に春から夏にかけては、国内外から多くの人が訪れます。歴史的な建物はもちろん、自然の美しさも人気なんです。",
+        "reading": "ええ、とくにはるからなつにかけては、こくないがいからおおくのひとがおとずれます。れきしてきなたてものはもちろん、しぜんのうつくしさもにんきなんです。",
+        "id": "Ya, terutama mulai musim semi hingga musim panas, banyak orang berkunjung dari dalam dan luar negeri. Bangunan bersejarahnya tentu saja populer, keindahan alamnya juga."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "SNSを通じて情報が広がったおかげでしょうか。若い世代を中心に話題になっていますよね。",
+        "reading": "エスエヌエスをつうじてじょうほうがひろがったおかげでしょうか。わかいせだいをちゅうしんにわだいになっていますよね。",
+        "id": "Apakah berkat informasi yang menyebar melalui media sosial? Ini jadi topik hangat terutama di kalangan generasi muda, kan."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "はい。今月は一週間にわたってお祭りも開かれるので、地元のみならず全国から注目されています。",
+        "reading": "はい。こんげつはいっしゅうかんにわたっておまつりもひらかれるので、じもとのみならずぜんこくからちゅうもくされています。",
+        "id": "Betul. Bulan ini festival juga akan diadakan selama satu minggu penuh, jadi bukan hanya di daerah lokal, melainkan juga menarik perhatian seluruh negeri."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa につれて にかけて にわたって をはじめ ばかりか のみならず bahasa indonesia"
+  },
+  {
+    "lesson_id": "a9fa2a43-00eb-5556-9e9b-6f4678b6ab0c",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan cakupan tanpa batas, penumpukan keadaan, penyangkalan ekstrem ('jangankan...'), pengabaian syarat, dan pertentangan ('meskipun').",
+    "content_md": "## Gambaran Umum\nPelajaran ini membahas dua poros besar tata bahasa N2: **penambahan & penekanan tingkat** (tidak terbatas, ditambah lagi, jangankan) serta **ketidaktergantungan & konsesi** (tanpa memandang syarat, meskipun demikian tetap terjadi).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜に限らず | 〜にかぎらず | N + に限らず | Tidak terbatas hanya pada N |\n| 〜に加えて | 〜にくわえて | N + に加えて | Ditambah lagi dengan N |\n| 〜上に | 〜うえに | Bentuk biasa (N-の／Na-な) + 上に | Sudah begitu, masih ditambah lagi |\n| 〜どころか | 〜どころか | Bentuk biasa (N/Na-だ→なし) + どころか | Jangankan A, malah sebaliknya / jauh lebih ekstrem |\n| 〜はおろか | 〜はおろか | N + はおろか | Jangankan hal tinggi, hal dasar pun tidak |\n| 〜を問わず | 〜をとわず | N + を問わず | Tanpa memandang / tanpa membedakan N |\n| 〜にかかわらず | 〜にかかわらず | N／V-辞書形・V-ない + にかかわらず | Terlepas dari kondisi apa pun |\n| 〜にもかかわらず | 〜にもかかわらず | Bentuk biasa (N/Na-だ→なし/である) + にもかかわらず | Meskipun demikian, tetap saja terjadi (formal) |\n| 〜ものの | 〜ものの | Bentuk biasa (N-である／Na-な) + ものの | Walaupun memang begitu, namun kenyataannya... |\n| 〜つつも | 〜つつも | V-ます (tanpa ます) + つつも | Meski menyadari dalam hati, tetap saja melakukan |\n\n## Penjelasan Penggunaan & Contoh\n- **Perluasan & Penambahan (`〜に限らず`, `〜に加えて`, `〜上に`)**\n  - `〜に限らず` memperluas subjek atau ruang lingkup (`子供に限らず、お年寄りにも人気がある`).\n  - `〜に加えて` menambahkan satu faktor kata benda di atas faktor lain (`強風に加えて、大雨の警報も出されている`).\n  - `〜上に` menumpuk dua sifat/keadaan yang searah—sama-sama positif atau sama-sama negatif (`駅から近い上に、家賃も安い`).\n- **Penyangkalan Ekstrem (`〜どころか`, `〜はおろか`)**\n  - `〜どころか` membantah keras kondisi awal lalu memunculkan kenyataan yang berlawanan atau jauh lebih parah.\n    - 例: 休日はゆっくり休む**どころか**、仕事で余計に忙しかった。(Di hari libur, jangankan istirahat santai, malah makin sibuk karena kerjaan.)\n  - `〜はおろか` menekankan bahwa hal yang jauh lebih mudah/dasar saja tidak tercapai.\n    - 例: 忙しすぎて、海外旅行**はおろか**国内旅行にも行けない。(Terlalu sibuk, jangankan wisata ke luar negeri, wisata dalam negeri pun tak bisa.)\n- **Tanpa Syarat & Pertentangan (`〜を問わず`, `〜にかかわらず`, `〜にもかかわらず`, `〜ものの`, `〜つつも`)**\n  - `〜を問わず` dipakai bersama kata benda kategori umum seperti usia, gender, pengalaman, cuaca (`年齢や性別を問わず参加できる`).\n  - `〜にかかわらず` berarti hasil tidak dipengaruhi kondisi (`天候にかかわらず開催します`).\n  - `〜にもかかわらず` menyatakan kontras kuat yang di luar dugaan (`何度も注意したにもかかわらず、また同じミスをした`).\n  - `〜ものの` mengakui fakta pertama tetapi hasil setelahnya tidak sesuai harapan (`パソコンを買ったものの、使い方が分からない`).\n  - `〜つつも` menunjukkan konflik batin antara akal sehat dan kebiasaan (`体に悪いと知りつつも、夜遅くにラーメンを食べてしまう`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜にかかわらず` vs `〜にもかかわらず`**: Hati-hati! Hanya berbeda satu huruf `も`, tetapi artinya berlawanan fungsi. `〜にかかわらず` berarti **terlepas dari / tanpa memandang** (tidak peduli kondisinya A atau B, hasilnya sama), sedangkan `〜にもかかわらず` berarti **meskipun** (kondisi A sudah terjadi, tetapi hasilnya berlawanan).\n- **`〜どころか` vs `〜はおろか`**: `〜どころか` bisa diikuti kata kerja/sifat dan sering menunjukkan arah yang bertolak belakang (dikira istirahat, malah sibuk). `〜はおろか` hanya menempel pada kata benda dan selalu bergerak dari level tinggi ke level dasar yang sama-sama negatif.\n- **`〜ものの` vs `〜つつも`**: `〜ものの` dipakai untuk fakta objektif yang hasilnya kurang memuaskan, sedangkan `〜つつも` khusus untuk pertentangan perasaan/kesadaran di dalam diri sendiri (sering dengan kata kerja `知る`, `思う`, `分かる`).",
+    "tips": "Jangan pernah tertukar antara 〜にかかわらず ('terlepas dari') dan 〜にもかかわらず ('meskipun') saat mengerjakan soal JLPT N2. Cara mudah mengingatnya: jika ada も di tengah (〜にもかかわらず), anggap seperti ても ('meskipun'). Selain itu, 〜上に hanya boleh menggabungkan dua hal yang bernuansa searah (baik + baik, atau buruk + buruk).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "今度のボランティア活動は、経験の有無にかかわらず参加できるそうですね。",
+        "reading": "こんどのボランティアかつどうは、けいけんのうむにかかわらずさんかできるそうですね。",
+        "id": "Kabarnya kegiatan sukarela kali ini bisa diikuti terlepas dari ada tidaknya pengalaman, ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "はい、年齢や性別を問わず募集しています。学生に限らず、社会人の方もたくさん応募しているんですよ。",
+        "reading": "はい、ねんれいやせいべつをとわずぼしゅうしています。がくせいにかぎらず、しゃかいじんのかたもたくさんおうぼしているんですよ。",
+        "id": "Betul, pendaftarannya dibuka tanpa memandang usia maupun jenis kelamin. Tidak terbatas pada mahasiswa, banyak juga pekerja yang mendaftar."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "僕も応募したものの、最近仕事が忙しくて、休むどころか毎日残業なんです。",
+        "reading": "ぼくもおうぼしたものの、さいきんしごとがいそがしくて、やすむどころかまいにちざんぎょうなんです。",
+        "id": "Saya juga sudah mendaftar sih, tetapi belakangan kerjaan sibuk sekali; jangankan istirahat, setiap hari malah lembur."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "大変ですね。体に悪いと知りつつも無理をしてしまいがちですが、当日までしっかり体調を整えてくださいね。",
+        "reading": "たいへんですね。からだにわるいとしりつつもむりをしてしまいがちですが、とうじつまでしっかりたいちょうをととのえてくださいね。",
+        "id": "Berat sekali, ya. Meski tahu buruk bagi tubuh kita memang sering memaksakan diri, tetapi jaga kondisi kesehatan Anda baik-baik sampai hari H, ya."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa どころか はおろか にかかわらず にもかかわらず ものの つつも bahasa indonesia"
+  },
+  {
+    "lesson_id": "08c3a41e-3fb6-55c4-825f-38a7a8cb8cde",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan perbandingan dua sisi, kontras terhadap standar/dugaan, kritikan, serta pembatasan pernyataan.",
+    "content_md": "## Gambaran Umum\nPelajaran ini berfokus pada berbagai cara mengungkapkan **pertentangan dan perbandingan** dengan nuansa yang sangat spesifik: mulai dari kagum (`〜ながらも`), membandingkan dua sisi (`〜一方で`, `〜反面`), membandingkan dengan standar (`〜わりに`, `〜にしては`), menyindir (`〜くせに`), hingga meluruskan kesalahpahaman (`〜といっても`, `〜からといって`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜ながらも | 〜ながらも | V-ます (tanpa ます)／A-い／Na／N + ながらも | Meskipun dalam kondisi tertentu, tetap... |\n| 〜一方で | 〜いっぽうで | Bentuk biasa (N-の／Na-な) + 一方で | Di satu sisi A, di sisi lain B |\n| 〜反面 | 〜はんめん | Bentuk biasa (N-の／Na-な) + 反面 | Di sisi sebaliknya (dua sisi bertolak belakang pada 1 hal) |\n| 〜に反して | 〜にはんして | N + に反して／に反する + N | Bertentangan dengan dugaan, harapan, atau aturan |\n| 〜わりに | 〜わりに | Bentuk biasa (N-の／Na-な) + わりに（は） | Dibandingkan ukurannya, ternyata di luar dugaan |\n| 〜にしては | 〜にしては | N／Bentuk biasa + にしては | Untuk ukuran standar tertentu, ternyata... |\n| 〜くせに | 〜くせに | Bentuk biasa (N-の／Na-な) + くせに | Padahal begitu, tetapi malah... (nada kritik/kesal) |\n| 〜といっても | 〜といっても | Bentuk biasa + といっても | Walaupun disebut begitu, sebenarnya biasa saja |\n| 〜からといって | 〜からといって | Bentuk biasa + からといって | Meskipun beralasan begitu, bukan berarti... |\n| 〜とはいえ | 〜とはいえ | Bentuk biasa (N/Na-だ→なし/である) + とはいえ | Meskipun diakui demikian, tetap saja... (formal) |\n\n## Penjelasan Penggunaan & Contoh\n- **Dua Sisi & Pertentangan Formal (`〜ながらも`, `〜一方で`, `〜反面`, `〜に反して`, `〜とはいえ`)**\n  - `〜ながらも` sering bernuansa kekaguman atau pengakuan lembut (`中学生ながらも大人顔負けの知識がある`).\n  - `〜一方で` membandingkan dua hal berbeda atau dua aspek pada satu hal (`都市部では人口が増えている一方で、過疎化が進む地域も多い`).\n  - `〜反面` khusus menyoroti sisi positif dan sisi negatif pada **satu objek yang sama** (`スマホは便利な反面、目が疲れる`).\n  - `〜に反して` dipasangkan dengan kata benda seperti `予想`, `期待`, `天気予報`, `ルール` (`天気予報に反して晴れた`).\n  - `〜とはいえ` mengakui kenyataan pertama secara formal lalu memberi kenyataan yang berlawanan (`春になったとはいえ、朝晩はまだ寒い`).\n- **Perbandingan terhadap Standar (`〜わりに`, `〜にしては`, `〜くせに`)**\n  - `〜わりに` menyoroti ketidakseimbangan antara harga/usaha/usia dengan hasil (`値段が安いわりに、料理の質が高い`).\n  - `〜にしては` membandingkan hasil dengan standar umum kategori tersebut (`初めて作ったにしては、プロ並みの出来栄えだ`).\n  - `〜くせに` dipakai hanya untuk mengkritik atau menyindir orang lain (tidak dipakai untuk diri sendiri secara netral atau untuk cuaca/benda).\n    - 例: 自分も間違えた**くせに**、人のミスばかり責めている。(Padahal dirinya sendiri juga salah, malah terus menyalahkan orang lain.)\n- **Meluruskan Kesalahpahaman (`〜といっても`, `〜からといって`)**\n  - `〜といっても` menurunkan ekspektasi pendengar (`料理ができるといっても、簡単なパスタを作る程度です`).\n  - `〜からといって` hampir selalu ditutup dengan bentuk negatif seperti `〜とは限らない`, `〜わけではない` (`高いからといって、品質が良いとは限らない`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜わりに` vs `〜にしては`**: Keduanya menyatakan hasil di luar standar. `〜わりに` menekankan **rasio/perbandingan derajat** (bisa dengan kata sifat seperti `安いわりに`), sedangkan `〜にしては` menekankan **kategori/identitas standar** (`プロにしては`, `初めてにしては`) dan tidak bisa langsung menempel pada kata sifat biasa seperti `安いにしては`.\n- **`〜一方で` vs `〜反面`**: `〜一方で` bisa membandingkan dua subjek berbeda (kota vs desa), sedangkan `〜反面` harus membicarakan **dua sisi berlawanan dari satu subjek yang sama** (kelebihan vs kekurangan smartphone).\n- **`〜くせに` vs `〜のに`**: `〜くせに` jauh lebih tajam, penuh sindiran/emosi kesal, dan subjek klausa depan-belakang harus sama (orang yang dikritik).",
+    "tips": "Saat melihat pola 〜からといって di soal JLPT N2, segera cari penutup kalimat yang mengandung penyangkalan seperti 〜とは限らない ('belum tentu'), 〜わけではない ('bukan berarti'), atau 〜べきではない ('seharusnya tidak'). Untuk 〜くせに, ingat jangan pernah menggunakannya kepada atasan atau dalam situasi sopan karena nadanya sangat menyindir.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、新しくできたイタリアンレストラン、値段が安いわりに料理が本格的でしたよ。",
+        "reading": "さとうさん、あたらしくできたイタリアンレストラン、ねだんがやすいわりにりょうりがほんかくてきでしたよ。",
+        "id": "Sato-san, restoran Italia yang baru buka itu, dibandingkan harganya yang murah, masakannya sangat autentik lho."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "本当ですか？高いからといって美味しいとは限らないですものね。私も今度行ってみます。",
+        "reading": "ほんとうですか？たかいからといっておいしいとはかぎらないですものね。わたしもこんどいってみます。",
+        "id": "Benarkah? Memang sih, meskipun mahal bukan berarti selalu enak. Lain kali saya juga akan coba ke sana."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "ただ、安くて人気がある反面、週末はかなり混むみたいです。",
+        "reading": "ただ、やすくてにんきがあるはんめん、しゅうまつはかなりこむみたいです。",
+        "id": "Hanya saja, di balik murahnya dan popularitasnya, kabarnya akhir pekan cukup ramai."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "なるほど。開店したばかりにしてはすごい評判ですね。平日の夜を狙って予約してみます。",
+        "reading": "なるほど。かいてんしたばかりにしてはすごいひょうばんですね。へいじつのよるをねらってよやくしてみます。",
+        "id": "Begitu ya. Untuk ukuran toko yang baru saja buka, reputasinya luar biasa. Saya akan coba reservasi di malam hari kerja saja."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa 一方で 反面 わりに にしては くせに からといって bahasa indonesia"
+  },
+  {
+    "lesson_id": "63958b8f-1017-5cd6-a2d1-8c95c4df0f56",
+    "summary": "Mempelajari 10 pola tata bahasa N2 seputar keluarga 〜わけ, keharusan/keterpaksaan (〜ざるを得ない, 〜べきだ), dan keyakinan kuat (〜に違いない, 〜に決まっている).",
+    "content_md": "## Gambaran Umum\nPelajaran ini sangat krusial di JLPT N2 karena merangkum seluruh **keluarga pola `〜わけ`** (kesimpulan, penyangkalan parsial, kemustahilan, larangan/keharusan sosial) bersama pola **kewajiban** dan **keyakinan kuat**. Memahami perbedaan tipis di antara pola-pola ini akan sangat membantu dalam soal *bunpou* dan *dokkai*.\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜わけだ | 〜わけだ | Bentuk biasa (N-の／Na-な) + わけだ | Pantas saja / kesimpulannya memang begitu |\n| 〜わけではない | 〜わけではない | Bentuk biasa (N-の／Na-な) + わけではない | Bukan berarti sepenuhnya demikian |\n| 〜わけがない | 〜わけがない | Bentuk biasa (N-の／Na-な) + わけがない | Mustahil sekali hal itu terjadi |\n| 〜わけにはいかない | 〜わけにはいかない | V-辞書形 + わけにはいかない | Tidak boleh / tidak mungkin dilakukan (alasan sosial/moral) |\n| 〜ないわけにはいかない | 〜ないわけにはいかない | V-ない + わけにはいかない | Tidak bisa tidak melakukan (harus dilakukan) |\n| 〜ざるを得ない | 〜ざるをえない | V-ない (tanpa ない) + ざるを得ない（する→せざるを得ない） | Terpaksa harus melakukan meski enggan |\n| 〜べきだ | 〜べきだ | V-辞書形 + べきだ（する→するべき／すべき） | Seharusnya dilakukan (kewajiban/nasihat tegas) |\n| 〜べきではない | 〜べきではない | V-辞書形 + べきではない | Seharusnya tidak dilakukan |\n| 〜に違いない | 〜にちがいない | Bentuk biasa (N/Na-だ→なし) + に違いない | Pasti tanpa keraguan lagi |\n| 〜に決まっている | 〜にきまっている | Bentuk biasa (N/Na-だ→なし) + に決まっている | Sudah pasti tentu begitu (subjektif/lisan) |\n\n## Penjelasan Penggunaan & Contoh\n- **Keluarga `〜わけ` (`〜わけだ`, `〜わけではない`, `〜わけがない`, `〜わけにはいかない`, `〜ないわけにはいかない`)**\n  - `〜わけだ` mengungkapkan rasa paham yang logis setelah tahu sebabnya (`十年住んでいたのだから、上手なわけだ`).\n  - `〜わけではない` melunakkan penyangkalan agar tidak dianggap 100% (`甘いものが嫌いなわけではないが、控えている`).\n  - `〜わけがない` menyangkal dengan sangat tegas karena tidak masuk akal (`真面目な彼が約束を忘れるわけがない`).\n  - `〜わけにはいかない` menyatakan secara fisik bisa, tetapi secara moral/situasi tidak boleh (`明日は試験なので、夜更かしするわけにはいかない`).\n  - `〜ないわけにはいかない` adalah kebalikannya: karena tuntutan sosial/perasaan, mau tidak mau harus dilakukan (`上司に頼まれたので、引き受けないわけにはいかない`).\n- **Keterpaksaan & Kewajiban (`〜ざるを得ない`, `〜べきだ`, `〜べきではない`)**\n  - `〜ざるを得ない` menekankan tidak ada pilihan lain sehingga terpaksa dilakukan, bernuansa formal (`予算不足のため計画を中止せざるを得ない`).\n  - `〜べきだ` / `〜べきではない` menyatakan kewajiban moral atau nasihat umum yang kuat (`約束の時間は守るべきだ`, `噂話だけで判断するべきではない`).\n- **Keyakinan Kuat (`〜に違いない`, `〜に決まっている`)**\n  - `〜に違いない` menyatakan dugaan dengan tingkat keyakinan sangat tinggi berdasarkan bukti (`鍵がないから、鞄に入れたに違いない`).\n  - `〜に決まっている` lebih subjektif, emosional, dan sering dipakai dalam percakapan sehari-hari (`毎日練習しているから、勝つに決まっている`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜わけではない` vs `〜わけがない`**: Jangan tertukar! `〜わけではない` artinya **bukan berarti (100% begitu)** — penyangkalan lembut/parsial. `〜わけがない` artinya **mustahil / tidak mungkin** — penyangkalan mutlak 0%.\n- **`〜ないわけにはいかない` vs `〜ざるを得ない`**: Keduanya berarti 'harus/terpaksa melakukan'. `〜ないわけにはいかない` lebih sering disebabkan oleh rasa tanggung jawab atau etika sosial (misal diminta atasan/diundang teman), sedangkan `〜ざるを得ない` lebih formal dan menonjolkan keterpaksaan objektif karena jalan buntu (misal membatalkan proyek karena dana habis).\n- **`〜に違いない` vs `〜に決まっている`**: `〜に違いない` cocok di tulisan maupun percakapan dengan dasar logika, sedangkan `〜に決まっている` terasa lebih kuat unsur keyakinan pribadi ('sudah pasti dong!').",
+    "tips": "Perhatikan bentuk khusus kata kerja する pada dua pola di pelajaran ini: untuk 〜ざるを得ない, する berubah menjadi せざるを得ない (bukan しざるを得ない); sedangkan untuk 〜べきだ, boleh memakai するべきだ maupun すべきだ. Pastikan juga tidak salah membedakan 〜わけではない (bukan berarti) dengan 〜わけがない (mustahil).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、今週末の飲み会、参加できますか。",
+        "reading": "さとうさん、こんしゅうまつののみかい、さんかできますか。",
+        "id": "Sato-san, apakah Anda bisa ikut acara minum-minum akhir pekan ini?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "行きたくないわけではないんですが、月曜日に大事な発表があるので、夜更かしするわけにはいかないんです。",
+        "reading": "いきたくないわけではないんですが、げつようびにだいじなはっぴょうがあるので、よふかしするわけにはいかないんです。",
+        "id": "Bukan berarti tidak mau pergi sih, tetapi karena hari Senin ada presentasi penting, saya tidak boleh begadang."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "そうでしたか。それは準備を優先するべきですね。今回の飲み会は欠席せざるを得ないですね。",
+        "reading": "そうでしたか。それはじゅんびをゆうせんするべきですね。こんかいのみかいはけっせきせざるをえないですね。",
+        "id": "Begitu ya. Kalau begitu seharusnya memang memprioritaskan persiapan. Mau tidak mau kali ini terpaksa absen ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "はい。でもブディさんなら発表を応援してくれるに違いないと思って安心しました。",
+        "reading": "はい。でもブディさんならはっぴょうをおうえんしてくれるにちがいないとおもってあんしんしました。",
+        "id": "Ya. Tetapi saya lega karena yakin Budi-san pasti akan mendukung presentasi saya."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa わけだ わけではない わけがない わけにはいかない ざるを得ない べきだ bahasa indonesia"
+  },
+  {
+    "lesson_id": "bad1f00b-7bb0-5ad4-9e59-6d28cefd6013",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan keyakinan resmi, kemungkinan/risiko, penolakan sopan bisnis, kemustahilan, serta penegasan batas ('hanya sekadar', 'tidak lain adalah').",
+    "content_md": "## Gambaran Umum\nPelajaran ini melengkapi ekspresi **kemungkinan, risiko, dan penegasan** di level N2. Banyak pola di sini yang langsung terpakai dalam bahasa bisnis Jepang (seperti `〜かねます` untuk menolak permintaan pelanggan dengan halus) dan berita resmi (`〜恐れがある`, `〜に相違ない`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜に相違ない | 〜にそういない | Bentuk biasa (N/Na-だ→なし) + に相違ない | Tidak diragukan lagi pasti benar (resmi) |\n| 〜かねない | 〜かねない | V-ます (tanpa ます) + かねない | Ada risiko / kemungkinan buruk terjadi |\n| 〜かねる | 〜かねる | V-ます (tanpa ます) + かねる | Sulit / berat hati untuk melakukan (penolakan sopan) |\n| 〜得る | 〜うる／える | V-ます (tanpa ます) + 得る（うる／える） | Ada kemungkinan dapat terjadi (formal) |\n| 〜得ない | 〜えない | V-ます (tanpa ます) + 得ない（えない） | Sama sekali tidak mungkin terjadi |\n| 〜っこない | 〜っこない | V-ます (tanpa ます) + っこない | Mustahil bisa terjadi (kasual/lisan) |\n| 〜恐れがある | 〜おそれがある | V-辞書形／N-の + 恐れがある | Ada kekhawatiran / risiko akan terjadi (resmi) |\n| 〜にすぎない | 〜にすぎない | N／Bentuk biasa (Na-な/である) + にすぎない | Hanyalah sekadar itu, tidak lebih |\n| 〜にほかならない | 〜にほかならない | N + にほかならない／Bentuk biasa + からにほかならない | Tidak lain dan tidak bukan adalah |\n| 〜どころではない | 〜どころではない | N／V-辞書形 + どころではない | Bukan waktunya / tidak sempat untuk |\n\n## Penjelasan Penggunaan & Contoh\n- **Keyakinan & Kemungkinan (`〜に相違ない`, `〜得る`, `〜得ない`, `〜っこない`)**\n  - `〜に相違ない` adalah versi lebih formal dan tertulis dari `〜に違いない` (`本人が書いたものに相違ない`).\n  - `〜得る` (dibaca *uru* atau *eru*) menyatakan kemungkinan objektif (`ミスは誰にでも起こり得る`), sedangkan bentuk negatifnya selalu dibaca *enai* (`〜得ない`: `そんなミスはあり得ない`).\n  - `〜っこない` adalah ekspresi lisan kasual untuk menyatakan sesuatu mustahil (`こんなに難しいパズル、一日で解けっこないよ`).\n- **Risiko & Penolakan Sopan (`〜かねない`, `〜かねる`, `〜恐れがある`)**\n  - `〜かねない` selalu dipakai untuk **dampak negatif** yang dikhawatirkan bisa terjadi (`不注意な運転をしていたら、大事故を起こしかねない`).\n  - `〜かねる` sering muncul dalam bentuk `〜かねます` untuk menolak secara halus dalam bisnis (`そのご要望にはお応えしかねます`).\n  - `〜恐れがある` sangat sering muncul dalam prakiraan cuaca dan peringatan berita (`川が氾濫する恐れがある`).\n- **Penegasan Batas & Situasi Mendesak (`〜にすぎない`, `〜にほかならない`, `〜どころではない`)**\n  - `〜にすぎない` mengecilkan nilai atau kadar sesuatu (`ほんの少し手伝ったにすぎない`).\n  - `〜にほかならない` menegaskan satu-satunya penyebab atau hakikat secara kuat (`優勝できたのは、厳しい練習の成果にほかならない`).\n  - `〜どころではない` menggambarkan kondisi yang terlalu sibuk atau darurat (`締め切りが迫っていて、昼ご飯を食べるどころではない`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜かねる` vs `〜かねない`**: Ini pasangan jebakan klasik JLPT N2! Meski bentuknya tampak seperti positif-negatif, artinya sangat berbeda. `〜かねる` = **sulit/tidak sanggup melakukan** (sopan), sedangkan `〜かねない` = **ada risiko/bisa-bisa terjadi hal buruk**.\n- **`〜かねない` vs `〜恐れがある`**: `〜かねない` menempel pada kata kerja (V-ます) dan menyoroti risiko akibat tindakan/sikap tertentu, sedangkan `〜恐れがある` lebih objektif dan resmi (bisa menempel pada V-辞書形 atau N-の) seperti pengumuman bencana atau laporan medis.\n- **`〜得ない` vs `〜っこない`**: Keduanya berarti 'mustahil', tetapi `〜得ない` objektif dan formal (cocok di tulisan), sedangkan `〜っこない` sangat kasual dan subjektif (hanya untuk percakapan akrab).",
+    "tips": "Hafalkan pasangan 〜かねる ('sulit melakukan / mohon maaf tidak bisa') dan 〜かねない ('bisa-bisa menimbulkan risiko buruk') sebagai dua pola yang terpisah agar tidak terkecoh oleh akhiran ない. Ingat juga bahwa 得る saat berbentuk negatif (得ない) hanya boleh dibaca えない (tidak pernah うない).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、締め切りが明日なのにデータにエラーが見つかりました。今夜は帰るどころではないですね。",
+        "reading": "さとうさん、しめきりがあしたなのにデータにエラーがみつかりました。こんやはかえるどころではないですね。",
+        "id": "Sato-san, padahal tenggatnya besok, tetapi ditemukan galat pada data. Malam ini bukan waktunya untuk pulang, ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "大変ですね。このまま提出したら、クライアントの信頼を失いかねないので、今すぐ修正しましょう。",
+        "reading": "たいへんですね。このままていしゅつしたら、クライアントのしんらいをうしないかねないので、いますぐしゅうせいしましょう。",
+        "id": "Gawat ya. Kalau diserahkan begitu saja ada risiko kehilangan kepercayaan klien, jadi mari segera kita perbaiki."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "ただ、取引先から納期を早めてほしいとも言われているのですが、それはお応えしかねますよね。",
+        "reading": "ただ、とりひきさきからのうきをはやめてほしいともいわれているのですが、それはおこたえしかねますよね。",
+        "id": "Hanya saja, pihak mitra juga meminta jadwal pengiriman dipercepat, tetapi permintaan itu sulit kita penuhi, kan."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ええ、物理的にあり得ないスケジュールですから、事情を丁寧に説明しましょう。ミスは誰にでも起こり得ますし、落ち着いて対応すれば大丈夫です。",
+        "reading": "ええ、ぶつりてきにありえないスケジュールですから、じじょうをていねいにせつめいしましょう。ミスはだれにでもおこりえますし、おちついてたいおうすればだいじょうぶです。",
+        "id": "Ya, karena jadwal itu secara fisik mustahil, mari kita jelaskan situasinya dengan sopan. Kesalahan bisa terjadi pada siapa saja, jadi asal ditangani dengan tenang pasti beres."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa かねる かねない 得る 恐れがある にすぎない にほかならない bahasa indonesia"
+  },
+  {
+    "lesson_id": "997bdc27-44b5-5832-9bc8-10362635dceb",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan penolakan kuat, ketiadaan kebutuhan, urutan tindakan segera, tekad setelah mengambil keputusan, dan batas kondisi.",
+    "content_md": "## Gambaran Umum\nPelajaran ini mencakup pola-pola yang mengekspresikan **penolakan/ketidakperluan** (`〜ものか`, `〜ことはない`, `〜までもない`, `〜まい`), **urutan langkah kerja** (`〜次第`, `〜上で`), serta **tekad dan kewajiban dari suatu keputusan** (`〜上は`, `〜以上は`, `〜からには`, `〜限り`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜ものか | 〜ものか | Bentuk biasa (N-な／Na-な) + ものか（もんか） | Mana mungkin / tidak sudi melakukan |\n| 〜ことはない | 〜ことはない | V-辞書形 + ことはない | Tidak perlu repot-repot melakukan |\n| 〜までもない | 〜までもない | V-辞書形 + までもない／までもなく | Tidak perlu sampai sejauh itu |\n| 〜まい | 〜まい | V-辞書形 (Kel. 2: V-ます/辞書形) + まい (する→しまい/すまい) | Bertekad tidak akan / mungkin tidak (tertulis) |\n| 〜次第 | 〜しだい | V-ます (tanpa ます) + 次第 ／ N + 次第だ | Segera setelah (V) / tergantung pada (N) |\n| 〜上で | 〜うえで | V-た + 上で (setelah) ／ V-辞書形・N-の + 上で (dalam hal) | Setelah melakukan prasyarat / dalam hal tertentu |\n| 〜上は | 〜うえは | V-辞書形／V-た + 上は | Karena sudah terlanjur, maka harus... |\n| 〜以上は | 〜いじょうは | Bentuk biasa (N-である／Na-な) + 以上（は） | Karena sudah pasti demikian, sewajarnya... |\n| 〜からには | 〜からには | Bentuk biasa (N-である／Na-である) + からには | Karena sudah memutuskan, harus sungguh-sungguh |\n| 〜限り | 〜かぎり | V-辞書形・V-ている・V-ない／A-い／Na-な／N-の + 限り（は） | Selama kondisi tersebut masih berlangsung |\n\n## Penjelasan Penggunaan & Contoh\n- **Penolakan & Ketidakperluan (`〜ものか`, `〜ことはない`, `〜までもない`, `〜まい`)**\n  - `〜ものか` (lisan: `〜もんか`) mengekspresikan emosi penolakan tegas (`あんな店には二度と行くものか`).\n  - `〜ことはない` menenangkan lawan bicara bahwa sesuatu tidak perlu dilakukan (`小さな失敗なので、そんなに落ち込むことはありませんよ`).\n  - `〜までもない` menegaskan sesuatu terlalu sepele atau jelas sehingga tidak perlu repot (`わざわざ電話するまでもないから、メールで伝えよう`).\n  - `〜まい` adalah bentuk tekad negatif bergaya tulis/sastra (`二度と同じ過ちは繰り返すまい`).\n- **Urutan & Prasyarat (`〜次第`, `〜上で`)**\n  - `〜次第` dengan kata kerja berarti 'segera setelah' dan dipakai untuk aksi masa depan (`準備ができ次第、会議を始めましょう`). Jika menempel pada kata benda (`N + 次第だ`), artinya 'tergantung pada N' (`成功は努力次第だ`).\n  - `〜上で` memiliki dua fungsi: `V-た + 上で` berarti 'setelah melakukan prasyarat penting' (`家族と相談した上で決めたい`), sedangkan `V-辞書形／N-の + 上で` berarti 'dalam hal/proses' (`仕事をする上で大切なこと`).\n- **Tekad dari Keputusan & Batas Kondisi (`〜上は`, `〜以上は`, `〜からには`, `〜限り`)**\n  - `〜上は`, `〜以上は`, dan `〜からには` semuanya diikuti ekspresi tekad, kewajiban, atau saran (`引き受けた上はやり遂げます`, `留学する以上は文化も学びたい`, `出場するからには優勝を目指したい`).\n  - `〜限り` menunjukkan syarat durasi/kondisi: selama kondisi A masih ada, maka B terus berlaku (`健康である限り、仕事を続けたい`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜ことはない` vs `〜までもない`**: `〜ことはない` lebih umum dan lembut (tidak perlu khawatir/melakukan), sedangkan `〜までもない` lebih spesifik menekankan bahwa **taraf usahanya berlebihan** dibandingkan masalahnya (misal tidak perlu sampai menelepon, cukup email saja).\n- **`〜上は` vs `〜以上は` vs `〜からには`**: Ketiganya sangat mirip dan sering bisa saling menggantikan. `〜上は` bernuansa paling formal dan menekankan titik tidak bisa mundur lagi; `〜以上は` menyoroti konsekuensi logis/wajar dari suatu status; `〜からには` paling kuat menunjukkan semangat dan tekad pribadi pembicara.\n- **`〜上で` vs `〜上は`**: Hanya beda partikel `で` dan `は`! `V-た + 上で` berarti **setelah melakukan A, lalu B** (urutan prosedur), sedangkan `V-た + 上は` berarti **karena sudah terlanjur A, maka harus B** (tekad).",
+    "tips": "Hati-hati dengan penggunaan 〜次第 (bentuk kata kerja): pola ini hanya boleh dipakai untuk rencana atau tindakan masa depan/perintah, bukan untuk melaporkan kejadian yang sudah selesai di masa lalu. Jangan tertukar juga antara V-た + 上で ('setelah') dan V-た + 上は ('karena sudah terlanjur, maka harus').",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、転職するかどうか、もう結論は出ましたか。",
+        "reading": "さとうさん、てんしょくするかどうか、もうけつろんはでましたか。",
+        "id": "Sato-san, apakah sudah ada keputusan soal jadi pindah kerja atau tidak?"
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "はい、家族とよく相談した上で、新しい会社に挑戦することにしました。",
+        "reading": "はい、かぞくとよくそうだんしたうえで、あたらしいかいしゃにちょうせんすることにしました。",
+        "id": "Ya, setelah berdiskusi baik-baik dengan keluarga, saya memutuskan untuk mencoba tantangan di perusahaan baru."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "素晴らしい決断ですね。引き受けた上は、きっと大活躍されますよ。",
+        "reading": "すばらしいけつだんですね。ひきうけたうえは、きっとだいかつやくされますよ。",
+        "id": "Keputusan yang hebat. Karena sudah menyanggupinya, Anda pasti akan bersinar di sana."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ありがとうございます。入社日が決まり次第、改めてご挨拶に伺いますね。",
+        "reading": "ありがとうございます。にゅうしゃびがきまりしだい、あらためてごあいさつにうかがいますね。",
+        "id": "Terima kasih. Segera setelah tanggal masuk kerja ditetapkan, saya akan datang menyapa Anda lagi."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa までもない 次第 上で 上は 以上は からには 限り bahasa indonesia"
+  },
+  {
+    "lesson_id": "3ed4b317-4d2b-58c4-8b2b-fd9a8d4ff942",
+    "summary": "Mempelajari 10 pola tata bahasa N2 seputar keluarga 〜限る, hasil akhir dari proses panjang (〜た末に, 〜あげく), dan 5 pola kejadian instan yang terjadi tepat bersamaan.",
+    "content_md": "## Gambaran Umum\nPelajaran ini terbagi rapi menjadi tiga kelompok favorit soal JLPT N2: **keluarga `〜限る`** (batasan informasi, kesialan khusus, pilihan terbaik), **hasil akhir proses panjang** (`〜た末に`, `〜あげく`), dan **lima pola kejadian seketika** (`〜途端`, `〜や否や`, `〜が早いか`, `〜かと思うと`, `〜か〜ないかのうちに`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜限りでは | 〜かぎりでは | V-辞書形・V-た／N-の + 限りでは | Sejauh yang diketahui / terlihat |\n| 〜に限って | 〜にかぎって | N + に限って | Khusus pada saat/orang itu saja (sering bernuansa sial/yakin) |\n| 〜に限る | 〜にかぎる | N／V-辞書形・V-ない + に限る | Paling baik / pilihan terbaik tak tertandingi |\n| 〜た末に | 〜たすえに | V-た／N-の + 末（に） | Setelah melalui proses panjang, akhirnya... |\n| 〜あげく | 〜あげく | V-た／N-の + あげく（に） | Setelah repot-repot, akhirnya berujung buruk |\n| 〜途端 | 〜とたん | V-た + 途端（に） | Tepat pada saat itu langsung terjadi (tak terduga) |\n| 〜や否や | 〜やいなや | V-辞書形 + や否や | Begitu selesai dilakukan, seketika langsung (tulisan) |\n| 〜が早いか | 〜がはやいか | V-辞書形／V-た + が早いか | Begitu terjadi, hampir bersamaan langsung |\n| 〜かと思うと | 〜かとおもうと | V-た + かと思うと／かと思ったら | Baru saja dikira begitu, tiba-tiba berubah |\n| 〜か〜ないかのうちに | 〜か〜ないかのうちに | V-辞書形・V-た + か + V-ない + かのうちに | Tepat sebelum atau saat baru saja selesai |\n\n## Penjelasan Penggunaan & Contoh\n- **Keluarga `〜限る` (`〜限りでは`, `〜に限って`, `〜に限る`)**\n  - `〜限りでは` selalu dipakai dengan kata kerja persepsi/informasi seperti `知る`, `調べる`, `見る`, `聞く` (`私が調べた限りでは誤りはない`).\n  - `〜に限って` menyatakan kesialan yang kebetulan pas banget (`傘を持っていない日に限って雨が降る`), atau keyakinan pengecualian terhadap seseorang (`あの子に限って嘘はつかない`).\n  - `〜に限る` menyampaikan rekomendasi subjektif yang kuat (`暑い夏の夜には、冷たいスイカを食べるに限る`).\n- **Hasil Akhir Proses Panjang (`〜た末に`, `〜あげく`)**\n  - `〜た末に` netral: hasilnya bisa positif maupun negatif setelah usaha/pertimbangan panjang (`長い間悩んだ末に、店を継ぐことにした`).\n  - `〜あげく` hampir selalu berujung **negatif atau mengecewakan** (`散々迷ったあげく、結局何も買わずに帰った`).\n- **Lima Pola Kejadian Seketika (`〜途端`, `〜や否や`, `〜が早いか`, `〜かと思うと`, `〜か〜ないかのうちに`)**\n  - `〜途端` (V-た): perubahan mendadak di luar kontrol pembicara (`ドアを開けた途端、猫が飛び出した`).\n  - `〜や否や` (V-辞書形): ragam tulisan/formal, reaksi seketika (`チャイムが鳴るや否や、生徒たちは教室を飛び出した`).\n  - `〜が早いか` (V-辞書形/V-た): menekankan kecepatan aksi yang hampir serentak (`家に帰るが早いか、ゲームを始めた`).\n  - `〜かと思うと` (V-た): perubahan situasi sangat cepat hingga mengejutkan, seperti cuaca atau bayi (`晴れていたかと思うと、急に雷が鳴り始めた`).\n  - `〜か〜ないかのうちに`: kejadian kedua sudah mulai bahkan sebelum kejadian pertama selesai tuntas (`電車が止まるか止まらないかのうちに、乗客が殺到した`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜た末に` vs `〜あげく`**: Jika akhirnya bagus atau berupa keputusan mantap, gunakan `〜た末に`. Jika akhirnya sia-sia, menyesal, atau memalukan, gunakan `〜あげく`.\n- **Perbandingan 5 Pola 'Begitu..., Langsung...'**:\n  - Semuanya **tidak boleh** diakhiri kalimat ajakan, perintah, atau niat (`〜ましょう`, `〜てください`, `〜たい`).\n  - `〜途端` dan `〜かと思うと` **harus** memakai `V-た`, dan fokus pada hal yang tak terduga/di luar kendali.\n  - `〜や否や` **harus** memakai `V-辞書形` dan bergaya tulisan.\n  - `〜が早いか` dan `〜か〜ないかのうちに` bisa memakai `V-辞書形` maupun `V-た`.",
+    "tips": "Aturan emas untuk kelima pola kejadian instan (〜途端, 〜や否や, 〜が早いか, 〜かと思うと, 〜か〜ないかのうちに) adalah: kalimat belakangnya harus berupa peristiwa yang sudah terjadi atau fakta pengamatan (bukan perintah, ajakan, atau keinginan pembicara). Hafalkan juga perbedaan sambungannya: 〜途端 dan 〜かと思うと wajib V-た, sedangkan 〜や否や wajib V-辞書形.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "今日は傘を持っていない日に限って、急に雨が降ってきましたね。",
+        "reading": "きょうはかさをもっていないひにかぎって、きゅうにあめがふってきましたね。",
+        "id": "Hari ini khusus di hari tidak bawa payung, malah tiba-tiba turun hujan ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "本当ですね。さっきまで晴れていたかと思うと、あっという間に真っ暗になりましたね。",
+        "reading": "ほんとうですね。さっきまではれていたかとおもうと、あっというまにまっくらになりましたね。",
+        "id": "Benar sekali. Baru saja tadi cerah, dalam sekejap langsung menjadi gelap gulita."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "僕が駅に着いた途端、どしゃ降りになったんですよ。散々迷ったあげく、コンビニでビニール傘を買いました。",
+        "reading": "ぼくがえきについたとたん、どしゃぶりになったんですよ。さんざんまよったあげく、コンビニでビニールがさをかいました。",
+        "id": "Tepat saat saya tiba di stasiun, langsung hujan lebat. Setelah bingung berkepanjangan, akhirnya saya beli payung plastik di minimarket."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "こんな肌寒い日は、早く帰って温かいお風呂に入るに限りますよ。",
+        "reading": "こんなはだざむいひは、はやくかえってあたたかいおふろにはいるにかぎりますよ。",
+        "id": "Di hari yang dingin seperti ini, pulang cepat lalu berendam air hangat memang yang paling nikmat."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa 限りでは に限って た末に あげく 途端 や否や が早いか bahasa indonesia"
+  },
+  {
+    "lesson_id": "8b4e2d75-568f-5de5-a540-fae5dc7d8abc",
+    "summary": "Mempelajari 10 pola tata bahasa N2 formal untuk momen penting (〜にあたって, 〜に際して, 〜に先立って), isu perdebatan, pengecualian/syarat mutlak, pemicu awal, dan pertimbangan dasar.",
+    "content_md": "## Gambaran Umum\nPelajaran ini penuh dengan ungkapan **resmi, bisnis, dan jurnalistik** yang sering ditemukan di pidato pembukaan, pengumuman toko, dan artikel surat kabar. Fokusnya meliputi penanda waktu formal, sarana/batas resmi, menghilangkan atau mensyaratkan unsur, serta titik awal perubahan.\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜にあたって | 〜にあたって | N／V-辞書形 + にあたって（にあたり） | Ketika menghadapi / memulai momen penting |\n| 〜に際して | 〜にさいして | N／V-辞書形 + に際して（に際し） | Pada saat melaksanakan kesempatan resmi |\n| 〜に先立って | 〜にさきだって | N／V-辞書形 + に先立って（に先立ち） | Sebelum memulai acara/kegiatan utama |\n| 〜をめぐって | 〜をめぐって | N + をめぐって／をめぐる + N | Seputar / memperebutkan suatu persoalan |\n| 〜をもって | 〜をもって | N + をもって | Dengan sarana tertentu atau terhitung mulai/berakhir |\n| 〜ぬきで | 〜ぬきで | N + ぬきで／ぬきに（して） | Tanpa menyertakan hal yang biasanya ada |\n| 〜をぬきにしては | 〜をぬきにしては | N + をぬきにしては + kalimat negatif | Tanpa keberadaan N, mustahil terjadi |\n| 〜をきっかけに | 〜をきっかけに | N + をきっかけに（して） | Menjadikan sesuatu sebagai pemicu awal |\n| 〜を契機に | 〜をけいきに | N + を契機に（して） | Menjadikan peristiwa sebagai momentum besar (formal) |\n| 〜を踏まえて | 〜をふまえて | N + を踏まえて／を踏まえた + N | Dengan mempertimbangkan dasar, fakta, atau evaluasi |\n\n## Penjelasan Penggunaan & Contoh\n- **Penanda Momen Resmi (`〜にあたって`, `〜に際して`, `〜に先立って`)**\n  - `〜にあたって` dipakai saat memulai hal baru yang positif atau penting (`新しいプロジェクトを始めるにあたって目標を確認した`).\n  - `〜に際して` dipakai untuk prosedur atau peristiwa resmi (`お申し込みに際して本人確認書類をご提示ください`).\n  - `〜に先立って` menyatakan langkah persiapan sebelum acara inti dimulai (`本会議の開催に先立って事前打ち合わせが行われた`).\n- **Isu, Sarana, dan Pengecualian (`〜をめぐって`, `〜をもって`, `〜ぬきで`, `〜をぬきにしては`)**\n  - `〜をめぐって` selalu berkaitan dengan perdebatan, konflik, atau berbagai pandangan terhadap satu topik (`ダムの建設をめぐって激しい議論が続いている`).\n  - `〜をもって` dipakai pada pengumuman resmi untuk batas waktu (`本日の営業は午後八時をもって終了します`) atau sarana formal (`書面をもってご連絡します`).\n  - `〜ぬきで` berarti membuang bagian yang biasanya ada (`細かい説明はぬきで結論だけ教えてください`, `わさびぬきで`).\n  - `〜をぬきにしては` selalu ditutup kalimat negatif/mustahil untuk menekankan pentingnya suatu elemen (`スタッフの協力をぬきにしては成功は語れない`).\n- **Pemicu & Landasan Evaluasi (`〜をきっかけに`, `〜を契機に`, `〜を踏まえて`)**\n  - `〜をきっかけに` cocok untuk pengalaman pribadi maupun umum (`アニメを見たのをきっかけに日本語を始めた`).\n  - `〜を契機に` jauh lebih formal dan dipakai untuk titik balik besar dalam hidup, perusahaan, atau negara (`オリンピックの開催を契機にインフラが整備された`).\n  - `〜を踏まえて` berarti mengambil langkah baru dengan memperhitungkan fakta/pengalaman sebelumnya (`前回の反省を踏まえてリハーサルを行った`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜にあたって` vs `〜に際して` vs `〜に先立って`**: `〜に先立って` jelas terjadi **sebelum** acara utama (tahap persiapan). `〜にあたって` bernuansa antusias menyambut awal baru (pembukaan proyek, pernikahan, kelulusan), sedangkan `〜に際して` lebih netral dan bisa dipakai untuk prosedur administratif maupun peristiwa sedih (seperti perpisahan atau bencana).\n- **`〜をきっかけに` vs `〜を契機に`**: Keduanya berarti titik awal perubahan, tetapi `〜を契機に` khusus untuk peristiwa berskala besar dan ragam formal/berita (tidak cocok untuk hal sepele seperti menonton anime).\n- **`〜ぬきで` vs `〜をぬきにしては`**: `〜ぬきで` berarti 'tanpa A (tidak apa-apa/sengaja dihilangkan)', sedangkan `〜をぬきにしては` justru kebalikannya: 'tanpa A, hal B tidak mungkin terwujud'.",
+    "tips": "Perhatikan bahwa 〜にあたって, 〜に際して, dan 〜に先立って memiliki bentuk yang lebih formal untuk pidato atau pengumuman tertulis, yaitu 〜にあたり, 〜に際し, dan 〜に先立ち. Selain itu, saat melihat 〜をぬきにしては, pastikan klausa belakangnya selalu berbentuk negatif atau menyatakan kemustahilan (misalnya 〜できない, 〜語れない).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "新イベントの開催にあたって、前回の反省を踏まえた企画書をまとめました。",
+        "reading": "しんイベントのかいさいにあたって、ぜんかいのはんせいをふまえたきかくしょをまとめました。",
+        "id": "Dalam rangka penyelenggaraan acara baru, saya sudah menyusun proposal dengan mempertimbangkan evaluasi sebelumnya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ありがとうございます。本番に先立って、明日の午後にスタッフ全員で打ち合わせをしましょう。",
+        "reading": "ありがとうございます。ほんばんにさきだって、あしたのごごにスタッフぜんいんでうちあわせをしましょう。",
+        "id": "Terima kasih. Sebelum hari pelaksanaan, mari kita adakan rapat persiapan besok siang bersama seluruh staf."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "承知しました。現場の協力をぬきにしては、このイベントの成功はあり得ませんからね。",
+        "reading": "しょうちしました。げんばのきょうりょくをぬきにしては、このイベントのせいこうはありえませんからね。",
+        "id": "Baik, dimengerti. Karena tanpa kerja sama tim lapangan, keberhasilan acara ini mustahil terwujud."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ええ、今回の成功を契機に、来年はさらに規模を広げたいですね。なお、申し込みは金曜日の午後五時をもって締め切ります。",
+        "reading": "ええ、こんかいのせいこうをけいきに、らいねんはさらにきぼをひろげたいですね。なお、もうしこみはきんようびのごごごじをもってしめきります。",
+        "id": "Ya, dengan keberhasilan kali ini sebagai momentumnya, tahun depan kita ingin memperluas skalanya. Oh ya, pendaftaran akan ditutup tepat pukul lima sore hari Jumat."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa にあたって に際して に先立って をめぐって をもって を踏まえて bahasa indonesia"
+  },
+  {
+    "lesson_id": "cadbad74-9ed6-529e-922d-caa89e5865bf",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk mengekspresikan emosi dan dorongan yang tak tertahankan, syarat mutlak sebelum bertindak, pengandaian ekstrem, dan seruan perasaan mendalam.",
+    "content_md": "## Gambaran Umum\nPelajaran ini kaya akan ungkapan **emosi yang meluap-luap** (`〜てしょうがない`, `〜てならない`, `〜てたまらない`, `〜ことか`), **dorongan batin yang tidak bisa ditahan** (`〜てはいられない`, `〜ずにはいられない`, `〜ないではいられない`), serta **syarat wajib** (`〜てからでないと`, `〜ないことには`, `〜ものなら`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜てしょうがない | 〜てしょうがない | V-て／A-くて／Na-で + しょうがない（しかたがない） | Sangat terasa hingga tak bisa dicegah |\n| 〜てならない | 〜てならない | V-て／A-くて／Na-で + ならない | Sangat terasa secara alami dari lubuk hati |\n| 〜てたまらない | 〜てたまらない | V-て／A-くて／Na-で + たまらない | Sangat tidak tertahankan rasanya (fisik/keinginan) |\n| 〜てはいられない | 〜てはいられない | V-て + はいられない | Tidak bisa terus-terusan berdiam diri |\n| 〜ずにはいられない | 〜ずにはいられない | V-ない (tanpa ない) + ずにはいられない（する→せずには） | Tidak tahan untuk tidak melakukan (spontan) |\n| 〜ないではいられない | 〜ないではいられない | V-ない + ではいられない | Tidak sanggup menahan diri untuk tidak (lebih lisan) |\n| 〜てからでないと | 〜てからでないと | V-て + からでないと／からでなければ + negatif | Jika tidak setelah melakukan ini dulu, tidak bisa... |\n| 〜ないことには | 〜ないことには | V-ない／A-くない／Na・N-でない + ことには + negatif | Jika tidak melakukan ini, mustahil berhasil |\n| 〜ものなら | 〜ものなら | V-potensial + ものなら (andaikan bisa) ／ V-辞書形 + ものなら (jika berani) | Andaikan bisa / jika sampai berani melakukan |\n| 〜ことか | 〜ことか | Kata tanya (どんなに／どれほど) + Bentuk biasa (Na-な) + ことか | Betapa sangat luar biasanya perasaan ini |\n\n## Penjelasan Penggunaan & Contoh\n- **Emosi & Sensasi Tak Tertahankan (`〜てしょうがない`, `〜てならない`, `〜てたまらない`, `〜ことか`)**\n  - `〜てしょうがない` (atau `〜てしかたがない`) dipakai luas untuk perasaan atau kondisi fisik yang sangat kuat (`面接が気になって眠れなくてしょうがない`).\n  - `〜てならない` bernuansa lebih formal dan menyentuh emosi alami yang muncul sendiri (`両親の健康が心配でならない`).\n  - `〜てたまらない` sangat kuat untuk sensasi fisik atau keinginan besar (`のどが渇いてたまらない`, `会いたくてたまらない`).\n  - `〜ことか` hampir selalu berpasangan dengan `どんなに` atau `どれほど` di awal kalimat (`合格の知らせを聞いたとき、どんなにうれしかったことか`).\n- **Dorongan Batin & Rasa Terdesak (`〜てはいられない`, `〜ずにはいられない`, `〜ないではいられない`)**\n  - `〜てはいられない` menyatakan kondisi sekarang mendesak sehingga tidak bisa santai lagi (`試験まであと一週間だから、のんびり休んではいられない`).\n  - `〜ずにはいられない` dan `〜ないではいられない` mengungkapkan reaksi spontan atau dorongan batin yang tidak bisa ditahan (`感動的な映画を見たら、涙を流さずにはいられない`).\n- **Syarat Mutlak & Pengandaian (`〜てからでないと`, `〜ないことには`, `〜ものなら`)**\n  - `〜てからでないと` menekankan **urutan langkah**: A harus selesai dulu, kalau tidak B mustahil (`実際に試着してからでないと服は買いたくない`).\n  - `〜ないことには` menekankan **syarat dasar** agar langkah berikutnya bisa berjalan (`現地へ行って見ないことには正確な状況は分からない`).\n  - `〜ものなら` punya dua arti berbeda tergantung bentuk kata kerjanya: dengan **bentuk potensial** berarti harapan yang sulit terwujud (`やり直せるものなら学生時代に戻りたい`), sedangkan dengan **bentuk kamus biasa** berarti peringatan konsekuensi buruk (`嘘をつこうものなら大変だ`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜てしょうがない` vs `〜てたまらない` vs `〜てならない`**: Ketiganya berarti 'sangat... sampai tak tertahankan'. `〜てたまらない` paling kuat untuk sensasi fisik/keinginan (`暑い`, `眠い`, `食べたい`); `〜てならない` lebih formal dan khusus untuk emosi batin yang muncul spontan (`心配`, `残念`, `不思議`) — tidak dipakai untuk sensasi fisik seperti lapar/haus; `〜てしょうがない` paling fleksibel di percakapan sehari-hari.\n- **`〜ずにはいられない` vs `〜ないではいられない`**: Maknanya hampir identik. `〜ずにはいられない` sedikit lebih formal/tertulis, sedangkan `〜ないではいられない` lebih sering terdengar di percakapan. Keduanya tidak dipakai untuk hal yang murni di luar kendali fisik seperti bersin atau jatuh sakit.\n- **`〜てからでないと` vs `〜ないことには`**: Keduanya diikuti kalimat negatif. `〜てからでないと` menekankan urutan waktu ('harus A dulu baru bisa B'), sedangkan `〜ないことには` menekankan syarat esensial secara umum (juga bisa memakai kata sifat/benda, mis. `安くならないことには買えない`).",
+    "tips": "Perhatikan sambungan する pada 〜ずにはいられない: bentuk yang benar adalah せずにはいられない (bukan しずにはいられない). Selain itu, ingat bahwa 〜てからでないと dan 〜ないことには selalu menuntut kalimat penutup yang bernuansa negatif (〜ない, 〜できない, 〜無理だ).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "もうすぐJLPTの試験ですね。毎日緊張してしょうがないんです。",
+        "reading": "もうすぐジェイエルピーティーのしけんですね。まいにちきんちょうしてしょうがないんです。",
+        "id": "Sebentar lagi ujian JLPT, ya. Setiap hari saya merasa gugup sekali sampai tak tertahankan."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "分かります。でも、あと二週間しかないから、不安がってばかりもいられませんね。",
+        "reading": "わかります。でも、あとにしゅうかんしかないから、ふあんがってばかりもいられませんね。",
+        "id": "Saya mengerti. Tetapi karena tinggal dua minggu lagi, kita tidak bisa terus-terusan hanya merasa cemas, ya."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "そうですね。模擬試験を解いてみないことには、自分の弱点も分かりませんしね。",
+        "reading": "そうですね。もぎしけんをといてみないことには、じぶんのじゃくてんもわかりませんしね。",
+        "id": "Betul juga. Jika tidak mencoba mengerjakan soal try out, kelemahan diri sendiri pun tidak akan ketahuan."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "もし合格できたら、どんなにうれしいことか！お互い最後まで頑張りましょう。",
+        "reading": "もしごうかくできたら、どんなにうれしいことか！おたがいさいごまでがんばりましょう。",
+        "id": "Kalau sampai bisa lulus, betapa bahagianya ya! Mari kita berdua berjuang sampai akhir."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa てしょうがない てならない てたまらない ずにはいられない ないことには bahasa indonesia"
+  },
+  {
+    "lesson_id": "19fda3bc-0d15-5fd5-8545-3366e391c474",
+    "summary": "Mempelajari 10 pola tata bahasa N2 seputar keluarga 〜もの dan 〜こと untuk menyatakan kebenaran umum, nasihat, larangan etika, alasan pembelaan diri, dugaan karakter, dan penyangkalan ganda.",
+    "content_md": "## Gambaran Umum\nPelajaran ini membedah dua kata benda abstrak paling produktif di JLPT N2: **`もの`** (hakikat, lumrah, perasaan) dan **`こと`** (nasihat, karakter, fakta). Karena bentuknya sekilas mirip, memahami fungsi tiap variasi adalah kunci agar tidak terjebak di soal pilihan ganda.\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜というものだ | 〜というものだ | Bentuk biasa (Na-な) + というものだ | Itulah yang disebut / memang sewajarnya begitu |\n| 〜というものではない | 〜というものではない | Bentuk biasa + というものではない | Bukan berarti cukup hanya dengan begitu |\n| 〜というより | 〜というより | Bentuk biasa／N + というより（は） | Lebih tepatnya disebut B daripada A |\n| 〜ものだ | 〜ものだ | Bentuk biasa (Na-な) + ものだ ／ V-た + ものだ | Memang lumrahnya / nasihat / dulu sering (nostalgia) |\n| 〜ものではない | 〜ものではない | V-辞書形 + ものではない | Tidak pantas / bukan hal yang boleh dilakukan |\n| 〜ものだから | 〜ものだから | Bentuk biasa (N-な／Na-な) + ものだから（もんだから） | Karena... (memberi alasan / membela diri) |\n| 〜ことだ | 〜ことだ | V-辞書形／V-ない + ことだ | Sebaiknya... (nasihat tegas / kunci sukses) |\n| 〜ことだから | 〜ことだから | N-の + ことだから | Karena sifatnya memang selalu begitu (dugaan) |\n| 〜ことに | 〜ことに | A-い／Na-な／V-た + ことに（は） | Sungguh [emosi] bahwa... (pembuka kalimat) |\n| 〜ないことはない | 〜ないことはない | V-ない／A-くない／Na・N-でない + ことはない | Bukan berarti sama sekali tidak bisa |\n\n## Penjelasan Penggunaan & Contoh\n- **Penilaian Umum & Pelurusan (`〜というものだ`, `〜というものではない`, `〜というより`)**\n  - `〜というものだ` menegaskan kesimpulan atau kebenaran umum (`最初は失敗しながら覚えていくというものだ`).\n  - `〜というものではない` membantah anggapan yang terlalu menyederhanakan masalah (`お金さえあれば幸せになれるというものではない`).\n  - `〜というより` mengganti deskripsi A dengan B yang lebih akurat (`彼女は先輩というより、優しいお姉さんのような存在だ`).\n- **Keluarga `〜もの` (`〜ものだ`, `〜ものではない`, `〜ものだから`)**\n  - `〜ものだ` punya 4 fungsi: kebenaran umum (`時は早く過ぎるものだ`), nasihat sopan (`目上の人には敬語を使うものだ`), kekaguman, dan kenangan masa lalu dengan `V-た` (`子供のころよく川で泳いだものだ`).\n  - `〜ものではない` menyatakan larangan berdasarkan etika/akal sehat (`人前で他人の悪口を言うものではない`).\n  - `〜ものだから` (lisan: `〜もんだから`) dipakai menjelaskan sebab yang sering kali berupa pembelaan diri atau permintaan maaf (`電車が止まったものだから遅れてしまいました`).\n- **Keluarga `〜こと` (`〜ことだ`, `〜ことだから`, `〜ことに`, `〜ないことはない`)**\n  - `〜ことだ` memberikan saran praktis/kunci agar tujuan tercapai (`上達させたいなら毎日練習することだ`).\n  - `〜ことだから` menebak sesuatu dengan yakin karena sudah hafal karakter orangnya (`几帳面な田中さんのことだから、もう準備は終わっているはずだ`).\n  - `〜ことに` membuka kalimat dengan emosi pembicara (`幸いなことに`, `驚いたことに`, `残念なことに`).\n  - `〜ないことはない` adalah penyangkalan ganda yang berarti 'bukan berarti tidak bisa, tapi agak enggan/terbatas' (`辛い料理も食べられないことはないが、控えたい`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜ものだ` vs `〜ことだ` (untuk nasihat)**: `〜ものだ` dipakai untuk **norma umum atau etika sosial** yang berlaku sepanjang waktu (misal bersikap sopan kepada orang tua), sedangkan `〜ことだ` dipakai untuk **nasihat konkret pada situasi spesifik** (misal cara agar lulus ujian atau sembuh dari flu).\n- **`〜ものだから` vs `〜ことだから`**: `〜ものだから` menjelaskan **alasan subjektif/pembelaan diri** (terlambat gara-gara kereta macet), sedangkan `〜ことだから` selalu menempel pada **nama/sifat orang** (`N + のことだから`) untuk menebak tindakan orang tersebut berdasarkan kebiasaannya.\n- **`〜ものではない` vs `〜というものではない`**: `〜ものではない` melarang tindakan yang tidak etis (`悪口を言うものではない`), sedangkan `〜というものではない` menyangkal pendapat/logika sederhana (`安ければいいというものではない`).",
+    "tips": "Untuk membedakan 〜ものだ (nostalgia) dengan 〜ものだ (nasihat/umum), lihat bentuk kata kerjanya: V-た + ものだ hampir selalu berarti kenangan kebiasaan masa lalu ('dulu sering...'), sedangkan V-辞書形 + ものだ berarti hal lumrah atau nasihat umum. Ingat juga bahwa 〜ものだから tidak boleh diikuti kalimat perintah atau ajakan.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "すみません、電車が急に止まってしまったものだから、遅れてしまいました。",
+        "reading": "すみません、でんしゃがきゅうにとまってしまったものだから、おくれてしまいました。",
+        "id": "Maaf, gara-gara keretanya tiba-tiba berhenti, saya jadi terlambat."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "大丈夫ですよ。幸いなことに、会議の開始も十分遅れたんです。",
+        "reading": "だいじょうぶですよ。さいわいなことに、かいぎのかいしもじゅっぷんおくれたんです。",
+        "id": "Tidak apa-apa kok. Untungnya, mulainya rapat juga mundur sepuluh menit."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "それはよかったです。ところで、几帳面な佐藤さんのことだから、資料はもう完璧ですよね。",
+        "reading": "それはよかったです。ところで、きちょうめんなさとうさんのことだから、しりょうはもうかんぺきですよね。",
+        "id": "Syukurlah kalau begitu. Ngomong-ngomong, karena Sato-san orangnya sangat teliti, materinya pasti sudah sempurna, kan."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "まあ、準備は終わりましたが、完璧というより最低限まとめただけです。発表は落ち着いて話すことですね。",
+        "reading": "まあ、じゅんびはおわりましたが、かんぺきというよりさいていげんまとめただけです。はっぴょうはおちついてはなすことですね。",
+        "id": "Yah, persiapannya sudah selesai, tetapi lebih tepatnya sekadar merangkum poin minimal daripada sempurna. Untuk presentasi, kuncinya memang berbicara dengan tenang, ya."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa ものだ ものではない ものだから ことだ ことだから ことに bahasa indonesia"
+  },
+  {
+    "lesson_id": "7389b49e-fd60-55c4-a8c5-598aaa6d9166",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan penyebab bernuansa khusus (penyesalan, pujian sepadan, emosi ekstrem, pengumuman resmi) serta proses bertahap (〜つつある, 〜つつ).",
+    "content_md": "## Gambaran Umum\nPelajaran ini kaya akan pola **sebab-akibat bernuansa tinggi**—seperti penyesalan (`〜ばかりに`), akibat wajar/pujian (`〜だけに`, `〜だけあって`, `〜だけのことはある`), luapan emosi (`〜あまり`), pengumuman resmi (`〜につき`), dugaan sebab (`〜せいか`)—ditutup dengan dua pola formal **`〜つつある`** dan **`〜つつ`**.\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜ないものでもない | 〜ないものでもない | V-ない (potensial) + ものでもない | Bukan hal yang mustahil juga jika dicoba |\n| 〜ばかりに | 〜ばかりに | Bentuk biasa (N-である／Na-な) + ばかりに | Hanya gara-gara satu hal, berakibat buruk |\n| 〜だけに | 〜だけに | Bentuk biasa (N/Na-だ→なし/な/である) + だけに | Justru karena / sebanding dengan itu |\n| 〜だけあって | 〜だけあって | Bentuk biasa (N/Na-だ→なし/な) + だけあって | Memang pantas (pujian sepadan dengan status) |\n| 〜だけのことはある | 〜だけのことはある | Bentuk biasa (N/Na-な) + だけのことはある | Tidak sia-sia / terbukti sesuai kualitasnya |\n| 〜あまり | 〜あまり | V-辞書形・V-た／Na-な／N-の + あまり（に） | Karena terlalu berlebihan hingga terjadi sesuatu |\n| 〜につき | 〜につき | N + につき | Dikarenakan alasan tertentu (pengumuman resmi) |\n| 〜せいか | 〜せいか | Bentuk biasa (N-の／Na-な) + せいか | Mungkin gara-gara suatu faktor tertentu |\n| 〜つつある | 〜つつある | V-ます (tanpa ます) + つつある | Sedang berangsur-angsur mengalami perubahan |\n| 〜つつ | 〜つつ | V-ます (tanpa ます) + つつ | Sambil melakukan hal lain (ragam tulisan) |\n\n## Penjelasan Penggunaan & Contoh\n- **Kemungkinan Kecil & Sebab Penyesalan (`〜ないものでもない`, `〜ばかりに`, `〜あまり`, `〜せいか`, `〜につき`)**\n  - `〜ないものでもない` mirip `〜ないことはない`, menyatakan masih ada peluang walau berat (`全員で力を合わせれば完成できないものでもない`).\n  - `〜ばかりに` selalu menyoroti satu kesalahan/faktor sepele yang berujung **penyesalan atau hasil buruk** (`鍵を閉め忘れたばかりに、泥棒に入られてしまった`).\n  - `〜あまり` dipakai ketika emosi atau keadaan terlalu ekstrem hingga memicu reaksi di luar kendali (`緊張したあまり、スピーチを忘れてしまった`).\n  - `〜せいか` menebak penyebab secara tidak pasti (`よく眠れなかったせいか、頭がぼんやりしている`).\n  - `〜につき` sangat khas pada papan pengumuman di Jepang (`現在改修工事中につき通行止め`).\n- **Keluarga `〜だけ` (`〜だけに`, `〜だけあって`, `〜だけのことはある`)**\n  - `〜だけに` menyatakan hasil yang makin terasa wajar (bisa positif maupun negatif) sesuai sebabnya (`一生懸命準備しただけに、中止になって本当に悔しい`).\n  - `〜だけあって` khusus untuk **pujian** bahwa kualitasnya memang sepadan dengan reputasi/pengalaman (`老舗の旅館だけあって料理も最高だった`).\n  - `〜だけのことはある` memuji usaha atau harga mahal yang terbukti tidak sia-sia (`毎日十キロ走っているだけのことはあって、体力は抜群だ`).\n- **Perubahan Bertahap & Bersamaan (`〜つつある`, `〜つつ`)**\n  - `〜つつある` hanya dipakai dengan kata kerja perubahan (`変わる`, `増える`, `進む`, `回復する`) dalam ragam formal (`働き方は大きく変わりつつある`).\n  - `〜つつ` adalah bentuk formal/tulisan dari `〜ながら` (`将来の進路について考えつつ、今の仕事に取り組んでいる`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜だけに` vs `〜だけあって` vs `〜だけのことはある`**: `〜だけあって` dan `〜だけのことはある` hampir selalu bernuansa **positif/memuji** hasil yang luar biasa. Sebaliknya, `〜だけに` bisa bernuansa **positif maupun negatif** (misal: karena sudah berjuang keras, maka kekecewaannya makin terasa).\n- **`〜ばかりに` vs `〜あまり`**: Keduanya sering berujung negatif, tetapi `〜ばかりに` menekankan **'hanya gara-gara satu hal sepele itu saja'** (rasa sesal mendalam), sedangkan `〜あまり` menekankan **kadar emosi/keadaan yang terlalu melampaui batas** (terlalu senang, terlalu gugup, terlalu cemas).\n- **`〜つつ` vs `〜つつある` vs `〜つつも`**: Ketiganya sama-sama menempel pada `V-ます (tanpa ます)`! `〜つつ` = sambil (formal); `〜つつある` = sedang berangsur-angsur berubah; `〜つつも` = meskipun tahu/sadar, tetap saja dilakukan.",
+    "tips": "Jangan menggunakan 〜つつある dengan kata kerja aksi biasa seperti 食べる atau 歩く (misalnya 食べつつある itu salah). Pola 〜つつある khusus untuk kata kerja yang mengandung makna perubahan bertahap seperti 増える (bertambah), 減る (berkurang), 変わる (berubah), atau 良くなる (membaik).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、この前の温泉旅館、評判通り素敵でしたね。",
+        "reading": "さとうさん、このまえのおんせんりょかん、ひょうばんどおりすてきでしたね。",
+        "id": "Sato-san, penginapan pemandian air panas kemarin memang bagus sesuai reputasinya, ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ええ、老舗の旅館だけあって、料理もおもてなしも最高でした。少し高かっただけのことはありますね。",
+        "reading": "ええ、しにせのりょかんだけあって、りょうりもおもてなしもさいこうでした。すこしたかかっただけのことはありますね。",
+        "id": "Ya, memang pantas sebagai penginapan tradisional ternama, masakan maupun pelayanannya luar biasa. Tidak sia-sia harganya agak mahal."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "ただ、僕は温泉に長く入りすぎたせいか、夜少しのぼせてしまいました。",
+        "reading": "ただ、ぼくはおんせんにながくはいりすぎたせいか、よるすこしのぼせてしまいました。",
+        "id": "Hanya saja, mungkin gara-gara saya berendam terlalu lama di onsen, malamnya kepala saya agak pusing."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "それは大変でしたね。でも最近は観光地も少しずつ活気を取り戻しつつあるので、またゆっくり行きたいですね。",
+        "reading": "それはたいへんでしたね。でもさいきんはかんこうちもすこしずつかっきをとりもどしつつあるので、またゆっくりいきたいですね。",
+        "id": "Wah, kasihan sekali. Tetapi belakangan tempat wisata juga berangsur-angsur mulai pulih kembali, jadi ingin pergi bersantai lagi ya."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa ばかりに だけに だけあって あまり につき つつある つつ bahasa indonesia"
+  },
+  {
+    "lesson_id": "cb163925-5309-5640-90e4-d31e184768a4",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan titik awal kesadaran/waktu, puncak kegiatan, keunggulan khusus, bimbingan, respons terhadap harapan, dan pemicu ingatan.",
+    "content_md": "## Gambaran Umum\nPelajaran ini merangkum pola-pola deskriptif N2 yang membuat bahasa Jepang terdengar jauh lebih alami dan ekspresif: mulai dari **penanda waktu & titik awal** (`〜て初めて`, `〜て以来`, `〜を皮切りに`, `〜最中に`) hingga **hubungan antarmanusia & emosi** (`〜にかけては`, `〜のもとで`, `〜にこたえて`, `〜を込めて`, `〜をよそに`, `〜につけ`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜て初めて | 〜てはじめて | V-て + 初めて | Baru setelah melakukan A, akhirnya sadar/tahu B |\n| 〜て以来 | 〜ていらい | V-て／N + 以来 | Sejak kejadian itu terus berlangsung hingga kini |\n| 〜を皮切りに | 〜をかわきりに | N + を皮切りに（して） | Dimulai dari satu peristiwa, lalu meluas berturut-turut |\n| 〜最中に | 〜さいちゅうに | V-ている／N-の + 最中に | Tepat di tengah-tengah berlangsungnya sesuatu |\n| 〜にかけては | 〜にかけては | N + にかけては | Kalau soal keahlian N, tak tertandingi |\n| 〜のもとで | 〜のもとで | N + のもとで／のもとに | Di bawah bimbingan, pengaruh, atau kondisi tertentu |\n| 〜にこたえて | 〜にこたえて | N + にこたえて／にこたえる + N | Menjawab harapan, permintaan, atau dukungan |\n| 〜を込めて | 〜をこめて | N (perasaan/doa) + を込めて／を込めた + N | Dengan mencurahkan sepenuh perasaan |\n| 〜をよそに | 〜をよそに | N + をよそに | Tanpa memedulikan kekhawatiran/pendapat sekitar |\n| 〜につけ | 〜につけ | V-辞書形／N-の + につけ（て） | Setiap kali A terjadi, selalu teringat/merasa B |\n\n## Penjelasan Penggunaan & Contoh\n- **Penanda Waktu & Titik Awal (`〜て初めて`, `〜て以来`, `〜を皮切りに`, `〜最中に`)**\n  - `〜て初めて` menekankan pengalaman atau kesadaran yang baru diperoleh setelah mengalami sendiri (`一人暮らしをして初めて、親のありがたみを実感した`).\n  - `〜て以来` menunjukkan keadaan yang terus berlanjut tanpa putus sejak peristiwa satu kali di masa lalu (`大学を卒業して以来、一度も会っていない`).\n  - `〜を皮切りに` menggambarkan awal dari serangkaian peristiwa yang berkembang cepat (`東京公演を皮切りに、全国ツアーが始まる`).\n  - `〜最中に` menyoroti gangguan atau kejadian mendadak tepat saat aktivitas sedang di puncaknya (`重要なプレゼンの最中に停電が起きた`).\n- **Keunggulan, Lingkungan, & Sikap (`〜にかけては`, `〜のもとで`, `〜にこたえて`, `〜を込めて`, `〜をよそに`, `〜につけ`)**\n  - `〜にかけては` khusus untuk memuji kemampuan seseorang pada satu bidang spesifik (`デザインのセンスにかけては彼女の右に出る者はいない`).\n  - `〜のもとで` dipakai untuk bimbingan tokoh (`厳しい監督のもとで`) atau kondisi aturan (`平等な条件のもとに`).\n  - `〜にこたえて` dipasangkan dengan kata benda seperti `期待`, `要望`, `応援`, `アンコール` (`ファンの期待にこたえて続編が決定した`).\n  - `〜を込めて` selalu menempel pada kata perasaan (`感謝`, `愛`, `祈り`, `心`) (`感謝の気持ちを込めて花束を贈った`).\n  - `〜をよそに` menggambarkan sikap acuh tak acuh terhadap kekhawatiran/tentangan orang lain (`周囲の反対をよそに会社を立ち上げた`).\n  - `〜につけ` menunjukkan emosi atau nostalgia yang muncul otomatis (`この曲を聴くにつけ、高校時代を思い出す`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜を皮切りに` vs `〜をはじめ`**: `〜をはじめ` hanya menyebutkan contoh paling representatif dari suatu daftar (`富士山をはじめ観光地が多い`), sedangkan `〜を皮切りに` menekankan **urutan kronologis** yang dimulai dari peristiwa pertama lalu menjalar ke peristiwa-peristiwa berikutnya.\n- **`〜最中に` vs `〜うちに`**: `〜最中に` dipakai saat suatu aktivitas sedang memuncak lalu tiba-tiba muncul kejadian lain (sering kali gangguan), sedangkan `〜うちに` berarti memanfaatkan rentang waktu sebelum keadaan berubah (`忘れないうちにメモする`).\n- **`〜にこたえて` vs `〜に応じて`**: `〜にこたえて` fokus pada membalas **ekspektasi, dukungan, atau permintaan banyak pihak** secara aktif, sedangkan `〜に応じて` fokus pada penyesuaian fleksibel terhadap kondisi atau variasi.",
+    "tips": "Perhatikan jenis peristiwa yang boleh dipakai pada 〜て以来: gunakan peristiwa yang terjadi sekali di masa lalu (misalnya 卒業して以来 'sejak lulus', 日本に来て以来 'sejak datang ke Jepang'), bukan aktivitas rutin harian seperti 朝起きて以来. Selain itu, 〜につけ sering juga muncul dalam bentuk pasangan tetap 〜につけ〜につけ ('baik saat A maupun saat B', mis. 良いにつけ悪いにつけ).",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さんは、プレゼンの構成力にかけては社内で一番ですよね。",
+        "reading": "さとうさんは、プレゼンのこうせいりょくにかけてはしゃないでいちばんですよね。",
+        "id": "Sato-san, kalau soal kemampuan menyusun presentasi, Anda memang nomor satu di perusahaan, ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "いえいえ、入社したばかりのころ、厳しい部長のもとで鍛えられたおかげですよ。",
+        "reading": "いえいえ、にゅうしゃしたばかりのころ、きびしいぶちょうのもとできたえられたおかげですよ。",
+        "id": "Ah tidak juga, itu berkat ditempa di bawah bimbingan manajer yang ketat saat saya baru masuk kerja dulu."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "実際に自分で担当してみて初めて、資料作りの難しさが分かりました。",
+        "reading": "じっさいにじぶんでたんとうしてみてはじめて、しりょうづくりのむずかしさがわかりました。",
+        "id": "Baru setelah saya menanganinya sendiri, saya sadar betapa sulitnya membuat materi presentasi."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "その気持ち、よく分かります。クライアントの期待にこたえられるよう、今回も心を込めて準備しましょうね。",
+        "reading": "そのきもち、よくわかります。クライアントのきたいにこたえられるよう、こんかいもこころをこめてじゅんびしましょうね。",
+        "id": "Saya sangat paham perasaan itu. Agar bisa menjawab harapan klien, mari kita persiapkan kali ini juga dengan sepenuh hati."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa て初めて て以来 を皮切りに 最中に にかけては にこたえて をよそに bahasa indonesia"
+  },
+  {
+    "lesson_id": "e8b6fb98-29f2-521c-9add-920117a0eed5",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk mengesampingkan topik sementara, membuat pengandaian/asumsi (〜にしろ, 〜にしても, 〜としても, 〜としたら), perubahan sikap, sudut pandang lain, dan pilihan paling aman.",
+    "content_md": "## Gambaran Umum\nPelajaran ini berfokus pada pola-pola **pengandaian, konsesi, dan sudut pandang** yang sangat sering dipakai dalam diskusi, debat, dan negosiasi. Anda akan belajar memisahkan poin sekunder (`〜は別として`, `〜はともかく`), merumuskan hipotesis (`〜としたら`, `〜としても`, `〜にしても`, `〜にしろ`), serta menimbang perspektif pihak lain (`〜にしたら`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜は別として | 〜はべつとして | N + は別として（別にしても） | Mengesampingkan dulu persoalan satu ini |\n| 〜はともかく | 〜はともかく | N + はともかく（として） | Soal itu dikesampingkan dulu, utamanya yang ini |\n| 〜にしろ／にせよ | 〜にしろ／にせよ | Bentuk biasa (N/Na-だ→なし) + にしろ／にせよ | Entah pilihan pertama ataupun yang kedua |\n| 〜にしても | 〜にしても | Bentuk biasa (N/Na-だ→なし) + にしても | Kalaupun benar begitu, tetap saja... |\n| 〜としても | 〜としても | Bentuk biasa + としても | Seandainya diasumsikan begitu, tetap tidak berubah |\n| 〜としたら／とすれば | 〜としたら／とすれば | Bentuk biasa + としたら／とすれば | Jika diasumsikan bahwa hal itu terjadi |\n| 〜となれば／となると | 〜となれば／となると | Bentuk biasa (N/Na-だ→なし) + となれば／となると | Kalau sudah menyangkut situasi tersebut |\n| 〜とあって | 〜とあって | Bentuk biasa (N/Na-だ→なし) + とあって | Karena memang ada kondisi khusus yang menarik |\n| 〜にしたら／にすれば | 〜にしたら／にすれば | N (orang/pihak) + にしたら／にすれば／にしてみれば | Jika dilihat dari sudut pandang pihak lain |\n| 〜に越したことはない | 〜にこしたことはない | V-辞書形・V-ない／A-い／Na・N + に越したことはない | Tidak ada yang lebih baik daripada ini |\n\n## Penjelasan Penggunaan & Contoh\n- **Mengesampingkan Topik (`〜は別として`, `〜はともかく`)**\n  - `〜は別として` memisahkan poin A agar fokus pada poin B (`勝敗は別として、諦めずに戦った姿勢が素晴らしい`).\n  - `〜はともかく` menunda penilaian A karena B jauh lebih penting (`見た目はともかく、味は本当に絶品だ`).\n- **Asumsi & Pengandaian (`〜にしろ／にせよ`, `〜にしても`, `〜としても`, `〜としたら／とすれば`)**\n  - `〜にしろ／にせよ` sering dipakai berpasangan (`AにしろBにしろ`) untuk menyatakan kedua opsi membawa hasil/kewajiban yang sama (`行くにしろ行かないにしろ、早めに連絡したほうがいい`).\n  - `〜にしても` mengakui kemungkinan A untuk sementara, lalu memberi batas atau kritik (`どんなに忙しいにしても、一言連絡はできただろう`).\n  - `〜としても` mengandaikan situasi hipotesis yang tetap tidak mengubah hasil (`今からタクシーに乗ったとしても、終電には間に合わないだろう`).\n  - `〜としたら／とすれば` membuka skenario pengandaian (`もし一億円当たったとしたら、世界一周に行きたい`).\n- **Situasi Khusus, Perspektif, & Langkah Ideal (`〜となれば／となると`, `〜とあって`, `〜にしたら／にすれば`, `〜に越したことはない`)**\n  - `〜となれば／となると` menyoroti perubahan sikap atau kondisi begitu topik/momen tertentu muncul (`サッカーの話となると急に熱くなる`).\n  - `〜とあって` menjelaskan alasan wajar di balik keramaian atau hal istimewa—sering di berita/brosur (`年に一度の大セールとあって長い行列ができている`).\n  - `〜にしたら／にすれば` menempatkan diri pada posisi orang lain (`親にすれば、子供がいくつになっても心配なものだ`).\n  - `〜に越したことはない` menyarankan tindakan pencegahan atau kondisi paling ideal (`保険は念のため入っておくに越したことはない`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜は別として` vs `〜はともかく`**: Keduanya berarti mengesampingkan A. `〜は別として` lebih objektif dan memisahkan dua hal yang berdiri sendiri (misal: menang/kalah vs sikap), sedangkan `〜はともかく` sering menyiratkan bahwa poin A sebenarnya kurang bagus atau kurang penting dibandingkan poin B (`値段はともかく味が大事`).\n- **`〜にしても` vs `〜としても`**: `〜にしても` biasanya merujuk pada **fakta yang mungkin memang benar** (misal dia memang sibuk, tapi tetap salah karena tidak mengabari), sedangkan `〜としても` lebih fokus pada **pengandaian/hipotesis murni** yang belum terjadi (seandainya naik taksi pun tetap telat).\n- **`〜にしたら` vs `〜にとって`**: `〜にとって` menyatakan penilaian objektif/umum bagi suatu pihak (`学生にとって大切だ`), sedangkan `〜にしたら／にすれば` lebih kuat unsur **empati terhadap perasaan/pikiran** dari sudut pandang orang tersebut (`親にすれば心配だ`).",
+    "tips": "Perhatikan bahwa 〜とあって biasanya digunakan untuk menjelaskan sebab dari peristiwa nyata yang terjadi di luar diri pembicara (seperti berita, acara ramai, atau fenomena), bukan untuk alasan pribadi sehari-hari seperti terlambat masuk kelas. Untuk 〜に越したことはない, pola ini sangat sering dipasangkan dengan kata 念のため ('untuk berjaga-jaga') atau 早い ('lebih cepat').",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "今度の連休、人気のテーマパークに行こうと思っているんですが、混みますよね。",
+        "reading": "こんどのれんきゅう、にんきのテーマパークにいこうとおもっているんですが、こみますよね。",
+        "id": "Libur panjang kali ini saya berencana pergi ke taman hiburan populer itu, tetapi pasti ramai ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ええ、三連休とあって相当な人出になるでしょうね。行くにしろ行かないにしろ、チケットは早めに確認したほうがいいですよ。",
+        "reading": "ええ、さんれんきゅうとあってそうとうなひとでになるでしょうね。いくにしろいかないにしろ、チケットははやめにかくにんしたほうがいいですよ。",
+        "id": "Ya, karena memang libur tiga hari berturut-turut, pengunjungnya pasti sangat membludak. Entah jadi pergi atau tidak, sebaiknya segera cek tiketnya."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "仮に朝早く出発したとしても、入口でかなり並びそうですね。",
+        "reading": "かりにあさはやくしゅっぱつしたとしても、いりぐちでかなりならびそうですね。",
+        "id": "Seandainya berangkat pagi-pagi sekali pun, sepertinya tetap akan antre panjang di pintu masuk ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "待ち時間はともかく、子供たちにすれば一番楽しみな場所ですからね。念のため事前予約しておくに越したことはないですよ。",
+        "reading": "まちじかんはともかく、こどもたちにすればいちばんたのしみなばしょですからね。ねんのためじぜんよやくしておくにこしたことはないですよ。",
+        "id": "Soal waktu tunggu dikesampingkan dulu, kalau dilihat dari sudut pandang anak-anak itu kan tempat yang paling dinantikan. Untuk berjaga-jaga, tidak ada yang lebih baik daripada reservasi lebih dulu."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa は別として はともかく にしろ にしても としても とあって に越したことはない bahasa indonesia"
+  },
+  {
+    "lesson_id": "a7ea8271-db45-5083-828d-3d6d91206e67",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan perbandingan pilihan ekstrem, tren satu arah yang terus berlanjut, keadaan dibiarkan/terhenti, kecenderungan negatif, dan permukaan penuh kotoran/kesalahan.",
+    "content_md": "## Gambaran Umum\nPelajaran ini menggabungkan pola perbandingan/penghiburan (`〜くらいなら`, `〜だけましだ`), pola kecenderungan yang terus berjalan (`〜ばかりだ`, `〜一方だ`), serta kelompok akhiran N2 yang sangat sering muncul dalam percakapan sehari-hari (`〜きり`, `〜っぱなし`, `〜がち`, `〜気味`, `〜だらけ`, `〜まみれ`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜くらいなら | 〜くらいなら | V-辞書形 + くらいなら（ぐらいなら） | Daripada harus begitu, lebih baik pilih opsi lain |\n| 〜だけましだ | 〜だけましだ | Bentuk biasa (N/Na-な) + だけましだ | Masih lebih untung daripada keadaan terburuk |\n| 〜ばかりだ | 〜ばかりだ | V-辞書形 (perubahan) + ばかりだ | Terus-menerus memburuk ke satu arah |\n| 〜一方だ | 〜いっぽうだ | V-辞書形 (perubahan) + 一方だ | Terus-menerus bergerak menuju satu kecenderungan |\n| 〜きり | 〜きり | V-た + きり（っきり） | Setelah kejadian terakhir, tidak pernah lagi |\n| 〜っぱなし | 〜っぱなし | V-ます (tanpa ます) + っぱなし | Dibiarkan begitu saja tanpa dibereskan |\n| 〜がち | 〜がち | V-ます (tanpa ます)／N + がちだ／がちな + N | Cenderung sering terjadi (biasanya hal kurang baik) |\n| 〜気味 | 〜ぎみ | V-ます (tanpa ます)／N + 気味（だ） | Agak terasa gejala atau tanda-tanda awal |\n| 〜だらけ | 〜だらけ | N + だらけ（だ） | Penuh sesak oleh sesuatu yang mengganggu |\n| 〜まみれ | 〜まみれ | N (lumpur, keringat, darah, debu) + まみれ（だ） | Berlumuran kotoran, debu, atau cairan |\n\n## Penjelasan Penggunaan & Contoh\n- **Perbandingan Ekstrem & Penghiburan (`〜くらいなら`, `〜だけましだ`)**\n  - `〜くらいなら` menolak opsi A yang dibenci dan lebih memilih opsi B yang sebenarnya juga berat (`不親切な人に頼むくらいなら、自分でやったほうがましだ`).\n  - `〜だけましだ` menghibur diri bahwa situasinya masih belum yang terburuk (`財布を落としたけれど、現金が少なかっただけましだ`).\n- **Tren Satu Arah (`〜ばかりだ`, `〜一方だ`)**\n  - `〜ばかりだ` dipakai dengan kata kerja perubahan untuk tren yang kian parah (`物価が上がり続けて、負担は増えるばかりだ`).\n  - `〜一方だ` menggambarkan kecenderungan satu arah yang tak berhenti (`少子化が進み、人口は減少する一方だ`).\n- **Keadaan Terhenti & Dibiarkan (`〜きり`, `〜っぱなし`)**\n  - `〜きり` menyatakan tidak ada kelanjutan sejak aksi terakhir (`本を友達に貸したきり、まだ返してもらっていない`).\n  - `〜っぱなし` menyatakan lupa membereskan/mengembalikan ke keadaan semula (`エアコンをつけっぱなしで外出してしまった`).\n- **Kecenderungan & Penuh Sesak (`〜がち`, `〜気味`, `〜だらけ`, `〜まみれ`)**\n  - `〜がち` menyatakan kebiasaan/kecenderungan yang sering berulang (`季節の変わり目は体調を崩しがちだ`, `病気がち`).\n  - `〜気味` menyatakan sedikit gejala awal yang mulai terasa (`最近少し疲れ気味です`, `風邪気味`).\n  - `〜だらけ` dipakai untuk benda/hal negatif yang sangat banyak (`誤字脱字だらけのレポート`, `傷だらけ`, `ゴミだらけ`).\n  - `〜まみれ` khusus untuk permukaan tubuh/benda yang berlumuran cairan atau kotoran menempel (`泥まみれ`, `汗まみれ`, `血まみれ`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜ばかりだ` vs `〜一方だ`**: Keduanya menempel pada kata kerja perubahan (`増える`, `減る`, `悪化する`). `〜ばかりだ` hampir selalu berkonotasi **negatif** (makin buruk), sedangkan `〜一方だ` lebih netral dan kadang bisa dipakai untuk tren positif seperti kemajuan teknologi atau kenaikan omzet (`売上は伸びる一方だ`).\n- **`〜がち` vs `〜気味`**: `〜がち` menyatakan **frekuensi berulang** ('sering kali cenderung begitu', mis. sering sakit, sering lupa), sedangkan `〜気味` menyatakan **gejala ringan yang sedang dirasakan saat ini** ('agak merasa lelah', 'agak masuk angin').\n- **`〜だらけ` vs `〜まみれ`**: Keduanya sama-sama berarti 'penuh dengan (hal negatif)'. `〜まみれ` khusus untuk zat yang **menempel/melumuri permukaan** seperti lumpur, keringat, debu, darah, atau minyak. Untuk hal abstrak seperti kesalahan ketik (`間違い`) atau utang (`借金`), wajib memakai `〜だらけ` (tidak boleh `間違いまみれ`).",
+    "tips": "Hafalkan batasan kata benda pada 〜まみれ: hanya gunakan untuk cairan atau partikel kotoran yang menempel di permukaan (泥, 汗, 血, ほこり, 油). Jika ingin menyatakan 'penuh kesalahan', 'penuh luka', atau 'penuh sampah', gunakan 〜だらけ. Perhatikan juga bahwa 〜っぱなし hanya bisa dipakai untuk kata kerja yang meninggalkan suatu keadaan (つける, 開ける, 出す), bukan kata kerja seperti 食べる.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、大丈夫ですか？少し疲れ気味に見えますよ。",
+        "reading": "さとうさん、だいじょうぶですか？すこしつかれぎみにみえますよ。",
+        "id": "Sato-san, apakah Anda baik-baik saja? Anda terlihat agak kelelahan lho."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "実は最近、仕事が増える一方で、家に帰っても電気をつけっぱなしで寝てしまうことが多いんです。",
+        "reading": "じつはさいきん、しごとがふえるいっぽうで、いえにかえってもでんきをつけっぱなしでねてしまうことがおおいんです。",
+        "id": "Sebenarnya belakangan ini pekerjaan terus bertambah tanpa henti, sampai-sampai pulang ke rumah pun saya sering ketiduran dengan membiarkan lampu menyala."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "季節の変わり目は体調を崩しがちですからね。急いで作業するとミスだらけになりやすいので、無理しないでください。",
+        "reading": "きせつのかわりめはたいちょうをくずしがちですからね。いそいでさぎょうするとミスだらけになりやすいので、むりしないでください。",
+        "id": "Saat pergantian musim kondisi tubuh cenderung mudah turun. Kalau bekerja terburu-buru juga mudah jadi penuh kesalahan, jadi jangan memaksakan diri ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ありがとうございます。でも今週中に終われば来週は休めるので、まだそれだけましだと思って頑張ります。",
+        "reading": "ありがとうございます。でもこんしゅうちゅうにおわればらいしゅうはやすめるので、まだそれだけましだとおもってがんばります。",
+        "id": "Terima kasih. Tetapi kalau selesai minggu ini, minggu depan bisa istirahat, jadi saya anggap masih untung segitu dan akan bertahan."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa ばかりだ 一方だ っぱなし がち 気味 だらけ まみれ bahasa indonesia"
+  },
+  {
+    "lesson_id": "65aba1e4-2936-5a98-983c-ef4b535b3ea4",
+    "summary": "Mempelajari 10 pola tata bahasa N2 untuk menyatakan penuntasan/ketekunan (〜切る, 〜切れない, 〜抜く), penyelesaian ringan, ketiadaan cara, perumpamaan (〜かのようだ), enumerasi contoh (〜やら, 〜なり, 〜といい), dan kutipan pesan resmi.",
+    "content_md": "## Gambaran Umum\nPelajaran terakhir N2 ini merangkum pola-pola **kata kerja majemuk penyelesaian** (`〜切る`, `〜切れない`, `〜抜く`, `〜て済む`), **ketiadaan cara** (`〜ようがない`), **perumpamaan** (`〜かのようだ`), **tiga pola penyebutan dua hal sekaligus** (`〜やら〜やら`, `〜なり〜なり`, `〜といい〜といい`), dan **penyampaian kabar resmi** (`〜とのことだ`).\n\n## Tabel Ringkasan Pola & Rumus Sambungan\n| Pola | Bacaan | Rumus Sambungan | Arti & Fungsi Utama |\n| --- | --- | --- | --- |\n| 〜切る | 〜きる | V-ます (tanpa ます) + 切る | Melakukan sampai tuntas sepenuhnya / maksimal |\n| 〜切れない | 〜きれない | V-ます (tanpa ます) + 切れない | Tidak sanggup menuntaskan semuanya habis |\n| 〜抜く | 〜ぬく | V-ます (tanpa ます) + 抜く | Bertahan melakukan dengan gigih sampai akhir |\n| 〜て済む | 〜てすむ | V-て／V-ないで + 済む | Cukup selesai hanya dengan cara sederhana |\n| 〜ようがない | 〜ようがない | V-ます (tanpa ます) + ようがない（ようもない） | Tidak ada cara lagi untuk melakukannya |\n| 〜かのようだ | 〜かのようだ | Bentuk biasa (N/Na-だ→である/な) + かのようだ | Seakan-akan persis seperti keadaan tertentu |\n| 〜やら〜やら | 〜やら〜やら | Bentuk biasa／N + やら + Bentuk biasa／N + やら | Entah ini entah itu secara campur aduk |\n| 〜なり〜なり | 〜なり〜なり | N／V-辞書形 + なり + N／V-辞書形 + なり | Entah ini atau itu (menawarkan contoh pilihan) |\n| 〜といい〜といい | 〜といい〜といい | N1 + といい + N2 + といい | Baik aspek pertama maupun kedua sama-sama... |\n| 〜とのことだ | 〜とのことだ | Bentuk biasa + とのことだ | Menurut informasi atau pesan resmi yang diterima |\n\n## Penjelasan Penggunaan & Contoh\n- **Penuntasan, Ketekunan, & Penyelesaian (`〜切る`, `〜切れない`, `〜抜く`, `〜て済む`, `〜ようがない`)**\n  - `〜切る` berarti menghabiskan/menyelesaikan 100% (`マラソンを最後まで走り切った`) atau tingkat kondisi ekstrem (`疲れ切った`, `分かり切った`).\n  - `〜切れない` adalah bentuk ketidakmampuan menuntaskan semuanya karena terlalu banyak (`テーブルに並びきれないほどのごちそう`, `食べきれない`).\n  - `〜抜く` menekankan perjuangan dan ketekunan melewati kesulitan hingga akhir (`自分の信念を貫き抜いた`, `考え抜く`).\n  - `〜て済む` menyatakan rasa lega bahwa masalah tertangani ringan (`小さなけがで済んだ`, `謝って済む問題ではない`).\n  - `〜ようがない` menyatakan benar-benar buntu karena tidak ada cara/alat (`連絡先を知らないので知らせようがない`).\n- **Perumpamaan & Kutipan Resmi (`〜かのようだ`, `〜とのことだ`)**\n  - `〜かのようだ` sering berpasangan dengan `まるで` untuk perumpamaan yang sangat hidup padahal bukan kenyataan (`まるで昔から住んでいたかのように道に詳しい`).\n  - `〜とのことだ` menyampaikan kembali pesan/pengumuman dari orang lain secara formal dalam dunia kerja (`午後の会議は三時に変更とのことです`).\n- **Tiga Pola Enumerasi (`〜やら〜やら`, `〜なり〜なり`, `〜といい〜といい`)**\n  - `〜やら〜やら` menyebutkan berbagai hal yang campur aduk dan terasa merepotkan/ramai (`荷造りやら掃除やらで休む暇もなかった`).\n  - `〜なり〜なり` memberikan beberapa contoh saran agar pendengar bebas memilih (`電話するなりメールするなりして聞いてください`).\n  - `〜といい〜といい` menilai dua aspek representatif untuk menyimpulkan keseluruhan (sering untuk pujian atau penilaian utuh) (`料理といい温泉といい、文句のつけようがない`).\n\n## Perbedaan Nuansa Pola Mirip\n- **`〜切る` vs `〜抜く`**: Keduanya berarti melakukan sampai tuntas. `〜切る` fokus pada **kelengkapan/habisnya 100%** (habis dimakan, habis dibaca, selesai berlari), sedangkan `〜抜く` fokus pada **daya tahan dan kegigihan melewati rintangan berat** hingga akhir (`やり抜く`, `守り抜く`, `悩み抜く`).\n- **`〜やら〜やら` vs `〜なり〜なり` vs `〜といい〜といい`**:\n  - `〜やら〜やら`: nuansa **kewalahan/campur aduk** karena banyak hal sekaligus.\n  - `〜なり〜なり`: nuansa **memberi saran/pilihan** (selalu diikuti saran/perintah seperti `〜てください`, `〜たほうがいい`).\n  - `〜といい〜といい`: nuansa **evaluasi menyeluruh** dari dua sisi yang sama-sama menonjol (keduanya bagus atau keduanya kurang bagus).\n- **`〜とのことだ` vs `〜そうだ` (kabar angin)**: `〜とのことだ` jauh lebih formal dan sopan, cocok untuk meneruskan pesan atasan, klien, atau pengumuman resmi, sedangkan `〜そうだ` lebih netral untuk percakapan umum.",
+    "tips": "Perhatikan pola pasangan tetap yang sering muncul di soal N2: まるで〜かのようだ ('persis seakan-akan...') dan 文句のつけようがない ('sama sekali tidak ada celanya'). Selain itu, ingat perbedaan jelas antara 〜やら〜やら (campur aduk/repot) dan 〜なり〜なり (menawarkan pilihan saran) agar tidak tertukar saat memilih penghubung kalimat.",
+    "mini_dialogue": [
+      {
+        "speaker": "A (Budi)",
+        "jp": "佐藤さん、先ほど課長から連絡があり、午後の会議は三時に変更とのことです。",
+        "reading": "さとうさん、さきほどかちょうかられんらくがあり、ごごのかいぎはさんじにへんこうとのことです。",
+        "id": "Sato-san, tadi ada kabar dari kepala bagian bahwa rapat sore diubah menjadi pukul tiga."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "ありがとうございます。今日は書類作成やら電話対応やらで、朝から休む暇もなかったので助かります。",
+        "reading": "ありがとうございます。きょうはしょるいさくせいやらでんわたいおうやらで、あさからやすむひまもなかったのでたすかります。",
+        "id": "Terima kasih. Hari ini entah bikin dokumen entah angkat telepon, sejak pagi tidak ada waktu istirahat, jadi ini sangat membantu."
+      },
+      {
+        "speaker": "A (Budi)",
+        "jp": "お疲れさまです。もし手が回らなければ、僕に頼むなり他のメンバーに相談するなりしてくださいね。",
+        "reading": "おつかれさまです。もしてがまわらなければ、ぼくにたのむなりほかのメンバーにそうだんするなりしてくださいね。",
+        "id": "Terima kasih kerja kerasnya. Kalau tidak tertangani sendiri, silakan minta tolong ke saya atau konsultasi dengan anggota lain, ya."
+      },
+      {
+        "speaker": "B (Sato)",
+        "jp": "心強いです！今回の企画はデザインといい内容といい自信作なので、最後までしっかりやり抜きますね。",
+        "reading": "こころづよいです！こんかいのきかくはデザインといいないようといいじしんさくなので、さいごまでしっかりやりぬきますね。",
+        "id": "Melegakan sekali! Proyek kali ini baik desain maupun isinya sangat memuaskan, jadi saya akan menuntaskannya dengan gigih sampai akhir."
+      }
+    ],
+    "youtube_query": "JLPT N2 tata bahasa 切る 切れない 抜く ようがない かのようだ やら なり とのことだ bahasa indonesia"
+  }
+]
